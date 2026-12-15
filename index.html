@@ -105,6 +105,10 @@ body.norem .box.rem,body.fast .box.rem,body.fast .box.jur{display:none}
 .u.hit p{outline:2px solid var(--blue);outline-offset:4px;border-radius:4px}
 .rdbtn{margin:6px 0 0 0;font:13px "Source Sans 3",sans-serif;min-height:32px;border-radius:20px;padding:0 12px}
 .rdbtn[aria-pressed=true]{background:var(--note-bg);border-color:var(--note);color:var(--note)}
+.tools #lawsel{min-height:44px;font-weight:700;color:var(--wine);max-width:46vw}
+.box.cit{border-left-color:var(--mute);background:var(--card);border:1px solid var(--line);border-left:4px solid var(--mute)}
+.box.cit .lb2{color:var(--mute)}
+.box.cit p{margin:0 0 4px;text-align:left;font:15px/1.5 Literata,Georgia,serif}
 .sbox{position:relative;flex:1 1 220px;display:flex;gap:6px}
 .sbox input[type=search]{flex:1 1 auto}
 .sbox select{min-height:44px;flex:0 0 auto}
@@ -191,12 +195,13 @@ select{min-height:44px;border-radius:10px;border:1px solid var(--line);backgroun
 <main>
 <section class="view" id="v-ler">
  <div class="tools">
+  <select id="lawsel" aria-label="Escolher a lei"></select>
   <button id="tocbtn" type="button" aria-label="Abrir sumário">Sumário</button>
   <div class="sbox"><input type="search" id="q" placeholder="Buscar (ex.: encarregado, art. 18, § 3º)" aria-label="Buscar" autocomplete="off"><select id="qscope" aria-label="Onde buscar"><option value="lei">Nesta lei</option><option value="todas">Todas as leis</option></select><div id="results" role="listbox" aria-label="Resultados da busca"></div></div>
   <button type="button" id="b-hot" aria-pressed="false" title="Ler só os dispositivos que você marcou como cobrados">✱ Mais cobrados</button>
   <button type="button" id="b-rem" aria-pressed="false" title="Mostrar ou esconder remissões">Remissões</button>
   <button type="button" id="b-fast" aria-pressed="false" title="Só o texto da lei, sem caixas">Leitura rápida</button>
-  <button type="button" id="b-nt" aria-pressed="false" title="Notas de alteração legislativa">Notas de alteração</button>
+  <button type="button" id="b-nt" aria-pressed="false" title="Notas de alteração legislativa">Notas</button>
   <button type="button" id="fsm" aria-label="Diminuir letra">A−</button><button type="button" id="fsp" aria-label="Aumentar letra">A+</button>
  </div>
  <div class="lay">
@@ -303,7 +308,8 @@ async function loadLaw(){
  for(const f of LAW.f)(FBY[f.u]??=[]).push(f);
  $('#lawname').textContent=LAW.sigla+' · '+LAW.nome;
  $('#lawtitle').textContent=LAW.titulo;
- $('#lawsub').textContent=LAW.nome+'. '+LAW.vigente+'. Toque em qualquer artigo, parágrafo ou inciso para anotar bizus, marcar a incidência em questões (✱) ou criar flashcard; selecione um trecho para usar o marca-texto.';
+ $('#lawsel').innerHTML=cat.map(c=>'<option value="'+c.id+'"'+(c.id===LAW.id?' selected':'')+'>'+esc(c.sigla)+'</option>').join('');
+ $('#lawsub').textContent=(LAW.ementa?LAW.ementa+' ':'')+LAW.nome+'. '+LAW.vigente+'. Toque em qualquer artigo, parágrafo ou inciso para anotar bizus, marcar a incidência em questões (✱) ou criar flashcard; selecione um trecho para usar o marca-texto.';
 }
 const artLabel=id=>{const a=U[ART_OF[id]];if(!a)return '';const u=U[id];return u.t==='art'?a.lb.replace(/\.$/,''):a.lb.replace(/\.$/,'')+', '+u.lb.replace(/\s*-$/,'').replace(/\)$/,'').replace(/\.$/,'')};
 const fullRef=id=>{const p=id.split('-');let s=U[p[0]]?.lb.replace(/\.$/,'')||'';let acc=p[0];for(let i=1;i<p.length;i++){acc+='-'+p[i];const u=U[acc];if(!u)continue;s+=', '+u.lb.replace(/\s*-$/,'').replace(/\.$/,'')}return s};
@@ -330,6 +336,7 @@ function unitHTML(id,shown){
   if(seen&&!r.cm){h+='<div class="box rem mini"><div class="lb2">↪ '+esc(r.lb)+': texto transcrito acima</div></div>';continue}
   h+='<div class="box rem"><div class="lb2">↪ '+esc(r.lb)+'</div>'+(seen?'<div class="small">Texto transcrito acima.</div>':'<details><summary>Ver texto citado</summary><blockquote>'+r.to.map(citedHTML).join('')+'</blockquote></details>')+(r.cm?'<p class="cm">'+esc(r.cm)+'</p>':'')+'</div>';
  }
+ if(u.cit&&u.cit.length) h+='<div class="box cit"><div class="lb2">Texto que esta lei incluiu ou alterou</div>'+u.cit.map(c=>'<p>'+esc(c)+'</p>').join('')+'</div>';
  for(const j of JUR[id]||[]) h+='<div class="box jur"><div class="lb2">Jurisprudência · '+esc(j.t)+'</div><div>'+esc(j.x)+'</div></div>';
  if(d.note) h+='<div class="box my"><div class="lb2">Minha anotação <button type="button" class="ed" data-note="'+id+'">Editar</button></div><div class="tx2">'+esc(d.note)+'</div></div>';
  return h;
@@ -634,9 +641,21 @@ $('#results').addEventListener('click',async e=>{
  if(e.target.closest('[data-rclose]')){$('#results').innerHTML='';return}
  const b=e.target.closest('[data-sgo]');if(!b)return; e.stopPropagation();
  $('#results').innerHTML=''; $('#q').blur();
- if(b.dataset.law!==LAW.id){ls.set('els:law',b.dataset.law);await loadLaw();renderLaw();renderToc();observe();refreshAll()}
+ if(b.dataset.law!==LAW.id)await switchLaw(b.dataset.law,true);
  go(b.dataset.sgo);
 });
+
+/* ---------- troca de lei ---------- */
+async function switchLaw(id,noRestore){
+ if(LAW&&id===LAW.id)return;
+ savePos(); readPos=null; ls.set('els:law',id);
+ document.body.classList.remove('hotmode');$('#b-hot').setAttribute('aria-pressed',false);
+ await loadLaw(); Qs.filter={f:'todas'};Qs.i=0;Qs.ans=null;F.cur=null;F.queue=[];
+ renderLaw();renderToc();observe();renderF();
+ if(cur!=='ler')show(cur);
+ if(!noRestore){if(ls.get('els:pos:'+LAW.id,null))restorePos();else scrollTo({top:0,behavior:'instant'})}
+}
+$('#lawsel').addEventListener('change',e=>switchLaw(e.target.value));
 
 /* ---------- navegação e eventos gerais ---------- */
 function show(v){
