@@ -312,7 +312,7 @@ async function loadLaw(){
  $('#lawsub').textContent=(LAW.ementa?LAW.ementa+' ':'')+LAW.nome+'. '+LAW.vigente+'. Toque em qualquer artigo, parágrafo ou inciso para anotar bizus, marcar a incidência em questões (✱) ou criar flashcard; selecione um trecho para usar o marca-texto.';
 }
 const artLabel=id=>{const a=U[ART_OF[id]];if(!a)return '';const u=U[id];return u.t==='art'?a.lb.replace(/\.$/,''):a.lb.replace(/\.$/,'')+', '+u.lb.replace(/\s*-$/,'').replace(/\)$/,'').replace(/\.$/,'')};
-const fullRef=id=>{const p=id.split('-');let s=U[p[0]]?.lb.replace(/\.$/,'')||'';let acc=p[0];for(let i=1;i<p.length;i++){acc+='-'+p[i];const u=U[acc];if(!u)continue;s+=', '+u.lb.replace(/\s*-$/,'').replace(/\.$/,'')}return s};
+const fullRef=id=>{if(U[id]&&U[id].t==='txt')return U[id].ref||'Trecho';const p=id.split('-');let s=U[p[0]]?.lb.replace(/\.$/,'')||'';let acc=p[0];for(let i=1;i<p.length;i++){acc+='-'+p[i];const u=U[acc];if(!u)continue;s+=', '+u.lb.replace(/\s*-$/,'').replace(/\.$/,'')}return s};
 const kids=id=>{const out=[id];const pre=id+'-';for(const k of ORDER)if(k.startsWith(pre))out.push(k);return out};
 
 /* ---------- renderização da leitura ---------- */

@@ -8,3 +8,15 @@ App pessoal de leitura da lei seca para estudo do concurso da ANPD. Começa pela
 - Progresso salvo no próprio aparelho, com exportar/importar em Marcações
 
 Site estático: `index.html` + `laws/index.json` (catálogo) + `laws/<id>.json` (uma lei por arquivo). Os scripts em `build/` geram o JSON da lei a partir do texto compilado do Planalto.
+
+## Normas incluídas
+
+As 22 normas da pasta LEGISLAÇÃO VIGENTE (CF/88 em trechos, LGPD, leis da ANPD, agências reguladoras, ECA Digital, Marco Civil, LAI, Lei 13.460 e resoluções da ANPD). A lista e os nomes ficam em `build/normas.json`.
+
+## Como atualizar depois do edital
+
+1. Baixe o PDF atualizado (ou novo) da norma e coloque na pasta LEGISLAÇÃO VIGENTE, com o nome começando pelo número (ex.: `23 - Resolucao CD-ANPD 30-2025 - ....pdf`).
+2. Para uma norma nova, acrescente uma linha em `build/normas.json` (id, sigla, nome, apelido, `"parser": "gen"`).
+3. Rode `python3 build/build_all.py "<pasta dos PDFs>" laws` e publique.
+
+Os dispositivos são identificados pela numeração (art. 5º, inciso II = `a5-II`), então anotações, grifos, marcações ✱ e progresso continuam ligados ao mesmo artigo depois da atualização. Questões e flashcards já escritos são mantidos quando o dispositivo continua existindo. A LGPD usa `build/build.py` (por causa das remissões e da jurisprudência) e as leis curtas de alteração usam `build/build_alt.py`.
