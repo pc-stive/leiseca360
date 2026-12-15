@@ -28,6 +28,7 @@ header.top{position:sticky;top:0;z-index:5;background:var(--wine-bg);color:var(-
 .tabs a[aria-current=page]{background:rgba(255,255,255,.18)}
 .tabs .ct{background:#fff;color:#7c1d2c;border-radius:20px;font-size:12px;padding:0 7px;line-height:18px}
 .sync{font-size:12px;opacity:.85}
+#acct{min-height:36px;padding:0 12px;font-size:13.5px;background:#fff;color:#7c1d2c;border:0;border-radius:20px}
 main{max-width:1100px;margin:0 auto;padding:0 16px 120px}
 .view{display:none}.view.on{display:block}
 /* leitura */
@@ -180,7 +181,7 @@ select{min-height:44px;border-radius:10px;border:1px solid var(--line);backgroun
 </style></head><body>
 <header class="top"><div class="bar">
  <div class="brand">LeiSeca360<small id="lawname">Carregando a lei…</small></div>
- <span class="sync" id="sync">conectando…</span>
+ <span class="sync" id="sync">conectando…</span><button type="button" id="acct" hidden></button>
  <nav class="tabs" aria-label="Seções">
   <a href="#ler" data-v="ler">Ler</a>
   <a href="#questoes" data-v="questoes">Questões</a>
@@ -243,29 +244,50 @@ async function push(k){
  if(S.next.get(k)){S.next.delete(k);push(k)}
 }
 function setSync(t){$('#sync').textContent=t}
+let syncTm=null;
+function attachCol(col,label){
+ S.col=col; S.live=false;
+ setSync('conectando…');
+ clearTimeout(syncTm); syncTm=setTimeout(()=>{if(!S.live)setSync('sem conexão; salvo neste aparelho')},10000);
+ col.onSnapshot(snap=>{
+  const remote=new Map(snap.docs.map(d=>[d.id,d.data()]));
+  if(!snap.metadata.fromCache){
+   clearTimeout(syncTm);
+   const first=!S.live; S.live=true;
+   if(first){ for(const k of S.dirty){const l=S.docs.get(k),r=remote.get(k); if(!r||!l||(l.t||0)>(r.t||0)) {} else S.dirty.delete(k)} }
+   for(const k of S.dirty){ if(S.docs.has(k)) remote.set(k,S.docs.get(k)); else remote.delete(k) }
+   S.docs=remote; saveLocal(); setSync(label||'sincronizado na sua conta');
+   if(first) for(const k of [...S.dirty]) push(k);
+  } else { for(const [k,v] of remote) if(!S.dirty.has(k)) S.docs.set(k,v) }
+  refreshAll();
+ },e=>{clearTimeout(syncTm);S.live=false;setSync('erro de sincronização; salvo neste aparelho')});
+}
+function detachCol(){S.col=null;S.live=false;setSync('salvo só neste aparelho')}
 async function initStore(){
  setSync('salvo neste aparelho');
  try{
-  if(!window.claude||!claude.use) return;
-  const [db,user]=await Promise.all([claude.use('db'),claude.use('user')]);
-  if(!db||!user){setSync('salvo só neste aparelho');return}
-  const id=await user.id(); if(!id){setSync('salvo só neste aparelho');return}
-  S.col=db.collection('data/users/'+id);
-  const tm=setTimeout(()=>setSync('sem conexão; salvo neste aparelho'),10000);
-  S.col.onSnapshot(snap=>{
-   const remote=new Map(snap.docs.map(d=>[d.id,d.data()]));
-   if(!snap.metadata.fromCache){
-    clearTimeout(tm);
-    const first=!S.live; S.live=true;
-    if(first){ for(const k of S.dirty){const l=S.docs.get(k),r=remote.get(k); if(!r||!l||(l.t||0)>(r.t||0)) {} else S.dirty.delete(k)} }
-    for(const k of S.dirty){ if(S.docs.has(k)) remote.set(k,S.docs.get(k)); else remote.delete(k) }
-    S.docs=remote; saveLocal(); setSync('sincronizado na sua conta');
-    if(first) for(const k of [...S.dirty]) push(k);
-   } else { for(const [k,v] of remote) if(!S.dirty.has(k)) S.docs.set(k,v) }
-   refreshAll();
-  },e=>{clearTimeout(tm);setSync('salvo só neste aparelho')});
+  if(window.claude&&claude.use){
+   const [db,user]=await Promise.all([claude.use('db'),claude.use('user')]);
+   if(!db||!user){setSync('salvo só neste aparelho');return}
+   const id=await user.id(); if(!id){setSync('salvo só neste aparelho');return}
+   attachCol(db.collection('data/users/'+id));
+   return;
+  }
+  // site próprio: login com Google (Firebase), em sync.js
+  setSync('salvo só neste aparelho');
+  const m=await import('./sync.js');
+  await m.start({
+   attach:(col,who)=>{attachCol(col,'sincronizado');$('#acct').title='Conectado como '+who;acctUI('out')},
+   detach:()=>{detachCol();acctUI('in')},
+   setAuth:fns=>{AUTH=fns;acctUI(fns?'in':null)},
+   toast
+  });
  }catch(e){setSync('salvo só neste aparelho')}
 }
+let AUTH=null;
+function acctUI(mode){const b=$('#acct');if(!mode||!AUTH){b.hidden=true;return}b.hidden=false;b.textContent=mode==='in'?'Entrar com Google':'Sair';b.dataset.mode=mode}
+$('#acct').onclick=()=>{if(!AUTH)return;if($('#acct').dataset.mode==='in')AUTH.signIn();else if(confirmOut())AUTH.signOut()};
+function confirmOut(){return S.dirty.size===0||window.confirm('Há alterações ainda não enviadas. Sair mesmo assim? Elas continuam neste aparelho.')}
 
 /* ---------- dados da lei ---------- */
 const key=(p,id)=>p+':'+LAW.id+':'+id;
@@ -566,7 +588,7 @@ function renderM(){
   h+='<div class="it"><div class="h"><a href="#ler" data-go="'+id+'">'+esc(fullRef(id))+'</a><span class="small">'+(d.t?new Date(d.t).toLocaleDateString('pt-BR'):'')+'</span></div>'+(tr?'<p class="tx">'+tr+'</p>':'')+(d.note?'<p class="mynote">'+esc(d.note)+'</p>':'')+(d.inc?'<p class="small">✱ marcado '+d.inc+'x em questões</p>':'')+'</div>';
  }
  if(own.length){h+='<h2 style="font-size:24px;margin-top:28px">Meus flashcards</h2>';for(const c of own)h+='<div class="it"><div class="h"><a href="#ler" data-go="'+c.u+'">'+esc(fullRef(c.u))+'</a><a href="#marcacoes" data-edit="'+c.id+'" data-u="'+c.u+'">Editar</a></div><p>'+esc(c.fr)+'</p></div>'}
- if(!(window.claude&&claude.use)) h+='<h2 style="font-size:24px;margin-top:28px">Backup do progresso</h2><p class="small">Salve um arquivo com grifos, anotações, respostas e flashcards para guardar ou levar para outro aparelho.</p><div class="row"><button type="button" data-exp="1">Exportar progresso</button><label class="btnl"><input type="file" id="impf" accept="application/json,.json" hidden><span>Importar progresso</span></label></div>';
+ if(!S.col) h+='<h2 style="font-size:24px;margin-top:28px">Backup do progresso</h2><p class="small">Salve um arquivo com grifos, anotações, respostas e flashcards para guardar ou levar para outro aparelho.</p><div class="row"><button type="button" data-exp="1">Exportar progresso</button><label class="btnl"><input type="file" id="impf" accept="application/json,.json" hidden><span>Importar progresso</span></label></div>';
  $('#mpanel').innerHTML='<div class="list">'+h+'</div>';
 }
 $('#mpanel').addEventListener('change',async e=>{if(e.target.id!=='impf'||!e.target.files[0])return;try{const d=JSON.parse(await e.target.files[0].text());if(d.app!=='LeiSeca360'||!d.docs)throw 0;let n=0;for(const [k,v] of Object.entries(d.docs)){const l=get(k);if(!l||(v.t||0)>(l.t||0)){S.docs.set(k,v);S.dirty.add(k);n++}}saveLocal();for(const k of [...S.dirty])push(k);toast(n+' itens importados');refreshAll();renderM()}catch(err){toast('Arquivo inválido')}});
