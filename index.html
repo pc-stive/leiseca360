@@ -6,7 +6,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600;7..72,700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#fbfaf7,#121214);--card:light-dark(#fff,#1b1b1f);--ink:light-dark(#17171b,#ecebe8);--mute:light-dark(#62616a,#a3a1a9);--line:light-dark(#e3e0d8,#2c2c32);--wine:light-dark(#7c1d2c,#e58a98);--wine-bg:light-dark(#7c1d2c,#3a1219);--on-wine:#fff;--blue:light-dark(#1d4f86,#8cb8ea);--blue-bg:light-dark(#edf3fa,#16222f);--red:light-dark(#b3261e,#ff8a80);--jur:light-dark(#6a4a00,#e8c56a);--jur-bg:light-dark(#fbf4e2,#2a2414);--note-bg:light-dark(#f1f7ee,#17241a);--note:light-dark(#2f5a24,#a6d79a);--ok:light-dark(#1e7a3c,#7ad99a);--ko:light-dark(#b3261e,#ff8a80);--fs:18px;
+:root{color-scheme:light dark;--bg:light-dark(#fbfaf7,#121214);--card:light-dark(#fff,#1b1b1f);--ink:light-dark(#17171b,#ecebe8);--mute:light-dark(#62616a,#a3a1a9);--line:light-dark(#e3e0d8,#2c2c32);--wine:light-dark(#7c1d2c,#e58a98);--wine-bg:light-dark(#7c1d2c,#3a1219);--on-wine:#fff;--blue:light-dark(#1d4f86,#8cb8ea);--blue-bg:light-dark(#edf3fa,#16222f);--red:light-dark(#b3261e,#ff8a80);--jur:light-dark(#6a4a00,#e8c56a);--jur-bg:light-dark(#fbf4e2,#2a2414);--note-bg:light-dark(#f1f7ee,#17241a);--note:light-dark(#2f5a24,#a6d79a);--ok:light-dark(#1e7a3c,#7ad99a);--ko:light-dark(#b3261e,#ff8a80);--fs:18px;--star:light-dark(#e8590c,#ffa94d);--on-star:light-dark(#fff,#1a1208);
 --hy:light-dark(#ffe76a,#6b5a00);--hg:light-dark(#b9f0b4,#1f5a2a);--hp:light-dark(#ffc4dd,#6a2443);--hb:light-dark(#bfe0ff,#1c4466)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
@@ -28,6 +28,7 @@ header.top{position:sticky;top:0;z-index:5;background:var(--wine-bg);color:var(-
 .tabs a[aria-current=page]{background:rgba(255,255,255,.18)}
 .tabs .ct{background:#fff;color:#7c1d2c;border-radius:20px;font-size:12px;padding:0 7px;line-height:18px}
 .sync{font-size:12px;opacity:.85}
+#themebtn{min-height:36px;min-width:36px;padding:0;font-size:17px;background:transparent;border:1px solid rgba(255,255,255,.45);border-radius:20px;color:#fff}
 #acct{min-height:36px;padding:0 12px;font-size:13.5px;background:#fff;color:#7c1d2c;border:0;border-radius:20px}
 main{max-width:1100px;margin:0 auto;padding:0 16px 120px}
 .view{display:none}.view.on{display:block}
@@ -68,12 +69,10 @@ mark.y{background:var(--hy)}mark.g{background:var(--hg)}mark.p{background:var(--
 .chips{display:flex;gap:6px;flex-wrap:wrap;margin:2px 0 8px 20px;font:13px "Source Sans 3",sans-serif}
 .u>p.dp{cursor:pointer;border-radius:6px;transition:background .15s}
 @media(hover:hover){.u>p.dp:hover{background:var(--blue-bg)}}
-.incb{display:inline-block;font:700 12px/18px "Source Sans 3",sans-serif;color:#fff;background:var(--wine);border-radius:20px;padding:0 7px;margin-right:6px;vertical-align:2px;letter-spacing:.02em}
-:root[data-theme=dark] .incb{color:#1a0a0d}
+.incb{display:inline-block;font:700 12.5px/19px "Source Sans 3",sans-serif;color:var(--on-star);background:var(--star);box-shadow:0 0 0 2px color-mix(in srgb,var(--star) 30%,transparent);border-radius:20px;padding:0 7px;margin-right:6px;vertical-align:2px;letter-spacing:.02em}
 .dots{display:flex;gap:6px;flex-wrap:wrap;align-items:center}
-.dot{width:30px;height:30px;min-height:30px;padding:0;border-radius:50%;border:2px solid var(--wine);background:transparent;font-size:12px;font-weight:700;color:var(--wine)}
-.dot.on{background:var(--wine);color:var(--on-wine)}
-:root[data-theme=dark] .dot.on{color:#1a0a0d}
+.dot{width:30px;height:30px;min-height:30px;padding:0;border-radius:50%;border:2px solid var(--star);background:transparent;font-size:12px;font-weight:700;color:var(--star)}
+.dot.on{background:var(--star);color:var(--on-star)}
 .sheet .sec{margin-top:14px;padding-top:12px;border-top:1px solid var(--line)}
 #hot{max-width:760px}
 #hot .hi{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin:10px 0;font:var(--fs)/1.6 Literata,Georgia,serif}
@@ -181,7 +180,7 @@ select{min-height:44px;border-radius:10px;border:1px solid var(--line);backgroun
 </style></head><body>
 <header class="top"><div class="bar">
  <div class="brand">LeiSeca360<small id="lawname">Carregando a lei…</small></div>
- <span class="sync" id="sync">conectando…</span><button type="button" id="acct" hidden></button>
+ <span class="sync" id="sync">conectando…</span><button type="button" id="acct" hidden></button><button type="button" id="themebtn" aria-label="Alternar modo escuro" title="Modo escuro / claro">🌙</button>
  <nav class="tabs" aria-label="Seções">
   <a href="#ler" data-v="ler">Ler</a>
   <a href="#questoes" data-v="questoes">Questões</a>
@@ -682,6 +681,10 @@ setInterval(()=>{if(!LAW||!lastSeen)return;const r=get(key('r','read'))||{};if(r
 let toastT;function toast(t){const el=$('#toast');el.textContent=t;el.classList.add('on');clearTimeout(toastT);toastT=setTimeout(()=>el.classList.remove('on'),1800)}
 let rT;function refreshAll(){clearTimeout(rT);rT=setTimeout(()=>{if(!LAW)return;const y=scrollY,p=cur==='ler'?topUnit():null;renderLaw();renderToc();if(p){const el=document.getElementById('u-'+p.id),top=$('.tools').getBoundingClientRect().bottom+4;if(el)scrollTo({top:el.getBoundingClientRect().top+scrollY-top-p.off,behavior:'instant'})}else scrollTo({top:y,behavior:'instant'});observe();const v=location.hash.slice(1);if(v==='flashcards'&&!F.cur)renderF();else{const due=dueCards().length,dc=$('#duect');dc.hidden=!due;dc.textContent=due}if(v==='marcacoes')renderM();if(v==='questoes'&&Qs.ans==null)renderQ();if(document.body.classList.contains('hotmode'))renderHot()},120)}
 function observe(){io.disconnect();$$('.u.art').forEach(el=>io.observe(el))}
+function isDark(){const t=document.documentElement.dataset.theme;return t?t==='dark':matchMedia('(prefers-color-scheme: dark)').matches}
+function applyTheme(t){if(t)document.documentElement.dataset.theme=t;else delete document.documentElement.dataset.theme;const d=isDark();$('#themebtn').textContent=d?'☀️':'🌙';$('#themebtn').setAttribute('aria-label',d?'Mudar para modo claro':'Mudar para modo escuro');document.querySelector('meta[name=theme-color]')?.setAttribute('content',d?'#3a1219':'#7c1d2c')}
+applyTheme(ls.get('els:theme',null));
+$('#themebtn').onclick=()=>{const p=cur==='ler'&&!document.body.classList.contains('hotmode')?topUnit():null;const t=isDark()?'light':'dark';ls.set('els:theme',t);applyTheme(t);if(p){readPos=p;restorePos()}};
 applyPrefs();
 show(location.hash.slice(1)||'ler');
 loadLaw().then(()=>{renderLaw();renderToc();observe();show(location.hash.slice(1)||'ler');if(cur==='ler')requestAnimationFrame(restorePos);renderF();initStore()}).catch(e=>{$('#law').innerHTML='<p>Não foi possível carregar a lei. Recarregue a página.</p>'});
