@@ -105,7 +105,7 @@ body.norem .box.rem,body.fast .box.rem,body.fast .box.jur{display:none}
 .u.hit p{outline:2px solid var(--blue);outline-offset:4px;border-radius:4px}
 .rdbtn{margin:6px 0 0 0;font:13px "Source Sans 3",sans-serif;min-height:32px;border-radius:20px;padding:0 12px}
 .rdbtn[aria-pressed=true]{background:var(--note-bg);border-color:var(--note);color:var(--note)}
-.tools #lawsel{min-height:44px;font-weight:700;color:var(--wine);max-width:46vw}
+.tools #lawsel{min-height:44px;font-weight:700;color:var(--wine);max-width:min(46vw,340px)}
 .box.cit{border-left-color:var(--mute);background:var(--card);border:1px solid var(--line);border-left:4px solid var(--mute)}
 .box.cit .lb2{color:var(--mute)}
 .box.cit p{margin:0 0 4px;text-align:left;font:15px/1.5 Literata,Georgia,serif}
@@ -296,9 +296,9 @@ function confirmOut(){return S.dirty.size===0||window.confirm('Há alterações 
 /* ---------- dados da lei ---------- */
 const key=(p,id)=>p+':'+LAW.id+':'+id;
 async function loadLaw(){
- const cat=await (await fetch('laws/index.json')).json();
+ const cat=await (await fetch('laws/index.json',{cache:'no-cache'})).json();
  const want=ls.get('els:law',cat[0].id); const meta=cat.find(c=>c.id===want)||cat[0];
- LAW=await (await fetch(meta.file)).json();
+ LAW=await (await fetch(meta.file,{cache:'no-cache'})).json();
  U={};ORDER=[];ART_OF={};REMS={};JUR={};QBY={};FBY={};
  let art=null;
  for(const u of LAW.units){U[u.id]=u;ORDER.push(u.id);if(u.t==='art')art=u.id;if(u.t!=='cap'&&u.t!=='sec')ART_OF[u.id]=art}
@@ -306,9 +306,9 @@ async function loadLaw(){
  for(const j of LAW.jur)(JUR[j.u]??=[]).push(j);
  for(const q of LAW.q)(QBY[q.u]??=[]).push(q);
  for(const f of LAW.f)(FBY[f.u]??=[]).push(f);
- $('#lawname').textContent=LAW.sigla+' · '+LAW.nome;
+ LAW.apelido=meta.apelido||LAW.titulo;$('#lawname').textContent=LAW.nome+' · '+LAW.apelido;document.title=LAW.sigla+' · LeiSeca360';
  $('#lawtitle').textContent=LAW.titulo;
- $('#lawsel').innerHTML=cat.map(c=>'<option value="'+c.id+'"'+(c.id===LAW.id?' selected':'')+'>'+esc(c.sigla)+'</option>').join('');
+ $('#lawsel').innerHTML=cat.map(c=>'<option value="'+c.id+'"'+(c.id===LAW.id?' selected':'')+'>'+esc(c.sigla+(c.apelido?' – '+c.apelido:''))+'</option>').join('');
  $('#lawsub').textContent=(LAW.ementa?LAW.ementa+' ':'')+LAW.nome+'. '+LAW.vigente+'. Toque em qualquer artigo, parágrafo ou inciso para anotar bizus, marcar a incidência em questões (✱) ou criar flashcard; selecione um trecho para usar o marca-texto.';
 }
 const artLabel=id=>{const a=U[ART_OF[id]];if(!a)return '';const u=U[id];return u.t==='art'?a.lb.replace(/\.$/,''):a.lb.replace(/\.$/,'')+', '+u.lb.replace(/\s*-$/,'').replace(/\)$/,'').replace(/\.$/,'')};
@@ -604,8 +604,8 @@ $('#mpanel').addEventListener('click',e=>{if(e.target.closest('[data-back]')){sh
 /* ---------- busca (nesta lei ou em todas) ---------- */
 const norm=s=>s.normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase().replace(/[º°]/g,'o');
 let CAT=null; const LAWS={};
-async function catalog(){if(!CAT)CAT=await (await fetch('laws/index.json')).json();return CAT}
-async function lawData(m){if(LAW&&m.id===LAW.id)return LAW;if(!LAWS[m.id])LAWS[m.id]=await (await fetch(m.file)).json();return LAWS[m.id]}
+async function catalog(){if(!CAT)CAT=await (await fetch('laws/index.json',{cache:'no-cache'})).json();return CAT}
+async function lawData(m){if(LAW&&m.id===LAW.id)return LAW;if(!LAWS[m.id])LAWS[m.id]=await (await fetch(m.file,{cache:'no-cache'})).json();return LAWS[m.id]}
 function refOf(L,id){const by={};for(const u of L.units)by[u.id]=u;const p=id.split('-');let s=by[p[0]]?.lb.replace(/\.$/,'')||'';let acc=p[0];for(let i=1;i<p.length;i++){acc+='-'+p[i];const u=by[acc];if(u)s+=', '+u.lb.replace(/\s*-$/,'').replace(/\.$/,'')}return s}
 function artId(v){const m=norm(v).match(/^art(?:igo)?\.?\s*(\d+)\s*o?(?:\s*-?\s*([a-z]))?\.?$/);return m?'a'+m[1]+(m[2]||''):null}
 let sq;

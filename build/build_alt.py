@@ -46,6 +46,8 @@ LAWS = [
 outdir = sys.argv[1]
 cat = json.load(open(outdir + '/index.json', encoding='utf-8'))
 cat = [c for c in cat if c['id'] == 'lgpd']
+AP = {'lgpd': 'Lei Geral de Proteção de Dados', 'l15352': 'ANPD agência reguladora e carreira', 'l14460': 'ANPD autarquia especial'}
+for c in cat: c['apelido'] = AP[c['id']]
 for L in LAWS:
     units = load(L['src']); ids = {u['id'] for u in units}
     bad = [x[0] for x in L['Q'] + L['F'] if x[0] not in ids]; assert not bad, bad
@@ -54,6 +56,6 @@ for L in LAWS:
                q=[dict(id='q%d' % i, u=a, s=s, g=g, j=j) for i, (a, s, g, j) in enumerate(L['Q'], 1)],
                f=[dict(id='f%d' % i, u=a, fr=fr, bk=bk) for i, (a, fr, bk) in enumerate(L['F'], 1)], jur=[])
     json.dump(law, open('%s/%s.json' % (outdir, L['id']), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
-    cat.append(dict(id=L['id'], sigla=L['sigla'], nome=L['nome'], titulo=L['titulo'], file='laws/%s.json' % L['id']))
+    cat.append(dict(id=L['id'], sigla=L['sigla'], nome=L['nome'], titulo=L['titulo'], file='laws/%s.json' % L['id'], apelido=AP[L['id']]))
 json.dump(cat, open(outdir + '/index.json', 'w', encoding='utf-8'), ensure_ascii=False)
 print([c['id'] for c in cat])
