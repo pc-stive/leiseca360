@@ -132,6 +132,7 @@ body.norem .box.rem,body.fast .box.rem,body.fast .box.jur{display:none}
 /* barra de seleção e folhas */
 #selbar{position:fixed;left:50%;transform:translateX(-50%);bottom:16px;z-index:20;background:var(--card);border:1px solid var(--line);border-radius:14px;box-shadow:0 8px 28px rgba(0,0,0,.25);padding:8px;display:none;gap:6px;align-items:center}
 #selbar.on{display:flex}
+.tx ::selection,.tx::selection{background:rgba(66,133,244,.28)}
 #selbar .fmt{width:44px;padding:0;font-size:18px;font-family:Georgia,serif}
 #selbar .selsep{width:1px;align-self:stretch;background:var(--line);margin:0 2px}
 .tx b.fmb{font-weight:700}.tx i.fmi{font-style:italic}.tx u.fmu{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:3px}
@@ -458,7 +459,13 @@ function selInfo(){
  let st=a===tx?off(r.startContainer,r.startOffset):0, en=b===tx?off(r.endContainer,r.endOffset):tx.textContent.length;
  if(en<=st) return null; return {id:tx.dataset.id,s:st,e:en};
 }
-document.addEventListener('selectionchange',()=>{clearTimeout(selCtx?.tm);const tm=setTimeout(()=>{const i=selInfo();selCtx=i?{...i,tm}:null;$('#selbar').classList.toggle('on',!!i)},250);selCtx={...(selCtx||{}),tm}});
+/* a barra fica aberta até clicar fora (ou Esc); depois de cada ação o mesmo trecho volta a ficar selecionado */
+let selKeep=null;
+document.addEventListener('selectionchange',()=>{clearTimeout(selCtx?.tm);const tm=setTimeout(()=>{const i=selInfo();if(i)selKeep=i;selCtx=i?{...i,tm}:null;$('#selbar').classList.toggle('on',!!(i||selKeep))},250);selCtx={...(selCtx||{}),tm}});
+function reselect(k){const tx=document.querySelector('.tx[data-id="'+CSS.escape(k.id)+'"]');if(!tx)return;const w=document.createTreeWalker(tx,NodeFilter.SHOW_TEXT);let pos=0,sN,sO,eN,eO,n;while(n=w.nextNode()){const L=n.textContent.length;if(sN==null&&pos+L>k.s){sN=n;sO=k.s-pos}if(eN==null&&pos+L>=k.e){eN=n;eO=k.e-pos}pos+=L}if(!sN||!eN)return;const r=document.createRange();r.setStart(sN,sO);r.setEnd(eN,eO);const sel=getSelection();sel.removeAllRanges();sel.addRange(r)}
+function closeSelbar(){selKeep=null;selCtx=null;$('#selbar').classList.remove('on')}
+document.addEventListener('pointerdown',e=>{if(selKeep&&!e.target.closest('#selbar'))closeSelbar()},true);
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&selKeep){closeSelbar();getSelection().removeAllRanges()}});
 function applyHL(id,s,e,c){
  const u=U[id],n=u.x.length,d={...(get(key('u',id))||{})};
  const arr=new Array(n).fill('');for(const r of d.hl||[])for(let i=r.s;i<r.e&&i<n;i++)arr[i]=r.c;
@@ -470,10 +477,10 @@ function saveUnit(id,d){const empty=!(d.hl&&d.hl.length)&&!d.note&&!d.inc&&!FMT.
 $('#selbar').addEventListener('mousedown',e=>e.preventDefault());
 $('#selbar').addEventListener('click',e=>{
  const c=e.target.closest('[data-c]')?.dataset.c, f=e.target.closest('[data-f]')?.dataset.f; if(!c&&!f)return;
- const i=selInfo()||selCtx;if(!i||!i.id)return;
+ const i=selInfo()||selKeep||selCtx;if(!i||!i.id)return;selKeep={id:i.id,s:i.s,e:i.e};
  if(f){applyFmt(i.id,i.s,i.e,f)}
  else{applyHL(i.id,i.s,i.e,c);if(c==='x'){const d={...(get(key('u',i.id))||{})},n=U[i.id].x.length;for(const g of FMT){const a=new Array(n).fill(false);for(const r of d['f'+g]||[])for(let k=r.s;k<r.e&&k<n;k++)a[k]=true;for(let k=i.s;k<i.e&&k<n;k++)a[k]=false;const rg=toRanges(a);if(rg.length)d['f'+g]=rg;else delete d['f'+g]}saveUnit(i.id,d)}}
- getSelection().removeAllRanges();$('#selbar').classList.remove('on')});
+ const k=selKeep;reselect(k);selKeep=k;$('#selbar').classList.add('on')});
 
 /* ---------- folha de ações do dispositivo ---------- */
 function openSheet(html){sheetSave=null;$('#sheet').innerHTML=html;$('#scrim').classList.add('on');setTimeout(()=>$('#sheet').querySelector('textarea,input,button')?.focus(),30)}

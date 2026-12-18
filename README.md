@@ -11,7 +11,7 @@ Site estático: `index.html` + `laws/index.json` (catálogo) + `laws/<id>.json` 
 
 ## Normas incluídas
 
-As 22 normas da pasta LEGISLAÇÃO VIGENTE (CF/88 em trechos, LGPD, leis da ANPD, agências reguladoras, ECA Digital, Marco Civil, LAI, Lei 13.460 e resoluções da ANPD). A lista e os nomes ficam em `build/normas.json`.
+As 23 normas da pasta LEGISLAÇÃO VIGENTE (CF/88 em trechos, LGPD, leis da ANPD (inclusive a Lei 13.853/2019, montada com `build/build_13853.py` a partir de `build/fonte-23-l13853.txt`), agências reguladoras, ECA Digital, Marco Civil, LAI, Lei 13.460 e resoluções da ANPD). A lista e os nomes ficam em `build/normas.json`.
 
 ## Como atualizar depois do edital
 
