@@ -222,6 +222,17 @@ body{overflow-x:clip}.tx,.tx2,#law{overflow-wrap:break-word}
 header .fsz{display:inline-flex;order:0;flex:0 0 auto}header .fsz button,#acct,#themebtn{flex:0 0 auto;white-space:nowrap}header .fsz button{min-width:32px}header .fsz button{min-height:30px;padding:0 8px;font-size:13px;background:transparent;color:#fff;border:1px solid rgba(255,255,255,.45)}
 header .fsz button:first-child{border-radius:16px 0 0 16px}header .fsz button:last-child{border-radius:0 16px 16px 0;border-left:0}
 @media(max-width:700px){.bar{padding:4px 10px}.brand{font-size:16px}.brand small{font-size:11.5px}header .fsz button{min-height:28px;padding:0 7px;font-size:12.5px}#themebtn{min-height:28px;min-width:28px}#acct{min-height:28px}}
+
+@media(min-width:701px){.bar{flex-wrap:nowrap}.brand{min-width:0;flex:1 1 auto}.brand small{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.tabs a{padding:6px 8px}}
+@media(min-width:701px) and (max-width:1050px){.sync{display:none}}
+/* editor da anotação com marca-texto */
+.ntools{position:sticky;top:-18px;z-index:2;background:var(--card);display:flex;flex-wrap:wrap;gap:6px;align-items:center;padding:8px 0 6px}
+.ntools .sw{width:32px;height:32px;min-height:32px}.ntools .fmt{width:38px;min-height:34px;padding:0;font-size:17px;font-family:Georgia,serif}.ntools [data-nc=x]{min-height:34px;padding:0 10px}
+.ntools .selsep{width:1px;align-self:stretch;background:var(--line);margin:0 2px}
+.ned{min-height:110px;max-height:45vh;overflow:auto;border:1px solid var(--line);border-radius:10px;padding:10px;background:var(--bg);font-size:16px;line-height:1.5;white-space:pre-wrap;outline:none}
+.ned:focus{border-color:var(--blue);box-shadow:0 0 0 2px var(--blue-bg)}
+.ned.empty:before{content:attr(data-ph);color:var(--mute)}
+.tx2 mark,.mynote mark,.ned mark{color:inherit;border-radius:3px;padding:0 1px}
 @media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
 </style></head><body>
 <header class="top"><div class="bar">
@@ -400,7 +411,7 @@ function unitHTML(id,shown){
  }
  if(u.cit&&u.cit.length) h+='<div class="box cit"><div class="lb2">Texto que esta lei incluiu ou alterou</div>'+u.cit.map(c=>'<p>'+esc(c)+'</p>').join('')+'</div>';
  for(const j of JUR[id]||[]) h+='<div class="box jur"><div class="lb2">Jurisprudência · '+esc(j.t)+'</div><div>'+esc(j.x)+'</div></div>';
- if(d.note) h+='<div class="box my"><div class="lb2">Minha anotação <button type="button" class="ed" data-note="'+id+'">Editar</button></div><div class="tx2">'+esc(d.note)+'</div></div>';
+ if(d.note) h+='<div class="box my"><div class="lb2">Minha anotação <button type="button" class="ed" data-note="'+id+'">Editar</button></div><div class="tx2">'+noteHTML(d)+'</div></div>';
  return h;
 }
 function renderLaw(){
@@ -502,7 +513,14 @@ function applyHL(id,s,e,c){
  const hl=[];for(let i=0;i<n;i++){if(!arr[i])continue;const last=hl[hl.length-1];if(last&&last.e===i&&last.c===arr[i])last.e=i+1;else hl.push({s:i,e:i+1,c:arr[i]})}
  d.hl=hl; saveUnit(id,d);
 }
-function saveUnit(id,d){const empty=!(d.hl&&d.hl.length)&&!d.note&&!d.inc&&!FMT.some(f=>(d['f'+f]||[]).length);put(key('u',id),empty?null:{...d,law:LAW.id,u:id});rerenderArt(ART_OF[id]);}
+/* Ctrl+Z desfaz e Ctrl+Y (ou Ctrl+Shift+Z) refaz marcações, formatação, anotações e incidência */
+const UNDO=[],REDO=[];
+function setUnit(id,v){const k=key('u',id);put(k,v);if(ART_OF[id]&&document.getElementById('u-'+id))rerenderArt(ART_OF[id]);if(document.body.classList.contains('hotmode'))renderHot()}
+function undoStep(from,to,msg){const st=from.pop();if(!st){toast(msg[1]);return}if(st.law!==LAW.id){toast('Essa ação foi em outra lei');from.push(st);return}const cur=get(key('u',st.id));to.push({law:st.law,id:st.id,v:cur?JSON.parse(JSON.stringify(cur)):null});setUnit(st.id,st.v);toast(msg[0])}
+document.addEventListener('keydown',e=>{if(!(e.ctrlKey||e.metaKey))return;const t=e.target;if(t.closest&&t.closest('input,textarea,select,[contenteditable=true]'))return;const k=e.key.toLowerCase();
+ if(k==='z'&&!e.shiftKey){e.preventDefault();undoStep(UNDO,REDO,['Desfeito','Nada para desfazer'])}
+ else if(k==='y'||(k==='z'&&e.shiftKey)){e.preventDefault();undoStep(REDO,UNDO,['Refeito','Nada para refazer'])}});
+function saveUnit(id,d){{const prev=get(key('u',id));UNDO.push({law:LAW.id,id,v:prev?JSON.parse(JSON.stringify(prev)):null});if(UNDO.length>100)UNDO.shift();REDO.length=0}const empty=!(d.hl&&d.hl.length)&&!d.note&&!d.inc&&!FMT.some(f=>(d['f'+f]||[]).length);put(key('u',id),empty?null:{...d,law:LAW.id,u:id});rerenderArt(ART_OF[id]);}
 $('#selbar').addEventListener('mousedown',e=>e.preventDefault());
 $('#selbar').addEventListener('click',e=>{
  const c=e.target.closest('[data-c]')?.dataset.c, f=e.target.closest('[data-f]')?.dataset.f; if(!c&&!f)return;
@@ -518,15 +536,32 @@ $('#scrim').addEventListener('click',e=>{if(e.target.id==='scrim')closeSheet()})
 document.addEventListener('keydown',e=>{if(e.key==='Escape')closeSheet()});
 let sheetSave=null;
 function dotsHTML(n){let h='';for(let i=1;i<=10;i++)h+='<button type="button" class="dot'+(i<=n?' on':'')+'" data-dot="'+i+'" aria-label="'+i+(i>1?' vezes':' vez')+'" aria-pressed="'+(i<=n)+'">'+i+'</button>';return h}
+/* anotação com formatação: guarda o texto puro em note e o HTML limpo (só b, i, u, mark e br) em nh */
+function cleanNote(html){const t=document.createElement('template');t.innerHTML=html;const out=n=>{let h='';for(const c of n.childNodes){if(c.nodeType===3){h+=esc(c.textContent);continue}if(c.nodeType!==1)continue;const tg=c.tagName;const inner=out(c);
+  if(tg==='BR'){h+='<br>';continue}
+  if(tg==='B'||tg==='STRONG'){h+=inner?'<b>'+inner+'</b>':'';continue}
+  if(tg==='I'||tg==='EM'){h+=inner?'<i>'+inner+'</i>':'';continue}
+  if(tg==='U'){h+=inner?'<u>'+inner+'</u>':'';continue}
+  if(tg==='MARK'){const k=['y','g','p','b'].find(x=>c.classList.contains(x));h+=inner?(k?'<mark class="'+k+'">'+inner+'</mark>':inner):'';continue}
+  if(tg==='DIV'||tg==='P'){h+=(h&&!h.endsWith('<br>')?'<br>':'')+inner;continue}
+  h+=inner}return h};return out(t.content).replace(/(<br>)+$/,'')}
+const noteHTML=d=>d.nh?cleanNote(d.nh):esc(d.note||'').replace(/\n/g,'<br>');
 function unitSheet(id){
  const u=U[id], d=get(key('u',id))||{};
  openSheet('<h3>'+esc(fullRef(id))+'</h3><p class="q">'+esc(u.x)+'</p>'+
- '<label for="nt">Anotação (bizu, mnemônico, pegadinha)</label><textarea id="nt" placeholder="Escreva aqui; salva ao fechar">'+esc(d.note||'')+'</textarea>'+
+ '<label for="nt">Anotação (bizu, mnemônico, pegadinha)</label><div class="ntools" role="toolbar" aria-label="Formatar anotação"><button type="button" class="sw y" data-nc="y" aria-label="Amarelo"></button><button type="button" class="sw g" data-nc="g" aria-label="Verde"></button><button type="button" class="sw p" data-nc="p" aria-label="Rosa"></button><button type="button" class="sw b" data-nc="b" aria-label="Azul"></button><span class="selsep"></span><button type="button" class="fmt" data-nf="bold" title="Negrito"><b>N</b></button><button type="button" class="fmt" data-nf="italic" title="Itálico"><i>I</i></button><button type="button" class="fmt" data-nf="underline" title="Sublinhado"><u>S</u></button><span class="selsep"></span><button type="button" data-nc="x" title="Tirar cor e formatação do trecho selecionado">Limpar</button></div><div id="nt" class="ned" contenteditable="true" role="textbox" aria-multiline="true" data-ph="Escreva aqui; selecione um trecho para formatar. Salva ao fechar.">'+noteHTML(d)+'</div>'+
  '<div class="sec"><div class="row" style="margin:0 0 6px;justify-content:space-between"><b>✱ Incidência em questões</b><span class="small" id="incn">'+(d.inc?'marcado '+d.inc+'x':'ainda não marcado')+'</span></div><div class="dots" id="dots">'+dotsHTML(d.inc||0)+'<button type="button" data-inc="1" style="min-height:34px">+1</button></div><p class="small" style="margin:6px 0 0">Toque numa bolinha cada vez que este dispositivo aparecer em uma questão. Depois use “✱ Mais cobrados” para ler só os marcados.</p></div>'+
  '<div class="sec"><div class="row" style="margin:0"><span class="small">Marcar o texto inteiro:</span><button class="sw y" data-hl="y" aria-label="Amarelo"></button><button class="sw g" data-hl="g" aria-label="Verde"></button><button class="sw p" data-hl="p" aria-label="Rosa"></button><button class="sw b" data-hl="b" aria-label="Azul"></button><button data-hl="x">Limpar</button></div></div>'+
  '<div class="row"><button class="pri" data-act="savenote">Salvar e fechar</button><button data-act="card">Criar flashcard</button>'+((QBY[id]||[]).length?'<button data-act="qs">Questões ('+QBY[id].length+')</button>':'')+'<button data-act="copy">Copiar texto</button></div>');
  const orig=d.note||'';
- sheetSave=()=>{const v=$('#nt')?.value.trim()??orig;if(v!==orig.trim()){const dd={...(get(key('u',id))||{})};dd.note=v;saveUnit(id,dd);toast(v?'Anotação salva':'Anotação apagada')}};
+ const origH=d.nh||'';
+ sheetSave=()=>{const el=$('#nt');if(!el)return;const v=el.innerText.replace(/\n{3,}/g,'\n\n').trim(),nh=v?cleanNote(el.innerHTML):'';const rich=/<(b|i|u|mark)\b/.test(nh);if(v!==orig.trim()||(rich?nh:'')!==origH){const dd={...(get(key('u',id))||{})};dd.note=v;if(rich)dd.nh=nh;else delete dd.nh;saveUnit(id,dd);toast(v?'Anotação salva':'Anotação apagada')}};
+ const ned=$('#nt');ned.addEventListener('input',()=>ned.classList.toggle('empty',!ned.textContent.trim()));ned.classList.toggle('empty',!ned.textContent.trim());
+ $('#sheet .ntools').addEventListener('mousedown',e=>e.preventDefault());
+ $('#sheet .ntools').addEventListener('click',e=>{const f=e.target.closest('[data-nf]')?.dataset.nf,c=e.target.closest('[data-nc]')?.dataset.nc;if(!f&&!c)return;const sel=getSelection();if(!sel.rangeCount||sel.isCollapsed||!ned.contains(sel.anchorNode)){toast('Selecione um trecho da anotação');return}
+  if(f){document.execCommand('styleWithCSS',false,false);document.execCommand(f)}
+  else{const r=sel.getRangeAt(0),frag=r.extractContents();let node;if(c==='x'){node=document.createTextNode(frag.textContent)}else{frag.querySelectorAll('mark').forEach(m=>m.replaceWith(...m.childNodes));node=document.createElement('mark');node.className=c;node.append(frag)}r.insertNode(node);const nr=document.createRange();nr.selectNodeContents(node);sel.removeAllRanges();sel.addRange(nr)}
+  ned.dispatchEvent(new Event('input'))});
  const setInc=n=>{n=Math.max(0,Math.min(10,n));const dd={...(get(key('u',id))||{})};dd.inc=n;saveUnit(id,dd);$('#dots').innerHTML=dotsHTML(n)+'<button type="button" data-inc="1" style="min-height:34px">+1</button>';$('#incn').textContent=n?'marcado '+n+'x':'ainda não marcado';if(document.body.classList.contains('hotmode'))renderHot()};
  $('#sheet').onclick=async e=>{
   const hl=e.target.closest('[data-hl]')?.dataset.hl, act=e.target.closest('[data-act]')?.dataset.act, dot=e.target.closest('[data-dot]')?.dataset.dot;
@@ -665,7 +700,7 @@ function renderM(){
  if(!items.length) h+='<p class="empty">Nada marcado ainda. Na leitura, selecione um trecho para grifar ou use ✎ Anotar abaixo de qualquer dispositivo.</p>';
  for(const [id,d] of items){
   const u=U[id];const tr=(d.hl||[]).map(r=>'<mark class="'+r.c+'">'+esc(u.x.slice(r.s,r.e))+'</mark>').join(' … ');
-  h+='<div class="it"><div class="h"><a href="#ler" data-go="'+id+'">'+esc(fullRef(id))+'</a><span class="small">'+(d.t?new Date(d.t).toLocaleDateString('pt-BR'):'')+'</span></div>'+(tr?'<p class="tx">'+tr+'</p>':'')+(d.note?'<p class="mynote">'+esc(d.note)+'</p>':'')+(d.inc?'<p class="small">✱ marcado '+d.inc+'x em questões</p>':'')+'</div>';
+  h+='<div class="it"><div class="h"><a href="#ler" data-go="'+id+'">'+esc(fullRef(id))+'</a><span class="small">'+(d.t?new Date(d.t).toLocaleDateString('pt-BR'):'')+'</span></div>'+(tr?'<p class="tx">'+tr+'</p>':'')+(d.note?'<p class="mynote">'+noteHTML(d)+'</p>':'')+(d.inc?'<p class="small">✱ marcado '+d.inc+'x em questões</p>':'')+'</div>';
  }
  if(own.length){h+='<h2 style="font-size:24px;margin-top:28px">Meus flashcards</h2>';for(const c of own)h+='<div class="it"><div class="h"><a href="#ler" data-go="'+c.u+'">'+esc(fullRef(c.u))+'</a><a href="#marcacoes" data-edit="'+c.id+'" data-u="'+c.u+'">Editar</a></div><p>'+esc(c.fr)+'</p></div>'}
  if(!S.col) h+='<h2 style="font-size:24px;margin-top:28px">Backup do progresso</h2><p class="small">Salve um arquivo com grifos, anotações, respostas e flashcards para guardar ou levar para outro aparelho.</p><div class="row"><button type="button" data-exp="1">Exportar progresso</button><label class="btnl"><input type="file" id="impf" accept="application/json,.json" hidden><span>Importar progresso</span></label></div>';
