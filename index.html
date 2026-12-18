@@ -214,11 +214,19 @@ body{overflow-x:clip}.tx,.tx2,#law{overflow-wrap:break-word}
  .tools #lawsel{max-width:58vw}
  #lawpop{position:fixed;left:8px;right:8px;top:auto;width:auto;margin-top:6px}
 }
+
+/* cabeçalho mais baixo e A−/A+ no cabeçalho */
+.bar{padding:4px 16px;gap:8px}.brand{font-size:17px}.brand small{font-size:12px}
+.tabs a{min-height:36px;padding:6px 10px}
+#themebtn{min-height:30px;min-width:30px;font-size:15px}#acct{min-height:30px;font-size:13px}
+header .fsz{display:inline-flex;order:0;flex:0 0 auto}header .fsz button,#acct,#themebtn{flex:0 0 auto;white-space:nowrap}header .fsz button{min-width:32px}header .fsz button{min-height:30px;padding:0 8px;font-size:13px;background:transparent;color:#fff;border:1px solid rgba(255,255,255,.45)}
+header .fsz button:first-child{border-radius:16px 0 0 16px}header .fsz button:last-child{border-radius:0 16px 16px 0;border-left:0}
+@media(max-width:700px){.bar{padding:4px 10px}.brand{font-size:16px}.brand small{font-size:11.5px}header .fsz button{min-height:28px;padding:0 7px;font-size:12.5px}#themebtn{min-height:28px;min-width:28px}#acct{min-height:28px}}
 @media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
 </style></head><body>
 <header class="top"><div class="bar">
  <div class="brand">LeiSeca360<small id="lawname">Carregando a lei…</small></div>
- <span class="sync" id="sync">conectando…</span><button type="button" id="acct" hidden></button><button type="button" id="themebtn" aria-label="Alternar modo escuro" title="Modo escuro / claro">🌙</button>
+ <span class="sync" id="sync">conectando…</span><button type="button" id="acct" hidden></button><span class="fsz"><button type="button" id="fsm" aria-label="Diminuir letra" title="Diminuir letra">A−</button><button type="button" id="fsp" aria-label="Aumentar letra" title="Aumentar letra">A+</button></span><button type="button" id="themebtn" aria-label="Alternar modo escuro" title="Modo escuro / claro">🌙</button>
  <nav class="tabs" aria-label="Seções">
   <a href="#ler" data-v="ler">Ler</a>
   <a href="#questoes" data-v="questoes">Questões</a>
@@ -236,7 +244,6 @@ body{overflow-x:clip}.tx,.tx2,#law{overflow-wrap:break-word}
   <button type="button" id="b-rem" aria-pressed="false" title="Mostrar ou esconder remissões">Remissões</button>
   <button type="button" id="b-fast" aria-pressed="false" title="Só o texto da lei, sem caixas">Leitura rápida</button>
   <button type="button" id="b-nt" aria-pressed="false" title="Notas de alteração legislativa">Notas</button>
-  <span class="fsz"><button type="button" id="fsm" aria-label="Diminuir letra" title="Diminuir letra">A−</button><button type="button" id="fsp" aria-label="Aumentar letra" title="Aumentar letra">A+</button></span>
   </div>
   <div class="sbox"><input type="search" id="q" placeholder="Buscar (ex.: encarregado, art. 18, § 3º)" aria-label="Buscar" autocomplete="off"><select id="qscope" aria-label="Onde buscar"><option value="lei">Nesta lei</option><option value="todas">Todas as leis</option></select><div id="results" role="listbox" aria-label="Resultados da busca"></div></div>
  </div>
