@@ -195,6 +195,25 @@ select{min-height:44px;border-radius:10px;border:1px solid var(--line);backgroun
  .u.inc p{padding-left:10px}.u.ali p{padding-left:22px}.box,.chips,.noted{margin-left:0}
  .brand{font-size:18px}
 }
+
+/* barra de ferramentas compacta (18/12) */
+body{overflow-x:clip}.tx,.tx2,#law{overflow-wrap:break-word}
+.tools{gap:6px;padding:6px 0;top:var(--hh,60px)}
+.tools button,.tools select,.tools input[type=search],.sbox select{min-height:36px;font-size:14px}
+.tools button{padding:0 10px}
+.tbtns{display:contents}
+.tbtns>.lawpick{order:1}#tocbtn{order:2}.sbox{order:3;flex:1 1 160px}.tbtns>button{order:4}.fsz{order:5}
+.fsz{display:inline-flex}.fsz button{padding:0 9px}.fsz button:first-child{border-radius:10px 0 0 10px}.fsz button:last-child{border-radius:0 10px 10px 0;border-left:0}
+.tools #lawsel{max-width:min(46vw,220px);min-height:36px}
+@media(max-width:700px){
+ .bar{flex-wrap:nowrap;gap:6px;padding:6px 10px}.brand{min-width:0;flex:1 1 auto}.brand small{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:12px}
+ .sync{display:none}#acct{min-height:30px;padding:0 10px;font-size:12.5px}#themebtn{min-height:30px;min-width:30px;font-size:15px}
+ .sbox{order:-1;flex:1 1 100%}
+ .tbtns{display:flex;gap:6px;flex-wrap:nowrap;overflow-x:auto;width:100%;scrollbar-width:none;-webkit-overflow-scrolling:touch}.tbtns::-webkit-scrollbar{display:none}
+ .tbtns>*{flex:0 0 auto}.tools .tbtns button{min-height:34px;padding:0 10px;font-size:13.5px;white-space:nowrap}
+ .tools #lawsel{max-width:58vw}
+ #lawpop{position:fixed;left:8px;right:8px;top:auto;width:auto;margin-top:6px}
+}
 @media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
 </style></head><body>
 <header class="top"><div class="bar">
@@ -210,14 +229,16 @@ select{min-height:44px;border-radius:10px;border:1px solid var(--line);backgroun
 <main>
 <section class="view" id="v-ler">
  <div class="tools">
+  <div class="tbtns">
   <div class="lawpick"><button type="button" id="lawsel" aria-haspopup="listbox" aria-expanded="false" title="Trocar de lei (digite número ou nome)"></button><div id="lawpop" hidden><input type="search" id="lawq" placeholder="Digite o número ou o nome da lei" aria-label="Procurar lei" autocomplete="off"><div id="lawlist" role="listbox"></div></div></div>
   <button id="tocbtn" type="button" aria-label="Abrir sumário">Sumário</button>
-  <div class="sbox"><input type="search" id="q" placeholder="Buscar (ex.: encarregado, art. 18, § 3º)" aria-label="Buscar" autocomplete="off"><select id="qscope" aria-label="Onde buscar"><option value="lei">Nesta lei</option><option value="todas">Todas as leis</option></select><div id="results" role="listbox" aria-label="Resultados da busca"></div></div>
   <button type="button" id="b-hot" aria-pressed="false" title="Ler só os dispositivos que você marcou como cobrados">✱ Mais cobrados</button>
   <button type="button" id="b-rem" aria-pressed="false" title="Mostrar ou esconder remissões">Remissões</button>
   <button type="button" id="b-fast" aria-pressed="false" title="Só o texto da lei, sem caixas">Leitura rápida</button>
   <button type="button" id="b-nt" aria-pressed="false" title="Notas de alteração legislativa">Notas</button>
-  <button type="button" id="fsm" aria-label="Diminuir letra">A−</button><button type="button" id="fsp" aria-label="Aumentar letra">A+</button>
+  <span class="fsz"><button type="button" id="fsm" aria-label="Diminuir letra" title="Diminuir letra">A−</button><button type="button" id="fsp" aria-label="Aumentar letra" title="Aumentar letra">A+</button></span>
+  </div>
+  <div class="sbox"><input type="search" id="q" placeholder="Buscar (ex.: encarregado, art. 18, § 3º)" aria-label="Buscar" autocomplete="off"><select id="qscope" aria-label="Onde buscar"><option value="lei">Nesta lei</option><option value="todas">Todas as leis</option></select><div id="results" role="listbox" aria-label="Resultados da busca"></div></div>
  </div>
  <div class="lay">
   <aside class="toc" id="toc"><button id="tocx" type="button" style="display:none;position:fixed;top:12px;right:16px">Fechar</button><div class="prog" id="prog"></div><div id="tocin"></div></aside>
@@ -446,6 +467,7 @@ function restorePos(){
 }
 const posLabel=()=>{const p=readPos;if(!p||!U[p.id])return '';const a=ART_OF[p.id]||p.id;return U[a]?U[a].lb.replace(/\.$/,''):U[p.id].lb};
 const backBar=()=>readPos&&U[readPos.id]?'<div class="backbar"><button type="button" class="pri" data-back="1">← Voltar à leitura ('+esc(posLabel())+')</button></div>':'';
+const setHH=()=>document.documentElement.style.setProperty('--hh',document.querySelector('header.top').offsetHeight+'px');setHH();addEventListener('resize',setHH);new ResizeObserver(setHH).observe(document.querySelector('header.top'));
 let posT;addEventListener('scroll',()=>{clearTimeout(posT);posT=setTimeout(savePos,400)},{passive:true});
 
 /* ---------- marca-texto por seleção ---------- */
