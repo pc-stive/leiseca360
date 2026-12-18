@@ -226,6 +226,10 @@ header .fsz button:first-child{border-radius:16px 0 0 16px}header .fsz button:la
 @media(min-width:701px){.bar{flex-wrap:nowrap}.brand{min-width:0;flex:1 1 auto}.brand small{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.tabs a{padding:6px 8px}}
 @media(min-width:701px) and (max-width:1050px){.sync{display:none}}
 /* editor da anotação com marca-texto */
+.ned img,.tx2 img,.mynote img{max-width:100%;height:auto;display:block;margin:6px 0;border-radius:6px;border:1px solid var(--line)}
+.ned img{cursor:pointer}.ned img.on{outline:3px solid var(--blue);outline-offset:2px}
+.imgbar{display:inline-flex;gap:6px;align-items:center}.imgbar[hidden]{display:none}.imgbar button{min-height:32px;padding:0 9px;font-size:13px}
+
 .ntools{position:sticky;top:-18px;z-index:2;background:var(--card);display:flex;flex-wrap:wrap;gap:6px;align-items:center;padding:8px 0 6px}
 .ntools .sw{width:32px;height:32px;min-height:32px}.ntools .fmt{width:38px;min-height:34px;padding:0;font-size:17px;font-family:Georgia,serif}.ntools [data-nc=x]{min-height:34px;padding:0 10px}
 .ntools .selsep{width:1px;align-self:stretch;background:var(--line);margin:0 2px}
@@ -548,29 +552,40 @@ function dotsHTML(n){let h='';for(let i=1;i<=10;i++)h+='<button type="button" cl
 /* anotação com formatação: guarda o texto puro em note e o HTML limpo (só b, i, u, mark e br) em nh */
 function cleanNote(html){const t=document.createElement('template');t.innerHTML=html;const out=n=>{let h='';for(const c of n.childNodes){if(c.nodeType===3){h+=esc(c.textContent);continue}if(c.nodeType!==1)continue;const tg=c.tagName;const inner=out(c);
   if(tg==='BR'){h+='<br>';continue}
+  if(tg==='IMG'){const src=c.getAttribute('src')||'';if(/^data:image\/(jpeg|png|webp|gif);base64,[A-Za-z0-9+\/=]+$/.test(src)){const w=['25','50','75','100'].includes(c.dataset.w)?c.dataset.w:'100';h+='<img src="'+src+'" data-w="'+w+'" alt="" style="width:'+w+'%">'}continue}
   if(tg==='B'||tg==='STRONG'){h+=inner?'<b>'+inner+'</b>':'';continue}
   if(tg==='I'||tg==='EM'){h+=inner?'<i>'+inner+'</i>':'';continue}
   if(tg==='U'){h+=inner?'<u>'+inner+'</u>':'';continue}
   if(tg==='MARK'){const k=['y','g','p','b'].find(x=>c.classList.contains(x));h+=inner?(k?'<mark class="'+k+'">'+inner+'</mark>':inner):'';continue}
   if(tg==='DIV'||tg==='P'){h+=(h&&!h.endsWith('<br>')?'<br>':'')+inner;continue}
   h+=inner}return h};return out(t.content).replace(/(<br>)+$/,'')}
+async function shrinkImg(file){const bmp=await createImageBitmap(file);const sc=Math.min(1,1000/bmp.width);const c=document.createElement('canvas');c.width=Math.round(bmp.width*sc);c.height=Math.round(bmp.height*sc);const g=c.getContext('2d');g.fillStyle='#fff';g.fillRect(0,0,c.width,c.height);g.drawImage(bmp,0,0,c.width,c.height);return c.toDataURL('image/jpeg',0.72)}
 const noteHTML=d=>d.nh?cleanNote(d.nh):esc(d.note||'').replace(/\n/g,'<br>');
 function unitSheet(id){
  const u=U[id], d=get(key('u',id))||{};
  openSheet('<h3>'+esc(fullRef(id))+'</h3><p class="q">'+esc(u.x)+'</p>'+
- '<label for="nt">Anotação (bizu, mnemônico, pegadinha)</label><div class="ntools" role="toolbar" aria-label="Formatar anotação"><button type="button" class="sw y" data-nc="y" aria-label="Amarelo"></button><button type="button" class="sw g" data-nc="g" aria-label="Verde"></button><button type="button" class="sw p" data-nc="p" aria-label="Rosa"></button><button type="button" class="sw b" data-nc="b" aria-label="Azul"></button><span class="selsep"></span><button type="button" class="fmt" data-nf="bold" title="Negrito"><b>N</b></button><button type="button" class="fmt" data-nf="italic" title="Itálico"><i>I</i></button><button type="button" class="fmt" data-nf="underline" title="Sublinhado"><u>S</u></button><span class="selsep"></span><button type="button" data-nc="x" title="Tirar cor e formatação do trecho selecionado">Limpar</button></div><div id="nt" class="ned" contenteditable="true" role="textbox" aria-multiline="true" data-ph="Escreva aqui; selecione um trecho para formatar. Salva ao fechar.">'+noteHTML(d)+'</div>'+
+ '<label for="nt">Anotação (bizu, mnemônico, pegadinha)</label><div class="ntools" role="toolbar" aria-label="Formatar anotação"><button type="button" class="sw y" data-nc="y" aria-label="Amarelo"></button><button type="button" class="sw g" data-nc="g" aria-label="Verde"></button><button type="button" class="sw p" data-nc="p" aria-label="Rosa"></button><button type="button" class="sw b" data-nc="b" aria-label="Azul"></button><span class="selsep"></span><button type="button" class="fmt" data-nf="bold" title="Negrito"><b>N</b></button><button type="button" class="fmt" data-nf="italic" title="Itálico"><i>I</i></button><button type="button" class="fmt" data-nf="underline" title="Sublinhado"><u>S</u></button><span class="selsep"></span><button type="button" data-nc="x" title="Tirar cor e formatação do trecho selecionado">Limpar</button><span class="imgbar" hidden><span class="selsep"></span><span class="small">Imagem:</span><button type="button" data-iw="25">P</button><button type="button" data-iw="50">M</button><button type="button" data-iw="75">G</button><button type="button" data-iw="100">100%</button><button type="button" data-iw="x" title="Remover imagem">Remover</button></span></div><p class="small" style="margin:4px 0 6px">Texto colado entra limpo, sem a formatação do site. Para colar imagem, copie só a imagem (botão direito › Copiar imagem) e cole aqui; toque nela para mudar o tamanho.</p><div id="nt" class="ned" contenteditable="true" role="textbox" aria-multiline="true" data-ph="Escreva aqui; selecione um trecho para formatar. Salva ao fechar.">'+noteHTML(d)+'</div>'+
  '<div class="sec"><div class="row" style="margin:0 0 6px;justify-content:space-between"><b>✱ Incidência em questões</b><span class="small" id="incn">'+(d.inc?'marcado '+d.inc+'x':'ainda não marcado')+'</span></div><div class="dots" id="dots">'+dotsHTML(d.inc||0)+'<button type="button" data-inc="1" style="min-height:34px">+1</button></div><p class="small" style="margin:6px 0 0">Toque numa bolinha cada vez que este dispositivo aparecer em uma questão. Depois use “✱ Mais cobrados” para ler só os marcados.</p></div>'+
  '<div class="sec"><div class="row" style="margin:0"><span class="small">Marcar o texto inteiro:</span><button class="sw y" data-hl="y" aria-label="Amarelo"></button><button class="sw g" data-hl="g" aria-label="Verde"></button><button class="sw p" data-hl="p" aria-label="Rosa"></button><button class="sw b" data-hl="b" aria-label="Azul"></button><button data-hl="x">Limpar</button></div></div>'+
  '<div class="row"><button class="pri" data-act="savenote">Salvar e fechar</button><button data-act="card">Criar flashcard</button>'+((QBY[id]||[]).length?'<button data-act="qs">Questões ('+QBY[id].length+')</button>':'')+'<button data-act="copy">Copiar texto</button></div>');
  const orig=d.note||'';
  const origH=d.nh||'';
- sheetSave=()=>{const el=$('#nt');if(!el)return;const v=el.innerText.replace(/\n{3,}/g,'\n\n').trim(),nh=v?cleanNote(el.innerHTML):'';const rich=/<(b|i|u|mark)\b/.test(nh);if(v!==orig.trim()||(rich?nh:'')!==origH){const dd={...(get(key('u',id))||{})};dd.note=v;if(rich)dd.nh=nh;else delete dd.nh;saveUnit(id,dd);toast(v?'Anotação salva':'Anotação apagada')}};
+ sheetSave=()=>{const el=$('#nt');if(!el)return;const nh0=cleanNote(el.innerHTML),v=(el.innerText.replace(/\n{3,}/g,'\n\n').trim()||(/<img\b/.test(nh0)?'[imagem]':'')),nh=v?nh0:'';const rich=/<(b|i|u|mark|img)\b/.test(nh);if(nh.length>900000){toast('Anotação grande demais: diminua ou tire alguma imagem');return}if(v!==orig.trim()||(rich?nh:'')!==origH){const dd={...(get(key('u',id))||{})};dd.note=v;if(rich)dd.nh=nh;else delete dd.nh;saveUnit(id,dd);toast(v?'Anotação salva':'Anotação apagada')}};
  const ned=$('#nt');ned.addEventListener('input',()=>ned.classList.toggle('empty',!ned.textContent.trim()));ned.classList.toggle('empty',!ned.textContent.trim());
  $('#sheet .ntools').addEventListener('mousedown',e=>e.preventDefault());
  $('#sheet .ntools').addEventListener('click',e=>{const f=e.target.closest('[data-nf]')?.dataset.nf,c=e.target.closest('[data-nc]')?.dataset.nc;if(!f&&!c)return;const sel=getSelection();if(!sel.rangeCount||sel.isCollapsed||!ned.contains(sel.anchorNode)){toast('Selecione um trecho da anotação');return}
   if(f){document.execCommand('styleWithCSS',false,false);document.execCommand(f)}
   else{const r=sel.getRangeAt(0),frag=r.extractContents();let node;if(c==='x'){node=document.createTextNode(frag.textContent)}else{frag.querySelectorAll('mark').forEach(m=>m.replaceWith(...m.childNodes));node=document.createElement('mark');node.className=c;node.append(frag)}r.insertNode(node);const nr=document.createRange();nr.selectNodeContents(node);sel.removeAllRanges();sel.addRange(nr)}
   ned.dispatchEvent(new Event('input'))});
+ let selImg=null;const imgbar=$('#sheet .imgbar');
+ const pickImg=im=>{ned.querySelectorAll('img.on').forEach(x=>x.classList.remove('on'));selImg=im;if(im)im.classList.add('on');imgbar.hidden=!im};
+ ned.addEventListener('click',e=>pickImg(e.target.closest('img')));
+ imgbar.addEventListener('click',e=>{const w=e.target.closest('[data-iw]')?.dataset.iw;if(!w||!selImg)return;if(w==='x'){selImg.remove();pickImg(null)}else{selImg.dataset.w=w;selImg.style.width=w+'%'}ned.dispatchEvent(new Event('input'))});
+ ned.addEventListener('paste',async e=>{const cd=e.clipboardData;if(!cd)return;e.preventDefault();const files=[...cd.items].filter(i=>i.kind==='file'&&/^image\//.test(i.type)).map(i=>i.getAsFile());
+  if(files.length){for(const f of files){try{const url=await shrinkImg(f);document.execCommand('insertHTML',false,'<img src="'+url+'" data-w="50" alt="" style="width:50%">')}catch(err){toast('Não consegui colar a imagem')}}}
+  else{const t=cd.getData('text/plain');if(t)document.execCommand('insertText',false,t)}
+  ned.dispatchEvent(new Event('input'))});
+ ned.addEventListener('drop',e=>{if(e.dataTransfer?.types?.includes('text/html')||e.dataTransfer?.files?.length){e.preventDefault();const t=e.dataTransfer.getData('text/plain');if(t)document.execCommand('insertText',false,t)}});
  const setInc=n=>{n=Math.max(0,Math.min(10,n));const dd={...(get(key('u',id))||{})};dd.inc=n;saveUnit(id,dd);$('#dots').innerHTML=dotsHTML(n)+'<button type="button" data-inc="1" style="min-height:34px">+1</button>';$('#incn').textContent=n?'marcado '+n+'x':'ainda não marcado';if(document.body.classList.contains('hotmode'))renderHot()};
  $('#sheet').onclick=async e=>{
   const hl=e.target.closest('[data-hl]')?.dataset.hl, act=e.target.closest('[data-act]')?.dataset.act, dot=e.target.closest('[data-dot]')?.dataset.dot;
