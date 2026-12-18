@@ -105,7 +105,17 @@ body.norem .box.rem,body.fast .box.rem,body.fast .box.jur{display:none}
 .u.hit p{outline:2px solid var(--blue);outline-offset:4px;border-radius:4px}
 .rdbtn{margin:6px 0 0 0;font:13px "Source Sans 3",sans-serif;min-height:32px;border-radius:20px;padding:0 12px}
 .rdbtn[aria-pressed=true]{background:var(--note-bg);border-color:var(--note);color:var(--note)}
-.tools #lawsel{min-height:44px;font-weight:700;color:var(--wine);max-width:min(46vw,240px)}
+.lawpick{position:relative;flex:0 1 auto}
+.tools #lawsel{min-height:44px;font-weight:700;color:var(--wine);max-width:min(46vw,260px);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;text-align:left}
+#lawpop{position:absolute;left:0;top:calc(100% + 6px);z-index:16;width:min(92vw,460px);background:var(--card);border:1px solid var(--line);border-radius:12px;box-shadow:0 10px 30px rgba(0,0,0,.25);padding:8px}
+#lawpop[hidden]{display:none}
+#lawq{width:100%;min-height:44px;border:1px solid var(--line);border-radius:10px;padding:0 12px;background:var(--bg);color:inherit;font-size:16px}
+#lawlist{max-height:min(60vh,480px);overflow:auto;margin-top:6px}
+#lawlist .lo{display:block;width:100%;text-align:left;min-height:0;margin:2px 0;padding:9px 10px;border:0;border-radius:8px;background:transparent;font-weight:400;line-height:1.35}
+#lawlist .lo b{color:var(--wine)}#lawlist .lo small{display:block;color:var(--mute);font-size:13px}
+#lawlist .lo.cur{box-shadow:inset 3px 0 0 var(--wine)}
+#lawlist .lo.act,#lawlist .lo:hover{background:var(--blue-bg)}
+#lawlist .none{padding:10px;color:var(--mute)}
 .box.cit{border-left-color:var(--mute);background:var(--card);border:1px solid var(--line);border-left:4px solid var(--mute)}
 .box.cit .lb2{color:var(--mute)}
 .box.cit p{margin:0 0 4px;text-align:left;font:15px/1.5 Literata,Georgia,serif}
@@ -199,7 +209,7 @@ select{min-height:44px;border-radius:10px;border:1px solid var(--line);backgroun
 <main>
 <section class="view" id="v-ler">
  <div class="tools">
-  <select id="lawsel" aria-label="Escolher a lei"></select>
+  <div class="lawpick"><button type="button" id="lawsel" aria-haspopup="listbox" aria-expanded="false" title="Trocar de lei (digite número ou nome)"></button><div id="lawpop" hidden><input type="search" id="lawq" placeholder="Digite o número ou o nome da lei" aria-label="Procurar lei" autocomplete="off"><div id="lawlist" role="listbox"></div></div></div>
   <button id="tocbtn" type="button" aria-label="Abrir sumário">Sumário</button>
   <div class="sbox"><input type="search" id="q" placeholder="Buscar (ex.: encarregado, art. 18, § 3º)" aria-label="Buscar" autocomplete="off"><select id="qscope" aria-label="Onde buscar"><option value="lei">Nesta lei</option><option value="todas">Todas as leis</option></select><div id="results" role="listbox" aria-label="Resultados da busca"></div></div>
   <button type="button" id="b-hot" aria-pressed="false" title="Ler só os dispositivos que você marcou como cobrados">✱ Mais cobrados</button>
@@ -301,7 +311,7 @@ function confirmOut(){return S.dirty.size===0||window.confirm('Há alterações 
 /* ---------- dados da lei ---------- */
 const key=(p,id)=>p+':'+LAW.id+':'+id;
 async function loadLaw(){
- const cat=await (await fetch('laws/index.json',{cache:'no-cache'})).json();
+ const cat=await (await fetch('laws/index.json',{cache:'no-cache'})).json();CAT=cat;
  const want=ls.get('els:law',cat[0].id); const meta=cat.find(c=>c.id===want)||cat[0];
  LAW=await (await fetch(meta.file,{cache:'no-cache'})).json();
  U={};ORDER=[];ART_OF={};REMS={};JUR={};QBY={};FBY={};
@@ -313,7 +323,7 @@ async function loadLaw(){
  for(const f of LAW.f)(FBY[f.u]??=[]).push(f);
  LAW.apelido=meta.apelido||LAW.titulo;$('#lawname').textContent=LAW.nome+' · '+LAW.apelido;document.title=LAW.sigla+' · LeiSeca360';
  $('#lawtitle').textContent=LAW.titulo;
- $('#lawsel').innerHTML=cat.map(c=>'<option value="'+c.id+'"'+(c.id===LAW.id?' selected':'')+'>'+esc(c.sigla+(c.apelido?' – '+c.apelido:''))+'</option>').join('');
+ $('#lawsel').textContent=LAW.sigla+(LAW.apelido?' – '+LAW.apelido:'')+' ▾';
  $('#lawsub').textContent=(LAW.ementa?LAW.ementa+' ':'')+LAW.nome+'. '+LAW.vigente+'. Toque em qualquer artigo, parágrafo ou inciso para anotar bizus, marcar a incidência em questões (✱) ou criar flashcard; selecione um trecho para usar o marca-texto.';
 }
 const artLabel=id=>{const a=U[ART_OF[id]];if(!a)return '';const u=U[id];return u.t==='art'?a.lb.replace(/\.$/,''):a.lb.replace(/\.$/,'')+', '+u.lb.replace(/\s*-$/,'').replace(/\)$/,'').replace(/\.$/,'')};
@@ -683,7 +693,16 @@ async function switchLaw(id,noRestore){
  if(cur!=='ler')show(cur);
  if(!noRestore){if(ls.get('els:pos:'+LAW.id,null))restorePos();else scrollTo({top:0,behavior:'instant'})}
 }
-$('#lawsel').addEventListener('change',e=>switchLaw(e.target.value));
+let LP=0;
+const lawHits=q=>{const n=norm(q).trim(),d=q.replace(/\D/g,'');if(!n)return CAT||[];const ws=n.split(/\s+/);return (CAT||[]).filter(c=>{const t=norm(c.sigla+' '+c.nome+' '+(c.apelido||'')+' '+c.id);const tn=t.replace(/[.\/]/g,'');return ws.every(w=>t.includes(w)||tn.includes(w.replace(/[.\/]/g,'')))||(d.length>=2&&(c.nome+c.sigla).replace(/\D/g,'').includes(d))}).map(c=>{const nums=(c.sigla+' '+c.nome).replace(/(\d)\.(\d)/g,'$1$2').match(/\d+/g)||[];const t=' '+norm(c.sigla+' '+c.nome+' '+(c.apelido||'')).replace(/[^a-z0-9]+/g,' ');return [c,ws.some(w=>nums.includes(w.replace(/\D/g,'')))?0:ws.every(w=>t.includes(' '+w))?1:2]}).sort((a,b)=>a[1]-b[1]).map(x=>x[0])};
+function renderLaws(){const h=lawHits($('#lawq').value);if(LP>=h.length)LP=Math.max(0,h.length-1);$('#lawlist').innerHTML=h.length?h.map((c,i)=>'<button type="button" role="option" class="lo'+(c.id===LAW.id?' cur':'')+(i===LP?' act':'')+'" data-law="'+c.id+'"><b>'+esc(c.sigla)+'</b> – '+esc(c.apelido||'')+'<small>'+esc(c.nome)+'</small></button>').join(''):'<div class="none">Nenhuma lei encontrada.</div>';$('#lawlist .act')?.scrollIntoView({block:'nearest'})}
+function openLaws(){$('#lawpop').hidden=false;$('#lawsel').setAttribute('aria-expanded','true');$('#lawq').value='';LP=Math.max(0,(CAT||[]).findIndex(c=>c.id===LAW.id));renderLaws();$('#lawq').focus()}
+function closeLaws(){$('#lawpop').hidden=true;$('#lawsel').setAttribute('aria-expanded','false')}
+$('#lawsel').addEventListener('click',()=>$('#lawpop').hidden?openLaws():closeLaws());
+$('#lawq').addEventListener('input',()=>{LP=0;renderLaws()});
+$('#lawq').addEventListener('keydown',e=>{const n=$('#lawlist').querySelectorAll('.lo').length;if(e.key==='ArrowDown'){e.preventDefault();LP=Math.min(n-1,LP+1);renderLaws()}else if(e.key==='ArrowUp'){e.preventDefault();LP=Math.max(0,LP-1);renderLaws()}else if(e.key==='Enter'){e.preventDefault();const b=$('#lawlist .act');if(b){closeLaws();if(b.dataset.law!==LAW.id)switchLaw(b.dataset.law)}}else if(e.key==='Escape'){closeLaws();$('#lawsel').focus()}});
+$('#lawlist').addEventListener('click',e=>{const b=e.target.closest('[data-law]');if(!b)return;closeLaws();if(b.dataset.law!==LAW.id)switchLaw(b.dataset.law)});
+document.addEventListener('pointerdown',e=>{if(!$('#lawpop').hidden&&!e.target.closest('.lawpick'))closeLaws()});
 
 /* ---------- navegação e eventos gerais ---------- */
 function show(v){
