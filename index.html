@@ -122,6 +122,10 @@ body.norem .box.rem,body.fast .box.rem,body.fast .box.jur{display:none}
 /* barra de seleção e folhas */
 #selbar{position:fixed;left:50%;transform:translateX(-50%);bottom:16px;z-index:20;background:var(--card);border:1px solid var(--line);border-radius:14px;box-shadow:0 8px 28px rgba(0,0,0,.25);padding:8px;display:none;gap:6px;align-items:center}
 #selbar.on{display:flex}
+#selbar .fmt{width:44px;padding:0;font-size:18px;font-family:Georgia,serif}
+#selbar .selsep{width:1px;align-self:stretch;background:var(--line);margin:0 2px}
+.tx b.fmb{font-weight:700}.tx i.fmi{font-style:italic}.tx u.fmu{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:3px}
+@media(max-width:420px){#selbar .sw,#selbar .fmt{width:38px;height:38px;min-height:38px}}
 .sw{width:44px;height:44px;border-radius:50%;border:2px solid var(--line);padding:0}
 .sw.y{background:var(--hy)}.sw.g{background:var(--hg)}.sw.p{background:var(--hp)}.sw.b{background:var(--hb)}
 .scrim{position:fixed;inset:0;background:rgba(0,0,0,.4);z-index:30;display:none;align-items:flex-end;justify-content:center}
@@ -220,7 +224,8 @@ select{min-height:44px;border-radius:10px;border:1px solid var(--line);backgroun
 </main>
 <div id="selbar" role="toolbar" aria-label="Marca-texto">
  <button class="sw y" data-c="y" aria-label="Amarelo"></button><button class="sw g" data-c="g" aria-label="Verde"></button><button class="sw p" data-c="p" aria-label="Rosa"></button><button class="sw b" data-c="b" aria-label="Azul"></button>
- <button data-c="x" type="button">Apagar</button>
+ <span class="selsep"></span><button class="fmt" data-f="b" type="button" aria-label="Negrito" title="Negrito"><b>N</b></button><button class="fmt" data-f="i" type="button" aria-label="Itálico" title="Itálico"><i>I</i></button><button class="fmt" data-f="u" type="button" aria-label="Sublinhado" title="Sublinhado"><u>S</u></button><span class="selsep"></span>
+ <button data-c="x" type="button" title="Apagar cor e formatação do trecho">Apagar</button>
 </div>
 <div class="scrim" id="scrim"><div class="sheet" id="sheet" role="dialog" aria-modal="true"></div></div>
 <div id="toast" role="status"></div>
@@ -316,12 +321,30 @@ const fullRef=id=>{if(U[id]&&U[id].t==='txt')return U[id].ref||'Trecho';const p=
 const kids=id=>{const out=[id];const pre=id+'-';for(const k of ORDER)if(k.startsWith(pre))out.push(k);return out};
 
 /* ---------- renderização da leitura ---------- */
+const FMT=['b','i','u'];
 function txHTML(u){
- const x=u.x, d=get(key('u',u.id)), rs=(d&&d.hl)||[];
- if(!rs.length) return esc(x);
- let out='',pos=0;
- for(const r of [...rs].sort((a,b)=>a.s-b.s)){ if(r.s>pos) out+=esc(x.slice(pos,r.s)); out+='<mark class="'+r.c+'">'+esc(x.slice(Math.max(r.s,pos),r.e))+'</mark>'; pos=Math.max(pos,r.e) }
- return out+esc(x.slice(pos));
+ const x=u.x, d=get(key('u',u.id))||{}, rs=d.hl||[];
+ if(!rs.length&&!FMT.some(f=>(d['f'+f]||[]).length)) return esc(x);
+ // atributos por caractere: cor + negrito/itálico/sublinhado
+ const n=x.length, col=new Array(n).fill(''), fl=new Array(n).fill('');
+ for(const r of rs)for(let k=r.s;k<r.e&&k<n;k++)col[k]=r.c;
+ for(const f of FMT)for(const r of d['f'+f]||[])for(let k=r.s;k<r.e&&k<n;k++)if(!fl[k].includes(f))fl[k]+=f;
+ let out='',k=0;
+ while(k<n){let j=k;while(j<n&&col[j]===col[k]&&fl[j]===fl[k])j++;
+  let seg=esc(x.slice(k,j));
+  for(const f of FMT)if(fl[k].includes(f))seg='<'+f+' class="fm'+f+'">'+seg+'</'+f+'>';
+  if(col[k])seg='<mark class="'+col[k]+'">'+seg+'</mark>';
+  out+=seg;k=j}
+ return out;
+}
+function toRanges(flags){const out=[];for(let k=0;k<flags.length;k++){if(!flags[k])continue;const l=out[out.length-1];if(l&&l.e===k)l.e=k+1;else out.push({s:k,e:k+1})}return out}
+function applyFmt(id,s,e,f){
+ const n=U[id].x.length,d={...(get(key('u',id))||{})},a=new Array(n).fill(false);
+ for(const r of d['f'+f]||[])for(let k=r.s;k<r.e&&k<n;k++)a[k]=true;
+ let all=true;for(let k=s;k<e&&k<n;k++)if(!a[k]){all=false;break}
+ for(let k=s;k<e&&k<n;k++)a[k]=!all;
+ const rg=toRanges(a); if(rg.length)d['f'+f]=rg; else delete d['f'+f];
+ saveUnit(id,d);
 }
 function citedHTML(id){return kids(id).map(k=>'<p><b>'+esc(U[k].lb)+'</b> '+esc(U[k].x)+'</p>').join('')}
 function unitHTML(id,shown){
@@ -433,9 +456,14 @@ function applyHL(id,s,e,c){
  const hl=[];for(let i=0;i<n;i++){if(!arr[i])continue;const last=hl[hl.length-1];if(last&&last.e===i&&last.c===arr[i])last.e=i+1;else hl.push({s:i,e:i+1,c:arr[i]})}
  d.hl=hl; saveUnit(id,d);
 }
-function saveUnit(id,d){const empty=!(d.hl&&d.hl.length)&&!d.note&&!d.inc;put(key('u',id),empty?null:{...d,law:LAW.id,u:id});rerenderArt(ART_OF[id]);}
+function saveUnit(id,d){const empty=!(d.hl&&d.hl.length)&&!d.note&&!d.inc&&!FMT.some(f=>(d['f'+f]||[]).length);put(key('u',id),empty?null:{...d,law:LAW.id,u:id});rerenderArt(ART_OF[id]);}
 $('#selbar').addEventListener('mousedown',e=>e.preventDefault());
-$('#selbar').addEventListener('click',e=>{const c=e.target.closest('[data-c]')?.dataset.c;if(!c)return;const i=selInfo()||selCtx;if(!i||!i.id)return;applyHL(i.id,i.s,i.e,c);getSelection().removeAllRanges();$('#selbar').classList.remove('on')});
+$('#selbar').addEventListener('click',e=>{
+ const c=e.target.closest('[data-c]')?.dataset.c, f=e.target.closest('[data-f]')?.dataset.f; if(!c&&!f)return;
+ const i=selInfo()||selCtx;if(!i||!i.id)return;
+ if(f){applyFmt(i.id,i.s,i.e,f)}
+ else{applyHL(i.id,i.s,i.e,c);if(c==='x'){const d={...(get(key('u',i.id))||{})},n=U[i.id].x.length;for(const g of FMT){const a=new Array(n).fill(false);for(const r of d['f'+g]||[])for(let k=r.s;k<r.e&&k<n;k++)a[k]=true;for(let k=i.s;k<i.e&&k<n;k++)a[k]=false;const rg=toRanges(a);if(rg.length)d['f'+g]=rg;else delete d['f'+g]}saveUnit(i.id,d)}}
+ getSelection().removeAllRanges();$('#selbar').classList.remove('on')});
 
 /* ---------- folha de ações do dispositivo ---------- */
 function openSheet(html){sheetSave=null;$('#sheet').innerHTML=html;$('#scrim').classList.add('on');setTimeout(()=>$('#sheet').querySelector('textarea,input,button')?.focus(),30)}
