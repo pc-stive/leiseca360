@@ -704,7 +704,13 @@
 {
 "n": "5.3",
 "x": "Regimento interno da ANPD (Resolução CD/ANPD nº 36/2026).",
-"leis": [],
+"leis": [
+{
+"id": "r36-2026",
+"u": "h1",
+"lb": "Resolução CD/ANPD 36/2026 (Regimento Interno)"
+}
+],
 "sub": 1
 }
 ]

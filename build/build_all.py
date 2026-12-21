@@ -9,6 +9,7 @@ cfg = json.load(open(os.path.join(here, 'normas.json'), encoding='utf-8'))
 tmp = os.path.join(here, '_tmp'); os.makedirs(tmp, exist_ok=True)
 cat = []
 for c in cfg:
+    if c.get('fora'): continue  # fora do edital ANPD 2026 (cargo 3): o JSON fica no repositório, só sai do catálogo
     entry = dict(id=c['id'], sigla=c['sigla'], nome=c['nome'], apelido=c['apelido'], file='laws/%s.json' % c['id'])
     if c['parser'] != 'gen':
         cat.append(entry); continue  # LGPD e leis de alteração têm scripts próprios (build.py, build_alt.py)
@@ -26,5 +27,9 @@ for c in cfg:
                vigente=d['meta']['vig'].rstrip('.'), units=d['units'], rems=[], q=q, f=f, jur=[])
     json.dump(law, open(old, 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
     cat.append(entry)
+# junta as normas geradas por build_planalto.py (planalto.json) e as do DOU, que já estão no catálogo
+old = json.load(open(os.path.join(outdir, 'index.json'), encoding='utf-8')) if os.path.exists(os.path.join(outdir, 'index.json')) else []
+mine = {e['id'] for e in cat}; fora = {c['id'] for c in cfg if c.get('fora')}
+cat += [e for e in old if e['id'] not in mine and e['id'] not in fora]
 json.dump(cat, open(os.path.join(outdir, 'index.json'), 'w', encoding='utf-8'), ensure_ascii=False)
 print(len(cat), 'normas no catálogo')
