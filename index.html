@@ -151,6 +151,22 @@ body.norem .box.rem,body.fast .box.rem,body.fast .box.jur{display:none}
 .sheet label{font-weight:600;font-size:14px;display:block;margin-top:10px}
 /* questões e cards */
 .panel{max-width:760px;margin:24px auto}
+#epanel{max-width:900px}
+.ed-f{display:flex;gap:6px;flex-wrap:wrap;margin:12px 0}.ed-f button[aria-pressed=true]{background:var(--wine-bg);color:var(--on-wine);border-color:transparent}
+.ed-d{border:1px solid var(--line);border-radius:12px;background:var(--card);margin:12px 0;overflow:hidden}
+.ed-d>summary{list-style:none;cursor:pointer;padding:12px 14px;display:flex;gap:10px;align-items:center;flex-wrap:wrap}.ed-d>summary::-webkit-details-marker{display:none}
+.ed-d>summary b{flex:1 1 260px;font-size:17px}.ed-d>summary .pbar{flex:0 0 120px}
+.ed-tag{font-size:12px;font-weight:700;border-radius:6px;padding:2px 7px;background:var(--blue-bg);color:var(--blue)}
+.ed-links{display:flex;gap:6px;flex-wrap:wrap;padding:0 14px 10px;align-items:center}.ed-links a,.ed-links button{min-height:36px;font-size:14px;display:inline-flex;align-items:center;padding:0 12px;border:1px solid var(--line);border-radius:8px;text-decoration:none;color:var(--ink);background:var(--bg);font-weight:600}
+.ed-links .tip{font-size:13px;color:var(--mute);flex-basis:100%}
+.ed-edit[hidden]{display:none}
+.ed-edit{display:grid;gap:6px;padding:0 14px 12px}.ed-edit input{min-height:40px;border:1px solid var(--line);border-radius:8px;padding:0 10px;background:var(--bg);font-size:15px;color:var(--ink)}
+.ed-t{display:grid;grid-template-columns:auto 1fr;gap:4px 12px;padding:10px 14px;border-top:1px solid var(--line)}
+.ed-t.sub{padding-left:34px}.ed-t.done .ed-x{color:var(--mute)}
+.ed-x{font-size:15.5px;line-height:1.5}.ed-x .n{font-weight:700;color:var(--wine);margin-right:4px}
+.ed-ck{display:flex;gap:4px;grid-row:span 2;align-self:start}.ed-ck button{min-height:34px;min-width:34px;padding:0;font-size:13px;border-radius:8px}
+.ed-ck button[aria-pressed=true]{background:var(--ok);color:#fff;border-color:transparent}
+.ed-law{display:flex;gap:6px;flex-wrap:wrap}.ed-law button{min-height:32px;font-size:13px;padding:0 10px;border-radius:16px;color:var(--wine);font-weight:600}
 .panel h2{font:700 clamp(26px,4vw,38px)/1.1 Literata,Georgia,serif;margin:0 0 6px}
 .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;margin:16px 0}
 .stat{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px}
@@ -274,6 +290,7 @@ body.tocoff #tocopen{display:inline-flex}
   <a href="#questoes" data-v="questoes">Questões</a>
   <a href="#flashcards" data-v="flashcards">Flashcards <span class="ct" id="duect" hidden></span></a>
   <a href="#marcacoes" data-v="marcacoes">Marcações</a>
+  <a href="#edital" data-v="edital">Edital</a>
  </nav>
 </div></header>
 <main>
@@ -303,6 +320,7 @@ body.tocoff #tocopen{display:inline-flex}
 <section class="view" id="v-questoes"><div class="panel" id="qpanel"></div></section>
 <section class="view" id="v-flashcards"><div class="panel" id="fpanel"></div></section>
 <section class="view" id="v-marcacoes"><div class="panel" id="mpanel"></div></section>
+<section class="view" id="v-edital"><div class="panel" id="epanel"></div></section>
 </main>
 <div id="selbar" role="toolbar" aria-label="Marca-texto">
  <button class="sw y" data-c="y" aria-label="Amarelo"></button><button class="sw g" data-c="g" aria-label="Verde"></button><button class="sw p" data-c="p" aria-label="Rosa"></button><button class="sw b" data-c="b" aria-label="Azul"></button>
@@ -810,6 +828,48 @@ $('#results').addEventListener('click',async e=>{
  go(b.dataset.sgo);
 });
 
+
+/* ---------- edital verticalizado (edital.json) ---------- */
+let ED=null, EDF=ls.get('els:edf','todas');
+async function loadE(){if(!ED)ED=await (await fetch('edital.json',{cache:'no-cache'})).json();return ED}
+const ek=(d,n)=>'e:'+d+':'+n, elk=d=>'e:link:'+d;
+function eDone(d,t){const v=get(ek(d,t.n))||{};return v}
+function renderE(){
+ if(!ED){$('#epanel').innerHTML='<p class="small">Carregando o edital…</p>';loadE().then(renderE).catch(()=>{$('#epanel').innerHTML='<p>Não foi possível carregar o edital.</p>'});return}
+ const open=new Set([...document.querySelectorAll('#epanel details[open]')].map(d=>d.dataset.d));
+ const dias=Math.ceil((new Date(ED.prova+'T12:00:00')-Date.now())/DAY);
+ let tot=0,tt=0,tq=0,tr=0;for(const d of ED.disciplinas)for(const t of d.topicos){tot++;const v=eDone(d.id,t);if(v.t)tt++;if(v.q)tq++;if(v.r)tr++}
+ const pc=x=>tot?Math.round(100*x/tot):0;
+ let h='<h2>Edital verticalizado</h2><p class="small">'+esc(ED.titulo)+' · '+esc(ED.fonte)+'</p>';
+ h+='<p class="prog">Prova em '+new Date(ED.prova+'T12:00:00').toLocaleDateString('pt-BR')+(dias>0?' · faltam '+dias+' dias':'')+' · Teoria '+pc(tt)+'% · Questões '+pc(tq)+'% · Revisão '+pc(tr)+'%</p><div class="pbar"><i style="width:'+pc(tt)+'%"></i></div>';
+ h+='<p class="small">Marque <b>T</b> quando estudar a teoria, <b>Q</b> quando fizer as questões e <b>R</b> quando revisar. Os botões vermelhos abrem a lei no ponto certo. Em cada matéria, ✎ guarda os links da aula e do caderno do TEC.</p>';
+ h+='<div class="ed-f">'+[['todas','Todas'],['P1','Básicos (P1)'],['P2','Específicos (P2)'],['pend','Só pendentes']].map(([k,l])=>'<button type="button" data-edf="'+k+'" aria-pressed="'+(EDF===k)+'">'+l+'</button>').join('')+'</div>';
+ for(const d of ED.disciplinas){
+  if((EDF==='P1'||EDF==='P2')&&d.prova!==EDF)continue;
+  const ts=d.topicos;let dt=0;for(const t of ts)if(eDone(d.id,t).t)dt++;
+  const p=ts.length?Math.round(100*dt/ts.length):0;
+  const lk=get(elk(d.id))||{};
+  let rows='';
+  for(const t of ts){
+   const v=eDone(d.id,t);if(EDF==='pend'&&v.t&&v.q&&v.r)continue;
+   rows+='<div class="ed-t'+(t.sub?' sub':'')+(v.t&&v.q&&v.r?' done':'')+'"><div class="ed-ck">'+['t','q','r'].map(c=>'<button type="button" title="'+({t:'Teoria',q:'Questões',r:'Revisão'})[c]+'" data-eck="'+d.id+'|'+t.n+'|'+c+'" aria-pressed="'+!!v[c]+'">'+c.toUpperCase()+'</button>').join('')+'</div><div class="ed-x"><span class="n">'+esc(t.n)+'</span>'+esc(t.x)+'</div>'+(t.leis&&t.leis.length?'<div class="ed-law">'+t.leis.map(l=>'<button type="button" data-elaw="'+l.id+'" data-eu="'+(l.u||'')+'">📖 '+esc(l.lb)+'</button>').join('')+'</div>':'<div></div>')+'</div>';
+  }
+  if(!rows)continue;
+  h+='<details class="ed-d" data-d="'+d.id+'"'+(open.has(d.id)||EDF==='pend'?' open':'')+'><summary><span class="ed-tag">'+d.prova+'</span><b>'+esc(d.nome)+'</b><span class="small">'+dt+'/'+ts.length+'</span><div class="pbar"><i style="width:'+p+'%"></i></div></summary>';
+  h+='<div class="ed-links">'+(lk.aula?'<a href="'+esc(lk.aula)+'" target="_blank" rel="noopener">▶ Aula</a>':'')+(lk.tec?'<a href="'+esc(lk.tec)+'" target="_blank" rel="noopener">✔ Questões (TEC)</a>':'')+'<button type="button" data-eedit="'+d.id+'">✎ Links</button><span class="tip">Caderno no TEC: '+esc(d.tec)+'</span></div>';
+  h+='<div class="ed-edit" data-eform="'+d.id+'" hidden><input type="url" placeholder="Link da aula (Gran, Estratégia…)" data-ef="aula" value="'+esc(lk.aula||'')+'"><input type="url" placeholder="Link do caderno no TEC Concursos" data-ef="tec" value="'+esc(lk.tec||'')+'"><button type="button" data-esave="'+d.id+'">Salvar links</button></div>';
+  h+=rows+'</details>';
+ }
+ $('#epanel').innerHTML=h;
+}
+$('#epanel').addEventListener('click',async e=>{
+ const f=e.target.closest('[data-edf]');if(f){EDF=f.dataset.edf;ls.set('els:edf',EDF);renderE();return}
+ const c=e.target.closest('[data-eck]');if(c){const [d,n,k]=c.dataset.eck.split('|');const v={...(get(ek(d,n))||{})};delete v.t_;v[k]=!v[k];if(!v.t&&!v.q&&!v.r)put(ek(d,n),null);else put(ek(d,n),{t:!!v.t,q:!!v.q,r:!!v.r});renderE();return}
+ const ed=e.target.closest('[data-eedit]');if(ed){const fm=$('#epanel [data-eform="'+ed.dataset.eedit+'"]');fm.hidden=!fm.hidden;return}
+ const sv=e.target.closest('[data-esave]');if(sv){const d=sv.dataset.esave,fm=$('#epanel [data-eform="'+d+'"]');const a=fm.querySelector('[data-ef=aula]').value.trim(),t=fm.querySelector('[data-ef=tec]').value.trim();put(elk(d),a||t?{aula:a,tec:t}:null);toast('Links salvos.');renderE();return}
+ const l=e.target.closest('[data-elaw]');if(l){const id=l.dataset.elaw,u=l.dataset.eu;if(!LAW||LAW.id!==id)await switchLaw(id,true);if(u)go(u);else{skipRestore=true;show('ler');scrollTo({top:0,behavior:'instant'})}}
+});
+
 /* ---------- troca de lei ---------- */
 async function switchLaw(id,noRestore){
  if(LAW&&id===LAW.id)return;
@@ -833,13 +893,13 @@ document.addEventListener('pointerdown',e=>{if(!$('#lawpop').hidden&&!e.target.c
 
 /* ---------- navegação e eventos gerais ---------- */
 function show(v){
- if(!['ler','questoes','flashcards','marcacoes'].includes(v))v='ler';
+ if(!['ler','questoes','flashcards','marcacoes','edital'].includes(v))v='ler';
  if(cur==='ler'&&v!=='ler')savePos();
  const back=v==='ler'&&cur!=='ler'&&!skipRestore; skipRestore=false; cur=v;
  $$('.view').forEach(s=>s.classList.toggle('on',s.id==='v-'+v));
  $$('.tabs a').forEach(a=>a.dataset.v===v?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
  if(location.hash!=='#'+v)history.replaceState(null,'','#'+v);
- if(v==='questoes'){Qs.ans=null;renderQ()} if(v==='flashcards')renderF(); if(v==='marcacoes')renderM();
+ if(v==='questoes'){Qs.ans=null;renderQ()} if(v==='flashcards')renderF(); if(v==='marcacoes')renderM(); if(v==='edital')renderE();
  if(v!=='ler'){$('#results').innerHTML='';scrollTo({top:0,behavior:'instant'})}
  else if(back)restorePos();
 }
@@ -875,7 +935,7 @@ $('#tocx').onclick=()=>$('#toc').classList.remove('open');
 let lastSeen=null;const io=new IntersectionObserver(es=>{for(const x of es)if(x.isIntersecting&&x.target.classList.contains('art'))lastSeen=x.target.id.slice(2)},{rootMargin:'-120px 0px -70% 0px'});
 setInterval(()=>{if(!LAW||!lastSeen)return;const r=get(key('r','read'))||{};if(r.last!==lastSeen&&$('#v-ler').classList.contains('on')){put(key('r','read'),{...r,law:LAW.id,last:lastSeen});renderToc()}},20000);
 let toastT;function toast(t){const el=$('#toast');el.textContent=t;el.classList.add('on');clearTimeout(toastT);toastT=setTimeout(()=>el.classList.remove('on'),1800)}
-let rT;function refreshAll(){clearTimeout(rT);rT=setTimeout(()=>{if(!LAW)return;const y=scrollY,p=cur==='ler'?topUnit():null;renderLaw();renderToc();if(p){const el=document.getElementById('u-'+p.id),top=$('.tools').getBoundingClientRect().bottom+4;if(el)scrollTo({top:el.getBoundingClientRect().top+scrollY-top-p.off,behavior:'instant'})}else scrollTo({top:y,behavior:'instant'});observe();const v=location.hash.slice(1);if(v==='flashcards'&&!F.cur)renderF();else{const due=dueCards().length,dc=$('#duect');dc.hidden=!due;dc.textContent=due}if(v==='marcacoes')renderM();if(v==='questoes'&&Qs.ans==null)renderQ();if(document.body.classList.contains('hotmode'))renderHot()},120)}
+let rT;function refreshAll(){clearTimeout(rT);rT=setTimeout(()=>{if(!LAW)return;const y=scrollY,p=cur==='ler'?topUnit():null;renderLaw();renderToc();if(p){const el=document.getElementById('u-'+p.id),top=$('.tools').getBoundingClientRect().bottom+4;if(el)scrollTo({top:el.getBoundingClientRect().top+scrollY-top-p.off,behavior:'instant'})}else scrollTo({top:y,behavior:'instant'});observe();const v=location.hash.slice(1);if(v==='flashcards'&&!F.cur)renderF();else{const due=dueCards().length,dc=$('#duect');dc.hidden=!due;dc.textContent=due}if(v==='marcacoes')renderM();if(v==='edital')renderE();if(v==='questoes'&&Qs.ans==null)renderQ();if(document.body.classList.contains('hotmode'))renderHot()},120)}
 function observe(){io.disconnect();$$('.u.art').forEach(el=>io.observe(el))}
 function isDark(){const t=document.documentElement.dataset.theme;return t?t==='dark':matchMedia('(prefers-color-scheme: dark)').matches}
 function applyTheme(t){if(t)document.documentElement.dataset.theme=t;else delete document.documentElement.dataset.theme;const d=isDark();$('#themebtn').textContent=d?'☀️':'🌙';$('#themebtn').setAttribute('aria-label',d?'Mudar para modo claro':'Mudar para modo escuro');document.querySelector('meta[name=theme-color]')?.setAttribute('content',d?'#3a1219':'#7c1d2c')}
