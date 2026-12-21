@@ -166,6 +166,7 @@ body.norem .box.rem,body.fast .box.rem,body.fast .box.jur{display:none}
 .ed-x{font-size:15.5px;line-height:1.5}.ed-x .n{font-weight:700;color:var(--wine);margin-right:4px}
 .ed-ck{display:flex;gap:4px;grid-row:span 2;align-self:start}.ed-ck button{min-height:34px;min-width:34px;padding:0;font-size:13px;border-radius:8px}
 .ed-ck button[aria-pressed=true]{background:var(--ok);color:#fff;border-color:transparent}
+.ed-tec{min-height:34px;display:inline-flex;align-items:center;padding:0 7px;font-size:12px;font-weight:700;border-radius:8px;border:1px solid var(--blue);color:var(--blue);background:var(--blue-bg);text-decoration:none}
 .ed-law{display:flex;gap:6px;flex-wrap:wrap}.ed-law button{min-height:32px;font-size:13px;padding:0 10px;border-radius:16px;color:var(--wine);font-weight:600}
 .panel h2{font:700 clamp(26px,4vw,38px)/1.1 Literata,Georgia,serif;margin:0 0 6px}
 .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;margin:16px 0}
@@ -842,7 +843,7 @@ function renderE(){
  const pc=x=>tot?Math.round(100*x/tot):0;
  let h='<h2>Edital verticalizado</h2><p class="small">'+esc(ED.titulo)+' · '+esc(ED.fonte)+'</p>';
  h+='<p class="prog">Prova em '+new Date(ED.prova+'T12:00:00').toLocaleDateString('pt-BR')+(dias>0?' · faltam '+dias+' dias':'')+' · Teoria '+pc(tt)+'% · Questões '+pc(tq)+'% · Revisão '+pc(tr)+'%</p><div class="pbar"><i style="width:'+pc(tt)+'%"></i></div>';
- h+='<p class="small">Marque <b>T</b> quando estudar a teoria, <b>Q</b> quando fizer as questões e <b>R</b> quando revisar. Os botões vermelhos abrem a lei no ponto certo. Em cada matéria, ✎ guarda os links da aula e do caderno do TEC.</p>';
+ h+='<p class="small">Marque <b>T</b> quando estudar a teoria, <b>Q</b> quando fizer as questões e <b>R</b> quando revisar. Os botões vermelhos abrem a lei no ponto certo. O botão <b>TEC</b> abre o caderno de questões do assunto (Cebraspe). Em cada matéria, ✎ guarda o link da aula.</p>';
  h+='<div class="ed-f">'+[['todas','Todas'],['P1','Básicos (P1)'],['P2','Específicos (P2)'],['pend','Só pendentes']].map(([k,l])=>'<button type="button" data-edf="'+k+'" aria-pressed="'+(EDF===k)+'">'+l+'</button>').join('')+'</div>';
  for(const d of ED.disciplinas){
   if((EDF==='P1'||EDF==='P2')&&d.prova!==EDF)continue;
@@ -852,7 +853,7 @@ function renderE(){
   let rows='';
   for(const t of ts){
    const v=eDone(d.id,t);if(EDF==='pend'&&v.t&&v.q&&v.r)continue;
-   rows+='<div class="ed-t'+(t.sub?' sub':'')+(v.t&&v.q&&v.r?' done':'')+'"><div class="ed-ck">'+['t','q','r'].map(c=>'<button type="button" title="'+({t:'Teoria',q:'Questões',r:'Revisão'})[c]+'" data-eck="'+d.id+'|'+t.n+'|'+c+'" aria-pressed="'+!!v[c]+'">'+c.toUpperCase()+'</button>').join('')+'</div><div class="ed-x"><span class="n">'+esc(t.n)+'</span>'+esc(t.x)+'</div>'+(t.leis&&t.leis.length?'<div class="ed-law">'+t.leis.map(l=>'<button type="button" data-elaw="'+l.id+'" data-eu="'+(l.u||'')+'">📖 '+esc(l.lb)+'</button>').join('')+'</div>':'<div></div>')+'</div>';
+   rows+='<div class="ed-t'+(t.sub?' sub':'')+(v.t&&v.q&&v.r?' done':'')+'"><div class="ed-ck">'+['t','q','r'].map(c=>'<button type="button" title="'+({t:'Teoria',q:'Questões',r:'Revisão'})[c]+'" data-eck="'+d.id+'|'+t.n+'|'+c+'" aria-pressed="'+!!v[c]+'">'+c.toUpperCase()+'</button>').join('')+(t.tec?'<a class="ed-tec" href="https://www.tecconcursos.com.br/questoes/cadernos/'+(+t.tec)+'" target="_blank" rel="noopener" title="Caderno de questões deste assunto no TEC">TEC</a>':'')+'</div><div class="ed-x"><span class="n">'+esc(t.n)+'</span>'+esc(t.x)+'</div>'+(t.leis&&t.leis.length?'<div class="ed-law">'+t.leis.map(l=>'<button type="button" data-elaw="'+l.id+'" data-eu="'+(l.u||'')+'">📖 '+esc(l.lb)+'</button>').join('')+'</div>':'<div></div>')+'</div>';
   }
   if(!rows)continue;
   h+='<details class="ed-d" data-d="'+d.id+'"'+(open.has(d.id)||EDF==='pend'?' open':'')+'><summary><span class="ed-tag">'+d.prova+'</span><b>'+esc(d.nome)+'</b><span class="small">'+dt+'/'+ts.length+'</span><div class="pbar"><i style="width:'+p+'%"></i></div></summary>';
