@@ -1035,5 +1035,68 @@
 }
 ]
 }
+],
+"plano": {
+"fases": [
+{
+"id": "f1",
+"nome": "Fase 1 · Teoria",
+"quando": "21/12 a 31/01",
+"x": "Primeira volta em tudo, com 20 itens Cebraspe ao fim de cada sessão. Ética e LINDB fecham aqui."
+},
+{
+"id": "f2",
+"nome": "Fase 2 · Questões",
+"quando": "01/02 a 21/03",
+"x": "Segunda volta pelos erros: questões primeiro, teoria só onde errar. Inscrição até 25/01."
+},
+{
+"id": "f3",
+"nome": "Fase 3 · Revisão",
+"quando": "22/03 a 18/04",
+"x": "Um simulado de 120 itens por semana com os 2 textos, em 5 horas; lei seca e caderno de erros."
+}
+],
+"dias": [
+{
+"id": "D1",
+"h": 4,
+"x": "Proteção de dados e ECA Digital 2 · Gestão de riscos 1,5 · Português 0,5"
+},
+{
+"id": "D2",
+"h": 4,
+"x": "Gestão pública 1,5 · Regulação 1,5 · Direito Administrativo 1"
+},
+{
+"id": "D3",
+"h": 4,
+"x": "Marco Civil e ANPD 2 · Políticas públicas digitais 1,5 · Português 0,5"
+},
+{
+"id": "D4",
+"h": 4,
+"x": "Gestão de riscos 1,5 · Gestão pública 1,5 · Metodologia de pesquisa 1"
+},
+{
+"id": "D5",
+"h": 4,
+"x": "Regulação 1 · Direito Administrativo 1,5 · Políticas públicas digitais 1 · Português 0,5"
+},
+{
+"id": "D6",
+"h": 5,
+"x": "Metodologia 1 · Constitucional, Lei 15.352 e Ética 1,5 · Discursiva (2 textos) 2 · Português 0,5"
+}
+],
+"regras": [
+"Os dias são uma sequência, não dias fixos: se um falhar, retome do próximo D.",
+"Fase 1: dois terços de teoria e um terço de itens; na fase 2, inverta. Os 30 min de Português são só questões.",
+"Domingo (1 a 3 h): o que ficou para trás; se a meta foi batida, caderno de erros, resumos e 30 itens. Sem matéria nova.",
+"Nunca pague horas atrasadas. Dia ruim: mínimo de 1 hora, com 30 itens e o caderno de erros.",
+"Não se cortam nunca: os 2 textos semanais e, a partir de 22/03, o simulado de 5 horas.",
+"Rampa: 3 h por dia até 03/01, 3,5 a 4 h até 17/01, ritmo cheio (4 h + sábado de 5 h) a partir de 18/01.",
+"Semana da Receita (21/03): faça só D1, D3 e D6."
 ]
+}
 }
