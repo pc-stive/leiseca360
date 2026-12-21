@@ -882,6 +882,8 @@ function applyTheme(t){if(t)document.documentElement.dataset.theme=t;else delete
 applyTheme(ls.get('els:theme',null));
 $('#themebtn').onclick=()=>{const p=cur==='ler'&&!document.body.classList.contains('hotmode')?topUnit():null;const t=isDark()?'light':'dark';ls.set('els:theme',t);applyTheme(t);if(p){readPos=p;restorePos()}};
 applyPrefs();
+/* link direto: ?lei=<id>&u=<dispositivo> abre a lei no ponto pedido (usado no edital verticalizado) */
+{const q=new URLSearchParams(location.search),lei=q.get('lei');if(lei){ls.set('els:law',lei);const u=q.get('u');if(u)ls.set('els:pos:'+lei,{id:u,off:0});history.replaceState(null,'',location.pathname+(location.hash||'#ler'))}}
 show(location.hash.slice(1)||'ler');
 loadLaw().then(()=>{renderLaw();renderToc();observe();show(location.hash.slice(1)||'ler');if(cur==='ler')requestAnimationFrame(restorePos);renderF();initStore()}).catch(e=>{$('#law').innerHTML='<p>Não foi possível carregar a lei. Recarregue a página.</p>'});
 }
