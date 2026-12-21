@@ -1060,33 +1060,113 @@
 "dias": [
 {
 "id": "D1",
-"h": 4,
-"x": "Proteção de dados e ECA Digital 2 · Gestão de riscos 1,5 · Português 0,5"
+"blocos": [
+[
+"PDE",
+2
+],
+[
+"GR",
+1.5
+],
+[
+"LP",
+0.5
+]
+]
 },
 {
 "id": "D2",
-"h": 4,
-"x": "Gestão pública 1,5 · Regulação 1,5 · Direito Administrativo 1"
+"blocos": [
+[
+"GP",
+1.5
+],
+[
+"REG",
+1.5
+],
+[
+"ADM",
+1
+]
+]
 },
 {
 "id": "D3",
-"h": 4,
-"x": "Marco Civil e ANPD 2 · Políticas públicas digitais 1,5 · Português 0,5"
+"blocos": [
+[
+"MCA",
+2
+],
+[
+"PP",
+1.5
+],
+[
+"LP",
+0.5
+]
+]
 },
 {
 "id": "D4",
-"h": 4,
-"x": "Gestão de riscos 1,5 · Gestão pública 1,5 · Metodologia de pesquisa 1"
+"blocos": [
+[
+"GR",
+1.5
+],
+[
+"GP",
+1.5
+],
+[
+"MP",
+1
+]
+]
 },
 {
 "id": "D5",
-"h": 4,
-"x": "Regulação 1 · Direito Administrativo 1,5 · Políticas públicas digitais 1 · Português 0,5"
+"blocos": [
+[
+"REG",
+1
+],
+[
+"ADM",
+1.5
+],
+[
+"PP",
+1
+],
+[
+"LP",
+0.5
+]
+]
 },
 {
 "id": "D6",
-"h": 5,
-"x": "Metodologia 1 · Constitucional, Lei 15.352 e Ética 1,5 · Discursiva (2 textos) 2 · Português 0,5"
+"blocos": [
+[
+"MP",
+1
+],
+[
+"CAE",
+1.5
+],
+[
+"DIS",
+2
+],
+[
+"LP",
+0.5
+]
+]
 }
 ],
 "regras": [
@@ -1097,6 +1177,234 @@
 "Não se cortam nunca: os 2 textos semanais e, a partir de 22/03, o simulado de 5 horas.",
 "Rampa: 3 h por dia até 03/01, 3,5 a 4 h até 17/01, ritmo cheio (4 h + sábado de 5 h) a partir de 18/01.",
 "Semana da Receita (21/03): faça só D1, D3 e D6."
+],
+"blocos": [
+{
+"id": "PDE",
+"nome": "Proteção de dados e ECA Digital",
+"itens": [
+[
+"PD",
+[
+"1",
+"1.1",
+"1.2",
+"2",
+"2.1",
+"2.2",
+"2.3",
+"2.4",
+"2.5",
+"2.6",
+"2.7",
+"2.8",
+"2.9",
+"2.10",
+"2.11",
+"2.12",
+"3",
+"3.1",
+"3.2",
+"3.3",
+"3.4",
+"3.5",
+"3.6",
+"3.7",
+"3.8",
+"3.9",
+"3.10",
+"3.11",
+"3.12"
+]
+]
+]
+},
+{
+"id": "MCA",
+"nome": "Marco Civil e ANPD",
+"itens": [
+[
+"PD",
+[
+"4",
+"4.1",
+"4.2",
+"4.3",
+"5",
+"5.1",
+"5.2",
+"5.3"
+]
+]
+]
+},
+{
+"id": "GR",
+"nome": "Gestão de riscos",
+"itens": [
+[
+"GR",
+[
+"1",
+"2",
+"3",
+"4"
+]
+]
+]
+},
+{
+"id": "GP",
+"nome": "Gestão pública",
+"itens": [
+[
+"GP",
+[
+"1",
+"2",
+"3",
+"4",
+"5",
+"6"
+]
+]
+]
+},
+{
+"id": "REG",
+"nome": "Regulação",
+"itens": [
+[
+"REG",
+[
+"1",
+"2",
+"3",
+"4",
+"5",
+"6",
+"7",
+"8",
+"9",
+"10",
+"11",
+"12",
+"13",
+"14"
+]
+]
+]
+},
+{
+"id": "ADM",
+"nome": "Direito Administrativo",
+"itens": [
+[
+"ADM",
+[
+"1",
+"2",
+"3",
+"4",
+"5",
+"6",
+"7",
+"8",
+"9",
+"10",
+"11"
+]
+]
+]
+},
+{
+"id": "PP",
+"nome": "Políticas públicas digitais",
+"itens": [
+[
+"PP",
+[
+"1",
+"2",
+"3",
+"4",
+"5",
+"6",
+"7"
+]
+]
+]
+},
+{
+"id": "MP",
+"nome": "Metodologia de pesquisa",
+"itens": [
+[
+"MP",
+[
+"1",
+"2",
+"3",
+"4",
+"5",
+"6",
+"7"
+]
+]
+]
+},
+{
+"id": "CAE",
+"nome": "Constitucional, Lei 15.352 e Ética",
+"itens": [
+[
+"CA",
+[
+"1",
+"2",
+"3",
+"4",
+"5"
+]
+],
+[
+"ETICA",
+[
+"1",
+"2",
+"3"
+]
+]
+]
+},
+{
+"id": "LP",
+"nome": "Português",
+"itens": [
+[
+"LP",
+[
+"1",
+"2",
+"3",
+"4",
+"5",
+"6",
+"7"
+]
+]
+]
+},
+{
+"id": "DIS",
+"nome": "Discursiva (2 textos)",
+"itens": []
+}
+],
+"como": [
+"Fase = o período (o que fazer: teoria, questões ou revisão). Ciclo = a semana, que se repete: D1 a D6.",
+"Em cada D, toque num bloco para ver só os tópicos dele. Estude a partir do tópico indicado como “próximo” e marque T (fase 1), Q (fase 2) ou R (fase 3).",
+"Na próxima vez que o bloco aparecer, ele continua de onde parou. Quando terminar o D, marque Concluído."
 ]
 }
 }
