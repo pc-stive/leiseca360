@@ -255,6 +255,16 @@ body.tocoff .lay{grid-template-columns:minmax(0,1fr)}body.tocoff aside.toc:not(.
 body.tocoff #tocopen{display:inline-flex}
 @media(max-width:860px){#tochide,#tocopen,body.tocoff #tocopen{display:none}}
 @media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+
+/* recolher a barra de busca/botões no celular e tablet em pé (21/12) */
+#toolstog{display:none}
+@media(max-width:860px){
+ #toolstog{display:inline-flex;align-items:center;justify-content:center;flex:0 0 auto;min-width:38px;min-height:36px;padding:0 8px;font-size:13px;color:var(--mute);background:var(--card);border:1px solid var(--line);border-radius:10px;gap:4px}
+ body.toolsoff .tools{padding:0;border-bottom:0;min-height:0;height:0;overflow:visible}
+ body.toolsoff .tools>:not(#toolstog){display:none!important}
+ body.toolsoff #toolstog{position:fixed;right:10px;top:calc(var(--hh,60px) + 6px);z-index:5;box-shadow:0 2px 8px rgba(0,0,0,.15);opacity:.92}
+}
+@media(max-width:700px){.tools .sbox{flex:1 1 calc(100% - 50px);min-width:0}#toolstog{order:-1;width:40px;padding:0}#toolstog .tl{display:none}}
 </style></head><body>
 <header class="top"><div class="bar">
  <div class="brand">LeiSeca360<small id="lawname">Carregando a lei…</small></div>
@@ -278,6 +288,7 @@ body.tocoff #tocopen{display:inline-flex}
   <button type="button" id="b-nt" aria-pressed="false" title="Notas de alteração legislativa">Notas</button>
   </div>
   <div class="sbox"><input type="search" id="q" placeholder="Buscar (ex.: encarregado, art. 18, § 3º)" aria-label="Buscar" autocomplete="off"><select id="qscope" aria-label="Onde buscar"><option value="lei">Nesta lei</option><option value="todas">Todas as leis</option></select><div id="results" role="listbox" aria-label="Resultados da busca"></div></div>
+ <button type="button" id="toolstog" aria-expanded="true" title="Recolher a busca e os botões" aria-label="Recolher a busca e os botões"><span aria-hidden="true">▴</span><span class="tl">Recolher</span></button>
  </div>
  <div class="lay">
   <button id="tocopen" type="button" class="sidetog" title="Mostrar a barra lateral" aria-label="Mostrar a barra lateral"><svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="2.5" y="3.5" width="15" height="13" rx="2.5"/><path d="M7.5 3.5v13"/></svg></button><aside class="toc" id="toc"><button id="tochide" type="button" class="sidetog" title="Recolher a barra lateral" aria-label="Recolher a barra lateral"><svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="2.5" y="3.5" width="15" height="13" rx="2.5"/><path d="M7.5 3.5v13"/></svg><span>Recolher</span></button><button id="tocx" type="button" style="display:none;position:fixed;top:12px;right:16px">Fechar</button><div class="prog" id="prog"></div><div id="tocin"></div></aside>
@@ -522,8 +533,17 @@ function selInfo(){
 }
 /* a barra fica aberta até clicar fora (ou Esc); depois de cada ação o mesmo trecho volta a ficar selecionado */
 let selKeep=null;
-document.addEventListener('selectionchange',()=>{clearTimeout(selCtx?.tm);const tm=setTimeout(()=>{const i=selInfo();if(i)selKeep=i;selCtx=i?{...i,tm}:null;$('#selbar').classList.toggle('on',!!(i||selKeep))},250);selCtx={...(selCtx||{}),tm}});
+document.addEventListener('selectionchange',()=>{clearTimeout(selCtx?.tm);const tm=setTimeout(()=>{const i=selInfo();if(i)selKeep=i;selCtx=i?{...i,tm}:null;$('#selbar').classList.toggle('on',!!(i||selKeep));placeSelbar()},250);selCtx={...(selCtx||{}),tm}});
 function reselect(k){const tx=document.querySelector('.tx[data-id="'+CSS.escape(k.id)+'"]');if(!tx)return;const w=document.createTreeWalker(tx,NodeFilter.SHOW_TEXT);let pos=0,sN,sO,eN,eO,n;while(n=w.nextNode()){const L=n.textContent.length;if(sN==null&&pos+L>k.s){sN=n;sO=k.s-pos}if(eN==null&&pos+L>=k.e){eN=n;eO=k.e-pos}pos+=L}if(!sN||!eN)return;const r=document.createRange();r.setStart(sN,sO);r.setEnd(eN,eO);const sel=getSelection();sel.removeAllRanges();sel.addRange(r)}
+/* no toque (tablet/celular) a barra vai para perto do trecho, longe da faixa de pesquisa do Google que o Android põe embaixo */
+const TOUCH=matchMedia('(pointer:coarse)');
+function placeSelbar(){const b=$('#selbar');if(!b.classList.contains('on')||!TOUCH.matches){b.style.top='';b.style.bottom='';return}
+ const s=getSelection();if(!s||!s.rangeCount||s.isCollapsed)return;const r=s.getRangeAt(0).getBoundingClientRect();if(!r.height&&!r.width)return;
+ const h=b.offsetHeight||56,tb=document.querySelector('.view.on .tools,.tools');const lim=Math.max((tb?tb.getBoundingClientRect().bottom:0),document.querySelector('header.top').getBoundingClientRect().bottom)+8;
+ const tabs=matchMedia('(max-width:700px)').matches?80:0,low=innerHeight-Math.max(120,tabs+20);
+ let t=r.bottom+36;if(t+h>low){const up=r.top-h-70;t=up>=lim?up:lim}
+ b.style.bottom='auto';b.style.top=Math.round(t)+'px'}
+let plT;addEventListener('scroll',()=>{if(!$('#selbar').classList.contains('on'))return;cancelAnimationFrame(plT);plT=requestAnimationFrame(placeSelbar)},{passive:true});
 function closeSelbar(){selKeep=null;selCtx=null;$('#selbar').classList.remove('on')}
 document.addEventListener('pointerdown',e=>{if(selKeep&&!e.target.closest('#selbar'))closeSelbar()},true);
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&selKeep){closeSelbar();getSelection().removeAllRanges()}});
@@ -548,7 +568,7 @@ $('#selbar').addEventListener('click',e=>{
  const i=selInfo()||selKeep||selCtx;if(!i||!i.id)return;selKeep={id:i.id,s:i.s,e:i.e};
  if(f){applyFmt(i.id,i.s,i.e,f)}
  else{applyHL(i.id,i.s,i.e,c);if(c==='x'){const d={...(get(key('u',i.id))||{})},n=U[i.id].x.length;for(const g of FMT){const a=new Array(n).fill(false);for(const r of d['f'+g]||[])for(let k=r.s;k<r.e&&k<n;k++)a[k]=true;for(let k=i.s;k<i.e&&k<n;k++)a[k]=false;const rg=toRanges(a);if(rg.length)d['f'+g]=rg;else delete d['f'+g]}saveUnit(i.id,d)}}
- const k=selKeep;reselect(k);selKeep=k;$('#selbar').classList.add('on')});
+ const k=selKeep;reselect(k);selKeep=k;$('#selbar').classList.add('on');placeSelbar()});
 
 /* ---------- folha de ações do dispositivo ---------- */
 function openSheet(html){sheetSave=null;$('#sheet').innerHTML=html;$('#scrim').classList.add('on');setTimeout(()=>$('#sheet').querySelector('textarea,input,button')?.focus(),30)}
@@ -847,6 +867,7 @@ $('#b-nt').onclick=()=>{prefs.nt=!prefs.nt;applyPrefs()};
 $('#fsm').onclick=()=>{prefs.fs=Math.max(14,prefs.fs-1);applyPrefs()};
 $('#fsp').onclick=()=>{prefs.fs=Math.min(26,prefs.fs+1);applyPrefs()};
 const setToc=off=>{document.body.classList.toggle('tocoff',off);ls.set('els:tocoff',off)};setToc(!!ls.get('els:tocoff',false));
+const setTools=off=>{document.body.classList.toggle('toolsoff',off);ls.set('els:toolsoff',off);const b=$('#toolstog');b.setAttribute('aria-expanded',String(!off));b.title=b.ariaLabel=off?'Mostrar a busca e os botões':'Recolher a busca e os botões';b.querySelector('span').textContent=off?'▾':'▴';b.querySelector('.tl').hidden=off;fitPad()};setTools(!!ls.get('els:toolsoff',false));$('#toolstog').onclick=()=>setTools(!document.body.classList.contains('toolsoff'));
 $('#tochide').onclick=()=>setToc(true);$('#tocopen').onclick=()=>setToc(false);
 $('#tocbtn').onclick=()=>{if(matchMedia('(max-width:860px)').matches)$('#toc').classList.add('open');else if(document.body.classList.contains('tocoff'))setToc(false);else $('#toc').scrollIntoView()};
 $('#tocx').onclick=()=>$('#toc').classList.remove('open');
