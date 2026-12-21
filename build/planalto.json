@@ -1,0 +1,106 @@
+[
+ {
+  "id": "cf88-adm",
+  "sigla": "CF/88 (Estado e Adm.)",
+  "nome": "Constituição Federal de 1988 (arts. 18 a 24 e 37 a 41)",
+  "apelido": "Organização do Estado, União e administração pública",
+  "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm",
+  "cf": [
+   [
+    18,
+    24
+   ],
+   [
+    37,
+    41
+   ]
+  ],
+  "ementa": "Trechos cobrados no edital ANPD 2026: organização político-administrativa, União, administração pública e servidores públicos."
+ },
+ {
+  "id": "d1171",
+  "sigla": "Dec. 1.171",
+  "nome": "Decreto nº 1.171/1994",
+  "apelido": "Código de Ética do Servidor Público Federal",
+  "url": "https://www.planalto.gov.br/ccivil_03/decreto/d1171.htm"
+ },
+ {
+  "id": "l12813",
+  "sigla": "Lei 12.813",
+  "nome": "Lei nº 12.813/2013",
+  "apelido": "Conflito de interesses",
+  "url": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2013/lei/l12813.htm"
+ },
+ {
+  "id": "l8112",
+  "sigla": "Lei 8.112",
+  "nome": "Lei nº 8.112/1990",
+  "apelido": "Regime jurídico dos servidores federais",
+  "url": "https://www.planalto.gov.br/ccivil_03/leis/l8112cons.htm"
+ },
+ {
+  "id": "l9784",
+  "sigla": "Lei 9.784",
+  "nome": "Lei nº 9.784/1999",
+  "apelido": "Processo administrativo federal",
+  "url": "https://www.planalto.gov.br/ccivil_03/leis/l9784.htm"
+ },
+ {
+  "id": "l8429",
+  "sigla": "Lei 8.429",
+  "nome": "Lei nº 8.429/1992",
+  "apelido": "Improbidade administrativa",
+  "url": "https://www.planalto.gov.br/ccivil_03/leis/l8429.htm"
+ },
+ {
+  "id": "d7845",
+  "sigla": "Dec. 7.845",
+  "nome": "Decreto nº 7.845/2012",
+  "apelido": "Informação classificada (LAI)",
+  "url": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2012/decreto/d7845.htm"
+ },
+ {
+  "id": "lindb",
+  "sigla": "LINDB",
+  "nome": "Decreto-Lei nº 4.657/1942",
+  "apelido": "Lei de Introdução às Normas do Direito Brasileiro",
+  "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm",
+  "ementa": "Lei de Introdução às Normas do Direito Brasileiro."
+ },
+ {
+  "id": "l13874",
+  "sigla": "Lei 13.874",
+  "nome": "Lei nº 13.874/2019",
+  "apelido": "Liberdade Econômica",
+  "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2019/lei/l13874.htm"
+ },
+ {
+  "id": "d12976",
+  "sigla": "Dec. 12.976",
+  "nome": "Decreto nº 12.976/2026",
+  "apelido": "Proteção de mulheres na internet",
+  "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d12976.htm"
+ },
+ {
+  "id": "d12881",
+  "sigla": "Dec. 12.881",
+  "nome": "Decreto nº 12.881/2026",
+  "apelido": "Estrutura regimental da ANPD",
+  "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d12881.htm",
+  "cut": "^ANEXO II$"
+ },
+ {
+  "id": "l14129",
+  "sigla": "Lei 14.129",
+  "nome": "Lei nº 14.129/2021",
+  "apelido": "Governo Digital",
+  "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14129.htm"
+ },
+ {
+  "id": "l14133",
+  "sigla": "Lei 14.133",
+  "nome": "Lei nº 14.133/2021",
+  "apelido": "Licitações e contratos",
+  "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm"
+ }
+]

@@ -1,0 +1,57 @@
+ADM	10	112154186	ADM 10 - LAI (Lei 12.527)	505
+ETICA	1	112154320	ETICA 1 - Decreto 1.171	776
+ETICA	2	112154795	ETICA 2 - Lei 8.112 deveres e proibições	530
+ETICA	3	112154902	ETICA 3 - Conflito de interesses (Lei 12.813)	26
+REG	1	112154987	REG 1 - Teoria da regulação e falhas de mercado	613
+REG	2	112155045	REG 2 - Lei 13.848	22
+REG	3-9	112155095	REG 3-9 - Governança, AIR e agenda regulatória	340
+REG	10-11	112155136	REG 10-11 - Agências reguladoras	331
+REG	13	112155190	REG 13 - LINDB arts. 20 a 30	47
+REG	14	112155250	REG 14 - Lei 13.874	3
+ADM	1,5	112155299	ADM 1 e 5 - Regime jurídico-administrativo e princípios	762
+ADM	2	112155349	ADM 2 - Ato administrativo	1729
+ADM	3	112155394	ADM 3 - Agentes públicos e Lei 8.112	3153
+ADM	4	112155441	ADM 4 - Poderes da administração	1108
+ADM	6	112155476	ADM 6 - Organização administrativa	2242
+ADM	7	112155511	ADM 7 - Controle da administração e improbidade	2314
+ADM	8	112155571	ADM 8 - Processo administrativo (Lei 9.784)	978
+ADM	9	112155613	ADM 9 - Competência, delegação e avocação	181
+ADM	11	112155662	ADM 11 - Lei 9.986	21
+PD	2	112155722	PD 2 - LGPD completa	421
+PD	2.1,2.2,2.3	112155766	PD 2.1-2.3 - conceitos, sensíveis, princípios	226
+PD	2.4	112155804	PD 2.4 - hipóteses legais	117
+PD	2.5	112155837	PD 2.5 - direitos dos titulares	20
+PD	2.6	112155864	PD 2.6 - agentes de tratamento	37
+PD	2.7,2.8	112155898	PD 2.7-2.8 - encarregado	10
+PD	2.9	112155940	PD 2.9 - segurança e boas práticas	16
+PD	2.10	112155978	PD 2.10 - transferência internacional	3
+PD	2.11	112156037	PD 2.11 - fiscalização e sanções	9
+PD	2.12	112156076	PD 2.12 - setor público	24
+PD	5,5.1,5.2,5.3	112156122	PD 5 - ANPD e CNPD	15
+PD	3,3.1,3.2,3.3,3.4,3.5,3.6,3.7,3.8,3.9,3.10,3.11,3.12	112156166	PD 3 - ECA Digital (todas as bancas)	214
+PD	4,4.1,4.2,4.3	112156199	PD 4 - Marco Civil da Internet	43
+PD	1,1.1,1.2	112156249	PD 1 - Privacidade como direito fundamental	201
+GR	1,2,4	112156298	GR 1, 2 e 4 - Gestão de riscos	231
+GR	3	112156371	GR 3 - Controles internos e indicadores	921
+MP	1,3	112156407	MP 1 e 3 - Metodologia e pesquisa empírica	282
+MP	4	112156474	MP 4 - Correlação e regressão	1048
+MP	5	112156518	MP 5 e PP 7 - Monitoramento e avaliação de PP	395
+PP	7	112156518	(mesmo)	395
+PP	1	112156570	PP 1 - Políticas públicas: conceitos e ciclo	529
+PP	2	112156637	PP 2 e GP 6 - Governo digital	89
+GP	6	112156637	(mesmo)	89
+GP	1	112156703	GP 1 - Planejamento estratégico, governança e cenários	943
+MP	6	112156703	(mesmo)	943
+GP	2	112156773	GP 2 - Gestão de projetos	1366
+GP	3	112156854	GP 3 - Qualidade e processos	3101
+GP	4	112156920	GP 4 - Eficácia e desempenho	462
+GP	5	112156964	GP 5 - Inovação	332
+CA	4	112157058	CA 4 - Organização do Estado e União	818
+CA	5	112157112	CA 5 - Administração pública na CF	857
+LP	1	112157160	LP 1 - Interpretação de textos	8336
+LP	2	112157188	LP 2 - Tipos e gêneros textuais	892
+LP	3	112157231	LP 3 - Ortografia	553
+LP	4	112157276	LP 4 - Coesão	2092
+LP	5	112157372	LP 5 - Morfossintaxe etc.	7175
+LP	6	112157415	LP 6 - Reescrita e significação	4525
+LP	7	112157448	LP 7 - Redação oficial	1684
