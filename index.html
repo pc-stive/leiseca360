@@ -158,7 +158,7 @@ body.norem .box.rem,body.fast .box.rem,body.fast .box.jur{display:none}
 .ed-d>summary b{flex:1 1 260px;font-size:17px}.ed-d>summary .pbar{flex:0 0 120px}
 .ed-tag{font-size:12px;font-weight:700;border-radius:6px;padding:2px 7px;background:var(--blue-bg);color:var(--blue)}
 .ed-links{display:flex;gap:6px;flex-wrap:wrap;padding:0 14px 10px;align-items:center}.ed-links a,.ed-links button{min-height:36px;font-size:14px;display:inline-flex;align-items:center;padding:0 12px;border:1px solid var(--line);border-radius:8px;text-decoration:none;color:var(--ink);background:var(--bg);font-weight:600}
-.ed-links .tip{font-size:13px;color:var(--mute);flex-basis:100%}
+.ed-disc{padding-top:14px}@media(max-width:600px){.ed-t .ed-law{grid-column:1/-1}.ed-ck{grid-row:auto}}.ed-links .tip{font-size:13px;color:var(--mute);flex-basis:100%}
 .ed-edit[hidden]{display:none}
 .ed-edit{display:grid;gap:6px;padding:0 14px 12px}.ed-edit input{min-height:40px;border:1px solid var(--line);border-radius:8px;padding:0 10px;background:var(--bg);font-size:15px;color:var(--ink)}
 .ed-t{display:grid;grid-template-columns:auto 1fr;gap:4px 12px;padding:10px 14px;border-top:1px solid var(--line)}
@@ -179,6 +179,8 @@ button.ed-bk:hover{border-color:var(--wine)}
 .ed-pl ul{margin:6px 14px 12px 32px;padding:0;font-size:14.5px;line-height:1.5}.ed-pl .ed-pa{display:flex;gap:8px;flex-wrap:wrap;padding:8px 14px 12px}
 @media print{header,nav,.tabs,.ed-f,.ed-links,.ed-edit,.ed-d,.ed-pa,.toast,#epanel>p,#epanel>.pbar,#epanel>h2{display:none!important}.ed-pl{border:0}.ed-pr select{appearance:none;border:0;padding:0}}
 .ed-tec{min-height:34px;display:inline-flex;align-items:center;padding:0 7px;font-size:12px;font-weight:700;border-radius:8px;border:1px solid var(--blue);color:var(--blue);background:var(--blue-bg);text-decoration:none}
+.ed-law .ed-est{min-height:32px;display:inline-flex;align-items:center;font-size:13px;padding:2px 10px;border-radius:16px;border:1px solid var(--blue);color:var(--blue);background:var(--blue-bg);font-weight:600;text-decoration:none}.ed-law .ed-est.off{border-style:dashed;background:none}
+.ed-links .ed-est{border-color:var(--blue);color:var(--blue);background:var(--blue-bg)}
 .ed-law .ed-te{border-color:var(--wine);background:var(--wine-bg);color:var(--on-wine)}
 .sheet.wide{width:min(860px,100%);max-height:92vh;padding-top:0}
 .te-h{position:sticky;top:0;z-index:1;background:var(--card);display:flex;gap:10px;align-items:flex-start;padding:14px 0 10px;border-bottom:1px solid var(--line)}.te-h>div{flex:1}.te-h button{min-width:44px;padding:0}
@@ -961,6 +963,12 @@ function openTeoria(d,n){
   else if(a==='t'){const v=get(k)||{},t=!v.t;put(k,t||v.q||v.r?{t,q:!!v.q,r:!!v.r}:null);sh.querySelector('[data-tb]').innerHTML=tb();renderE()}
  };
 }
+/* aulas do Estratégia: ED.estrategia = slugs dos cursos; est = [{c: curso, lb, i: aula, em: data de liberação}] */
+function estA(l){
+ const s=(ED.estrategia||{})[l.c];if(!s)return '';
+ const em=l.em&&new Date(l.em+'T00:00:00')>new Date()?' · sai em '+l.em.slice(8)+'/'+l.em.slice(5,7):'';
+ return '<a class="ed-est'+(em?' off':'')+'" href="https://concursos.estrategia.com/ldi/'+encodeURIComponent(s)+'/'+(l.i?'?itemId='+encodeURIComponent(l.i):'')+'" target="_blank" rel="noopener" title="'+(l.i?'Aula':'Curso')+' no Estratégia">▶ '+esc(l.lb)+em+'</a>';
+}
 const ek=(d,n)=>'e:'+d+':'+n, elk=d=>'e:link:'+d;
 function eDone(d,t){const v=get(ek(d,t.n))||{};return v}
 let PLOPEN=false;const PST=['Não iniciado','Iniciado','Em andamento','Concluído'],pk=id=>'e:plan:'+id;
@@ -992,7 +1000,7 @@ function renderE(){
  const pc=x=>tot?Math.round(100*x/tot):0;
  let h='<h2>Edital verticalizado</h2><p class="small">'+esc(ED.titulo)+' · '+esc(ED.fonte)+'</p>';
  h+='<p class="prog">Prova em '+new Date(ED.prova+'T12:00:00').toLocaleDateString('pt-BR')+(dias>0?' · faltam '+dias+' dias':'')+' · Teoria '+pc(tt)+'% · Questões '+pc(tq)+'% · Revisão '+pc(tr)+'%</p><div class="pbar"><i style="width:'+pc(tt)+'%"></i></div>';
- h+='<p class="small">Marque <b>T</b> quando estudar a teoria, <b>Q</b> quando fizer as questões e <b>R</b> quando revisar. Os botões vermelhos abrem a lei no ponto certo. O botão <b>TEC</b> abre o caderno de questões do assunto (Cebraspe). Em cada matéria, ✎ guarda o link da aula. Onde houver <b>🎓 Teoria do mentor</b>, há um resumo para ler antes das questões.</p>';
+ h+='<p class="small">Marque <b>T</b> quando estudar a teoria, <b>Q</b> quando fizer as questões e <b>R</b> quando revisar. Os botões vermelhos abrem a lei no ponto certo. O botão <b>TEC</b> abre o caderno de questões do assunto (Cebraspe). Os botões azuis com ▶ abrem a <b>aula do Estratégia</b> sobre o assunto (é preciso estar conectado lá). Em cada matéria, ✎ guarda outros links seus. Onde houver <b>🎓 Teoria do mentor</b>, há um resumo para ler antes das questões.</p>';
  h+='<div class="ed-f">'+[['todas','Todas'],['P1','Básicos (P1)'],['P2','Específicos (P2)'],['pend','Só pendentes']].map(([k,l])=>'<button type="button" data-edf="'+k+'" aria-pressed="'+(EDF===k)+'">'+l+'</button>').join('')+'</div>';
  const BK=EDF.startsWith('b:')&&ED.plano?planBloco(EDF.slice(2)):null;
  let bset=null;
@@ -1007,14 +1015,15 @@ function renderE(){
   let rows='';
   for(const t of ts){
    const v=eDone(d.id,t);if(EDF==='pend'&&v.t&&v.q&&v.r)continue;
-   rows+='<div class="ed-t'+(t.sub?' sub':'')+(v.t&&v.q&&v.r?' done':'')+'"><div class="ed-ck">'+['t','q','r'].map(c=>'<button type="button" title="'+({t:'Teoria',q:'Questões',r:'Revisão'})[c]+'" data-eck="'+d.id+'|'+t.n+'|'+c+'" aria-pressed="'+!!v[c]+'">'+c.toUpperCase()+'</button>').join('')+(t.tec?'<a class="ed-tec" href="https://www.tecconcursos.com.br/questoes/cadernos/'+(+t.tec)+'" target="_blank" rel="noopener" title="Caderno de questões deste assunto no TEC">TEC</a>':'')+'</div><div class="ed-x"><span class="n">'+esc(t.n)+'</span>'+esc(t.x)+'</div>'+(TEO[d.id]?.[t.n]||t.leis?.length?'<div class="ed-law">'+(TEO[d.id]?.[t.n]?'<button type="button" class="ed-te" data-eteo="'+d.id+'|'+t.n+'">🎓 Teoria do mentor</button>':'')+(t.leis||[]).map(l=>'<button type="button" data-elaw="'+l.id+'" data-eu="'+(l.u||'')+'">📖 '+esc(l.lb)+'</button>').join('')+'</div>':'<div></div>')+'</div>';
+   rows+='<div class="ed-t'+(t.sub?' sub':'')+(v.t&&v.q&&v.r?' done':'')+'"><div class="ed-ck">'+['t','q','r'].map(c=>'<button type="button" title="'+({t:'Teoria',q:'Questões',r:'Revisão'})[c]+'" data-eck="'+d.id+'|'+t.n+'|'+c+'" aria-pressed="'+!!v[c]+'">'+c.toUpperCase()+'</button>').join('')+(t.tec?'<a class="ed-tec" href="https://www.tecconcursos.com.br/questoes/cadernos/'+(+t.tec)+'" target="_blank" rel="noopener" title="Caderno de questões deste assunto no TEC">TEC</a>':'')+'</div><div class="ed-x"><span class="n">'+esc(t.n)+'</span>'+esc(t.x)+'</div>'+(TEO[d.id]?.[t.n]||t.leis?.length||t.est?.length?'<div class="ed-law">'+(TEO[d.id]?.[t.n]?'<button type="button" class="ed-te" data-eteo="'+d.id+'|'+t.n+'">🎓 Teoria do mentor</button>':'')+(t.leis||[]).map(l=>'<button type="button" data-elaw="'+l.id+'" data-eu="'+(l.u||'')+'">📖 '+esc(l.lb)+'</button>').join('')+(t.est||[]).map(estA).join('')+'</div>':'<div></div>')+'</div>';
   }
   if(!rows)continue;
   h+='<details class="ed-d" data-d="'+d.id+'"'+(open.has(d.id)||EDF==='pend'||bset?' open':'')+'><summary><span class="ed-tag">'+d.prova+'</span><b>'+esc(d.nome)+'</b><span class="small">'+dt+'/'+ts.length+'</span><div class="pbar"><i style="width:'+p+'%"></i></div></summary>';
-  h+='<div class="ed-links">'+(lk.aula?'<a href="'+esc(lk.aula)+'" target="_blank" rel="noopener">▶ Aula</a>':'')+(lk.tec?'<a href="'+esc(lk.tec)+'" target="_blank" rel="noopener">✔ Questões (TEC)</a>':'')+'<button type="button" data-eedit="'+d.id+'">✎ Links</button><span class="tip">Caderno no TEC: '+esc(d.tec)+'</span></div>';
+  h+='<div class="ed-links">'+(d.est||[]).map(estA).join('')+(lk.aula?'<a href="'+esc(lk.aula)+'" target="_blank" rel="noopener">▶ Minha aula</a>':'')+(lk.tec?'<a href="'+esc(lk.tec)+'" target="_blank" rel="noopener">✔ Questões (TEC)</a>':'')+'<button type="button" data-eedit="'+d.id+'">✎ Links</button><span class="tip">Caderno no TEC: '+esc(d.tec)+'</span></div>';
   h+='<div class="ed-edit" data-eform="'+d.id+'" hidden><input type="url" placeholder="Link da aula (Gran, Estratégia…)" data-ef="aula" value="'+esc(lk.aula||'')+'"><input type="url" placeholder="Link do caderno no TEC Concursos" data-ef="tec" value="'+esc(lk.tec||'')+'"><button type="button" data-esave="'+d.id+'">Salvar links</button></div>';
   h+=rows+'</details>';
  }
+ if(!BK&&ED.estrategia?.DISC)h+='<div class="ed-links ed-disc"><b>Discursiva</b>'+estA({c:'DISC',lb:'Curso no Estratégia'})+'</div>';
  $('#epanel').innerHTML=h;
 }
 $('#epanel').addEventListener('click',async e=>{

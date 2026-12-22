@@ -20,3 +20,7 @@ As 23 normas da pasta LEGISLAÇÃO VIGENTE (CF/88 em trechos, LGPD, leis da ANPD
 3. Rode `python3 build/build_all.py "<pasta dos PDFs>" laws` e publique.
 
 Os dispositivos são identificados pela numeração (art. 5º, inciso II = `a5-II`), então anotações, grifos, marcações ✱ e progresso continuam ligados ao mesmo artigo depois da atualização. Questões e flashcards já escritos são mantidos quando o dispositivo continua existindo. A LGPD usa `build/build.py` (por causa das remissões e da jurisprudência) e as leis curtas de alteração usam `build/build_alt.py`.
+
+## Aulas do Estratégia na aba Edital
+
+`build/build_estrategia.py` guarda o mapa tópico → aula do LDI (campo `est` do `edital.json`). Para aula nova ou versão pós-edital, atualize o mapa e rode `python3 build/build_estrategia.py`.
