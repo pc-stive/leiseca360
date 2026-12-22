@@ -1,6 +1,8 @@
 # Liga os tópicos do edital.json às aulas do LDI do Estratégia (Pacote ANPD, cargo 3).
 # Link da aula: https://concursos.estrategia.com/ldi/<slug do curso>/?itemId=<item_id da aula>
-# "em" = data de liberação informada no curso; até a aula sair, o link abre o curso.
+# Aula ainda não liberada: ?topic=<nº do capítulo> no lugar de itemId; leva ao capítulo assim que ele sair.
+# "em" = data de liberação informada no curso.
+# SEM_AULA = tópicos sem aula no pacote: o botão abre o curso ou a lista de matérias, onde a aula deve aparecer.
 # Uso: python3 build/build_estrategia.py   (atualiza edital.json)
 import json, pathlib, re
 
@@ -126,13 +128,13 @@ T = {
   "5.1": [LGPD],
  },
  "MP": {
-  "1": [("MP", "Aula 00", None, "2026-12-28"), ("MP", "Aula 01", None, "2026-12-29")],
-  "2": [("MP", "Aula 02", None, "2027-01-01")],
-  "3": [("MP", "Aula 03", None, "2027-01-04"), ("MP", "Aula 04", None, "2027-01-07")],
-  "4": [("MP", "Aula 05", None, "2027-01-11")],
-  "5": [("MP", "Aula 06", None, "2027-01-14"), ("MP", "Aula 07", None, "2027-01-19")],
-  "6": [("MP", "Aula 08", None, "2027-01-27")],
-  "7": [("MP", "Aula 09", None, "2027-01-31")],
+  "1": [("MP", "Aula 00", 1, "2026-12-28"), ("MP", "Aula 01", 2, "2026-12-29")],
+  "2": [("MP", "Aula 02", 3, "2027-01-01")],
+  "3": [("MP", "Aula 03", 4, "2027-01-04"), ("MP", "Aula 04", 5, "2027-01-07")],
+  "4": [("MP", "Aula 05", 6, "2027-01-11")],
+  "5": [("MP", "Aula 06", 7, "2027-01-14"), ("MP", "Aula 07", 8, "2027-01-19")],
+  "6": [("MP", "Aula 08", 9, "2027-01-27")],
+  "7": [("MP", "Aula 09", 10, "2027-01-31")],
  },
  "PP": {
   "1": [("PP", "Conceito de políticas públicas", "50a02ea5-1df4-4fbb-9570-80779c6b4ca6"),
@@ -180,9 +182,22 @@ T = {
  },
 }
 
+PACOTE = "43fd688a-c614-41c8-a407-b7c7cc610af9"  # página com todas as matérias do pacote ANPD
+SEM_AULA = {
+    "ETICA": ("ETICA", "Sem aula ainda: ver o curso", ["1"]),
+    "REG": ("PACOTE", "Sem aula ainda: ver se o pós-edital saiu", ["3", "6", "7", "8", "9", "12", "13", "14"]),
+    "PD": ("PD", "Sem aula ainda: ver o curso", ["2.8", "4.1", "4.3", "5.2", "5.3"]),
+    "GR": ("PACOTE", "Sem aula ainda: ver se a matéria saiu", ["1", "2", "3", "4"]),
+    "PP": ("PP", "Sem aula ainda: ver o curso", ["3", "4", "5", "6", "7"]),
+}
+for d, (c, lb, ns) in SEM_AULA.items():
+    for n in ns:
+        assert n not in T.setdefault(d, {}), (d, n)
+        T[d][n] = [(c, lb)]
+
 p = pathlib.Path(__file__).resolve().parent.parent / "edital.json"
 ed = json.loads(p.read_text(encoding="utf-8"))
-ed["estrategia"] = CURSOS
+ed["estrategia"] = {**CURSOS, "PACOTE": PACOTE}
 usados = set()
 for d in ed["disciplinas"]:
     d.pop("est", None)
@@ -196,9 +211,11 @@ for d in ed["disciplinas"]:
         usados.add((d["id"], t["n"]))
         t["est"] = []
         for l in links:
-            assert l[0] in CURSOS and (l[2] is None or re.fullmatch(r"[0-9a-f]{8}(-[0-9a-f]{4}){3}-[0-9a-f]{12}", l[2])), l
+            assert l[0] in ed["estrategia"] and (len(l) == 2 or isinstance(l[2], int) or re.fullmatch(r"[0-9a-f]{8}(-[0-9a-f]{4}){3}-[0-9a-f]{12}", l[2])), l
             x = {"c": l[0], "lb": l[1]}
-            if l[2]: x["i"] = l[2]
+            if len(l) == 2: x["falta"] = 1
+            elif isinstance(l[2], int): x["cap"] = l[2]
+            else: x["i"] = l[2]
             if len(l) > 3: x["em"] = l[3]
             t["est"].append(x)
 falta = {(a, b) for a in T for b in T[a]} - usados

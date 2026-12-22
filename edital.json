@@ -169,7 +169,14 @@
 "lb": "Decreto 1.171/1994 (Código de Ética)"
 }
 ],
-"tec": 112154320
+"tec": 112154320,
+"est": [
+{
+"c": "ETICA",
+"lb": "Sem aula ainda: ver o curso",
+"falta": 1
+}
+]
 },
 {
 "n": "2",
@@ -274,7 +281,14 @@
 "n": "3",
 "x": "Governança regulatória.",
 "leis": [],
-"tec": 112155095
+"tec": 112155095,
+"est": [
+{
+"c": "PACOTE",
+"lb": "Sem aula ainda: ver se o pós-edital saiu",
+"falta": 1
+}
+]
 },
 {
 "n": "4",
@@ -317,25 +331,53 @@
 "n": "6",
 "x": "Ferramentas de planejamento regulatório.",
 "leis": [],
-"tec": 112155095
+"tec": 112155095,
+"est": [
+{
+"c": "PACOTE",
+"lb": "Sem aula ainda: ver se o pós-edital saiu",
+"falta": 1
+}
+]
 },
 {
 "n": "7",
 "x": "Monitoramento e revisões da Agenda Regulatória.",
 "leis": [],
-"tec": 112155095
+"tec": 112155095,
+"est": [
+{
+"c": "PACOTE",
+"lb": "Sem aula ainda: ver se o pós-edital saiu",
+"falta": 1
+}
+]
 },
 {
 "n": "8",
 "x": "Métodos de avaliação de resultado regulatório.",
 "leis": [],
-"tec": 112155095
+"tec": 112155095,
+"est": [
+{
+"c": "PACOTE",
+"lb": "Sem aula ainda: ver se o pós-edital saiu",
+"falta": 1
+}
+]
 },
 {
 "n": "9",
 "x": "Regulação Responsiva.",
 "leis": [],
-"tec": 112155095
+"tec": 112155095,
+"est": [
+{
+"c": "PACOTE",
+"lb": "Sem aula ainda: ver se o pós-edital saiu",
+"falta": 1
+}
+]
 },
 {
 "n": "10",
@@ -383,7 +425,14 @@
 {
 "n": "12",
 "x": "Transformação digital e regulação. 12.1 Uso de dados, tecnologias digitais e inteligência artificial na atuação regulatória e fiscalizatória. 12.2 Limitações, riscos e problemas associados ao uso de novas tecnologias no setor público.",
-"leis": []
+"leis": [],
+"est": [
+{
+"c": "PACOTE",
+"lb": "Sem aula ainda: ver se o pós-edital saiu",
+"falta": 1
+}
+]
 },
 {
 "n": "13",
@@ -395,7 +444,14 @@
 "lb": "LINDB, arts. 20 a 30"
 }
 ],
-"tec": 112155190
+"tec": 112155190,
+"est": [
+{
+"c": "PACOTE",
+"lb": "Sem aula ainda: ver se o pós-edital saiu",
+"falta": 1
+}
+]
 },
 {
 "n": "14",
@@ -407,7 +463,14 @@
 "lb": "Lei 13.874/2019"
 }
 ],
-"tec": 112155250
+"tec": 112155250,
+"est": [
+{
+"c": "PACOTE",
+"lb": "Sem aula ainda: ver se o pós-edital saiu",
+"falta": 1
+}
+]
 }
 ],
 "est": [
@@ -957,7 +1020,14 @@
 }
 ],
 "sub": 1,
-"tec": 112155898
+"tec": 112155898,
+"est": [
+{
+"c": "PD",
+"lb": "Sem aula ainda: ver o curso",
+"falta": 1
+}
+]
 },
 {
 "n": "2.9",
@@ -1330,7 +1400,14 @@
 "x": "Competências da ANPD na implementação do Marco Civil da Internet; proteção de mulheres no ambiente digital; regulação de plataformas digitais.",
 "leis": [],
 "sub": 1,
-"tec": 112156199
+"tec": 112156199,
+"est": [
+{
+"c": "PD",
+"lb": "Sem aula ainda: ver o curso",
+"falta": 1
+}
+]
 },
 {
 "n": "4.2",
@@ -1357,7 +1434,14 @@
 "x": "Obrigações de transparência, prestação de contas, canais de denúncia e gestão de riscos sistêmicos dos provedores.",
 "leis": [],
 "sub": 1,
-"tec": 112156199
+"tec": 112156199,
+"est": [
+{
+"c": "PD",
+"lb": "Sem aula ainda: ver o curso",
+"falta": 1
+}
+]
 },
 {
 "n": "5",
@@ -1395,7 +1479,14 @@
 "x": "Atuação regulatória e fiscalizatória em matéria de proteção de dados pessoais, de proteção de crianças e adolescentes no ambiente digital e de obrigações de plataformas digitais.",
 "leis": [],
 "sub": 1,
-"tec": 112156122
+"tec": 112156122,
+"est": [
+{
+"c": "PD",
+"lb": "Sem aula ainda: ver o curso",
+"falta": 1
+}
+]
 },
 {
 "n": "5.3",
@@ -1408,7 +1499,14 @@
 }
 ],
 "sub": 1,
-"tec": 112156122
+"tec": 112156122,
+"est": [
+{
+"c": "PD",
+"lb": "Sem aula ainda: ver o curso",
+"falta": 1
+}
+]
 }
 ],
 "est": [
@@ -1428,25 +1526,53 @@
 "n": "1",
 "x": "Fundamentos da gestão de riscos. 1.1 Identificação, análise, avaliação, tratamento e monitoramento de riscos. 1.2 Probabilidade, impacto e níveis de risco. 1.3 Riscos inerentes e residuais. 1.4 Riscos individuais, coletivos e sistêmicos.",
 "leis": [],
-"tec": 112156298
+"tec": 112156298,
+"est": [
+{
+"c": "PACOTE",
+"lb": "Sem aula ainda: ver se a matéria saiu",
+"falta": 1
+}
+]
 },
 {
 "n": "2",
 "x": "Gestão de riscos e direitos fundamentais. 2.1 Riscos aos direitos e liberdades fundamentais. 2.2 Igualdade, não discriminação e proteção de grupos vulneráveis. 2.3 Apetite ao risco, tolerância ao risco e limites jurídicos.",
 "leis": [],
-"tec": 112156298
+"tec": 112156298,
+"est": [
+{
+"c": "PACOTE",
+"lb": "Sem aula ainda: ver se a matéria saiu",
+"falta": 1
+}
+]
 },
 {
 "n": "3",
 "x": "Controles e monitoramento. 3.1 Controles preventivos, detectivos e corretivos. 3.2 Monitoramento contínuo de controles. 3.3 Indicadores de risco, conformidade e efetividade.",
 "leis": [],
-"tec": 112156371
+"tec": 112156371,
+"est": [
+{
+"c": "PACOTE",
+"lb": "Sem aula ainda: ver se a matéria saiu",
+"falta": 1
+}
+]
 },
 {
 "n": "4",
 "x": "Tratamento de riscos e remediação. 4.1 Estratégias de resposta ao risco. 4.2 Planos de tratamento de riscos. 4.3 Medidas corretivas e preventivas. 4.4 Remediação de irregularidades. 4.5 Acompanhamento e avaliação da efetividade das medidas implementadas.",
 "leis": [],
-"tec": 112156298
+"tec": 112156298,
+"est": [
+{
+"c": "PACOTE",
+"lb": "Sem aula ainda: ver se a matéria saiu",
+"falta": 1
+}
+]
 }
 ]
 },
@@ -1465,11 +1591,13 @@
 {
 "c": "MP",
 "lb": "Aula 00",
+"cap": 1,
 "em": "2026-12-28"
 },
 {
 "c": "MP",
 "lb": "Aula 01",
+"cap": 2,
 "em": "2026-12-29"
 }
 ]
@@ -1482,6 +1610,7 @@
 {
 "c": "MP",
 "lb": "Aula 02",
+"cap": 3,
 "em": "2027-01-01"
 }
 ]
@@ -1495,11 +1624,13 @@
 {
 "c": "MP",
 "lb": "Aula 03",
+"cap": 4,
 "em": "2027-01-04"
 },
 {
 "c": "MP",
 "lb": "Aula 04",
+"cap": 5,
 "em": "2027-01-07"
 }
 ]
@@ -1513,6 +1644,7 @@
 {
 "c": "MP",
 "lb": "Aula 05",
+"cap": 6,
 "em": "2027-01-11"
 }
 ]
@@ -1526,11 +1658,13 @@
 {
 "c": "MP",
 "lb": "Aula 06",
+"cap": 7,
 "em": "2027-01-14"
 },
 {
 "c": "MP",
 "lb": "Aula 07",
+"cap": 8,
 "em": "2027-01-19"
 }
 ]
@@ -1544,6 +1678,7 @@
 {
 "c": "MP",
 "lb": "Aula 08",
+"cap": 9,
 "em": "2027-01-27"
 }
 ]
@@ -1556,6 +1691,7 @@
 {
 "c": "MP",
 "lb": "Aula 09",
+"cap": 10,
 "em": "2027-01-31"
 }
 ]
@@ -1629,28 +1765,63 @@
 {
 "n": "3",
 "x": "Governança da internet e modelo multissetorial.",
-"leis": []
+"leis": [],
+"est": [
+{
+"c": "PP",
+"lb": "Sem aula ainda: ver o curso",
+"falta": 1
+}
+]
 },
 {
 "n": "4",
 "x": "Políticas públicas de proteção de dados pessoais, de proteção de crianças e adolescentes no ambiente digital e de inteligência artificial.",
-"leis": []
+"leis": [],
+"est": [
+{
+"c": "PP",
+"lb": "Sem aula ainda: ver o curso",
+"falta": 1
+}
+]
 },
 {
 "n": "5",
 "x": "Cidadania digital, inclusão digital e proteção de grupos vulneráveis no ambiente digital.",
-"leis": []
+"leis": [],
+"est": [
+{
+"c": "PP",
+"lb": "Sem aula ainda: ver o curso",
+"falta": 1
+}
+]
 },
 {
 "n": "6",
 "x": "Regulação de plataformas digitais: noções das experiências da União Europeia (Regulamento Geral sobre a Proteção de Dados, Regulamento dos Serviços Digitais e Regulamento da Inteligência Artificial), do Reino Unido (Online Safety Act) e da Austrália.",
-"leis": []
+"leis": [],
+"est": [
+{
+"c": "PP",
+"lb": "Sem aula ainda: ver o curso",
+"falta": 1
+}
+]
 },
 {
 "n": "7",
 "x": "Monitoramento e avaliação de políticas públicas digitais.",
 "leis": [],
-"tec": 112156518
+"tec": 112156518,
+"est": [
+{
+"c": "PP",
+"lb": "Sem aula ainda: ver o curso",
+"falta": 1
+}
+]
 }
 ],
 "est": [
@@ -2378,6 +2549,7 @@
 "GP": "gestao-publica-para-anpd-especialista-em-regulacao-de-protecao-de-dados-qualquer-formacao-pos-edital",
 "CONST": "direito-constitucional-para-anpd-especialista-em-regulacao-de-protecao-de-dados-qualquer-formacao-pos-edital",
 "ADMQF": "direito-administrativo-para-anpd-especialista-em-regulacao-de-protecao-de-dados-qualquer-formacao-pos-edital",
-"DISC": "discursiva-para-anpd-especialista-em-regulacao-de-protecao-de-dados-qualquer-formacao-pos-edital"
+"DISC": "discursiva-para-anpd-especialista-em-regulacao-de-protecao-de-dados-qualquer-formacao-pos-edital",
+"PACOTE": "43fd688a-c614-41c8-a407-b7c7cc610af9"
 }
 }

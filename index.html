@@ -963,11 +963,13 @@ function openTeoria(d,n){
   else if(a==='t'){const v=get(k)||{},t=!v.t;put(k,t||v.q||v.r?{t,q:!!v.q,r:!!v.r}:null);sh.querySelector('[data-tb]').innerHTML=tb();renderE()}
  };
 }
-/* aulas do Estratégia: ED.estrategia = slugs dos cursos; est = [{c: curso, lb, i: aula, em: data de liberação}] */
+/* aulas do Estratégia: ED.estrategia = slugs dos cursos (PACOTE = lista de matérias);
+   est = [{c: curso, lb, i: aula, cap: capítulo ainda sem id de aula, em: data de liberação, falta: sem aula no pacote}] */
 function estA(l){
  const s=(ED.estrategia||{})[l.c];if(!s)return '';
- const em=l.em&&new Date(l.em+'T00:00:00')>new Date()?' · sai em '+l.em.slice(8)+'/'+l.em.slice(5,7):'';
- return '<a class="ed-est'+(em?' off':'')+'" href="https://concursos.estrategia.com/ldi/'+encodeURIComponent(s)+'/'+(l.i?'?itemId='+encodeURIComponent(l.i):'')+'" target="_blank" rel="noopener" title="'+(l.i?'Aula':'Curso')+' no Estratégia">▶ '+esc(l.lb)+em+'</a>';
+ const em=l.em&&new Date(l.em+'T23:59:59')>new Date()?' · sai em '+l.em.slice(8)+'/'+l.em.slice(5,7):'';
+ const u='https://concursos.estrategia.com/'+(l.c==='PACOTE'?'todos-os-cursos/?view=goal&type=goals&goalId='+encodeURIComponent(s):'ldi/'+encodeURIComponent(s)+'/'+(l.i?'?itemId='+encodeURIComponent(l.i):l.cap?'?topic='+(+l.cap):''));
+ return '<a class="ed-est'+(em||l.falta?' off':'')+'" href="'+esc(u)+'" target="_blank" rel="noopener" title="'+(l.i||l.cap?'Aula':'Curso')+' no Estratégia">'+(l.falta?'⏳ ':'▶ ')+esc(l.lb)+em+'</a>';
 }
 const ek=(d,n)=>'e:'+d+':'+n, elk=d=>'e:link:'+d;
 function eDone(d,t){const v=get(ek(d,t.n))||{};return v}
@@ -1000,7 +1002,7 @@ function renderE(){
  const pc=x=>tot?Math.round(100*x/tot):0;
  let h='<h2>Edital verticalizado</h2><p class="small">'+esc(ED.titulo)+' · '+esc(ED.fonte)+'</p>';
  h+='<p class="prog">Prova em '+new Date(ED.prova+'T12:00:00').toLocaleDateString('pt-BR')+(dias>0?' · faltam '+dias+' dias':'')+' · Teoria '+pc(tt)+'% · Questões '+pc(tq)+'% · Revisão '+pc(tr)+'%</p><div class="pbar"><i style="width:'+pc(tt)+'%"></i></div>';
- h+='<p class="small">Marque <b>T</b> quando estudar a teoria, <b>Q</b> quando fizer as questões e <b>R</b> quando revisar. Os botões vermelhos abrem a lei no ponto certo. O botão <b>TEC</b> abre o caderno de questões do assunto (Cebraspe). Os botões azuis com ▶ abrem a <b>aula do Estratégia</b> sobre o assunto (é preciso estar conectado lá). Em cada matéria, ✎ guarda outros links seus. Onde houver <b>🎓 Teoria do mentor</b>, há um resumo para ler antes das questões.</p>';
+ h+='<p class="small">Marque <b>T</b> quando estudar a teoria, <b>Q</b> quando fizer as questões e <b>R</b> quando revisar. Os botões vermelhos abrem a lei no ponto certo. O botão <b>TEC</b> abre o caderno de questões do assunto (Cebraspe). Os botões azuis com ▶ abrem a <b>aula do Estratégia</b> sobre o assunto (é preciso estar conectado lá). Os tracejados são de aulas que ainda não saíram. Em cada matéria, ✎ guarda outros links seus. Onde houver <b>🎓 Teoria do mentor</b>, há um resumo para ler antes das questões.</p>';
  h+='<div class="ed-f">'+[['todas','Todas'],['P1','Básicos (P1)'],['P2','Específicos (P2)'],['pend','Só pendentes']].map(([k,l])=>'<button type="button" data-edf="'+k+'" aria-pressed="'+(EDF===k)+'">'+l+'</button>').join('')+'</div>';
  const BK=EDF.startsWith('b:')&&ED.plano?planBloco(EDF.slice(2)):null;
  let bset=null;
