@@ -1,5 +1,486 @@
 {
  "fontes": "Texto do mentor, orientado por uma amostra de questões do Cebraspe. O quadro “O que falta neste resumo” diz o que foi conferido na fonte e o que não foi. Os itens de treino são inéditos.",
+ "ADM": {
+  "1": {
+   "titulo": "Conceito, fontes e regime jurídico administrativo",
+   "min": 4,
+   "essencia": [
+    "O regime jurídico administrativo se apoia em dois pilares: <b>supremacia</b> e <b>indisponibilidade</b> do interesse público.",
+    "Supremacia dá <b>prerrogativas</b>; indisponibilidade impõe <b>sujeições</b>.",
+    "A <b>lei</b> é a fonte primária. Doutrina, jurisprudência e costume são secundárias, com exceções importantes.",
+    "O Direito Administrativo brasileiro <b>não é codificado</b>."
+   ],
+   "secoes": [
+    [
+     "O conceito e os critérios",
+     "<p>É o ramo do <b>direito público</b> que disciplina a função administrativa, os órgãos, os agentes e as atividades do Estado voltadas ao interesse público.</p><div class=\"te-tb\"><table><thead><tr><th>Sentido de Administração Pública</th><th>Pergunta</th><th>Conteúdo</th></tr></thead><tbody><tr><td><b>Subjetivo</b>, formal ou orgânico</td><td><b>Quem</b> faz?</td><td>Órgãos, entidades e agentes</td></tr><tr><td><b>Objetivo</b>, material ou funcional</td><td><b>O que</b> faz?</td><td>Serviço público, polícia administrativa, fomento, intervenção</td></tr></tbody></table></div><p>⚠️ Decore pelo par: <b>s</b>ubjetivo = <b>s</b>ujeito; <b>o</b>bjetivo = <b>o</b> que se faz. A banca inverte sempre.</p>",
+     1
+    ],
+    [
+     "As fontes",
+     "<div class=\"te-tb\"><table><thead><tr><th>Fonte</th><th>Papel</th></tr></thead><tbody><tr><td><b>Lei</b> (em sentido amplo)</td><td><b>Primária</b>: Constituição, leis, regulamentos</td></tr><tr><td><b>Doutrina</b></td><td>Secundária: orienta a interpretação</td></tr><tr><td><b>Jurisprudência</b></td><td>Em regra, secundária: orienta, sem obrigar</td></tr><tr><td><b>Costume</b></td><td>Secundária: prática reiterada; não pode contrariar a lei</td></tr></tbody></table></div><p>⚠️ <b>Exceção:</b> a <b>súmula vinculante</b> e as decisões do STF em controle concentrado <b>vinculam</b> a Administração. Se o item disser que a jurisprudência “nunca” vincula, está errado.</p>"
+    ],
+    [
+     "O regime jurídico administrativo",
+     "<div class=\"te-tb\"><table><thead><tr><th>Pilar</th><th>Significa</th><th>Exemplos</th></tr></thead><tbody><tr><td><b>Supremacia</b> do interesse público</td><td>A Administração atua com <b>prerrogativas</b></td><td>Desapropriar, aplicar multa, alterar contrato nos limites da lei</td></tr><tr><td><b>Indisponibilidade</b> do interesse público</td><td>O agente <b>não é dono</b> do que administra</td><td>Licitar, fazer concurso, motivar, prestar contas</td></tr></tbody></table></div><p>Os dois são princípios <b>implícitos</b> e servem de base para os demais.</p><p>⚠️ A supremacia não é absoluta: respeita <b>direitos fundamentais</b>, legalidade e proporcionalidade. E, quando o Estado atua sob regime <b>predominantemente privado</b>, ela aparece de forma reduzida. A indisponibilidade alcança <b>toda</b> a atuação.</p>",
+     1
+    ],
+    [
+     "Regime de direito público × de direito privado",
+     "<p>A Administração pode atuar nos dois. Ao alugar um imóvel, por exemplo, usa em parte regras privadas, mas continua sujeita à legalidade, à moralidade e ao controle.</p><p><b>Interesse público primário</b> é o da coletividade; <b>secundário</b> é o patrimonial do próprio Estado. O secundário só é legítimo quando <b>não contraria</b> o primário.</p>",
+     1
+    ]
+   ],
+   "itens": [
+    [
+     "Em sentido objetivo, a Administração Pública corresponde ao conjunto de órgãos e agentes do Estado.",
+     "E",
+     "Esse é o sentido subjetivo. O objetivo é a atividade exercida."
+    ],
+    [
+     "A jurisprudência não pode, em hipótese alguma, vincular a Administração Pública.",
+     "E",
+     "Súmula vinculante e controle concentrado vinculam."
+    ],
+    [
+     "A exigência de concurso público é decorrência da indisponibilidade do interesse público.",
+     "C",
+     "É uma sujeição imposta ao administrador."
+    ],
+    [
+     "A supremacia do interesse público está expressa no art. 37, caput, da Constituição.",
+     "E",
+     "É princípio implícito."
+    ],
+    [
+     "O costume administrativo pode prevalecer sobre a lei quando for reiterado.",
+     "E",
+     "O costume não pode contrariar a lei."
+    ]
+   ],
+   "questoes": "Caderno <b>ADM 1 e 5 - Regime jurídico-administrativo e princípios</b> (762 questões). Agora, faça 15 sobre conceito, sentidos, fontes e regime. As de princípios ficam para o tópico 5.",
+   "falta": {
+    "ok": "lei como fonte primária e demais fontes como secundárias (comentário de professor do TEC).",
+    "conferir": [
+     "<b>Sentidos da Administração, os dois pilares e a relação com o regime privado</b>: doutrina clássica, escrita de memória.",
+     "<b>Interesse primário e secundário</b>: também de memória."
+    ],
+    "fora": [
+     "Escolas históricas e critérios de definição do Direito Administrativo."
+    ]
+   }
+  },
+  "5": {
+   "titulo": "Princípios expressos e implícitos",
+   "min": 5,
+   "essencia": [
+    "Expressos na Constituição: <b>LIMPE</b>, para toda a Administração <b>direta e indireta</b>, de todos os Poderes.",
+    "A <b>eficiência</b> entrou pela Emenda Constitucional nº 19/1998.",
+    "A Lei nº 9.784/1999 traz <b>onze</b> princípios expressos para o processo federal.",
+    "Não há hierarquia entre princípios: o conflito se resolve por <b>ponderação</b>."
+   ],
+   "secoes": [
+    [
+     "LIMPE em uma tabela",
+     "<div class=\"te-tb\"><table><thead><tr><th>Princípio</th><th>Ideia</th><th>Pegadinha</th></tr></thead><tbody><tr><td><b>Legalidade</b></td><td>Só fazer o que a lei <b>autoriza ou determina</b></td><td>O particular faz tudo o que a lei <b>não proíbe</b></td></tr><tr><td><b>Impessoalidade</b></td><td>Finalidade pública, igualdade, ato imputado ao órgão</td><td>Proíbe a <b>promoção pessoal</b></td></tr><tr><td><b>Moralidade</b></td><td>Ética, probidade, boa-fé</td><td>O ato pode ser legal e <b>imoral</b>, e será inválido</td></tr><tr><td><b>Publicidade</b></td><td>Transparência e eficácia do ato</td><td>Comporta <b>sigilo</b> nos casos previstos</td></tr><tr><td><b>Eficiência</b></td><td>Melhor resultado com bom uso dos recursos</td><td><b>Não</b> autoriza descumprir a lei</td></tr></tbody></table></div><p><button type=\"button\" class=\"te-l\" data-elaw=\"cf88-adm\" data-eu=\"a37\">📖 CF, art. 37</button> <button type=\"button\" class=\"te-l\" data-elaw=\"cf88-adm\" data-eu=\"a37-p1\">📖 art. 37, § 1º</button></p>"
+    ],
+    [
+     "Impessoalidade e nepotismo",
+     "<p>A <b>Súmula Vinculante 13</b> proíbe nomear cônjuge, companheiro ou parente até o <b>terceiro grau</b>, inclusive por afinidade, para cargo em comissão ou função de confiança, e também o nepotismo <b>cruzado</b>.</p><p>A proibição decorre <b>diretamente da Constituição</b>: não depende de lei formal.</p><p>⚠️ <b>Cargos políticos</b> (ministro, secretário): a jurisprudência do STF vinha afastando a súmula, em regra. O alcance está em julgamento no <b>Tema 1.000</b>, que não tinha tese fixada até 10/12/2026.</p>",
+     1
+    ],
+    [
+     "Princípios implícitos e legais",
+     "<div class=\"te-tb\"><table><thead><tr><th>Princípio</th><th>Em uma frase</th></tr></thead><tbody><tr><td><b>Autotutela</b></td><td>A Administração <b>anula</b> o ilegal e <b>revoga</b> o inconveniente (Súmula 473 do STF)</td></tr><tr><td><b>Tutela</b></td><td>A Administração direta controla a indireta nos limites da lei, sem hierarquia</td></tr><tr><td><b>Razoabilidade e proporcionalidade</b></td><td>Adequação, necessidade e proporção entre meio e fim</td></tr><tr><td><b>Motivação</b></td><td>Indicar fatos e fundamentos da decisão</td></tr><tr><td><b>Segurança jurídica</b></td><td>Estabilidade; protege a <b>confiança legítima</b></td></tr><tr><td><b>Continuidade</b></td><td>O serviço público não deve parar</td></tr><tr><td><b>Finalidade</b></td><td>Buscar o fim previsto em lei; o desvio torna o ato nulo</td></tr></tbody></table></div><p>⚠️ Vários desses são implícitos <b>na Constituição</b>, mas expressos <b>na lei</b>. Leia o enunciado: “expresso” onde?</p>",
+     1
+    ],
+    [
+     "Os onze da Lei nº 9.784/1999",
+     "<p>Legalidade, finalidade, motivação, razoabilidade, proporcionalidade, moralidade, ampla defesa, contraditório, segurança jurídica, interesse público e eficiência. <button type=\"button\" class=\"te-l\" data-elaw=\"l9784\" data-eu=\"a2\">📖 art. 2º</button></p><p>⚠️ Repare no que <b>falta</b> no <i>caput</i>: <b>impessoalidade</b> e <b>publicidade</b> não aparecem pelo nome. As ideias estão nos critérios do parágrafo único. <button type=\"button\" class=\"te-l\" data-elaw=\"l9784\" data-eu=\"a2-pu-III\">📖 inciso III</button> <button type=\"button\" class=\"te-l\" data-elaw=\"l9784\" data-eu=\"a2-pu-V\">📖 inciso V</button></p><p>Muito cobrado: é vedada a aplicação <b>retroativa de nova interpretação</b>. <button type=\"button\" class=\"te-l\" data-elaw=\"l9784\" data-eu=\"a2-pu-XIII\">📖 inciso XIII</button></p>"
+    ],
+    [
+     "Motivação: quando é obrigatória",
+     "<p>A lei exige motivação, entre outros casos, quando o ato <b>nega ou limita direitos</b>, impõe sanções, decide concurso ou recurso, dispensa licitação, ou <b>anula, revoga, suspende ou convalida</b> outro ato. <button type=\"button\" class=\"te-l\" data-elaw=\"l9784\" data-eu=\"a50\">📖 art. 50</button></p><p>Pode ser feita por <b>referência</b> a parecer anterior (motivação <i>aliunde</i>). <button type=\"button\" class=\"te-l\" data-elaw=\"l9784\" data-eu=\"a50-p1\">📖 art. 50, § 1º</button></p>"
+    ]
+   ],
+   "itens": [
+    [
+     "Os princípios do art. 37 da Constituição aplicam-se à administração direta, mas não às empresas estatais.",
+     "E",
+     "Alcançam a administração direta e indireta."
+    ],
+    [
+     "A vedação ao nepotismo depende da edição de lei formal.",
+     "E",
+     "Decorre diretamente dos princípios constitucionais."
+    ],
+    [
+     "A autotutela permite que a Administração anule os próprios atos ilegais sem provocação.",
+     "C",
+     "Ela pode agir de ofício, respeitados contraditório e ampla defesa quando houver interesse atingido."
+    ],
+    [
+     "O princípio da eficiência autoriza o administrador a afastar exigência legal que atrase o resultado.",
+     "E",
+     "A eficiência atua dentro da legalidade."
+    ],
+    [
+     "No processo administrativo federal, nova interpretação da norma pode ser aplicada retroativamente se for mais benéfica ao interesse público.",
+     "E",
+     "A lei veda a aplicação retroativa de nova interpretação."
+    ]
+   ],
+   "questoes": "Volte ao caderno <b>ADM 1 e 5</b> e faça 30 questões de princípios, em blocos de 10. Se errar uma por causa de “expresso × implícito”, anote na teoria.",
+   "falta": {
+    "ok": "art. 37 da Constituição e arts. 2º e 50 da Lei nº 9.784/1999, no texto do app; Súmulas 473 e Vinculante 13 (sites jurídicos, porque o do STF não abriu); situação do Tema 1.000 do STF (notícia de 10/12/2026).",
+    "conferir": [
+     "<b>Exceção dos cargos políticos</b>: o que vale hoje pode mudar com o julgamento do Tema 1.000.",
+     "<b>Definição dos princípios implícitos</b>: doutrina, escrita de memória."
+    ],
+    "fora": [
+     "Casos específicos de nepotismo julgados pelo STF."
+    ]
+   }
+  },
+  "2": {
+   "titulo": "Ato administrativo",
+   "min": 7,
+   "essencia": [
+    "Elementos: <b>competência, finalidade, forma, motivo e objeto</b> (CO-FI-FO-MO-OB).",
+    "Atributos: <b>presunção de legitimidade, autoexecutoriedade, tipicidade e imperatividade</b> (PATI).",
+    "<b>Anula-se</b> o ilegal, com efeito retroativo; <b>revoga-se</b> o válido e inconveniente, dali em diante.",
+    "Convalidam-se vícios <b>sanáveis</b>, em regra de <b>competência</b> e de <b>forma</b>. Prazo para anular ato favorável: <b>5 anos</b>."
+   ],
+   "secoes": [
+    [
+     "2.1 Conceito e elementos",
+     "<p>Ato administrativo é a <b>manifestação unilateral</b> de vontade da Administração, ou de quem a represente, sob <b>direito público</b>, que produz efeitos jurídicos e se sujeita a controle.</p><div class=\"te-tb\"><table><thead><tr><th>Elemento</th><th>Pergunta</th><th>Vinculado?</th><th>Vício típico</th></tr></thead><tbody><tr><td><b>Competência</b></td><td>Quem pode?</td><td>Sempre</td><td>Excesso de poder</td></tr><tr><td><b>Finalidade</b></td><td>Para quê?</td><td>Sempre</td><td>Desvio de finalidade</td></tr><tr><td><b>Forma</b></td><td>Como?</td><td>Em regra</td><td>Omissão de formalidade essencial</td></tr><tr><td><b>Motivo</b></td><td>Por quê?</td><td>Pode ser discricionário</td><td>Fato inexistente ou falso</td></tr><tr><td><b>Objeto</b></td><td>O quê?</td><td>Pode ser discricionário</td><td>Objeto ilícito ou impossível</td></tr></tbody></table></div><p>⚠️ O <b>mérito</b> administrativo está no <b>motivo</b> e no <b>objeto</b>, e só nos atos discricionários.</p>"
+    ],
+    [
+     "Motivo, motivação e motivos determinantes",
+     "<ul><li><b>Motivo</b>: o fato e o fundamento que levaram ao ato.</li><li><b>Motivação</b>: a <b>exposição escrita</b> do motivo; faz parte da <b>forma</b>.</li><li><b>Teoria dos motivos determinantes</b>: se o motivo declarado for falso, o ato é <b>inválido</b>, mesmo quando a motivação não era obrigatória.</li></ul><p><i>Exemplo:</i> a exoneração de cargo em comissão dispensa motivação. Se o chefe alegar falta de verba e a verba existir, o ato pode ser anulado.</p>",
+     1
+    ],
+    [
+     "Atributos",
+     "<div class=\"te-tb\"><table><thead><tr><th>Atributo</th><th>Ideia</th><th>Está em todos?</th></tr></thead><tbody><tr><td><b>Presunção</b> de legitimidade e veracidade</td><td>Presume-se legal e verdadeiro até prova em contrário (relativa)</td><td><b>Sim</b></td></tr><tr><td><b>Autoexecutoriedade</b></td><td>Executa sem ordem judicial</td><td>Não: exige lei ou urgência</td></tr><tr><td><b>Tipicidade</b></td><td>Corresponde a figura prevista em lei</td><td>Sim, nos atos <b>unilaterais</b></td></tr><tr><td><b>Imperatividade</b></td><td>Impõe-se mesmo sem concordância</td><td>Não: atos negociais e enunciativos não têm</td></tr></tbody></table></div><p>⚠️ A <b>cobrança</b> de multa não paga <b>não</b> é autoexecutória: exige execução judicial. A aplicação da multa independe do Judiciário.</p>"
+    ],
+    [
+     "Classificação",
+     "<div class=\"te-tb\"><table><thead><tr><th>Critério</th><th>Tipos</th></tr></thead><tbody><tr><td>Liberdade</td><td><b>Vinculado</b> (sem margem) × <b>discricionário</b> (com mérito)</td></tr><tr><td>Vontade</td><td><b>Simples</b> (um órgão, mesmo colegiado) × <b>complexo</b> (dois órgãos, <b>um</b> ato) × <b>composto</b> (ato principal + ato acessório)</td></tr><tr><td>Destinatário</td><td><b>Geral</b> × <b>individual</b></td></tr><tr><td>Prerrogativa</td><td><b>Império</b> × <b>gestão</b> × <b>expediente</b></td></tr><tr><td>Formação</td><td><b>Perfeito</b> (completou o ciclo), <b>válido</b> (conforme a lei), <b>eficaz</b> (pode produzir efeitos)</td></tr></tbody></table></div><p>⚠️ Um ato pode ser <b>perfeito, inválido e eficaz</b>: foi concluído, é ilegal e continua produzindo efeitos até ser anulado. E decisão de órgão colegiado é ato <b>simples</b>.</p>",
+     1
+    ],
+    [
+     "Espécies (NONEP)",
+     "<div class=\"te-tb\"><table><thead><tr><th>Espécie</th><th>Para quê</th><th>Exemplos</th></tr></thead><tbody><tr><td><b>Normativos</b></td><td>Regra geral</td><td>Decreto, resolução, instrução normativa</td></tr><tr><td><b>Ordinatórios</b></td><td>Organização interna</td><td>Portaria, circular, ordem de serviço</td></tr><tr><td><b>Negociais</b></td><td>Atendem a pedido do particular</td><td>Licença, autorização, permissão</td></tr><tr><td><b>Enunciativos</b></td><td>Atestam ou opinam</td><td>Certidão, atestado, parecer</td></tr><tr><td><b>Punitivos</b></td><td>Aplicam sanção</td><td>Multa, interdição, demissão</td></tr></tbody></table></div><p>⚠️ <b>Licença</b> = vinculada. <b>Autorização</b> = discricionária e precária.</p>",
+     1
+    ],
+    [
+     "2.2 Extinção do ato",
+     "<div class=\"te-tb\"><table><thead><tr><th>Forma</th><th>Motivo</th><th>Quem</th><th>Efeitos</th></tr></thead><tbody><tr><td><b>Anulação</b></td><td><b>Ilegalidade</b></td><td>Administração ou Judiciário</td><td><b><i>Ex tunc</i></b> (retroage)</td></tr><tr><td><b>Revogação</b></td><td>Conveniência e oportunidade</td><td><b>Só</b> a Administração</td><td><b><i>Ex nunc</i></b> (não retroage)</td></tr><tr><td><b>Cassação</b></td><td>O <b>beneficiário</b> descumpriu condições</td><td>Administração</td><td>Para a frente, em regra</td></tr><tr><td><b>Caducidade</b></td><td><b>Lei nova</b> tornou o ato incompatível</td><td>Administração</td><td>Para a frente</td></tr><tr><td><b>Contraposição</b></td><td>Novo ato com efeito <b>oposto</b></td><td>Administração</td><td>Para a frente</td></tr></tbody></table></div><p><button type=\"button\" class=\"te-l\" data-elaw=\"l9784\" data-eu=\"a53\">📖 Lei 9.784, art. 53</button></p><p><b>Não podem ser revogados</b>: atos vinculados, atos já consumados, os que geraram <b>direito adquirido</b>, os que integram procedimento já superado e os meramente enunciativos.</p><p>⚠️ O Judiciário não revoga ato <b>de outro Poder</b>. Mas pode revogar os seus, quando exerce função administrativa.</p>",
+     1
+    ],
+    [
+     "Convalidação",
+     "<p>Corrige o ato com defeito <b>sanável</b>, com efeito <b>retroativo</b>. Requisitos: não causar <b>lesão ao interesse público</b> nem <b>prejuízo a terceiros</b>. <button type=\"button\" class=\"te-l\" data-elaw=\"l9784\" data-eu=\"a55\">📖 art. 55</button></p><ul><li><b>Pode</b>: competência em razão da pessoa, se <b>não for exclusiva</b>; forma, se <b>não for essencial</b>.</li><li><b>Não pode</b>: vício de <b>motivo</b>, de <b>finalidade</b> ou de objeto ilícito.</li></ul><p>A lei diz que esses atos “<b>poderão</b>” ser convalidados pela própria Administração.</p>",
+     1
+    ],
+    [
+     "2.3 Decadência administrativa",
+     "<p>O direito de <b>anular</b> atos com efeitos <b>favoráveis</b> ao destinatário decai em <b>5 anos</b>, contados da prática do ato, <b>salvo comprovada má-fé</b>. <button type=\"button\" class=\"te-l\" data-elaw=\"l9784\" data-eu=\"a54\">📖 art. 54</button></p><ul><li>Efeitos patrimoniais <b>contínuos</b>: o prazo corre do <b>primeiro pagamento</b>. <button type=\"button\" class=\"te-l\" data-elaw=\"l9784\" data-eu=\"a54-p1\">📖 § 1º</button></li><li>Qualquer medida que <b>impugne</b> a validade do ato já exerce o direito de anular. <button type=\"button\" class=\"te-l\" data-elaw=\"l9784\" data-eu=\"a54-p2\">📖 § 2º</button></li></ul><p>⚠️ O STF afasta esse prazo em situações de <b>flagrante inconstitucionalidade</b>, como o ingresso em cargo efetivo sem concurso.</p>"
+    ]
+   ],
+   "itens": [
+    [
+     "O ato praticado com desvio de finalidade pode ser convalidado pela Administração.",
+     "E",
+     "Vício de finalidade é insanável."
+    ],
+    [
+     "A revogação produz efeitos retroativos, pois desconstitui o ato desde a origem.",
+     "E",
+     "Revogação tem efeitos ex nunc. Quem retroage é a anulação."
+    ],
+    [
+     "A imperatividade é atributo presente em todos os atos administrativos.",
+     "E",
+     "Atos negociais e enunciativos não se impõem."
+    ],
+    [
+     "A extinção da licença porque o particular descumpriu suas condições denomina-se cassação.",
+     "C",
+     "Na caducidade, a causa seria uma lei nova."
+    ],
+    [
+     "O ato editado por órgão colegiado é classificado como complexo.",
+     "E",
+     "É simples: há vontade de um único órgão."
+    ]
+   ],
+   "questoes": "Caderno <b>ADM 2 - Ato administrativo</b> (1.729 questões). Faça 40, em blocos: elementos e atributos (15), extinção e convalidação (15), classificação e espécies (10). É dos assuntos mais cobrados da matéria.",
+   "falta": {
+    "ok": "arts. 53, 54 e 55 da Lei nº 9.784/1999, no texto do app; elementos, atributos, ato simples, complexo e composto, ato perfeito, válido e eficaz e formas de extinção (resumos do Estratégia e do Jus); contratação sem concurso, que não se convalida com o tempo (notícia de decisão do STF, 2026).",
+    "conferir": [
+     "<b>Espécies (NONEP), critérios de destinatário e prerrogativa, e teoria dos motivos determinantes</b>: doutrina clássica, escrita de memória.",
+     "<b>Lista completa de atos irrevogáveis e de vícios sanáveis</b>: conferi parte dela; os autores divergem em alguns pontos."
+    ],
+    "fora": [
+     "Atos nulos, anuláveis e inexistentes em detalhe.",
+     "Silêncio administrativo."
+    ]
+   }
+  }
+ },
+ "GP": {
+  "1": {
+   "titulo": "Planejamento estratégico, governança e gestão contemporânea",
+   "min": 8,
+   "essencia": [
+    "Estratégia <b>deliberada</b> nasce do plano; <b>emergente</b> nasce da adaptação. Na prática, as duas convivem.",
+    "<b>SWOT</b> cruza ambiente interno e externo; <b>PESTEL</b> olha só o <b>externo</b>.",
+    "<b>BSC</b> traduz a estratégia em perspectivas; <b>OKR</b> dá foco em ciclos curtos; <b>KPI</b> mede.",
+    "<b>Previsão</b> aposta em um futuro; <b><i>foresight</i></b> prepara para vários."
+   ],
+   "secoes": [
+    [
+     "1.1 Evolução: do orçamento à gestão estratégica",
+     "<div class=\"te-tb\"><table><thead><tr><th>Fase</th><th>Foco</th></tr></thead><tbody><tr><td>Planejamento <b>financeiro</b></td><td>Cumprir o orçamento</td></tr><tr><td>Planejamento de <b>longo prazo</b></td><td>Prever o futuro, projetando o passado</td></tr><tr><td>Planejamento <b>estratégico</b></td><td>Olhar para o ambiente externo</td></tr><tr><td><b>Gestão</b> estratégica</td><td>Unir plano, execução e aprendizado</td></tr></tbody></table></div><div class=\"te-tb\"><table><thead><tr><th>Nível</th><th>Prazo</th><th>Abrangência</th></tr></thead><tbody><tr><td><b>Estratégico</b></td><td>Longo</td><td>Organização toda; alta administração</td></tr><tr><td><b>Tático</b></td><td>Médio</td><td>Uma área ou unidade</td></tr><tr><td><b>Operacional</b></td><td>Curto</td><td>Tarefas e rotinas</td></tr></tbody></table></div><p>O referencial estratégico reúne <b>missão</b> (por que existe), <b>visão</b> (aonde quer chegar) e <b>valores</b> (como se comporta).</p><p>⚠️ A banca troca missão por visão. Missão fala da <b>razão de ser</b>; visão, do <b>futuro desejado</b>.</p>"
+    ],
+    [
+     "Estratégia deliberada × emergente (Mintzberg)",
+     "<div class=\"te-tb\"><table><thead><tr><th></th><th>Deliberada</th><th>Emergente</th></tr></thead><tbody><tr><td>Origem</td><td>Intenção <b>planejada</b> antes</td><td>Resposta <b>não prevista</b> a uma situação</td></tr><tr><td>Vantagem</td><td>Direção e controle</td><td>Aprendizado e adaptação</td></tr><tr><td>Exemplo</td><td>Plano de abrir postos de atendimento</td><td>Um piloto de uma unidade dá certo e vira padrão</td></tr></tbody></table></div><p>⚠️ Emergente <b>não é ausência de estratégia</b>: é um padrão que se forma pela ação. A estratégia realizada costuma combinar as duas.</p>"
+    ],
+    [
+     "SWOT e PESTEL",
+     "<div class=\"te-tb\"><table><thead><tr><th>SWOT</th><th>Positivo</th><th>Negativo</th></tr></thead><tbody><tr><td><b>Interno</b> (controlável)</td><td>Forças</td><td>Fraquezas</td></tr><tr><td><b>Externo</b> (não controlável)</td><td>Oportunidades</td><td>Ameaças</td></tr></tbody></table></div><p>Cruzamentos: forças + oportunidades = <b>desenvolvimento</b>; forças + ameaças = <b>manutenção</b>; fraquezas + oportunidades = <b>crescimento</b>; fraquezas + ameaças = <b>sobrevivência</b>.</p><p><b>PESTEL</b>: fatores <b>p</b>olíticos, <b>e</b>conômicos, <b>s</b>ociais, <b>t</b>ecnológicos, ambientais (<i><b>e</b>nvironmental</i>) e <b>l</b>egais. Alimenta o lado externo da SWOT.</p><p>⚠️ Equipe pouco capacitada é <b>fraqueza</b>, e não ameaça. Corte de orçamento decidido fora do órgão é <b>ameaça</b>.</p>",
+     1
+    ],
+    [
+     "1.2 Planejamento integrado e valor público",
+     "<p><b>Valor público</b>, no Decreto nº 9.203/2017, são produtos e resultados que dão <b>respostas efetivas e úteis</b> às necessidades de interesse público e <b>modificam</b> aspectos da sociedade ou de grupos específicos.</p><ul><li><b>PPA</b> (4 anos): diretrizes, objetivos e metas. <b>LDO</b>: metas e prioridades do ano; orienta a LOA. <b>LOA</b>: estima a receita e fixa a despesa.</li><li>O <b>plano estratégico</b> do órgão deve conversar com o PPA. Nas agências, isso está na lei. <button type=\"button\" class=\"te-l\" data-elaw=\"l13848\" data-eu=\"a17-p1\">📖 Lei 13.848, art. 17, § 1º</button></li><li>A <b>gestão de riscos</b> protege os objetivos; a <b>integridade</b> protege os valores. As duas entram desde a elaboração do plano.</li><li><b>Gestão para resultados</b>: o foco sai do cumprimento da rotina e vai para o efeito na sociedade.</li></ul><p>A governança pública usa três mecanismos: <b>liderança, estratégia e controle</b>.</p>"
+    ],
+    [
+     "1.3 Cenários e <i>foresight</i>",
+     "<div class=\"te-tb\"><table><thead><tr><th>Termo</th><th>O que é</th></tr></thead><tbody><tr><td><b>Previsão</b> (<i>forecast</i>)</td><td>Estima <b>o</b> futuro provável, com dados do passado</td></tr><tr><td><b>Prospecção</b> (<i>foresight</i>)</td><td>Explora <b>vários</b> futuros possíveis para decidir hoje</td></tr><tr><td><b>Sinal fraco</b></td><td>Pista inicial de mudança, ainda pouco visível</td></tr><tr><td><b>Tendência</b></td><td>Vários sinais na mesma direção, com continuidade</td></tr><tr><td><b>Incerteza crítica</b></td><td><b>Alto impacto</b> e <b>alta incerteza</b></td></tr><tr><td><b>Cenário</b></td><td>Narrativa coerente de um futuro possível; <b>não é previsão</b></td></tr></tbody></table></div><p>Na <b>matriz 2×2</b>, cruzam-se duas incertezas críticas e surgem <b>quatro</b> cenários. A boa estratégia funciona razoavelmente em todos.</p><p><b>Resiliência institucional</b> é a capacidade de absorver o choque, adaptar-se e continuar entregando.</p>",
+     1
+    ],
+    [
+     "1.4 BSC, OKR, BI e gestão orientada por dados",
+     "<p><b>BSC</b> (Kaplan e Norton): quatro perspectivas ligadas por <b>causa e efeito</b> no mapa estratégico: <b>financeira; clientes; processos internos; aprendizado e crescimento</b>.</p><p>No <b>setor público</b>, o topo passa a ser a <b>sociedade</b> ou o cidadão, e o financeiro vira <b>orçamento</b>: é meio, e não fim.</p><div class=\"te-tb\"><table><thead><tr><th></th><th>BSC</th><th>OKR</th></tr></thead><tbody><tr><td>Para quê</td><td>Traduzir e comunicar <b>toda</b> a estratégia</td><td>Dar <b>foco</b> a poucas prioridades</td></tr><tr><td>Ciclo</td><td>Mais longo</td><td>Curto, em geral <b>trimestral</b></td></tr><tr><td>Estrutura</td><td>Objetivos, indicadores, metas e iniciativas, por perspectiva</td><td><b>Objetivo</b> qualitativo + <b>resultados-chave</b> mensuráveis</td></tr></tbody></table></div><p><i>Exemplo de OKR:</i> objetivo “tornar o atendimento simples”; resultado-chave “reduzir de 12 para 5 dias o tempo de resposta”. ⚠️ “Publicar um manual” é <b>iniciativa</b>, e não resultado-chave.</p><p><b>BI</b> reúne, trata e mostra dados para apoiar a decisão. <b><i>Data-driven</i></b> é a cultura de decidir com base em evidências. Ter painel não basta.</p>",
+     1
+    ],
+    [
+     "1.5 Indicadores (KPIs)",
+     "<div class=\"te-tb\"><table><thead><tr><th>Tipo</th><th>Mede</th><th>Exemplo</th></tr></thead><tbody><tr><td><b>Insumo</b></td><td>Recurso usado</td><td>Orçamento da campanha</td></tr><tr><td><b>Processo</b></td><td>Como se faz</td><td>Dias para concluir a análise</td></tr><tr><td><b>Produto</b></td><td>O que foi entregue</td><td>Nº de servidores capacitados</td></tr><tr><td><b>Resultado</b></td><td>Efeito direto</td><td>Queda nas reclamações</td></tr><tr><td><b>Impacto</b></td><td>Mudança ampla e de longo prazo</td><td>Menos fraudes na sociedade</td></tr></tbody></table></div><p>Bom indicador: <b>válido</b>, <b>confiável</b>, <b>simples</b>, <b>mensurável</b>, sensível à mudança e de custo razoável.</p><p>⚠️ Eficiência compara produto e insumo; eficácia compara com a meta; efetividade olha o efeito na sociedade.</p>",
+     1
+    ]
+   ],
+   "itens": [
+    [
+     "A estratégia emergente é a prevista no plano formal e executada como planejada.",
+     "E",
+     "Essa é a deliberada. A emergente surge em resposta a situações não previstas."
+    ],
+    [
+     "Na análise SWOT, as ameaças referem-se a fatores do ambiente externo.",
+     "C",
+     "Forças e fraquezas são internas; oportunidades e ameaças, externas."
+    ],
+    [
+     "Cenários prospectivos têm por finalidade prever, com precisão, o futuro mais provável.",
+     "E",
+     "Exploram futuros possíveis para preparar decisões. Prever é o papel do forecast."
+    ],
+    [
+     "Na adaptação do BSC ao setor público, a perspectiva financeira deixa de ser o fim principal.",
+     "C",
+     "O topo costuma ser a sociedade; o orçamento funciona como meio."
+    ],
+    [
+     "O número de servidores capacitados é indicador de impacto.",
+     "E",
+     "É indicador de produto. Impacto é a mudança ampla e duradoura."
+    ]
+   ],
+   "questoes": "Caderno <b>GP 1 - Planejamento estratégico, governança e cenários</b>: 943 questões, então não tente esgotar. Faça 20 de SWOT e conceitos, 15 de BSC, 15 de indicadores e 10 de cenários. OKR aparece pouco.",
+   "falta": {
+    "ok": "Mintzberg (comentário de professor do TEC), fases do planejamento, níveis, SWOT e PESTEL (materiais da Enap e da Capes), <i>foresight</i> e cenários (guia da Enap, 2026), BSC no setor público (Revista do Serviço Público), estrutura do OKR (apresentação do governo federal), valor público (Decreto nº 9.203/2017) e tipos de indicador (aula do TEC).",
+    "conferir": [
+     "<b>Nomes dos cruzamentos da SWOT</b>: de memória. Alguns autores usam outros nomes.",
+     "<b>Ciclo trimestral do OKR</b>: é a prática mais comum, mas as fontes que li não fixam o prazo.",
+     "<b>Atributos do bom indicador e definição de resiliência</b>: de memória."
+    ],
+    "fora": [
+     "As cinco forças de Porter e a matriz BCG.",
+     "Regras do PPA, da LDO e da LOA em detalhe."
+    ]
+   }
+  },
+  "2": {
+   "titulo": "Gestão de projetos",
+   "min": 6,
+   "essencia": [
+    "Projeto é <b>temporário</b> e gera resultado <b>único</b>. Processo é <b>contínuo</b> e repetitivo.",
+    "Projeto → <b>programa</b> (benefícios integrados) → <b>portfólio</b> (alinhamento à estratégia).",
+    "Os cinco grupos: <b>iniciação, planejamento, execução, monitoramento e controle, encerramento</b>.",
+    "O PMBOK mudou: a <b>6ª edição</b> é de processos; a <b>7ª</b>, de princípios; a <b>8ª</b> combina princípios e orientação de processos."
+   ],
+   "secoes": [
+    [
+     "Projeto, programa, portfólio e operação",
+     "<div class=\"te-tb\"><table><thead><tr><th>Conceito</th><th>Ideia-chave</th><th>Exemplo</th></tr></thead><tbody><tr><td><b>Projeto</b></td><td>Início e fim definidos; entrega única</td><td>Implantar o novo portal</td></tr><tr><td><b>Programa</b></td><td>Projetos <b>relacionados</b>, geridos juntos</td><td>Transformação digital do órgão</td></tr><tr><td><b>Portfólio</b></td><td>Conjunto escolhido pela <b>estratégia</b>; os itens podem não ter relação entre si</td><td>Todos os projetos do órgão</td></tr><tr><td><b>Operação</b></td><td>Trabalho contínuo</td><td>Atender os usuários do portal</td></tr></tbody></table></div><p>⚠️ Temporário <b>não</b> quer dizer curto: o projeto pode durar anos. E o <b>produto</b> do projeto pode ser permanente.</p>"
+    ],
+    [
+     "2.1 Elaborar, analisar e avaliar",
+     "<ul><li><b>Elaboração</b>: diagnóstico do problema, objetivo, público, alternativas, custos, prazos, riscos e indicadores.</li><li><b>Análise de viabilidade</b>: técnica, econômica, legal, ambiental e social.</li><li><b>Avaliação <i>ex ante</i></b>: antes de decidir. <b>Durante</b>: acompanha e corrige. <b><i>Ex post</i></b>: verifica resultados e lições.</li></ul><p>Na área pública, usa-se muito a <b>matriz lógica</b> (marco lógico): liga <b>atividades → produtos → objetivo do projeto → objetivo geral</b>, com indicadores, fontes de verificação e <b>premissas</b>.</p>",
+     1
+    ],
+    [
+     "2.2 As etapas (grupos de processos)",
+     "<div class=\"te-tb\"><table><thead><tr><th>Grupo</th><th>O que acontece</th><th>Documento típico</th></tr></thead><tbody><tr><td><b>Iniciação</b></td><td>Autoriza o projeto e identifica as partes interessadas</td><td><b>Termo de abertura</b></td></tr><tr><td><b>Planejamento</b></td><td>Define escopo, prazo, custo, riscos</td><td>Plano do projeto, <b>EAP</b>, cronograma</td></tr><tr><td><b>Execução</b></td><td>Realiza o trabalho e gere a equipe</td><td>Entregas</td></tr><tr><td><b>Monitoramento e controle</b></td><td>Compara com o plano e trata mudanças</td><td>Relatórios, solicitações de mudança</td></tr><tr><td><b>Encerramento</b></td><td>Formaliza o aceite e registra lições</td><td><b>Termo de encerramento</b></td></tr></tbody></table></div><p>⚠️ Grupos de processos <b>não são fases</b> do projeto: eles se sobrepõem e podem se repetir em cada fase. O monitoramento ocorre <b>do início ao fim</b>.</p>"
+    ],
+    [
+     "Ferramentas que mais caem",
+     "<ul><li><b>EAP</b>: divide o <b>escopo</b> em entregas menores. Mostra <b>o quê</b>, e não quando.</li><li><b>Gantt</b>: barras no tempo. <b>PERT/CPM</b>: rede de atividades.</li><li><b>Caminho crítico</b>: a sequência <b>mais longa</b>, que define a duração <b>mínima</b> do projeto. Em regra, folga zero.</li><li><b>Restrições clássicas</b>: escopo, prazo e custo, com reflexo na qualidade.</li><li><b>Matriz RACI</b>: quem executa, aprova, é consultado e é informado.</li><li><b>PMO</b>: escritório de projetos; pode apoiar, controlar ou dirigir.</li></ul>",
+     1
+    ],
+    [
+     "Preditivo, ágil e híbrido",
+     "<div class=\"te-tb\"><table><thead><tr><th>Abordagem</th><th>Quando usar</th><th>Marca</th></tr></thead><tbody><tr><td><b>Preditiva</b> (cascata)</td><td>Requisitos estáveis</td><td>Planeja tudo no começo</td></tr><tr><td><b>Ágil</b></td><td>Requisitos mudam</td><td>Ciclos curtos e entregas frequentes</td></tr><tr><td><b>Híbrida</b></td><td>Partes diferentes do mesmo projeto</td><td>Combina as duas</td></tr></tbody></table></div><p>No <b>Scrum</b>: três responsabilidades (<i>Product Owner</i>, <i>Scrum Master</i>, desenvolvedores) e trabalho em <i>sprints</i> de até um mês. No <b>Kanban</b>: fluxo visual e limite de trabalho em andamento.</p>",
+     1
+    ],
+    [
+     "PMBOK: 6ª, 7ª e 8ª edições",
+     "<div class=\"te-tb\"><table><thead><tr><th>Edição</th><th>Organização</th></tr></thead><tbody><tr><td><b>6ª</b> (2017)</td><td>5 grupos de processos, 10 áreas de conhecimento, 49 processos</td></tr><tr><td><b>7ª</b> (2021)</td><td>12 princípios e <b>8 domínios</b>: partes interessadas; equipe; abordagem de desenvolvimento e ciclo de vida; planejamento; trabalho do projeto; entrega; medição; incerteza</td></tr><tr><td><b>8ª</b> (2025)</td><td>6 princípios e <b>7 domínios</b>: governança, escopo, cronograma, finanças, partes interessadas, recursos e risco</td></tr></tbody></table></div><p>⚠️ O edital não diz a edição. Leia o enunciado: “áreas de conhecimento” indica a 6ª; “incerteza” como domínio indica a 7ª.</p>",
+     1
+    ]
+   ],
+   "itens": [
+    [
+     "Projeto é um esforço temporário, razão pela qual o seu produto também deve ser temporário.",
+     "E",
+     "O esforço é temporário; o produto pode durar muito tempo."
+    ],
+    [
+     "A EAP apresenta a sequência e as datas das atividades do projeto.",
+     "E",
+     "Ela decompõe o escopo em entregas. Datas ficam no cronograma."
+    ],
+    [
+     "Os componentes de um portfólio devem, necessariamente, ser interdependentes.",
+     "E",
+     "Eles se unem pela estratégia. Relação entre os projetos é característica do programa."
+    ],
+    [
+     "O caminho crítico corresponde à sequência de atividades que determina a duração mínima do projeto.",
+     "C",
+     "É o caminho mais longo da rede."
+    ],
+    [
+     "O monitoramento e controle ocorre somente após a conclusão da execução.",
+     "E",
+     "Acompanha o projeto inteiro."
+    ]
+   ],
+   "questoes": "Caderno <b>GP 2 - Gestão de projetos</b> (1.366 questões). Faça 30: conceito de projeto × processo, grupos de processos, EAP e caminho crítico. Deixe os detalhes de entradas e saídas do PMBOK 6 para o fim.",
+   "falta": {
+    "ok": "projeto, programa, portfólio, EAP, cinco grupos de processos e dez áreas de conhecimento (guia da Unipampa); princípios e domínios da 8ª edição do PMBOK (site do PMI) e os oito domínios da 7ª (questão recente no TEC).",
+    "conferir": [
+     "<b>Avaliação de projetos, matriz lógica, caminho crítico, RACI, PMO e abordagens ágeis</b>: conteúdo clássico, escrito de memória.",
+     "<b>Número de processos da 6ª edição</b> (49) e <b>12 princípios da 7ª</b>: de memória."
+    ],
+    "fora": [
+     "Entradas, ferramentas e saídas de cada processo.",
+     "Cálculo de valor agregado e de PERT."
+    ]
+   }
+  },
+  "3": {
+   "titulo": "Gestão da qualidade e por processos",
+   "min": 7,
+   "essencia": [
+    "Qualidade é atender às <b>necessidades de quem usa</b>, com melhoria contínua e foco em <b>valor público</b>.",
+    "Gestão <b>por</b> processos enxerga o fluxo de ponta a ponta, atravessando os departamentos.",
+    "<b>BPM</b> é a disciplina de gestão; <b>BPMN</b> é a notação; <b>BPMS</b> é o sistema.",
+    "Primeiro <b>melhore</b>, depois <b>automatize</b>: robô em processo ruim só acelera o erro."
+   ],
+   "secoes": [
+    [
+     "3.1 Qualidade: ideias e autores",
+     "<div class=\"te-tb\"><table><thead><tr><th>Autor</th><th>Contribuição</th></tr></thead><tbody><tr><td><b>Shewhart</b></td><td>Controle estatístico; origem do ciclo PDCA</td></tr><tr><td><b>Deming</b></td><td>14 pontos; difundiu o <b>PDCA</b></td></tr><tr><td><b>Juran</b></td><td>Trilogia: <b>planejamento, controle e melhoria</b>; adequação ao uso</td></tr><tr><td><b>Crosby</b></td><td><b>Zero defeito</b>; conformidade com os requisitos</td></tr><tr><td><b>Ishikawa</b></td><td>Diagrama de <b>causa e efeito</b>; círculos de qualidade</td></tr><tr><td><b>Feigenbaum</b></td><td>Controle da qualidade <b>total</b></td></tr></tbody></table></div><p>Evolução: <b>inspeção</b> (separa o defeito) → <b>controle estatístico</b> → <b>garantia</b> da qualidade → <b>gestão</b> da qualidade total (todos participam).</p><p><b>PDCA</b>: planejar, fazer, verificar, agir. ⚠️ Treinar as pessoas e executar o plano ficam no <b>D</b>; padronizar o que deu certo e corrigir desvios, no <b>A</b>.</p>",
+     1
+    ],
+    [
+     "Ferramentas da qualidade",
+     "<div class=\"te-tb\"><table><thead><tr><th>Ferramenta</th><th>Para quê</th></tr></thead><tbody><tr><td><b>Ishikawa</b> (espinha de peixe)</td><td>Levantar <b>causas</b></td></tr><tr><td><b>Pareto</b></td><td><b>Priorizar</b>: poucas causas geram a maior parte dos efeitos</td></tr><tr><td><b>Histograma</b></td><td>Ver a <b>distribuição</b> dos dados</td></tr><tr><td><b>Dispersão</b></td><td>Ver a <b>relação</b> entre duas variáveis</td></tr><tr><td><b>Carta de controle</b></td><td>Ver se o processo está <b>estável</b></td></tr><tr><td><b>Folha de verificação</b></td><td><b>Coletar</b> dados</td></tr><tr><td><b>Fluxograma</b></td><td>Mostrar as <b>etapas</b></td></tr></tbody></table></div><p>Também aparecem o <b>5W2H</b> (plano de ação), a matriz <b>GUT</b> (gravidade, urgência, tendência) e o <b>5S</b> (organização do ambiente).</p>",
+     1
+    ],
+    [
+     "Excelência e valor público",
+     "<p>Os modelos de excelência avaliam a organização como um sistema, e não por área. No governo federal, o <b>Modelo de Governança e Gestão Pública (Gestaopublicagov.br)</b> usa sete dimensões: <b>governança; estratégias e planos; sustentabilidade; público-alvo; capital intelectual; processos; valor público</b>.</p><p>⚠️ Na gestão pública, a excelência não se mede por lucro, mas pelo <b>resultado para a sociedade</b>, dentro da legalidade.</p>"
+    ],
+    [
+     "3.2 Processos: conceitos e BPM",
+     "<p><b>Processo</b> é um conjunto de atividades em sequência lógica que transforma entradas em um bem ou serviço de valor para alguém.</p><div class=\"te-tb\"><table><thead><tr><th>Tipo</th><th>Papel</th><th>Exemplo</th></tr></thead><tbody><tr><td><b>Finalístico</b> (primário)</td><td>Entrega valor direto ao usuário</td><td>Analisar a petição do titular</td></tr><tr><td><b>Suporte</b></td><td>Sustenta os demais</td><td>Contratar, gerir pessoas</td></tr><tr><td><b>Gerencial</b></td><td>Direciona e monitora</td><td>Planejar, gerir riscos</td></tr></tbody></table></div><p>Hierarquia: cadeia de valor → <b>macroprocesso → processo → subprocesso → atividade → tarefa</b>.</p><p>Ciclo de melhoria: planejar → <b>analisar</b> (<i>as is</i>, como é) → <b>desenhar</b> (<i>to be</i>, como será) → <b>implantar</b> → <b>monitorar</b>.</p><p>⚠️ O <b>dono do processo</b> responde pelo resultado de ponta a ponta, mesmo que ele passe por vários setores.</p>"
+    ],
+    [
+     "BPMN: ler o desenho",
+     "<div class=\"te-tb\"><table><thead><tr><th>Símbolo</th><th>Nome</th><th>Significa</th></tr></thead><tbody><tr><td>Círculo</td><td><b>Evento</b></td><td>Algo que <b>acontece</b>: início, intermediário, fim</td></tr><tr><td>Retângulo arredondado</td><td><b>Atividade</b></td><td><b>Trabalho</b> feito: tarefa ou subprocesso</td></tr><tr><td>Losango</td><td><b><i>Gateway</i></b></td><td><b>Decisão</b>, divisão ou união do fluxo</td></tr><tr><td>Faixa maior</td><td><b>Piscina</b> (<i>pool</i>)</td><td>Um participante ou processo</td></tr><tr><td>Divisão da piscina</td><td><b>Raia</b> (<i>lane</i>)</td><td>Papel ou setor responsável</td></tr><tr><td>Seta cheia</td><td><b>Fluxo de sequência</b></td><td>Ordem <b>dentro</b> da piscina</td></tr><tr><td>Seta tracejada</td><td><b>Fluxo de mensagem</b></td><td>Comunicação <b>entre</b> piscinas</td></tr></tbody></table></div><p>⚠️ <i>Gateway</i> <b>exclusivo</b> (X): segue um caminho só. <b>Paralelo</b> (+): segue todos. <b>Inclusivo</b> (O): segue um ou mais.</p>",
+     1
+    ],
+    [
+     "Lean, mineração de processos e RPA",
+     "<p><b>Lean</b>: entregar mais valor com menos desperdício. Princípios: <b>valor, fluxo de valor, fluxo contínuo, produção puxada e perfeição</b>. São oito desperdícios: superprodução, estoque, espera, excesso de processamento, defeitos, transporte, movimento e <b>talento mal aproveitado</b>.</p><div class=\"te-tb\"><table><thead><tr><th>Mineração de processos</th><th>Faz o quê</th></tr></thead><tbody><tr><td><b>Descoberta</b></td><td>Desenha o processo real a partir dos registros</td></tr><tr><td><b>Conformidade</b></td><td>Compara o real com o modelo previsto</td></tr><tr><td><b>Melhoria</b></td><td>Usa os dados para aperfeiçoar o modelo</td></tr></tbody></table></div><p>Ela precisa de um <b>registro de eventos</b> com, no mínimo, identificação do caso, atividade e data/hora.</p><p><b>RPA</b>: robô de <i>software</i> que imita cliques e digitação em tarefas <b>repetitivas, estáveis e baseadas em regras</b>. ⚠️ RPA não “pensa” como a IA e <b>não redesenha</b> o processo.</p>",
+     1
+    ],
+    [
+     "3.3 Ferramentas no governo digital",
+     "<p>A Lei do Governo Digital orienta a desburocratizar, digitalizar e simplificar os serviços. <button type=\"button\" class=\"te-l\" data-elaw=\"l14129\" data-eu=\"a3\">📖 Lei 14.129, art. 3º</button></p><ul><li><b>SEI</b>: processo administrativo eletrônico.</li><li><b>gov.br</b>: portal único, conta e assinatura eletrônica.</li><li><b>Interoperabilidade</b>: sistemas trocam dados, e o cidadão não repete documentos.</li><li><b>Painéis</b>: acompanham o desempenho do serviço quase em tempo real.</li></ul>",
+     1
+    ]
+   ],
+   "itens": [
+    [
+     "Na notação BPMN, o losango representa uma atividade do processo.",
+     "E",
+     "O losango é o gateway: controla decisões e desvios."
+    ],
+    [
+     "O diagrama de Pareto auxilia na priorização das causas mais relevantes de um problema.",
+     "C",
+     "Ele ordena as causas por frequência ou efeito."
+    ],
+    [
+     "A automação robótica de processos dispensa a revisão prévia do processo a ser automatizado.",
+     "E",
+     "Automatizar um processo ruim mantém o problema, só que mais rápido."
+    ],
+    [
+     "A mineração de processos do tipo descoberta exige um modelo prévio do processo.",
+     "E",
+     "A descoberta parte só dos registros. Quem usa modelo prévio é a conformidade."
+    ],
+    [
+     "Processos de suporte entregam valor diretamente ao usuário final.",
+     "E",
+     "Esse é o papel dos finalísticos."
+    ]
+   ],
+   "questoes": "Caderno <b>GP 3 - Qualidade e processos</b> (3.101 questões): é o maior da matéria. Faça 40: ferramentas da qualidade, PDCA, tipos de processo, BPM e BPMN. Mineração e RPA quase não têm questões, por isso leia com calma aqui.",
+   "falta": {
+    "ok": "processo, tipos, hierarquia e ciclo de melhoria (guia do IPEDF), dono do processo (guia do MGI), evento, atividade, piscina e raia (comentário de professor do TEC), mineração de processos (Google Cloud), oito desperdícios (Enap), cinco princípios do Lean (FM2S), contribuição dos autores da qualidade (dissertação da USP), tipos de <i>gateway</i> (guia do TRT-15) e dimensões do Gestaopublicagov.br.",
+    "conferir": [
+     "<b>Evolução da qualidade, PDCA e função de cada ferramenta</b>: conteúdo clássico, escrito de memória.",
+     "<b>Desenho das setas</b> (BPMN) e <b>RPA</b>: de memória.",
+     "<b>Exemplos de ferramentas do governo digital</b>: lista minha; o edital não cita nomes."
+    ],
+    "fora": [
+     "Seis Sigma e DMAIC.",
+     "ISO 9001 em detalhe."
+    ]
+   }
+  }
+ },
  "GR": {
   "1": {
    "titulo": "Fundamentos da gestão de riscos",
@@ -295,6 +776,320 @@
     "fora": [
      "Técnicas de causa-raiz, como 5 porquês e Ishikawa.",
      "Dosimetria das sanções da ANPD e termo de ajustamento de conduta."
+    ]
+   }
+  }
+ },
+ "REG": {
+  "1": {
+   "titulo": "O papel regulador do Estado",
+   "min": 8,
+   "essencia": [
+    "Regular é <b>intervir de forma indireta</b>: o Estado não produz, mas define regras, fiscaliza e corrige.",
+    "A justificativa econômica clássica são as <b>falhas de mercado</b>. A justificativa social são os <b>direitos</b> e o interesse público.",
+    "O Estado também erra: são as <b>falhas de governo</b>, e a mais cobrada é a <b>captura</b>.",
+    "<b>Desregular</b> é retirar regras; <b>re-regular</b> é montar um novo conjunto de regras no lugar do antigo."
+   ],
+   "secoes": [
+    [
+     "1.1 Pressupostos, objetivos e instrumentos",
+     "<p>No <b>Estado regulador</b>, a atividade econômica cabe, em regra, à iniciativa privada. O Estado deixa de ser o principal produtor e passa a <b>normatizar, fiscalizar, sancionar e mediar</b>. No Brasil, esse modelo ganhou força nos anos 1990, com a desestatização e a criação das agências.</p><ul><li><b>Pressuposto</b>: o mercado, sozinho, nem sempre chega a um resultado eficiente ou justo.</li><li><b>Objetivos</b>: corrigir falhas, proteger usuários, estimular a concorrência e garantir a qualidade e a continuidade dos serviços.</li><li><b>Instrumentos</b>: controle de preço, de entrada e de qualidade; padrões técnicos; informação obrigatória; incentivos; fiscalização e sanção.</li></ul><p>⚠️ <b>Regulação</b> é mais ampla que <b>regulamentação</b>. Editar a norma é só uma parte de regular.</p>"
+    ],
+    [
+     "1.2 Regulação econômica, social e administrativa",
+     "<div class=\"te-tb\"><table><thead><tr><th>Tipo</th><th>Foco</th><th>Exemplo</th></tr></thead><tbody><tr><td><b>Econômica</b></td><td>Preço, entrada, saída e qualidade em um setor</td><td>Teto de tarifa de energia</td></tr><tr><td><b>Social</b></td><td>Saúde, segurança, meio ambiente, consumidor, privacidade</td><td>Regras de proteção de dados</td></tr><tr><td><b>Administrativa</b></td><td>Formalidades e burocracia do próprio Estado</td><td>Prazos e formulários de licença</td></tr></tbody></table></div><p>⚠️ A regulação da ANPD tem perfil <b>social</b>: protege um direito fundamental em todos os setores, e não o preço de um mercado.</p>",
+     1
+    ],
+    [
+     "Falhas de mercado",
+     "<div class=\"te-tb\"><table><thead><tr><th>Falha</th><th>O que acontece</th><th>Exemplo</th></tr></thead><tbody><tr><td><b>Externalidade</b></td><td>O efeito recai sobre <b>terceiro</b> que não participou da troca, sem compensação</td><td>Poluição (negativa); vacinação (positiva)</td></tr><tr><td><b>Bem público</b></td><td><b>Não rival</b> e <b>não excludente</b>; surge o carona (<i>free rider</i>)</td><td>Defesa nacional</td></tr><tr><td><b>Bem comum</b></td><td><b>Rival</b>, mas <b>não excludente</b>; tende ao uso excessivo</td><td>Estoque de peixes no mar</td></tr><tr><td><b>Assimetria de informação</b></td><td>Um lado sabe mais que o outro</td><td>Vendedor de carro usado</td></tr><tr><td><b>Poder de mercado</b></td><td>Poucos agentes ditam as condições</td><td>Monopólio</td></tr></tbody></table></div><p><b>Rival</b>: o meu uso reduz o seu. <b>Excludente</b>: dá para impedir quem não paga.</p><p>⚠️ “Bem público”, em economia, não é o mesmo que bem do Estado. Um hospital estatal oferece um serviço rival e excludente.</p>"
+    ],
+    [
+     "Seleção adversa × perigo moral",
+     "<div class=\"te-tb\"><table><thead><tr><th></th><th>Seleção adversa</th><th>Perigo moral (risco moral)</th></tr></thead><tbody><tr><td>Momento</td><td><b>Antes</b> do contrato</td><td><b>Depois</b> do contrato</td></tr><tr><td>O que está oculto</td><td>Uma <b>característica</b></td><td>Um <b>comportamento</b></td></tr><tr><td>Exemplo</td><td>Quem sabe que está doente procura mais o plano de saúde</td><td>Quem fez o seguro passa a cuidar menos do carro</td></tr><tr><td>Resposta típica</td><td>Informação, certificação, carência</td><td>Franquia, monitoramento, incentivos</td></tr></tbody></table></div><p>Ligada a isso está a relação <b>agente-principal</b>: a agência (principal) não conhece os custos reais da empresa (agente), que pode usar essa vantagem a seu favor.</p>"
+    ],
+    [
+     "Barreiras de entrada e monopólio natural",
+     "<p><b>Barreira de entrada</b> é o que dificulta a chegada de novos concorrentes: capital inicial alto, custos irrecuperáveis, patentes, licenças, controle de insumos ou de <b>dados</b>.</p><p><b>Monopólio natural</b>: uma única empresa atende o mercado com <b>custo médio menor</b> do que duas ou mais. É típico das redes de água e de transmissão de energia.</p><p>⚠️ No monopólio natural, dividir a empresa pode <b>aumentar</b> o custo. Por isso, regula-se em vez de forçar a concorrência.</p>"
+    ],
+    [
+     "1.3 Falhas de governo e captura",
+     "<p>A intervenção também pode gerar ineficiência: informação insuficiente, custo alto para cumprir as regras, efeitos inesperados e decisões voltadas a interesses particulares.</p><ul><li><b>Teoria do interesse público</b>: o regulador corrige as falhas em benefício da sociedade.</li><li><b>Teoria da captura</b> (Stigler): com o tempo, o regulador passa a servir ao <b>setor regulado</b>.</li><li>A captura <b>não exige corrupção</b>: pode vir da dependência de informação técnica, da troca de cargos entre agência e empresa (<b>porta giratória</b>) ou da pressão política.</li></ul><p>Antídotos: decisão <b>colegiada</b>, mandatos fixos, <b>quarentena</b>, transparência, participação social e AIR.</p>"
+    ],
+    [
+     "Regulação, desregulação e re-regulação",
+     "<div class=\"te-tb\"><table><thead><tr><th>Movimento</th><th>Ideia</th></tr></thead><tbody><tr><td><b>Regulação</b></td><td>Criar e aplicar regras para orientar comportamentos</td></tr><tr><td><b>Desregulação</b></td><td>Desmontar ou reduzir as regras existentes</td></tr><tr><td><b>Re-regulação</b></td><td>Criar um novo sistema de regras, muitas vezes depois de privatizar ou desregular</td></tr></tbody></table></div><p>⚠️ <b>Privatizar não é desregular.</b> No Brasil, a venda de estatais veio acompanhada de <b>mais</b> regulação, pelas agências.</p>"
+    ]
+   ],
+   "itens": [
+    [
+     "A externalidade só justifica a intervenção do Estado quando é negativa.",
+     "E",
+     "A positiva também é falha: sem estímulo, o mercado produz menos do que seria desejável."
+    ],
+    [
+     "Bens comuns são não rivais e não excludentes.",
+     "E",
+     "Essa é a definição de bem público. O bem comum é rival e não excludente."
+    ],
+    [
+     "A seleção adversa decorre de informação oculta antes da celebração do contrato.",
+     "C",
+     "Depois do contrato, o problema é o perigo moral."
+    ],
+    [
+     "A captura do regulador pressupõe a prática de corrupção.",
+     "E",
+     "Pode ocorrer por influência técnica, política ou de carreira, sem crime."
+    ],
+    [
+     "A privatização de um setor implica, necessariamente, a redução da atividade regulatória do Estado.",
+     "E",
+     "É comum que a atividade regulatória aumente: o Estado deixa de produzir e passa a regular."
+    ]
+   ],
+   "questoes": "Abra o caderno <b>REG 1 - Teoria da regulação e falhas de mercado</b>. Priorize externalidades, bens públicos, assimetria e captura. Pule as questões com gráficos e cálculo de equilíbrio: o edital pede <b>conceitos básicos</b>.",
+   "falta": {
+    "ok": "regulação econômica, social e administrativa, captura, agente-principal e monopólio natural (aula e comentários de professores do TEC); bens públicos e bens comuns (comentário do TEC); seleção adversa, perigo moral e barreiras de entrada (material da Capes); desregulação e re-regulação (Revista do Serviço Público, da Enap).",
+    "conferir": [
+     "<b>Regulação da ANPD como “social”</b>: é classificação minha. Não vi esse rótulo em norma.",
+     "<b>Exemplos das tabelas</b>: são meus."
+    ],
+    "fora": [
+     "História detalhada das agências, que fica no tópico 10.",
+     "Gráficos e cálculos de equilíbrio de mercado."
+    ]
+   }
+  },
+  "2": {
+   "titulo": "Lei nº 13.848/2019 (Lei das Agências Reguladoras)",
+   "min": 8,
+   "essencia": [
+    "A ANPD <b>está na lista</b> das agências reguladoras do art. 2º, inciso XII.",
+    "A natureza especial significa <b>ausência de tutela e de subordinação hierárquica</b>, com autonomia e mandato fixo.",
+    "Norma de interesse geral passa por <b>AIR</b> e por <b>consulta pública</b>; a audiência pública é <b>facultativa</b>.",
+    "Quatro instrumentos se encaixam: plano <b>estratégico</b> (4 anos), plano de <b>gestão anual</b>, <b>agenda regulatória</b> e relatório anual."
+   ],
+   "secoes": [
+    [
+     "Quem é agência e o que a torna especial",
+     "<p>São <b>12</b>: Aneel, ANP, Anatel, Anvisa, ANS, ANA, Antaq, ANTT, Ancine, Anac, ANM e <b>ANPD</b>. <button type=\"button\" class=\"te-l\" data-elaw=\"l13848\" data-eu=\"a2\">📖 art. 2º</button></p><p>Características da natureza especial: <button type=\"button\" class=\"te-l\" data-elaw=\"l13848\" data-eu=\"a3\">📖 art. 3º</button></p><ul><li>ausência de <b>tutela</b> ou de <b>subordinação hierárquica</b>;</li><li>autonomia <b>funcional, decisória, administrativa e financeira</b>;</li><li>investidura <b>a termo</b> dos dirigentes e <b>estabilidade</b> durante os mandatos.</li></ul><p>⚠️ A agência continua <b>vinculada</b> a um ministério. O que não existe é a hierarquia.</p><p>As agências também devem ter gestão de riscos, controle interno e <b>programa de integridade</b>. <button type=\"button\" class=\"te-l\" data-elaw=\"l13848\" data-eu=\"a3-p3\">📖 art. 3º, § 3º</button></p>"
+    ],
+    [
+     "Como a agência decide",
+     "<ul><li>Adequação entre <b>meios e fins</b>: nada de obrigação ou sanção além do necessário. <button type=\"button\" class=\"te-l\" data-elaw=\"l13848\" data-eu=\"a4\">📖 art. 4º</button></li><li>Toda decisão indica os <b>pressupostos de fato e de direito</b>, inclusive a de <b>não</b> editar norma. <button type=\"button\" class=\"te-l\" data-elaw=\"l13848\" data-eu=\"a5\">📖 art. 5º</button></li><li>Decisão sobre regulação é <b>colegiada</b>, por <b>maioria absoluta</b>. <button type=\"button\" class=\"te-l\" data-elaw=\"l13848\" data-eu=\"a7\">📖 art. 7º</button></li><li>Pode haver delegação interna, mas o colegiado mantém o <b>direito de reexame</b>. <button type=\"button\" class=\"te-l\" data-elaw=\"l13848\" data-eu=\"a7-p2\">📖 art. 7º, § 2º</button></li><li>As reuniões deliberativas são <b>públicas e gravadas</b>, salvo matéria sigilosa ou de natureza administrativa. <button type=\"button\" class=\"te-l\" data-elaw=\"l13848\" data-eu=\"a8\">📖 art. 8º</button></li></ul>"
+    ],
+    [
+     "AIR: análise de impacto regulatório",
+     "<p>É a avaliação <b>prévia</b> dos efeitos da norma. Vale para ato normativo <b>de interesse geral</b> dos agentes econômicos, consumidores ou usuários. <button type=\"button\" class=\"te-l\" data-elaw=\"l13848\" data-eu=\"a6\">📖 art. 6º</button></p><ul><li>O <b>regulamento</b> define conteúdo, metodologia, obrigatoriedade e <b>dispensa</b>. É o Decreto nº 10.411/2020.</li><li>O <b>regimento interno</b> define como operacionalizar.</li><li>Sem AIR, é preciso publicar ao menos <b>nota técnica</b> ou documento equivalente. <button type=\"button\" class=\"te-l\" data-elaw=\"l13848\" data-eu=\"a6-p5\">📖 art. 6º, § 5º</button></li></ul><p>⚠️ O relatório de AIR <b>subsidia, mas não vincula</b>. A decisão contrária é possível, desde que <b>fundamentada</b> (Decreto nº 10.411/2020, art. 15).</p>"
+    ],
+    [
+     "Consulta pública × audiência pública",
+     "<div class=\"te-tb\"><table><thead><tr><th></th><th>Consulta pública</th><th>Audiência pública</th></tr></thead><tbody><tr><td>Quando</td><td><b>Obrigatória</b> para minuta de norma de interesse geral</td><td><b>Facultativa</b>, por decisão colegiada, em matéria relevante</td></tr><tr><td>Forma</td><td>Contribuições <b>enviadas</b> à agência</td><td>Manifestação <b>oral</b>, em sessão pública</td></tr><tr><td>Prazo</td><td>Mínimo de <b>45 dias</b>, salvo exceções legais</td><td>Divulgação com <b>5 dias úteis</b> de antecedência</td></tr><tr><td>Resposta</td><td>Posicionamento em até <b>30 dias úteis</b> após a deliberação final</td><td>Relatório em até <b>30 dias úteis</b> após o fim</td></tr></tbody></table></div><p><button type=\"button\" class=\"te-l\" data-elaw=\"l13848\" data-eu=\"a9\">📖 art. 9º</button> <button type=\"button\" class=\"te-l\" data-elaw=\"l13848\" data-eu=\"a10\">📖 art. 10</button></p><p>⚠️ As contribuições recebidas na consulta são publicadas em até <b>10 dias úteis</b> depois do fim do prazo.</p>"
+    ],
+    [
+     "Prazos que a banca troca",
+     "<div class=\"te-tb\"><table><thead><tr><th>O quê</th><th>Prazo</th></tr></thead><tbody><tr><td>Pauta da reunião deliberativa</td><td><b>3</b> dias úteis antes</td></tr><tr><td>Ata da reunião</td><td><b>5</b> dias úteis após a aprovação</td></tr><tr><td>Gravação da reunião</td><td><b>15</b> dias úteis após o encerramento</td></tr><tr><td>Plano estratégico no site</td><td><b>10</b> dias úteis após a aprovação</td></tr><tr><td>Aprovação do plano de gestão anual</td><td><b>10</b> dias úteis antes do início da vigência</td></tr><tr><td>Ciência ao Senado, à Câmara e ao TCU</td><td><b>20</b> dias úteis após a aprovação</td></tr></tbody></table></div><p><button type=\"button\" class=\"te-l\" data-elaw=\"l13848\" data-eu=\"a8\">📖 art. 8º</button> <button type=\"button\" class=\"te-l\" data-elaw=\"l13848\" data-eu=\"a17\">📖 art. 17</button> <button type=\"button\" class=\"te-l\" data-elaw=\"l13848\" data-eu=\"a18\">📖 art. 18</button></p>"
+    ],
+    [
+     "Planejamento e prestação de contas",
+     "<ul><li><b>Controle externo</b>: Congresso Nacional, com auxílio do <b>TCU</b>. <button type=\"button\" class=\"te-l\" data-elaw=\"l13848\" data-eu=\"a14\">📖 art. 14</button></li><li><b>Plano estratégico</b>: período <b>quadrienal</b>, compatível com o PPA. <button type=\"button\" class=\"te-l\" data-elaw=\"l13848\" data-eu=\"a17\">📖 art. 17</button></li><li><b>Plano de gestão anual</b>: metas e recursos do ano; alinhado ao estratégico. <button type=\"button\" class=\"te-l\" data-elaw=\"l13848\" data-eu=\"a18\">📖 art. 18</button></li><li><b>Agenda regulatória</b>: temas prioritários a regulamentar; <b>integra</b> o plano de gestão anual. <button type=\"button\" class=\"te-l\" data-elaw=\"l13848\" data-eu=\"a21\">📖 art. 21</button></li><li><b>Relatório anual</b> de atividades: mostra o cumprimento da política do setor e dos planos. <button type=\"button\" class=\"te-l\" data-elaw=\"l13848\" data-eu=\"a15\">📖 art. 15</button></li></ul>"
+    ],
+    [
+     "Ouvidor",
+     "<ul><li>Um por agência, <b>sem subordinação hierárquica</b> e sem acumular funções. <button type=\"button\" class=\"te-l\" data-elaw=\"l13848\" data-eu=\"a22\">📖 art. 22</button></li><li>Escolhido e nomeado pelo <b>Presidente da República</b>, após aprovação do <b>Senado</b>. <button type=\"button\" class=\"te-l\" data-elaw=\"l13848\" data-eu=\"a23\">📖 art. 23</button></li><li>Mandato de <b>3 anos</b>, <b>vedada a recondução</b>.</li><li>Tem acesso a todos os processos; seus relatórios <b>não</b> têm caráter impositivo.</li></ul>"
+    ],
+    [
+     "Articulação com outros órgãos",
+     "<ul><li><b>Concorrência</b>: a agência monitora e <b>comunica</b>; quem aplica a lei de defesa da concorrência é o <b>Cade</b> e os demais órgãos do sistema. <button type=\"button\" class=\"te-l\" data-elaw=\"l13848\" data-eu=\"a26\">📖 art. 26</button> <button type=\"button\" class=\"te-l\" data-elaw=\"l13848\" data-eu=\"a27\">📖 art. 27</button></li><li><b>Outras agências</b>: podem editar atos normativos <b>conjuntos</b>. <button type=\"button\" class=\"te-l\" data-elaw=\"l13848\" data-eu=\"a29\">📖 art. 29</button></li><li><b>TAC</b>: tem força de <b>título executivo extrajudicial</b> e suspende as sanções sobre os fatos ajustados. <button type=\"button\" class=\"te-l\" data-elaw=\"l13848\" data-eu=\"a32\">📖 art. 32</button></li><li><b>Estados, DF e Municípios</b>: podem receber atividades por acordo, mas é <b>vedada a delegação de competência normativa</b>. <button type=\"button\" class=\"te-l\" data-elaw=\"l13848\" data-eu=\"a34-p1\">📖 art. 34, § 1º</button></li></ul>"
+    ]
+   ],
+   "itens": [
+    [
+     "A audiência pública é etapa obrigatória para a edição de ato normativo de interesse geral pela agência.",
+     "E",
+     "Obrigatória é a consulta pública. A audiência é facultativa."
+    ],
+    [
+     "A ausência de subordinação hierárquica afasta o controle externo sobre a agência reguladora.",
+     "E",
+     "O controle externo é do Congresso Nacional, com auxílio do TCU."
+    ],
+    [
+     "A agenda regulatória integra o plano de gestão anual da agência.",
+     "C",
+     "É o que dizem os arts. 18, § 1º, e 21, § 1º."
+    ],
+    [
+     "O ouvidor da agência tem mandato de três anos, admitida uma recondução.",
+     "E",
+     "A recondução é vedada. A exceção é a do sucessor que completa mandato de até 2 anos."
+    ],
+    [
+     "É possível delegar a agência estadual, mediante acordo de cooperação, a edição de normas regulatórias federais.",
+     "E",
+     "A lei veda delegar competência normativa. Fiscalização pode ser descentralizada."
+    ]
+   ],
+   "questoes": "O caderno <b>REG 2 - Lei 13.848</b> é curto: resolva todo. Depois, no app, releia os arts. 6º a 10 e 17 a 23 e marque o que errou.",
+   "falta": {
+    "ok": "todos os artigos citados da Lei nº 13.848/2019, no texto do app, e o art. 15 do Decreto nº 10.411/2020, no Planalto.",
+    "conferir": [],
+    "fora": [
+     "Alterações feitas nas leis de cada agência (arts. 36 a 46).",
+     "Mandato e requisitos dos dirigentes: Lei nº 9.986/2000, no tópico 11 de Direito Administrativo."
+    ]
+   }
+  },
+  "3": {
+   "titulo": "Governança regulatória",
+   "min": 5,
+   "essencia": [
+    "Governança regulatória é <b>como se decide regular</b>: regras, estruturas e relações entre regulador, governo, setor e sociedade.",
+    "Boa governança equilibra <b>autonomia</b> e <b>prestação de contas</b>.",
+    "A OCDE resume o tema em <b>7 princípios</b> para os reguladores.",
+    "No Brasil, a base são a <b>Lei nº 13.848/2019</b>, o <b>Decreto nº 10.411/2020</b> e o <b>Decreto nº 9.203/2017</b>."
+   ],
+   "secoes": [
+    [
+     "O conceito e as duas dimensões",
+     "<p>Regular envolve vários atores. A <b>governança regulatória</b> reúne os mecanismos, as regras e as estruturas que dão sustentação a esse trabalho.</p><div class=\"te-tb\"><table><thead><tr><th>Dimensão</th><th>Pergunta</th><th>Exemplos</th></tr></thead><tbody><tr><td><b>Interna</b></td><td>Como a agência decide e se organiza?</td><td>Colegiado, regimento, AIR, gestão de riscos</td></tr><tr><td><b>Externa</b></td><td>Como ela se relaciona?</td><td>Congresso, ministério, TCU, setor regulado, usuários</td></tr></tbody></table></div><p>⚠️ Não confunda: <b>governança</b> avalia, direciona e monitora; <b>gestão</b> planeja, executa e controla o dia a dia.</p>"
+    ],
+    [
+     "Os 7 princípios da OCDE para reguladores",
+     "<div class=\"te-tb\"><table><thead><tr><th>Princípio</th><th>Em poucas palavras</th></tr></thead><tbody><tr><td><b>Clareza de papéis</b></td><td>Objetivos e competências bem definidos</td></tr><tr><td><b>Prevenção de influência indevida</b> e manutenção da confiança</td><td>Proteção contra captura e pressão</td></tr><tr><td><b>Processo decisório e estrutura do órgão diretor</b></td><td>Colegiado, mandatos, regras de decisão</td></tr><tr><td><b>Prestação de contas e transparência</b></td><td>Explicar o que fez e por quê</td></tr><tr><td><b>Engajamento</b></td><td>Ouvir quem é afetado</td></tr><tr><td><b>Financiamento</b></td><td>Recursos suficientes e previsíveis</td></tr><tr><td><b>Avaliação de desempenho</b></td><td>Medir se a atuação funciona</td></tr></tbody></table></div>",
+     1
+    ],
+    [
+     "Como isso aparece na lei brasileira",
+     "<div class=\"te-tb\"><table><thead><tr><th>Princípio</th><th>Onde está</th></tr></thead><tbody><tr><td>Autonomia</td><td><button type=\"button\" class=\"te-l\" data-elaw=\"l13848\" data-eu=\"a3\">📖 Lei 13.848, art. 3º</button></td></tr><tr><td>Decisão colegiada</td><td><button type=\"button\" class=\"te-l\" data-elaw=\"l13848\" data-eu=\"a7\">📖 art. 7º</button></td></tr><tr><td>Evidências (AIR)</td><td><button type=\"button\" class=\"te-l\" data-elaw=\"l13848\" data-eu=\"a6\">📖 art. 6º</button></td></tr><tr><td>Participação</td><td><button type=\"button\" class=\"te-l\" data-elaw=\"l13848\" data-eu=\"a9\">📖 arts. 9º a 12</button></td></tr><tr><td>Prestação de contas</td><td><button type=\"button\" class=\"te-l\" data-elaw=\"l13848\" data-eu=\"a14\">📖 arts. 14 e 15</button></td></tr><tr><td>Planejamento</td><td><button type=\"button\" class=\"te-l\" data-elaw=\"l13848\" data-eu=\"a17\">📖 arts. 17 a 21</button></td></tr></tbody></table></div><p>No <b>Decreto nº 9.203/2017</b>, a <b>melhoria regulatória</b> é um dos seis princípios da governança pública, ao lado de capacidade de resposta, integridade, confiabilidade, prestação de contas e responsabilidade, e transparência. Os três mecanismos são <b>liderança, estratégia e controle</b>.</p>"
+    ],
+    [
+     "O ciclo regulatório",
+     "<p>A regulação de qualidade não termina na publicação da norma. Uma sequência útil:</p><ol><li><b>Agenda</b>: escolher os temas prioritários.</li><li><b>Problema</b>: entender causas e afetados.</li><li><b>AIR</b>: comparar alternativas, inclusive a de <b>não agir</b>.</li><li><b>Consulta pública</b> e decisão do colegiado.</li><li><b>Implementação</b>, orientação e fiscalização.</li><li><b>Monitoramento e ARR</b>: verificar se funcionou.</li><li><b>Revisão</b> do estoque de normas.</li></ol><p>⚠️ <b>AIR</b> vem <b>antes</b> da norma; <b>ARR</b> (avaliação de resultado regulatório) vem <b>depois</b>.</p>",
+     1
+    ],
+    [
+     "Autonomia não é isolamento",
+     "<p>Autonomia protege a decisão técnica contra a pressão de curto prazo. Ela é <b>compatível</b> com o controle: a agência cumpre a política definida pelos Poderes Legislativo e Executivo e presta contas.</p><p>⚠️ Dois riscos opostos: autonomia sem controle leva ao <b>excesso burocrático</b>; controle político demais leva à <b>captura pelo governo</b>.</p>"
+    ]
+   ],
+   "itens": [
+    [
+     "A governança regulatória limita-se aos procedimentos internos de decisão da agência.",
+     "E",
+     "Inclui a relação com governo, órgãos de controle, setor regulado e sociedade."
+    ],
+    [
+     "A melhoria regulatória é princípio da governança pública federal.",
+     "C",
+     "Decreto nº 9.203/2017, art. 3º, IV."
+    ],
+    [
+     "A autonomia da agência reguladora é incompatível com a prestação de contas ao Congresso Nacional.",
+     "E",
+     "As duas se complementam: a lei prevê autonomia e controle externo."
+    ],
+    [
+     "A avaliação de resultado regulatório é realizada antes da edição da norma, para comparar alternativas.",
+     "E",
+     "Essa é a AIR. A ARR verifica os efeitos da norma já editada."
+    ],
+    [
+     "Entre os princípios da OCDE para a governança de reguladores estão a clareza de papéis e o financiamento.",
+     "C",
+     "Os dois integram a lista de sete princípios."
+    ]
+   ],
+   "questoes": "O caderno <b>REG 3-9 - Governança, AIR e agenda regulatória</b> reúne sete tópicos. Neste momento, faça só as questões de <b>governança e boas práticas regulatórias</b>, umas 15, e deixe AIR e agenda para os próximos tópicos.",
+   "falta": {
+    "ok": "conceito de governança regulatória (Ipea), os 7 princípios da OCDE, Lei nº 13.848/2019 e Decretos nº 9.203/2017 e nº 10.411/2020.",
+    "conferir": [
+     "<b>Nomes dos 7 princípios em português</b>: a tradução é minha, a partir do original em inglês.",
+     "<b>Ciclo regulatório em 7 passos</b>: organização didática minha."
+    ],
+    "fora": [
+     "As recomendações da OCDE de 2012 sobre política regulatória.",
+     "Programas federais de melhoria regulatória e seus selos."
+    ]
+   }
+  },
+  "4": {
+   "titulo": "Intervenções e estratégias regulatórias",
+   "min": 6,
+   "essencia": [
+    "Antes de criar norma, defina o <b>problema</b>. A solução pode ser <b>não normativa</b>, e “não agir” também é uma opção.",
+    "<b>Comando e controle</b>: a regra obriga e pune. <b>Incentivos</b>: a regra estimula.",
+    "<b>Autorregulação</b>: o setor cria e aplica suas regras. <b>Corregulação</b>: o Estado fixa a base, e o setor participa.",
+    "A estratégia deve ser <b>proporcional ao risco</b> e ao comportamento do regulado."
+   ],
+   "secoes": [
+    [
+     "Primeiro, o problema regulatório",
+     "<p>Segundo o guia de AIR do governo federal, o problema pode vir de:</p><ul><li><b>falha de mercado</b>: externalidade, assimetria, poder de mercado;</li><li><b>falha regulatória</b>: a regra existente não funciona ou piora a situação;</li><li><b>falha institucional</b>: competências confusas, sobreposição, captura;</li><li><b>riscos inaceitáveis</b>;</li><li>necessidade de garantir <b>direitos fundamentais</b> ou de atingir objetivos de <b>políticas públicas</b>.</li></ul><p>⚠️ “Falta de norma” <b>não é</b> um problema regulatório: é uma solução disfarçada de problema.</p>"
+    ],
+    [
+     "Escala da intervenção",
+     "<div class=\"te-tb\"><table><thead><tr><th>Estratégia</th><th>Como funciona</th><th>Exemplo</th></tr></thead><tbody><tr><td><b>Não agir</b></td><td>Mantém a situação; serve de linha de base</td><td>Problema que se resolve sozinho</td></tr><tr><td><b>Informação e educação</b></td><td>Reduz a assimetria, sem obrigar</td><td>Campanha, selo de eficiência</td></tr><tr><td><b>Autorregulação</b></td><td>O próprio setor cria e fiscaliza as regras</td><td>Conar, na publicidade</td></tr><tr><td><b>Corregulação</b></td><td>Estado define padrões ou objetivos; o setor detalha e ajuda a aplicar</td><td>Código de conduta reconhecido pelo regulador</td></tr><tr><td><b>Incentivos econômicos</b></td><td>Mudam preços relativos</td><td>Tributo, subsídio, mercado de créditos</td></tr><tr><td><b>Comando e controle</b></td><td>Norma obrigatória, fiscalização e sanção</td><td>Proibição, licença, multa</td></tr></tbody></table></div><p>As cinco primeiras são alternativas ao modelo tradicional, que é o comando e controle.</p>"
+    ],
+    [
+     "Três formas de escrever a norma",
+     "<div class=\"te-tb\"><table><thead><tr><th>Tipo</th><th>O que exige</th><th>Exemplo</th></tr></thead><tbody><tr><td><b>Prescritiva</b></td><td><b>O meio</b>: diz exatamente o que fazer</td><td>Usar o equipamento X</td></tr><tr><td><b>Por desempenho</b></td><td><b>O resultado</b>, com liberdade de meios</td><td>Emitir no máximo Y</td></tr><tr><td><b>Baseada em gestão</b></td><td><b>O processo</b> interno de controle</td><td>Manter programa de governança</td></tr></tbody></table></div><p>A LGPD usa bastante a terceira: relatório de impacto, programa de governança, medidas de segurança. <button type=\"button\" class=\"te-l\" data-elaw=\"lgpd\" data-eu=\"a50\">📖 art. 50</button></p><p>⚠️ A norma por desempenho favorece a <b>inovação</b>, mas exige capacidade de <b>medir</b>.</p>",
+     1
+    ],
+    [
+     "Estratégias mais modernas",
+     "<ul><li><b>Regulação baseada em risco</b>: concentra esforço onde o dano é mais provável ou mais grave.</li><li><b>Regulação responsiva</b>: a resposta sobe ou desce conforme a conduta do regulado (tópico 9).</li><li><b>Regulação por exposição</b>: divulga o desempenho dos regulados para gerar pressão da sociedade.</li><li><b><i>Sandbox</i> regulatório</b>: ambiente experimental, com regras e prazo definidos, para testar inovação sob supervisão.</li><li><b>Soluções comportamentais</b> (<i>nudge</i>): mudam a forma de apresentar a escolha, sem proibir.</li></ul>",
+     1
+    ],
+    [
+     "Regulação de preços",
+     "<div class=\"te-tb\"><table><thead><tr><th>Modelo</th><th>Ideia</th><th>Efeito</th></tr></thead><tbody><tr><td><b>Custo do serviço</b> (taxa de retorno)</td><td>A tarifa cobre os custos e uma remuneração</td><td>Segurança para a empresa; <b>pouco estímulo</b> à eficiência</td></tr><tr><td><b><i>Price cap</i></b> (preço-teto)</td><td>Teto corrigido por índice de preços, com desconto de produtividade</td><td>Estimula a <b>redução de custos</b></td></tr><tr><td><b><i>Yardstick</i></b></td><td>Compara a empresa com outras do setor</td><td>Reduz a assimetria de informação</td></tr></tbody></table></div><p>⚠️ No preço-teto, a empresa pode cortar custos <b>à custa da qualidade</b>. Por isso, ele vem junto com metas de qualidade.</p>"
+    ],
+    [
+     "Como escolher: a AIR",
+     "<p>A AIR compara as alternativas <b>normativas, não normativas e de não ação</b> (Decreto nº 10.411/2020, art. 6º). As metodologias previstas no art. 7º são: <b>multicritério, custo-benefício, custo-efetividade, custo, risco e risco-risco</b>.</p><p>Diferença clássica: no <b>custo-benefício</b>, os dois lados são medidos em dinheiro; no <b>custo-efetividade</b>, compara-se o custo para atingir um <b>mesmo resultado</b>, em unidade física.</p>",
+     1
+    ]
+   ],
+   "itens": [
+    [
+     "A opção de não agir deve ser considerada entre as alternativas para enfrentar o problema regulatório.",
+     "C",
+     "Decreto nº 10.411/2020, art. 6º, VI."
+    ],
+    [
+     "Na autorregulação, o Estado fixa os parâmetros, e o setor apenas os executa.",
+     "E",
+     "Isso se aproxima da corregulação. Na autorregulação, o próprio setor cria as regras."
+    ],
+    [
+     "A norma por desempenho especifica a tecnologia que o regulado deve adotar.",
+     "E",
+     "Ela define o resultado. Quem define o meio é a norma prescritiva."
+    ],
+    [
+     "O regime de preço-teto tende a estimular mais a redução de custos do que o de custo do serviço.",
+     "C",
+     "No teto, a empresa fica com parte do ganho de eficiência."
+    ],
+    [
+     "As metodologias de AIR previstas em decreto federal incluem a análise multicritério e a de custo-efetividade.",
+     "C",
+     "As duas estão no art. 7º do Decreto nº 10.411/2020."
+    ]
+   ],
+   "questoes": "No mesmo caderno <b>REG 3-9</b>, faça as questões de <b>AIR e instrumentos regulatórios</b>. As de preço-teto e tarifa costumam estar no caderno <b>REG 1</b>.",
+   "falta": {
+    "ok": "natureza do problema e alternativas não normativas (guia de AIR do governo federal), comando e controle, corregulação e norma por desempenho (estudo do Ministério da Agricultura), modelos tarifários (aula do TEC) e Decreto nº 10.411/2020.",
+    "conferir": [
+     "<b>Norma prescritiva e baseada em gestão</b>: conceitos de memória.",
+     "<b>Regulação baseada em risco, por exposição, <i>sandbox</i> e <i>nudge</i></b>: conceitos de memória.",
+     "<b>Custo-benefício × custo-efetividade</b>: os nomes estão no decreto, mas a diferença foi escrita de memória."
+    ],
+    "fora": [
+     "Marco legal das startups, que trata do <i>sandbox</i>.",
+     "A pirâmide da regulação responsiva, que fica no tópico 9."
     ]
    }
   }
