@@ -10,7 +10,7 @@ def monta(f):
   g={'L':L,'tb':tb,'ul':ul,'p':p};exec(open(f).read(),g);T,F=g['T'],g['F'];assert set(T)==set(F),f
   for n,x in F.items():
     pre=x.pop('secoes')
-    for a in pre: assert sum(s[0].startswith(a) for s in T[n]['secoes'])==1,(f,n,a)
+    for a in pre: assert a=='' or sum(s[0].startswith(a) for s in T[n]['secoes'])==1,(f,n,a)  # '' marca todas as seções
     for s in T[n]['secoes']:
       if any(s[0].startswith(a) for a in pre): s.append(1)
     T[n]['falta']=x

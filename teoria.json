@@ -803,6 +803,385 @@
    }
   }
  },
+ "CA": {
+  "1": {
+   "titulo": "Princípios e poderes da Administração",
+   "min": 4,
+   "essencia": [
+    "<b>LIMPE</b> vale para a administração <b>direta e indireta</b> de <b>todos</b> os Poderes.",
+    "<b>Supremacia</b> dá prerrogativas; <b>indisponibilidade</b> impõe limites.",
+    "<b>Disciplinar</b> pune quem tem vínculo; <b>polícia</b> limita qualquer um.",
+    "<b>Excesso</b> = competência. <b>Desvio</b> = finalidade."
+   ],
+   "secoes": [
+    [
+     "LIMPE em situações",
+     "<div class=\"te-tb\"><table><thead><tr><th>Princípio</th><th>Como a banca descreve</th></tr></thead><tbody><tr><td><b>Legalidade</b></td><td>Agente só age com <b>autorização</b> legal</td></tr><tr><td><b>Impessoalidade</b></td><td>Placa com <b>nome do prefeito</b> viola; ato é do <b>órgão</b>, e não da pessoa</td></tr><tr><td><b>Moralidade</b></td><td>Ato <b>legal</b>, mas <b>desonesto</b>, é inválido</td></tr><tr><td><b>Publicidade</b></td><td>Divulgar é a <b>regra</b>; sigilo é exceção</td></tr><tr><td><b>Eficiência</b></td><td>Melhor resultado; entrou pela <b>EC nº 19/1998</b></td></tr></tbody></table></div><p><button type=\"button\" class=\"te-l\" data-elaw=\"cf88-adm\" data-eu=\"a37\">📖 CF, art. 37</button> <button type=\"button\" class=\"te-l\" data-elaw=\"cf88-adm\" data-eu=\"a37-p1\">📖 § 1º</button></p><p>⚠️ Publicidade do governo só com caráter <b>educativo, informativo ou de orientação social</b>.</p>"
+    ],
+    [
+     "Princípios que não estão no caput",
+     "<div class=\"te-tb\"><table><thead><tr><th>Princípio</th><th>Palavra-chave</th></tr></thead><tbody><tr><td><b>Autotutela</b></td><td><b>Anula</b> o ilegal, <b>revoga</b> o inconveniente <button type=\"button\" class=\"te-l\" data-elaw=\"l9784\" data-eu=\"a53\">📖 Lei 9.784, art. 53</button></td></tr><tr><td><b>Razoabilidade e proporcionalidade</b></td><td>Sem excesso</td></tr><tr><td><b>Motivação</b></td><td>Fatos <b>e</b> fundamentos</td></tr><tr><td><b>Segurança jurídica</b></td><td>Nova interpretação <b>não retroage</b></td></tr><tr><td><b>Continuidade</b></td><td>Serviço não para</td></tr></tbody></table></div><p>⚠️ Anulação de ato favorável: prazo de <b>5 anos</b>, salvo <b>má-fé</b>. <button type=\"button\" class=\"te-l\" data-elaw=\"l9784\" data-eu=\"a54\">📖 art. 54</button></p>"
+    ],
+    [
+     "Os poderes",
+     "<div class=\"te-tb\"><table><thead><tr><th>Poder</th><th>Serve para</th><th>Exemplo</th></tr></thead><tbody><tr><td><b>Hierárquico</b></td><td>Ordenar, rever, <b>delegar e avocar</b></td><td>Chefe revê ato do subordinado</td></tr><tr><td><b>Disciplinar</b></td><td>Punir servidor e particular <b>com vínculo</b></td><td>Multa à empresa contratada</td></tr><tr><td><b>Regulamentar</b></td><td>Detalhar a lei</td><td>Decreto do Presidente</td></tr><tr><td><b>Polícia</b></td><td>Limitar direitos em favor de todos</td><td>Interdição de restaurante</td></tr></tbody></table></div><p>⚠️ <b>Discricionário</b> e <b>vinculado</b> são o <b>grau de liberdade</b> do agente. Discricionariedade não é arbitrariedade: a lei fixa os limites.</p>",
+     1
+    ],
+    [
+     "Delegar e avocar",
+     "<ul><li>Delega-se <b>parte</b> da competência, mesmo <b>sem subordinação</b>. <button type=\"button\" class=\"te-l\" data-elaw=\"l9784\" data-eu=\"a12\">📖 art. 12</button></li><li><b>Não</b> se delega: ato <b>normativo</b>, decisão de <b>recurso</b>, competência <b>exclusiva</b>. <button type=\"button\" class=\"te-l\" data-elaw=\"l9784\" data-eu=\"a13\">📖 art. 13</button></li><li>Avocar é <b>excepcional, temporário</b> e só de órgão <b>inferior</b>. <button type=\"button\" class=\"te-l\" data-elaw=\"l9784\" data-eu=\"a15\">📖 art. 15</button></li></ul>"
+    ],
+    [
+     "Abuso de poder",
+     "<p><b>Excesso</b>: passou do que podia. <b>Desvio</b>: podia, mas usou para outro <b>fim</b>. Também existe abuso por <b>omissão</b>.</p><p>Resumo mais detalhado nas teorias de Direito Administrativo, tópicos <b>4</b> e <b>5</b>.</p>",
+     1
+    ]
+   ],
+   "itens": [
+    [
+     "O princípio da eficiência não se aplica às empresas estatais.",
+     "E",
+     "O art. 37 alcança toda a administração indireta."
+    ],
+    [
+     "Multa aplicada a restaurante por falta de higiene decorre do poder disciplinar.",
+     "E",
+     "Não há vínculo especial: é poder de polícia."
+    ],
+    [
+     "A Administração pode revogar seus atos por conveniência ou oportunidade.",
+     "C",
+     "É a autotutela; a lei ressalva os direitos adquiridos."
+    ],
+    [
+     "Remover servidor para outra cidade como forma de punição configura excesso de poder.",
+     "E",
+     "É desvio de poder, porque o vício está na finalidade."
+    ],
+    [
+     "A decisão de recurso administrativo pode ser delegada.",
+     "E",
+     "A Lei nº 9.784/1999 proíbe."
+    ]
+   ],
+   "questoes": "Caderno <b>CA 1</b>. Matéria básica e muito cobrada: faça 40 e refaça as erradas no fim da semana.",
+   "falta": {
+    "ok": "Constituição e Lei nº 9.784/1999, no texto do app, conferidos com o Planalto em 22/12/2026.",
+    "conferir": [
+     "<b>Conceitos dos poderes</b>: doutrina, escrita de memória."
+    ],
+    "fora": [
+     "Delegação do poder de polícia e nepotismo (estão em Direito Administrativo 4 e 5).",
+     "Ainda não comparei este resumo com as questões do caderno do TEC."
+    ]
+   }
+  },
+  "2": {
+   "titulo": "Descentralização, desconcentração e órgãos",
+   "min": 3,
+   "essencia": [
+    "Des<b>CO</b>ncentração = <b>C</b>ria <b>Ó</b>rgão. Des<b>CE</b>ntralização = <b>C</b>ria ou usa outra <b>E</b>ntidade.",
+    "Órgão <b>não tem</b> personalidade jurídica.",
+    "Órgão superior: <b>hierarquia</b>. Entidade: <b>vinculação</b> (tutela).",
+    "Autarquia é <b>criada</b> por lei; as demais, <b>autorizadas</b>."
+   ],
+   "secoes": [
+    [
+     "A pergunta que resolve",
+     "<p><b>Surgiu ou entrou outra pessoa jurídica?</b> Se sim, descentralização. Se não, desconcentração.</p><div class=\"te-tb\"><table><thead><tr><th>Situação</th><th>Resposta</th></tr></thead><tbody><tr><td>Ministério cria secretaria</td><td>Desconcentração</td></tr><tr><td>União cria autarquia por lei</td><td>Descentralização por <b>serviços</b></td></tr><tr><td>Estado concede rodovia a empresa</td><td>Descentralização por <b>colaboração</b></td></tr><tr><td>Autarquia cria superintendência</td><td>Desconcentração, <b>dentro</b> da entidade</td></tr></tbody></table></div>"
+    ],
+    [
+     "Órgãos públicos",
+     "<ul><li>Centro de competências, <b>sem personalidade</b> e sem patrimônio próprio.</li><li><b>Teoria do órgão</b> (imputação): o ato do agente é ato da <b>pessoa jurídica</b>.</li><li>Alguns têm <b>capacidade processual</b> para defender suas prerrogativas.</li><li>Na esfera federal, <b>lei</b> cria e extingue órgão; decreto só <b>organiza</b>.</li></ul><div class=\"te-tb\"><table><thead><tr><th>Classificação</th><th>Tipos</th></tr></thead><tbody><tr><td><b>Posição</b></td><td>Independente, autônomo, superior, subalterno</td></tr><tr><td><b>Estrutura</b></td><td>Simples ou composto</td></tr><tr><td><b>Atuação</b></td><td>Singular (um decide) ou colegiado</td></tr></tbody></table></div><p><i>Exemplos:</i> Presidência da República é <b>independente</b>; ministério é <b>autônomo</b>.</p>",
+     1
+    ],
+    [
+     "Entidades da indireta",
+     "<div class=\"te-tb\"><table><thead><tr><th>Entidade</th><th>Personalidade</th><th>Lei</th></tr></thead><tbody><tr><td><b>Autarquia</b></td><td>Direito <b>público</b></td><td><b>Cria</b></td></tr><tr><td><b>Fundação pública</b></td><td>Público ou privado</td><td>Autoriza; <b>lei complementar</b> define áreas</td></tr><tr><td><b>Empresa pública</b></td><td><b>Privado</b>, capital 100% público</td><td>Autoriza</td></tr><tr><td><b>Sociedade de economia mista</b></td><td><b>Privado</b>, capital misto, <b>S.A.</b></td><td>Autoriza</td></tr></tbody></table></div><p><button type=\"button\" class=\"te-l\" data-elaw=\"cf88-adm\" data-eu=\"a37-XIX\">📖 CF, art. 37, XIX</button> ⚠️ <b>Subsidiária</b> também precisa de autorização legislativa. <button type=\"button\" class=\"te-l\" data-elaw=\"cf88-adm\" data-eu=\"a37-XX\">📖 XX</button></p>"
+    ],
+    [
+     "Hierarquia × tutela",
+     "<div class=\"te-tb\"><table><thead><tr><th></th><th>Hierarquia</th><th>Tutela (supervisão)</th></tr></thead><tbody><tr><td><b>Onde</b></td><td><b>Dentro</b> da mesma pessoa</td><td>Direta <b>sobre</b> a indireta</td></tr><tr><td><b>Amplitude</b></td><td>Ampla e <b>permanente</b></td><td>Só nos limites da <b>lei</b></td></tr><tr><td><b>Exemplo</b></td><td>Ministro e secretário</td><td>Ministério da Justiça e ANPD</td></tr></tbody></table></div>",
+     1
+    ],
+    [
+     "Novidade: serviços compartilhados",
+     "<p>Órgãos e entidades <b>poderão</b> criar <b>centros de serviços compartilhados</b> para atividades administrativas, inclusive entre entes e Poderes. É da <b>EC nº 143</b>, de 11/12/2026. <button type=\"button\" class=\"te-l\" data-elaw=\"cf88-adm\" data-eu=\"a37-p19\">📖 art. 37, § 19</button></p>"
+    ]
+   ],
+   "itens": [
+    [
+     "A criação de uma autarquia é exemplo de desconcentração administrativa.",
+     "E",
+     "Surge nova pessoa jurídica: descentralização."
+    ],
+    [
+     "Os órgãos públicos têm personalidade jurídica própria.",
+     "E",
+     "Quem tem é a entidade a que pertencem."
+    ],
+    [
+     "A relação entre ministério e autarquia vinculada é de tutela, e não de hierarquia.",
+     "C",
+     "O controle ocorre nos limites da lei."
+    ],
+    [
+     "A empresa pública é criada diretamente pela lei específica.",
+     "E",
+     "A lei autoriza a instituição."
+    ]
+   ],
+   "questoes": "Caderno <b>CA 2</b>. Faça 30. Se errar a pergunta “surgiu outra pessoa?”, volte à primeira tabela.",
+   "falta": {
+    "ok": "Constituição, no texto do app, conferido com o Planalto em 22/12/2026.",
+    "conferir": [
+     "<b>Órgãos públicos</b> e <b>hierarquia × tutela</b>: doutrina, escrita de memória."
+    ],
+    "fora": [
+     "Terceiro setor e regime das estatais (estão em Direito Administrativo 6).",
+     "Ainda não comparei este resumo com as questões do caderno do TEC."
+    ]
+   }
+  },
+  "3": {
+   "titulo": "Autarquias especiais: Leis nº 13.848/2019 e 15.352/2026",
+   "min": 5,
+   "essencia": [
+    "Agência: <b>sem tutela nem subordinação</b>, com dirigente de mandato fixo.",
+    "A Lei nº 15.352/2026 transformou a <b>Autoridade</b> em <b>Agência</b> e a pôs na lista das agências.",
+    "Decisão regulatória é <b>colegiada</b>, por <b>maioria absoluta</b>.",
+    "Criou-se a carreira: <b>200</b> cargos de Especialista."
+   ],
+   "secoes": [
+    [
+     "O que torna a autarquia “especial”",
+     "<ul><li>Ausência de <b>tutela</b> e de <b>subordinação hierárquica</b>.</li><li>Autonomia <b>funcional, decisória, administrativa e financeira</b>.</li><li>Dirigentes com <b>investidura a termo</b> e estabilidade no mandato.</li></ul><p><button type=\"button\" class=\"te-l\" data-elaw=\"l13848\" data-eu=\"a3\">📖 Lei 13.848, art. 3º</button> São <b>12</b> agências; a ANPD é a do inciso <b>XII</b>. <button type=\"button\" class=\"te-l\" data-elaw=\"l13848\" data-eu=\"a2-XII\">📖 art. 2º, XII</button></p>"
+    ],
+    [
+     "Prazos da Lei nº 13.848/2019",
+     "<div class=\"te-tb\"><table><thead><tr><th>Ato</th><th>Prazo</th></tr></thead><tbody><tr><td>Pauta da reunião</td><td><b>3 dias úteis</b> antes <button type=\"button\" class=\"te-l\" data-elaw=\"l13848\" data-eu=\"a8-p1\">📖 art. 8º, § 1º</button></td></tr><tr><td>Gravação da reunião</td><td>Até <b>15 dias úteis</b> <button type=\"button\" class=\"te-l\" data-elaw=\"l13848\" data-eu=\"a8-p3\">📖 § 3º</button></td></tr><tr><td>Ata</td><td>Até <b>5 dias úteis</b> da aprovação <button type=\"button\" class=\"te-l\" data-elaw=\"l13848\" data-eu=\"a8-p4\">📖 § 4º</button></td></tr><tr><td>Consulta pública</td><td>Mínimo de <b>45 dias</b> <button type=\"button\" class=\"te-l\" data-elaw=\"l13848\" data-eu=\"a9-p2\">📖 art. 9º, § 2º</button></td></tr><tr><td>Aviso de audiência pública</td><td><b>5 dias úteis</b> antes <button type=\"button\" class=\"te-l\" data-elaw=\"l13848\" data-eu=\"a10-p2\">📖 art. 10, § 2º</button></td></tr><tr><td>Plano estratégico</td><td><b>4 anos</b> <button type=\"button\" class=\"te-l\" data-elaw=\"l13848\" data-eu=\"a17\">📖 art. 17</button></td></tr><tr><td>Ouvidor</td><td>Mandato de <b>3 anos</b>, sem recondução <button type=\"button\" class=\"te-l\" data-elaw=\"l13848\" data-eu=\"a23-p1\">📖 art. 23, § 1º</button></td></tr></tbody></table></div><p>⚠️ <b>Consulta</b> é por escrito e obrigatória para norma de interesse geral. <b>Audiência</b> é oral e facultativa.</p><p>⚠️ Controle <b>externo</b>: Congresso, com auxílio do <b>TCU</b>. <button type=\"button\" class=\"te-l\" data-elaw=\"l13848\" data-eu=\"a14\">📖 art. 14</button></p>"
+    ],
+    [
+     "O que fez a Lei nº 15.352/2026",
+     "<ul><li>Alterou a <b>LGPD</b>, que passou a tratar da <b>Agência</b> Nacional de Proteção de Dados. <button type=\"button\" class=\"te-l\" data-elaw=\"l15352\" data-eu=\"a1\">📖 art. 1º</button></li><li>Incluiu a ANPD na <b>Lei das Agências</b>. <button type=\"button\" class=\"te-l\" data-elaw=\"l15352\" data-eu=\"a8\">📖 art. 8º</button></li><li>Transformou <b>797</b> cargos vagos em <b>200</b> de Especialista e <b>18</b> comissões e funções, <b>sem aumento de despesa</b>. <button type=\"button\" class=\"te-l\" data-elaw=\"l15352\" data-eu=\"a9\">📖 art. 9º</button> <button type=\"button\" class=\"te-l\" data-elaw=\"l15352\" data-eu=\"a9-pu\">📖 parágrafo único</button></li><li>Passou acervo, direitos e obrigações à Agência, que é <b>sucessora</b>. <button type=\"button\" class=\"te-l\" data-elaw=\"l15352\" data-eu=\"a15\">📖 art. 15</button> <button type=\"button\" class=\"te-l\" data-elaw=\"l15352\" data-eu=\"a15-pu\">📖 parágrafo único</button></li><li>Revogou a <b>MP nº 1.319/2025</b>. <button type=\"button\" class=\"te-l\" data-elaw=\"l15352\" data-eu=\"a20\">📖 art. 20</button></li></ul>"
+    ],
+    [
+     "Dirigentes: regra nova e transição",
+     "<ul><li>Mandatos <b>em curso</b>: mantidos até o fim. <button type=\"button\" class=\"te-l\" data-elaw=\"l15352\" data-eu=\"a12\">📖 art. 12</button></li><li>Nomeações seguintes: seguem a Lei nº <b>9.986</b>, a <b>LGPD</b> e a Lei nº 13.848. <button type=\"button\" class=\"te-l\" data-elaw=\"l15352\" data-eu=\"a12\">📖 art. 12</button></li><li>Mandatos <b>não coincidentes</b>, com transição. <button type=\"button\" class=\"te-l\" data-elaw=\"l15352\" data-eu=\"a17\">📖 art. 17</button></li></ul><p>⚠️ A LGPD ainda diz <b>4 anos</b> <button type=\"button\" class=\"te-l\" data-elaw=\"lgpd\" data-eu=\"a55d-p3\">📖 art. 55-D, § 3º</button>; a Lei nº 9.986 diz <b>5 anos</b>, sem recondução <button type=\"button\" class=\"te-l\" data-elaw=\"l9986\" data-eu=\"a6\">📖 art. 6º</button>. Responda conforme a lei citada no enunciado.</p>"
+    ],
+    [
+     "Agência reguladora × executiva",
+     "<div class=\"te-tb\"><table><thead><tr><th></th><th>Reguladora</th><th>Executiva</th></tr></thead><tbody><tr><td><b>É</b></td><td><b>Autarquia especial</b>, criada assim</td><td><b>Qualificação</b> de autarquia ou fundação já existente</td></tr><tr><td><b>Requer</b></td><td>Lei</td><td>Plano estratégico e <b>contrato de gestão</b></td></tr><tr><td><b>Exemplo</b></td><td>ANPD, Anatel</td><td>Inmetro</td></tr></tbody></table></div>",
+     1
+    ]
+   ],
+   "itens": [
+    [
+     "A ANPD integra o rol de agências reguladoras da Lei nº 13.848/2019.",
+     "C",
+     "Art. 2º, XII, incluído pela Lei nº 15.352/2026."
+    ],
+    [
+     "A Lei nº 15.352/2026 encerrou imediatamente os mandatos dos diretores da ANPD.",
+     "E",
+     "Foram mantidos até o término original."
+    ],
+    [
+     "A consulta pública das agências tem duração mínima de 30 dias.",
+     "E",
+     "São 45 dias, em regra."
+    ],
+    [
+     "A criação dos cargos de Especialista da ANPD ocorreu por transformação de cargos vagos, sem aumento de despesa.",
+     "C",
+     "Art. 9º da Lei nº 15.352/2026."
+    ],
+    [
+     "O ouvidor da agência é subordinado ao Diretor-Presidente.",
+     "E",
+     "Atua sem subordinação hierárquica."
+    ]
+   ],
+   "questoes": "Caderno <b>CA 3</b>. Junte com a teoria <b>REG 2</b>, que detalha a Lei nº 13.848/2019.",
+   "falta": {
+    "ok": "Leis nº 13.848/2019, 15.352/2026, 9.986/2000 e LGPD, no texto do app, conferidas com o Planalto em 22/12/2026.",
+    "conferir": [
+     "<b>Agência executiva</b>: escrita de memória; a lei dela não está no app."
+    ],
+    "fora": [
+     "Defesa da concorrência e delegação a agências estaduais (arts. 25 a 35).",
+     "Ainda não comparei este resumo com as questões do caderno do TEC."
+    ]
+   }
+  },
+  "4": {
+   "titulo": "Organização do Estado e competências da União",
+   "min": 5,
+   "essencia": [
+    "Entes <b>autônomos</b>: União, Estados, DF e Municípios. <b>Território não é ente</b>.",
+    "Só a <b>República</b> é soberana; a União é autônoma.",
+    "Art. 21: União <b>executa</b>. Art. 22: União <b>legisla</b>. Art. 23: <b>todos executam</b>. Art. 24: <b>legislam juntos</b>.",
+    "<b>Município</b> não está no art. 24."
+   ],
+   "secoes": [
+    [
+     "O Estado federal brasileiro",
+     "<ul><li>Forma de <b>Estado</b>: federação. Forma de <b>governo</b>: república. Sistema: presidencialismo.</li><li>União <b>indissolúvel</b>: não há direito de <b>secessão</b>.</li><li>Forma federativa é <b>cláusula pétrea</b>.</li><li>Origem por <b>desagregação</b>: era Estado unitário e se dividiu.</li></ul><p>Autonomia = auto-<b>organização</b>, auto<b>governo</b>, auto<b>administração</b> e auto<b>legislação</b>.</p><p>⚠️ <b>Brasília</b> é a Capital Federal, e não o “Distrito Federal”. <button type=\"button\" class=\"te-l\" data-elaw=\"cf88-adm\" data-eu=\"a18-p1\">📖 art. 18, § 1º</button></p>",
+     1
+    ],
+    [
+     "Mudar o mapa",
+     "<div class=\"te-tb\"><table><thead><tr><th>O quê</th><th>Exige</th></tr></thead><tbody><tr><td><b>Estados</b>: incorporar, dividir, desmembrar</td><td><b>Plebiscito</b> da população interessada + <b>lei complementar</b> do Congresso <button type=\"button\" class=\"te-l\" data-elaw=\"cf88-adm\" data-eu=\"a18-p3\">📖 § 3º</button></td></tr><tr><td><b>Municípios</b>: criar, fundir, desmembrar</td><td><b>Lei estadual</b>, no período de <b>lei complementar federal</b>, com Estudo de Viabilidade <b>antes</b> do <b>plebiscito</b> <button type=\"button\" class=\"te-l\" data-elaw=\"cf88-adm\" data-eu=\"a18-p4\">📖 § 4º</button></td></tr><tr><td><b>Territórios</b>: criar, transformar em Estado</td><td><b>Lei complementar</b> <button type=\"button\" class=\"te-l\" data-elaw=\"cf88-adm\" data-eu=\"a18-p2\">📖 § 2º</button></td></tr></tbody></table></div><p>⚠️ É <b>plebiscito</b> (antes), e não referendo (depois).</p>"
+    ],
+    [
+     "Vedações a todos (art. 19)",
+     "<p><b>1.</b> Estabelecer, subvencionar ou embaraçar cultos, ou manter aliança, salvo <b>colaboração de interesse público</b>; <b>2.</b> recusar fé a <b>documento público</b>; <b>3.</b> criar <b>distinção entre brasileiros</b>. <button type=\"button\" class=\"te-l\" data-elaw=\"cf88-adm\" data-eu=\"a19\">📖 art. 19</button></p>"
+    ],
+    [
+     "As quatro competências",
+     "<div class=\"te-tb\"><table><thead><tr><th>Artigo</th><th>Tipo</th><th>Verbo</th><th>Delega?</th></tr></thead><tbody><tr><td><button type=\"button\" class=\"te-l\" data-elaw=\"cf88-adm\" data-eu=\"a21\">📖 21</button></td><td><b>Exclusiva</b> da União</td><td>Executar</td><td><b>Não</b></td></tr><tr><td><button type=\"button\" class=\"te-l\" data-elaw=\"cf88-adm\" data-eu=\"a22\">📖 22</button></td><td><b>Privativa</b> da União</td><td>Legislar</td><td>Sim, aos <b>Estados</b>, por <b>lei complementar</b>, sobre questões <b>específicas</b> <button type=\"button\" class=\"te-l\" data-elaw=\"cf88-adm\" data-eu=\"a22-pu\">📖 parágrafo único</button></td></tr><tr><td><button type=\"button\" class=\"te-l\" data-elaw=\"cf88-adm\" data-eu=\"a23\">📖 23</button></td><td><b>Comum</b> a todos</td><td>Executar (zelar, proteger, cuidar)</td><td>—</td></tr><tr><td><button type=\"button\" class=\"te-l\" data-elaw=\"cf88-adm\" data-eu=\"a24\">📖 24</button></td><td><b>Concorrente</b>: União, Estados e DF</td><td>Legislar</td><td>—</td></tr></tbody></table></div><p>⚠️ <b>Dados pessoais</b>: organizar e fiscalizar está no <b>21, XXVI</b>; legislar, no <b>22, XXX</b>.</p>"
+    ],
+    [
+     "Concorrente: as quatro regras",
+     "<ul><li>União faz normas <b>gerais</b>. <button type=\"button\" class=\"te-l\" data-elaw=\"cf88-adm\" data-eu=\"a24-p1\">📖 § 1º</button></li><li>Estado <b>suplementa</b>. <button type=\"button\" class=\"te-l\" data-elaw=\"cf88-adm\" data-eu=\"a24-p2\">📖 § 2º</button></li><li>Sem lei federal, o Estado legisla <b>plenamente</b>. <button type=\"button\" class=\"te-l\" data-elaw=\"cf88-adm\" data-eu=\"a24-p3\">📖 § 3º</button></li><li>Lei federal posterior <b>suspende a eficácia</b> da estadual, no que for contrária. <button type=\"button\" class=\"te-l\" data-elaw=\"cf88-adm\" data-eu=\"a24-p4\">📖 § 4º</button></li></ul><p>⚠️ <b>Suspende</b>, e não <b>revoga</b>.</p>"
+    ],
+    [
+     "Pares que a banca troca",
+     "<div class=\"te-tb\"><table><thead><tr><th>Privativa (22)</th><th>Concorrente (24)</th></tr></thead><tbody><tr><td>Direito <b>civil, penal, processual, trabalho</b></td><td>Direito <b>tributário, financeiro, econômico, urbanístico, penitenciário</b></td></tr><tr><td><b>Seguridade social</b></td><td><b>Previdência social</b>, defesa da saúde</td></tr><tr><td><b>Diretrizes e bases</b> da educação</td><td><b>Educação</b>, ensino, cultura</td></tr><tr><td>Direito <b>processual</b></td><td><b>Procedimentos</b> em matéria processual</td></tr><tr><td><b>Trânsito</b> e transporte</td><td><b>Consumo</b>, meio ambiente</td></tr></tbody></table></div>"
+    ],
+    [
+     "Bens da União e novidade de 2026",
+     "<p>Bens: <b>mar territorial</b>, terrenos de <b>marinha</b>, recursos <b>minerais</b>, potenciais de energia <b>hidráulica</b>, terras <b>indígenas</b>, rios que banham <b>mais de um Estado</b>. <button type=\"button\" class=\"te-l\" data-elaw=\"cf88-adm\" data-eu=\"a20\">📖 art. 20</button> Faixa de fronteira: até <b>150 km</b>. <button type=\"button\" class=\"te-l\" data-elaw=\"cf88-adm\" data-eu=\"a20-p2\">📖 § 2º</button></p><p>⚠️ <b>EC nº 142</b>, de 3/12/2026 (segurança pública):</p><ul><li>Normas gerais de <b>inteligência</b>: privativa da União. <button type=\"button\" class=\"te-l\" data-elaw=\"cf88-adm\" data-eu=\"a22-XXXI\">📖 22, XXXI</button></li><li>Conselhos e planos de <b>segurança pública</b>: comum. <button type=\"button\" class=\"te-l\" data-elaw=\"cf88-adm\" data-eu=\"a23-XIV\">📖 23, XIV</button> <button type=\"button\" class=\"te-l\" data-elaw=\"cf88-adm\" data-eu=\"a23-XV\">📖 XV</button></li><li><b>Segurança pública e defesa social</b>: concorrente. <button type=\"button\" class=\"te-l\" data-elaw=\"cf88-adm\" data-eu=\"a24-XVII\">📖 24, XVII</button></li></ul>"
+    ]
+   ],
+   "itens": [
+    [
+     "Os Territórios Federais são entes federativos autônomos.",
+     "E",
+     "Integram a União."
+    ],
+    [
+     "A União pode autorizar, por lei ordinária, que os Estados legislem sobre matéria de sua competência privativa.",
+     "E",
+     "Exige-se lei complementar."
+    ],
+    [
+     "A lei federal superveniente sobre normas gerais revoga a lei estadual contrária.",
+     "E",
+     "Suspende a eficácia, no que for contrária."
+    ],
+    [
+     "Compete privativamente à União legislar sobre proteção e tratamento de dados pessoais.",
+     "C",
+     "Art. 22, XXX."
+    ],
+    [
+     "A criação de Município depende de plebiscito posterior à lei estadual.",
+     "E",
+     "A consulta é prévia."
+    ]
+   ],
+   "questoes": "Caderno <b>CA 4</b>. Faça 40. Memorize pelos <b>verbos</b>: verbo de ação é 21 ou 23; “legislar” é 22 ou 24.",
+   "falta": {
+    "ok": "Constituição, no texto do app, conferido com o Planalto em 22/12/2026.",
+    "conferir": [
+     "<b>Características da federação</b> (cláusula pétrea, desagregação, autonomia): arts. 1º e 60 e doutrina, escritos de memória, porque não estão no app."
+    ],
+    "fora": [
+     "Competências de Estados, DF e Municípios (arts. 25 a 32) e intervenção (arts. 34 a 36): o edital só pede a <b>União</b>.",
+     "Ainda não comparei este resumo com as questões do caderno do TEC."
+    ]
+   }
+  },
+  "5": {
+   "titulo": "Administração pública e servidores na Constituição",
+   "min": 6,
+   "essencia": [
+    "Concurso: até <b>2 anos</b>, prorrogável <b>uma vez</b>.",
+    "Estado responde de forma <b>objetiva</b>; o agente, por <b>dolo ou culpa</b>.",
+    "Estabilidade: <b>3 anos</b> + avaliação especial, só em cargo <b>efetivo</b>.",
+    "Professor pode acumular com cargo de <b>qualquer natureza</b> (EC nº 138/2025)."
+   ],
+   "secoes": [
+    [
+     "Ingresso",
+     "<ul><li>Cargos acessíveis a brasileiros e a <b>estrangeiros</b>, na forma da lei. <button type=\"button\" class=\"te-l\" data-elaw=\"cf88-adm\" data-eu=\"a37-I\">📖 I</button></li><li><b>Concurso</b> para cargo e emprego, exceto comissão. <button type=\"button\" class=\"te-l\" data-elaw=\"cf88-adm\" data-eu=\"a37-II\">📖 II</button></li><li>Validade e prorrogação. <button type=\"button\" class=\"te-l\" data-elaw=\"cf88-adm\" data-eu=\"a37-III\">📖 III</button> <button type=\"button\" class=\"te-l\" data-elaw=\"cf88-adm\" data-eu=\"a37-IV\">📖 IV</button></li><li><b>Função de confiança</b>: só <b>efetivos</b>. <b>Comissão</b>: percentual mínimo de carreira. Ambas: <b>direção, chefia e assessoramento</b>. <button type=\"button\" class=\"te-l\" data-elaw=\"cf88-adm\" data-eu=\"a37-V\">📖 V</button></li><li>Vagas para pessoa com <b>deficiência</b>. <button type=\"button\" class=\"te-l\" data-elaw=\"cf88-adm\" data-eu=\"a37-VIII\">📖 VIII</button></li><li><b>Temporário</b>: necessidade temporária de <b>excepcional interesse público</b>. <button type=\"button\" class=\"te-l\" data-elaw=\"cf88-adm\" data-eu=\"a37-IX\">📖 IX</button></li></ul><p>⚠️ Desrespeitar concurso ou prazo gera <b>nulidade</b> e punição da autoridade. <button type=\"button\" class=\"te-l\" data-elaw=\"cf88-adm\" data-eu=\"a37-p2\">📖 § 2º</button></p>"
+    ],
+    [
+     "Remuneração",
+     "<ul><li>Só por <b>lei específica</b>; revisão geral <b>anual</b>. <button type=\"button\" class=\"te-l\" data-elaw=\"cf88-adm\" data-eu=\"a37-X\">📖 X</button></li><li><b>Teto</b>: subsídio de ministro do STF. <button type=\"button\" class=\"te-l\" data-elaw=\"cf88-adm\" data-eu=\"a37-XI\">📖 XI</button></li><li>Fora do teto: só <b>indenizações</b> previstas em <b>lei ordinária nacional</b>. <button type=\"button\" class=\"te-l\" data-elaw=\"cf88-adm\" data-eu=\"a37-p11\">📖 § 11</button></li><li><b>Vedada</b> vinculação ou equiparação. <button type=\"button\" class=\"te-l\" data-elaw=\"cf88-adm\" data-eu=\"a37-XIII\">📖 XIII</button></li><li>Estatal só entra no teto se receber dinheiro público para <b>pessoal ou custeio</b>. <button type=\"button\" class=\"te-l\" data-elaw=\"cf88-adm\" data-eu=\"a37-p9\">📖 § 9º</button></li></ul><p>⚠️ <b>Novo (EC nº 143, de 11/12/2026)</b>: <b>todo</b> valor pago a agente público deve aparecer, de forma <b>individualizada</b>, no portal do ente e em <b>portal nacional</b> gerido pela União. <button type=\"button\" class=\"te-l\" data-elaw=\"cf88-adm\" data-eu=\"a37-XA\">📖 X-A</button></p>"
+    ],
+    [
+     "Acumulação",
+     "<p>Regra: <b>proibida</b>, inclusive em estatais e subsidiárias. <button type=\"button\" class=\"te-l\" data-elaw=\"cf88-adm\" data-eu=\"a37-XVII\">📖 XVII</button> Exceções, com <b>compatibilidade de horários</b> e respeito ao teto: <button type=\"button\" class=\"te-l\" data-elaw=\"cf88-adm\" data-eu=\"a37-XVI\">📖 XVI</button></p><ul><li>Dois de <b>professor</b>.</li><li>Um de professor com outro de <b>qualquer natureza</b>. <button type=\"button\" class=\"te-l\" data-elaw=\"cf88-adm\" data-eu=\"a37-XVI-b\">📖 b</button></li><li>Dois de profissional de <b>saúde</b> com profissão regulamentada.</li></ul><p>⚠️ Questão antiga diz “técnico ou científico”: mudou em 2025.</p>"
+    ],
+    [
+     "Responsabilidade e improbidade",
+     "<ul><li>Pessoa de direito público <b>e</b> privada que presta <b>serviço público</b>: responsabilidade <b>objetiva</b>, com regresso. <button type=\"button\" class=\"te-l\" data-elaw=\"cf88-adm\" data-eu=\"a37-p6\">📖 § 6º</button></li><li>Improbidade: <b>suspensão</b> dos direitos políticos, <b>perda</b> da função, <b>indisponibilidade</b> de bens e <b>ressarcimento</b>. <button type=\"button\" class=\"te-l\" data-elaw=\"cf88-adm\" data-eu=\"a37-p4\">📖 § 4º</button></li></ul><p>⚠️ <b>Suspensão</b>, e não cassação, dos direitos políticos.</p>"
+    ],
+    [
+     "Mandato eletivo (art. 38)",
+     "<div class=\"te-tb\"><table><thead><tr><th>Mandato</th><th>Cargo</th><th>Remuneração</th></tr></thead><tbody><tr><td>Federal, estadual, distrital</td><td>Afasta <button type=\"button\" class=\"te-l\" data-elaw=\"cf88-adm\" data-eu=\"a38-I\">📖 I</button></td><td>Do mandato</td></tr><tr><td><b>Prefeito</b></td><td>Afasta <button type=\"button\" class=\"te-l\" data-elaw=\"cf88-adm\" data-eu=\"a38-II\">📖 II</button></td><td><b>Escolhe</b></td></tr><tr><td><b>Vereador</b>, horário <b>compatível</b></td><td>Fica <button type=\"button\" class=\"te-l\" data-elaw=\"cf88-adm\" data-eu=\"a38-III\">📖 III</button></td><td><b>As duas</b></td></tr><tr><td>Vereador, horário incompatível</td><td>Afasta</td><td><b>Escolhe</b></td></tr></tbody></table></div><p>Tempo conta para tudo, <b>exceto promoção por merecimento</b>. <button type=\"button\" class=\"te-l\" data-elaw=\"cf88-adm\" data-eu=\"a38-IV\">📖 IV</button></p>"
+    ],
+    [
+     "Regime e subsídio (art. 39)",
+     "<ul><li><b>Subsídio</b> em parcela única: membro de Poder, detentor de mandato, ministros e secretários. <button type=\"button\" class=\"te-l\" data-elaw=\"cf88-adm\" data-eu=\"a39-p4\">📖 § 4º</button></li><li><b>Proibido incorporar</b> vantagem temporária ou de função e comissão. <button type=\"button\" class=\"te-l\" data-elaw=\"cf88-adm\" data-eu=\"a39-p9\">📖 § 9º</button></li><li>O <i>caput</i> atual <b>não obriga</b> mais o <b>regime jurídico único</b>: o STF validou a mudança em <b>2024</b> (ADI 2.135), sem alcançar os vínculos já existentes. <button type=\"button\" class=\"te-l\" data-elaw=\"cf88-adm\" data-eu=\"a39\">📖 art. 39</button></li></ul>",
+     1
+    ],
+    [
+     "Previdência (art. 40)",
+     "<ul><li>Só para cargo <b>efetivo</b>; caráter <b>contributivo e solidário</b>. <button type=\"button\" class=\"te-l\" data-elaw=\"cf88-adm\" data-eu=\"a40\">📖 art. 40</button></li><li>União, voluntária: <b>62</b> anos (mulher) e <b>65</b> (homem). <button type=\"button\" class=\"te-l\" data-elaw=\"cf88-adm\" data-eu=\"a40-p1-III\">📖 § 1º, III</button></li><li>Compulsória: 70 ou <b>75</b>, na forma de lei complementar. <button type=\"button\" class=\"te-l\" data-elaw=\"cf88-adm\" data-eu=\"a40-p1-II\">📖 II</button></li><li>Só <b>comissionado</b>, temporário ou empregado: <b>regime geral</b>. <button type=\"button\" class=\"te-l\" data-elaw=\"cf88-adm\" data-eu=\"a40-p13\">📖 § 13</button></li></ul>"
+    ],
+    [
+     "Estabilidade (art. 41)",
+     "<p><b>3 anos</b> de efetivo exercício + <b>avaliação especial</b> por comissão. <button type=\"button\" class=\"te-l\" data-elaw=\"cf88-adm\" data-eu=\"a41\">📖 art. 41</button> <button type=\"button\" class=\"te-l\" data-elaw=\"cf88-adm\" data-eu=\"a41-p4\">📖 § 4º</button></p><p>Perde o cargo por: sentença <b>transitada em julgado</b>; <b>processo administrativo</b>; <b>avaliação periódica</b>, com lei complementar. <button type=\"button\" class=\"te-l\" data-elaw=\"cf88-adm\" data-eu=\"a41-p1\">📖 § 1º</button></p><div class=\"te-tb\"><table><thead><tr><th>Fato</th><th>Consequência</th></tr></thead><tbody><tr><td>Demissão <b>invalidada</b></td><td><b>Reintegração</b>; o ocupante estável é <b>reconduzido</b> <button type=\"button\" class=\"te-l\" data-elaw=\"cf88-adm\" data-eu=\"a41-p2\">📖 § 2º</button></td></tr><tr><td>Cargo <b>extinto</b></td><td><b>Disponibilidade</b>, com remuneração <b>proporcional</b> <button type=\"button\" class=\"te-l\" data-elaw=\"cf88-adm\" data-eu=\"a41-p3\">📖 § 3º</button></td></tr></tbody></table></div>"
+    ]
+   ],
+   "itens": [
+    [
+     "O servidor eleito vereador, havendo compatibilidade de horários, acumula as duas remunerações.",
+     "C",
+     "Art. 38, III."
+    ],
+    [
+     "A função de confiança pode ser exercida por pessoa sem vínculo com a Administração.",
+     "E",
+     "É exclusiva de servidor efetivo."
+    ],
+    [
+     "A acumulação de um cargo de professor só é permitida com outro técnico ou científico.",
+     "E",
+     "Desde a EC nº 138/2025, com outro de qualquer natureza."
+    ],
+    [
+     "O ocupante exclusivo de cargo em comissão vincula-se ao regime geral de previdência.",
+     "C",
+     "Art. 40, § 13."
+    ],
+    [
+     "Atos de improbidade importam a cassação dos direitos políticos.",
+     "E",
+     "A Constituição prevê suspensão."
+    ],
+    [
+     "Extinto o cargo, o servidor estável fica em disponibilidade com remuneração integral.",
+     "E",
+     "A remuneração é proporcional ao tempo de serviço."
+    ]
+   ],
+   "questoes": "Caderno <b>CA 5</b>. Faça 50, separando arts. 37, 38 a 40 e 41. Confira o ano das questões sobre acumulação e regime único.",
+   "falta": {
+    "ok": "Constituição, no texto do app, conferido com o Planalto em 22/12/2026. Inclui as Emendas nº 138/2025, 140, 142 e 143/2026.",
+    "conferir": [
+     "<b>ADI 2.135</b> (regime único): decisão do STF escrita de memória."
+    ],
+    "fora": [
+     "Militares, adicional de penosidade e direitos sociais do art. 7º.",
+     "Ainda não comparei este resumo com as questões do caderno do TEC."
+    ]
+   }
+  }
+ },
  "ETICA": {
   "1": {
    "titulo": "Fundamentos da ética pública (Decreto nº 1.171/1994)",
@@ -1814,6 +2193,553 @@
     "fora": [
      "Técnicas de causa-raiz, como 5 porquês e Ishikawa.",
      "Dosimetria das sanções da ANPD e termo de ajustamento de conduta."
+    ]
+   }
+  }
+ },
+ "LP": {
+  "1": {
+   "titulo": "Compreensão e interpretação de textos",
+   "min": 3,
+   "essencia": [
+    "<b>Compreender</b> é achar o que <b>está escrito</b>. <b>Interpretar</b> é <b>concluir</b> a partir dele.",
+    "A resposta está no <b>texto</b>, e não na sua opinião.",
+    "Erros típicos: <b>extrapolar, reduzir, contradizer</b>.",
+    "Desconfie de <b>sempre, nunca, somente, todos</b>."
+   ],
+   "secoes": [
+    [
+     "Leia o comando primeiro",
+     "<div class=\"te-tb\"><table><thead><tr><th>O comando diz</th><th>Você faz</th></tr></thead><tbody><tr><td>“Segundo o texto”, “o autor afirma”</td><td><b>Localiza</b> a informação</td></tr><tr><td>“Infere-se”, “depreende-se”, “conclui-se”</td><td><b>Deduz</b>, com apoio no texto</td></tr><tr><td>“O texto tem como ideia central”</td><td>Resume em <b>uma frase</b></td></tr></tbody></table></div><p>⚠️ Inferência certa é a que o texto <b>obriga</b> você a aceitar, e não a que apenas parece possível.</p>",
+     1
+    ],
+    [
+     "Os três erros plantados",
+     "<div class=\"te-tb\"><table><thead><tr><th>Erro</th><th>O que faz</th><th>Exemplo com “Muitos usuários ignoram os termos de uso”</th></tr></thead><tbody><tr><td><b>Extrapolação</b></td><td>Vai <b>além</b></td><td>“Usuários ignoram os termos por preguiça”</td></tr><tr><td><b>Redução</b></td><td>Fica com <b>parte</b></td><td>“Só jovens ignoram os termos”</td></tr><tr><td><b>Contradição</b></td><td>Diz o <b>oposto</b></td><td>“Poucos usuários ignoram os termos”</td></tr></tbody></table></div>",
+     1
+    ],
+    [
+     "Pressuposto e subentendido",
+     "<ul><li><b>Pressuposto</b>: marcado por uma <b>palavra</b>. “Ela <b>parou</b> de usar o aplicativo” pressupõe que ela usava.</li><li><b>Subentendido</b>: <b>sugerido</b> pelo contexto. “Está frio aqui” pode ser um pedido para fechar a janela.</li></ul><p>Marcadores comuns: <b>parar de, continuar, voltar a, ainda, já, até, também</b>.</p>",
+     1
+    ],
+    [
+     "Sentido das palavras",
+     "<ul><li><b>Denotação</b>: sentido próprio. “O <b>muro</b> caiu.”</li><li><b>Conotação</b>: sentido figurado. “Havia um <b>muro</b> entre eles.”</li><li><b>Metáfora</b>: comparação implícita. <b>Metonímia</b>: parte pelo todo, autor pela obra. <b>Ironia</b>: diz o contrário.</li></ul>",
+     1
+    ],
+    [
+     "Método de prova",
+     "<p><b>1.</b> Leia o texto inteiro uma vez, marcando a tese. <b>2.</b> Leia o item. <b>3.</b> <b>Volte</b> ao trecho. <b>4.</b> Compare <b>palavra por palavra</b>. <b>5.</b> Sem apoio no texto, marque errado.</p>",
+     1
+    ]
+   ],
+   "itens": [
+    [
+     "Na frase “O sistema voltou a falhar”, está pressuposto que ele já havia falhado.",
+     "C",
+     "“Voltar a” marca a repetição."
+    ],
+    [
+     "Se o texto diz “alguns órgãos aderiram”, é correto inferir que a maioria não aderiu.",
+     "E",
+     "“Alguns” não informa a proporção: é extrapolação."
+    ],
+    [
+     "Itens com “depreende-se” exigem que a informação esteja escrita literalmente no texto.",
+     "E",
+     "Exigem dedução apoiada no texto."
+    ],
+    [
+     "Em “A máquina pública emperrou”, há emprego de linguagem figurada.",
+     "C",
+     "“Emperrou” foi usado em sentido conotativo."
+    ]
+   ],
+   "questoes": "Caderno <b>LP 1</b>. Melhor treinar <b>todo dia</b>: 10 itens por dia rendem mais do que 60 de uma vez.",
+   "falta": {
+    "ok": "nada em fonte única: são regras da gramática normativa, escritas de memória, com exemplos meus.",
+    "conferir": [
+     "<b>Todo o resumo</b>: escrito de memória. Se um gabarito divergir, vale o gabarito, e me avise para eu corrigir."
+    ],
+    "fora": [
+     "Textos comentados.",
+     "Ainda não comparei este resumo com as questões do caderno do TEC."
+    ]
+   }
+  },
+  "2": {
+   "titulo": "Tipos e gêneros textuais",
+   "min": 3,
+   "essencia": [
+    "<b>Tipo</b> é a <b>estrutura</b>: são poucos. <b>Gênero</b> é o <b>uso social</b>: são muitos.",
+    "Narrar tem <b>ação no tempo</b>; descrever tem <b>características</b>.",
+    "<b>Expor</b> informa; <b>argumentar</b> defende tese.",
+    "Um gênero pode misturar <b>vários tipos</b>: vale o <b>predominante</b>."
+   ],
+   "secoes": [
+    [
+     "Os cinco tipos",
+     "<div class=\"te-tb\"><table><thead><tr><th>Tipo</th><th>Marca</th><th>Gêneros comuns</th></tr></thead><tbody><tr><td><b>Narrativo</b></td><td>Fatos em sequência, verbos no <b>passado</b></td><td>Conto, notícia, crônica</td></tr><tr><td><b>Descritivo</b></td><td><b>Adjetivos</b>, verbos de estado</td><td>Laudo, retrato, anúncio</td></tr><tr><td><b>Expositivo</b> (dissertativo)</td><td>Informa <b>sem</b> defender</td><td>Verbete, artigo didático</td></tr><tr><td><b>Argumentativo</b> (dissertativo)</td><td><b>Tese</b> + argumentos</td><td>Editorial, artigo de opinião</td></tr><tr><td><b>Injuntivo</b> (instrucional)</td><td><b>Ordem</b>, imperativo ou infinitivo</td><td>Receita, manual, bula</td></tr></tbody></table></div><p>⚠️ Alguns autores separam o <b>prescritivo</b>, que obriga (lei, edital), do <b>injuntivo</b>, que orienta.</p>",
+     1
+    ],
+    [
+     "Notícia, reportagem, editorial e artigo",
+     "<div class=\"te-tb\"><table><thead><tr><th>Gênero</th><th>Opinião?</th><th>Quem assina</th></tr></thead><tbody><tr><td><b>Notícia</b></td><td><b>Não</b>: relata fato recente</td><td>Jornalista</td></tr><tr><td><b>Reportagem</b></td><td>Aprofunda, com <b>várias fontes</b></td><td>Jornalista</td></tr><tr><td><b>Editorial</b></td><td><b>Sim</b>, do <b>veículo</b></td><td>Normalmente <b>sem assinatura</b></td></tr><tr><td><b>Artigo de opinião</b></td><td><b>Sim</b>, do <b>autor</b></td><td>Autor</td></tr><tr><td><b>Crônica</b></td><td>Olhar pessoal sobre o <b>cotidiano</b></td><td>Autor</td></tr></tbody></table></div>",
+     1
+    ],
+    [
+     "Tipos de argumento",
+     "<ul><li><b>Autoridade</b>: cita especialista.</li><li><b>Dados</b>: números, pesquisas.</li><li><b>Exemplo</b>: caso concreto.</li><li><b>Causa e consequência</b>.</li><li><b>Comparação</b> ou analogia.</li></ul>",
+     1
+    ],
+    [
+     "Como decidir na prova",
+     "<p>Pergunte: <b>para que</b> o texto existe? Contar, retratar, explicar, convencer ou mandar fazer. A resposta dá o tipo <b>predominante</b>, mesmo que haja trechos de outros.</p>",
+     1
+    ]
+   ],
+   "itens": [
+    [
+     "O editorial é um gênero de caráter argumentativo.",
+     "C",
+     "Expressa a opinião do veículo."
+    ],
+    [
+     "Um texto argumentativo não pode conter trechos narrativos.",
+     "E",
+     "Tipos se combinam; importa o predominante."
+    ],
+    [
+     "A bula de remédio é exemplo de texto com predomínio injuntivo nas instruções de uso.",
+     "C",
+     "Orienta o leitor sobre como agir."
+    ],
+    [
+     "Tipo textual e gênero textual são expressões sinônimas.",
+     "E",
+     "Tipo é a estrutura; gênero é a forma de uso social."
+    ]
+   ],
+   "questoes": "Caderno <b>LP 2</b>. Cai pouco: faça 20 e siga.",
+   "falta": {
+    "ok": "nada em fonte única: são regras da gramática normativa, escritas de memória, com exemplos meus.",
+    "conferir": [
+     "<b>Todo o resumo</b>: escrito de memória. Se um gabarito divergir, vale o gabarito, e me avise para eu corrigir."
+    ],
+    "fora": [
+     "Gêneros literários e funções da linguagem.",
+     "Ainda não comparei este resumo com as questões do caderno do TEC."
+    ]
+   }
+  },
+  "3": {
+   "titulo": "Ortografia oficial",
+   "min": 4,
+   "essencia": [
+    "O <b>Acordo Ortográfico</b> é obrigatório desde <b>2016</b>.",
+    "<b>Ideia, voo, veem, para</b> (verbo): sem acento.",
+    "<b>Pôde, pôr, têm, vêm</b>: com acento.",
+    "Hífen: <b>iguais se separam, diferentes se juntam</b>."
+   ],
+   "secoes": [
+    [
+     "Regra geral de acentuação",
+     "<div class=\"te-tb\"><table><thead><tr><th>Palavra</th><th>Acentua se termina em</th><th>Exemplos</th></tr></thead><tbody><tr><td><b>Oxítona</b></td><td>a, e, o (s), em, ens</td><td><b>sofá, café, também</b></td></tr><tr><td><b>Paroxítona</b></td><td>l, n, r, x, ps, i(s), us, um, ã, ão, <b>ditongo</b></td><td><b>fácil, órgão, júri, história</b></td></tr><tr><td><b>Proparoxítona</b></td><td><b>Todas</b></td><td><b>público, técnico</b></td></tr><tr><td><b>Monossílabo tônico</b></td><td>a, e, o (s)</td><td><b>pá, pé, pós</b></td></tr><tr><td><b>Hiato</b></td><td><b>i</b> ou <b>u</b> tônicos, sozinhos ou com s</td><td><b>saúde, país, juízes</b></td></tr></tbody></table></div><p>⚠️ Hiato seguido de <b>nh</b> não leva acento: <b>rainha</b>. Seguido de consoante na mesma sílaba também não: <b>juiz, ruim</b>.</p>",
+     1
+    ],
+    [
+     "O que mudou com o Acordo",
+     "<ul><li><b>éi</b> e <b>ói</b> perdem acento nas <b>paroxítonas</b>: ideia, jiboia. Continuam nas oxítonas: <b>herói, papéis</b>.</li><li><b>oo</b> e <b>ee</b>: voo, enjoo, leem, veem.</li><li><b>Trema</b> acabou: linguiça, frequente.</li><li>Acento diferencial: caiu em <b>para, pelo, polo</b>; ficou em <b>pôde</b> (passado) e <b>pôr</b> (verbo).</li><li><b>Fôrma</b>: facultativo.</li></ul><p>⚠️ <b>Tem/têm, vem/vêm</b>: circunflexo no plural. <b>Detém/detêm, mantém/mantêm</b>: agudo no singular, circunflexo no plural.</p>",
+     1
+    ],
+    [
+     "Hífen com prefixo",
+     "<div class=\"te-tb\"><table><thead><tr><th>Caso</th><th>Regra</th><th>Exemplo</th></tr></thead><tbody><tr><td>Vogais <b>iguais</b></td><td><b>Com</b> hífen</td><td><b>micro-ondas, anti-inflamatório</b></td></tr><tr><td>Vogais <b>diferentes</b></td><td><b>Sem</b></td><td><b>autoestima, infraestrutura</b></td></tr><tr><td>Segunda palavra com <b>h</b></td><td><b>Com</b></td><td><b>anti-higiênico</b></td></tr><tr><td>Vogal + <b>r</b> ou <b>s</b></td><td><b>Dobra</b> a letra</td><td><b>minissaia, autorregulação</b></td></tr><tr><td><b>Ex, vice, pós, pré, pró, recém, além, sem</b></td><td><b>Com</b></td><td><b>ex-diretor, vice-presidente</b></td></tr><tr><td><b>co, re</b></td><td><b>Sem</b></td><td><b>coordenar, reeleição, corresponsável</b></td></tr></tbody></table></div>",
+     1
+    ],
+    [
+     "Porquês e pares",
+     "<div class=\"te-tb\"><table><thead><tr><th>Forma</th><th>Use quando</th></tr></thead><tbody><tr><td><b>Por que</b></td><td>Pergunta, ou “por qual motivo”, “pelo qual”</td></tr><tr><td><b>Por quê</b></td><td>No <b>fim</b> da frase</td></tr><tr><td><b>Porque</b></td><td>Resposta, “pois”</td></tr><tr><td><b>Porquê</b></td><td>Substantivo: “<b>o</b> porquê”</td></tr></tbody></table></div><ul><li><b>Mal</b> (≠ bem) × <b>mau</b> (≠ bom).</li><li><b>Há</b> (passado) × <b>a</b> (futuro ou distância): “há dois dias”, “daqui a dois dias”.</li><li><b>Onde</b> (lugar fixo) × <b>aonde</b> (movimento).</li><li><b>Senão</b> (caso contrário) × <b>se não</b> (caso não).</li><li><b>A fim de</b> (finalidade) × <b>afim</b> (semelhante).</li><li><b>Acerca de</b> (sobre) × <b>há cerca de</b> (tempo) × <b>a cerca de</b> (distância).</li></ul>",
+     1
+    ],
+    [
+     "Grafias que derrubam",
+     "<p><b>Exceção, excesso, pretensão, ascensão, concessão, obsessão, privilégio, beneficente, reivindicar, empecilho, meteorologia, asterisco, aterrissar, sessão</b> (reunião), <b>seção</b> (parte), <b>cessão</b> (ceder).</p>",
+     1
+    ]
+   ],
+   "itens": [
+    [
+     "A palavra “ideia” perdeu o acento por ser paroxítona com ditongo aberto.",
+     "C",
+     "A regra vale para “éi” e “ói” em paroxítonas."
+    ],
+    [
+     "“Herói” deve ser grafado sem acento segundo o Acordo.",
+     "E",
+     "É oxítona, e o acento permanece."
+    ],
+    [
+     "Está correta a grafia “auto-regulação”.",
+     "E",
+     "O correto é “autorregulação”."
+    ],
+    [
+     "Em “Eles tem dúvidas”, falta o acento circunflexo no verbo.",
+     "C",
+     "No plural, “têm”."
+    ],
+    [
+     "Em “Não sei por que ele saiu”, a grafia está correta.",
+     "C",
+     "Equivale a “por qual motivo”."
+    ]
+   ],
+   "questoes": "Caderno <b>LP 3</b>. A Cebraspe costuma perguntar se duas palavras são acentuadas pela <b>mesma regra</b>: decore a primeira tabela.",
+   "falta": {
+    "ok": "nada em fonte única: são regras da gramática normativa, escritas de memória, com exemplos meus.",
+    "conferir": [
+     "<b>Todo o resumo</b>: escrito de memória. Se um gabarito divergir, vale o gabarito, e me avise para eu corrigir."
+    ],
+    "fora": [
+     "Hífen em nomes compostos (couve-flor, dia a dia) e emprego detalhado de S, Z, X, CH.",
+     "Ainda não comparei este resumo com as questões do caderno do TEC."
+    ]
+   }
+  },
+  "4": {
+   "titulo": "Coesão, conectores e tempos verbais",
+   "min": 4,
+   "essencia": [
+    "<b>Coesão</b> é ligação entre as partes; <b>coerência</b> é sentido.",
+    "<b>Anáfora</b> retoma o que já foi dito; <b>catáfora</b> anuncia.",
+    "Conector se identifica pela <b>relação de sentido</b>, e não por lista decorada.",
+    "<b>Embora</b> pede <b>subjuntivo</b>: “embora <b>seja</b>”."
+   ],
+   "secoes": [
+    [
+     "4.1 Referência",
+     "<div class=\"te-tb\"><table><thead><tr><th>Recurso</th><th>Exemplo</th></tr></thead><tbody><tr><td><b>Pronome</b></td><td>A ANPD editou a norma. <b>Ela</b> entra em vigor hoje.</td></tr><tr><td><b>Sinônimo ou termo geral</b></td><td>A ANPD editou a norma. <b>A agência</b> ouviu o setor.</td></tr><tr><td><b>Elipse</b></td><td>A ANPD editou a norma e [ela] abriu consulta.</td></tr><tr><td><b>Repetição</b></td><td>Usada para clareza ou ênfase</td></tr></tbody></table></div><p>⚠️ Questão clássica: “o pronome retoma…”. <b>Troque</b> o pronome pelo termo e veja se faz sentido.</p>",
+     1
+    ],
+    [
+     "Este, esse, aquele",
+     "<ul><li><b>Isto, este</b>: o que <b>vai</b> ser dito, ou o último citado.</li><li><b>Isso, esse</b>: o que <b>já</b> foi dito.</li><li>Entre dois: <b>este</b> = o mais próximo; <b>aquele</b> = o mais distante.</li></ul>",
+     1
+    ],
+    [
+     "Que, cujo, onde",
+     "<ul><li><b>Que</b> retoma coisa ou pessoa.</li><li><b>Cujo</b> indica <b>posse</b>, concorda com o que vem <b>depois</b> e <b>não</b> aceita artigo: “a lei cujo texto”.</li><li><b>Onde</b> só para <b>lugar</b>: “a lei <b>em que</b>”, e não “onde”.</li></ul><p>⚠️ A <b>preposição</b> vem do verbo: “o tema <b>de que</b> falamos”.</p>",
+     1
+    ],
+    [
+     "Conectores por sentido",
+     "<div class=\"te-tb\"><table><thead><tr><th>Sentido</th><th>Conectores</th></tr></thead><tbody><tr><td><b>Oposição</b> (verbo no indicativo)</td><td>mas, porém, contudo, todavia, entretanto, no entanto</td></tr><tr><td><b>Concessão</b> (subjuntivo)</td><td>embora, ainda que, mesmo que, conquanto; <b>apesar de</b> + infinitivo</td></tr><tr><td><b>Causa</b></td><td>porque, já que, visto que, uma vez que, <b>como</b> (no início)</td></tr><tr><td><b>Consequência</b></td><td>tão… que, de modo que</td></tr><tr><td><b>Conclusão</b></td><td>logo, portanto, por isso, <b>pois</b> (depois do verbo)</td></tr><tr><td><b>Condição</b></td><td>se, caso, desde que, contanto que</td></tr><tr><td><b>Finalidade</b></td><td>para que, a fim de que</td></tr><tr><td><b>Proporção</b></td><td>à medida que, à proporção que</td></tr><tr><td><b>Conformidade</b></td><td>conforme, segundo, consoante</td></tr></tbody></table></div><p>⚠️ <b>À medida que</b> = proporção. <b>Na medida em que</b> = causa.</p><p>⚠️ Trocar “mas” por “embora” exige <b>mudar o verbo e a oração</b>.</p>",
+     1
+    ],
+    [
+     "4.2 Tempos e modos",
+     "<div class=\"te-tb\"><table><thead><tr><th>Forma</th><th>Ideia</th></tr></thead><tbody><tr><td><b>Presente</b> do indicativo</td><td>Fato atual, <b>verdade permanente</b> ou lei</td></tr><tr><td><b>Pretérito perfeito</b></td><td>Fato <b>concluído</b>: editou</td></tr><tr><td><b>Pretérito imperfeito</b></td><td><b>Hábito</b> ou ação em curso: editava</td></tr><tr><td><b>Mais-que-perfeito</b></td><td>Passado <b>antes</b> do passado: editara = tinha editado</td></tr><tr><td><b>Futuro do pretérito</b></td><td><b>Hipótese</b>, cortesia, informação <b>não confirmada</b>: teria vazado</td></tr><tr><td><b>Subjuntivo</b></td><td><b>Dúvida</b>, desejo, hipótese</td></tr><tr><td><b>Perfeito composto</b></td><td>Ação que se <b>repete até hoje</b>: tem editado</td></tr></tbody></table></div><p>Correlação: “Se <b>houver</b> dano, <b>responderá</b>”; “Se <b>houvesse</b> dano, <b>responderia</b>”.</p>",
+     1
+    ]
+   ],
+   "itens": [
+    [
+     "Em “Embora a norma é recente, já foi alterada”, há erro no modo verbal.",
+     "C",
+     "“Embora” exige subjuntivo: “seja”."
+    ],
+    [
+     "Em “a lei onde consta o prazo”, o emprego de “onde” está de acordo com a norma-padrão.",
+     "E",
+     "Lei não é lugar: “em que” ou “na qual”."
+    ],
+    [
+     "A forma verbal “tem crescido” indica ação concluída no passado.",
+     "E",
+     "Indica repetição ou continuidade até o presente."
+    ],
+    [
+     "“Conquanto” pode substituir “embora” sem prejuízo de sentido.",
+     "C",
+     "As duas têm valor concessivo."
+    ],
+    [
+     "O futuro do pretérito em “o banco teria vazado os dados” sugere informação não confirmada.",
+     "C",
+     "É uso típico do jornalismo."
+    ]
+   ],
+   "questoes": "Caderno <b>LP 4</b>. É dos que mais caem na Cebraspe: faça 50 e refaça as de conectores.",
+   "falta": {
+    "ok": "nada em fonte única: são regras da gramática normativa, escritas de memória, com exemplos meus.",
+    "conferir": [
+     "<b>Todo o resumo</b>: escrito de memória. Se um gabarito divergir, vale o gabarito, e me avise para eu corrigir."
+    ],
+    "fora": [
+     "Conjugação de verbos irregulares e vozes verbais em detalhe.",
+     "Ainda não comparei este resumo com as questões do caderno do TEC."
+    ]
+   }
+  },
+  "5": {
+   "titulo": "Morfossintaxe: classes, orações, pontuação, concordância, regência, crase e pronomes",
+   "min": 8,
+   "essencia": [
+    "Primeiro passo de toda questão: ache o <b>verbo</b>, depois o <b>sujeito</b>.",
+    "<b>Nunca</b> separe sujeito do verbo com uma vírgula.",
+    "<b>Haver</b> (existir) e <b>fazer</b> (tempo) ficam no <b>singular</b>.",
+    "Crase = <b>preposição a</b> + <b>artigo a</b>. Falhou um, não há crase."
+   ],
+   "secoes": [
+    [
+     "5.1 Classes: as que confundem",
+     "<div class=\"te-tb\"><table><thead><tr><th>Palavra</th><th>Pode ser</th></tr></thead><tbody><tr><td><b>que</b></td><td><b>Pronome relativo</b> (= o qual) ou <b>conjunção integrante</b> (= isso)</td></tr><tr><td><b>se</b></td><td>Apassivador, índice de <b>indeterminação</b>, reflexivo, <b>condição</b>, integrante</td></tr><tr><td><b>a</b></td><td>Artigo, <b>preposição</b> ou pronome (= ela)</td></tr><tr><td><b>muito, bastante</b></td><td>Advérbio (<b>não varia</b>) ou pronome (<b>varia</b>)</td></tr><tr><td><b>meio</b></td><td>Advérbio (meio cansada) ou numeral (<b>meia</b> hora)</td></tr></tbody></table></div><p><i>Teste:</i> “Espero <b>que</b> venha” = espero <b>isso</b>: integrante. “A lei <b>que</b> li” = <b>a qual</b>: relativo.</p>",
+     1
+    ],
+    [
+     "Funções essenciais da oração",
+     "<div class=\"te-tb\"><table><thead><tr><th>Função</th><th>Como achar</th></tr></thead><tbody><tr><td><b>Sujeito</b></td><td>Quem é que + verbo?</td></tr><tr><td><b>Objeto direto</b></td><td>Completa o verbo <b>sem</b> preposição obrigatória</td></tr><tr><td><b>Objeto indireto</b></td><td>Completa <b>com</b> preposição</td></tr><tr><td><b>Predicativo</b></td><td>Característica ligada por verbo</td></tr><tr><td><b>Adjunto adverbial</b></td><td>Tempo, lugar, modo, causa</td></tr><tr><td><b>Aposto</b> e <b>vocativo</b></td><td>Explica × chama; os dois com vírgula</td></tr><tr><td><b>Complemento nominal</b></td><td>Completa nome, com preposição e valor <b>passivo</b>: tratamento <b>de dados</b></td></tr><tr><td><b>Adjunto adnominal</b></td><td>Acompanha o substantivo; valor <b>ativo</b> ou de posse: decisão <b>do juiz</b></td></tr></tbody></table></div><p>⚠️ Sujeito pode vir <b>depois</b>: “<b>Surgiram</b> dúvidas”.</p>",
+     1
+    ],
+    [
+     "5.2 e 5.3 Coordenação e subordinação",
+     "<div class=\"te-tb\"><table><thead><tr><th>Oração</th><th>Relação</th></tr></thead><tbody><tr><td><b>Coordenada</b></td><td><b>Independente</b>: aditiva, adversativa, alternativa, conclusiva, explicativa</td></tr><tr><td><b>Substantiva</b></td><td>Equivale a <b>isso</b>: sujeito, objeto, predicativo, aposto…</td></tr><tr><td><b>Adjetiva</b></td><td>Começa por <b>pronome relativo</b></td></tr><tr><td><b>Adverbial</b></td><td><b>Circunstância</b>: causa, condição, tempo, concessão…</td></tr></tbody></table></div><p>⚠️ Adjetiva <b>com</b> vírgulas = <b>explicativa</b> (todos). <b>Sem</b> = <b>restritiva</b> (parte). “Os servidores, que fizeram o curso, passaram” × “Os servidores que fizeram o curso passaram”. Tirar a vírgula <b>muda o sentido</b>.</p>",
+     1
+    ],
+    [
+     "5.4 Pontuação",
+     "<ul><li><b>Proibido</b>: vírgula entre <b>sujeito e verbo</b> ou entre <b>verbo e complemento</b>.</li><li><b>Obrigatória</b>: aposto explicativo, vocativo, enumeração, oração adjetiva explicativa, adverbial <b>longa antecipada</b>.</li><li><b>Facultativa</b>: adjunto adverbial <b>curto</b> antecipado (“Hoje(,) haverá prova”).</li><li>Vírgula antes de <b>e</b>: cabe com <b>sujeitos diferentes</b>.</li><li><b>Dois-pontos</b>: anunciam explicação, lista ou citação.</li><li><b>Ponto e vírgula</b>: separa itens e orações longas.</li><li><b>Travessões, parênteses e vírgulas</b> podem se trocar ao isolar um comentário, sempre em <b>par</b>.</li></ul>",
+     1
+    ],
+    [
+     "5.5 Concordância verbal",
+     "<div class=\"te-tb\"><table><thead><tr><th>Caso</th><th>Regra</th></tr></thead><tbody><tr><td><b>Haver</b> = existir</td><td><b>Singular</b>: “<b>Havia</b> dúvidas”. O auxiliar também: “<b>Deve</b> haver dúvidas”</td></tr><tr><td><b>Existir</b></td><td><b>Concorda</b>: “<b>Existem</b> dúvidas”</td></tr><tr><td><b>Fazer</b> (tempo)</td><td><b>Singular</b>: “<b>Faz</b> dois anos”</td></tr><tr><td><b>Se</b> apassivador (verbo direto)</td><td><b>Concorda</b>: “<b>Vendem-se</b> casas”</td></tr><tr><td><b>Se</b> indeterminador (verbo com preposição)</td><td><b>Singular</b>: “<b>Precisa-se</b> de técnicos”</td></tr><tr><td><b>A maioria de</b> + plural</td><td>Singular <b>ou</b> plural</td></tr><tr><td>Sujeito composto <b>depois</b> do verbo</td><td>Plural <b>ou</b> com o mais próximo</td></tr><tr><td><b>Que</b> × <b>quem</b></td><td>“Fui eu que <b>fiz</b>” × “Fui eu quem <b>fez</b>” (ou fiz)</td></tr><tr><td><b>1,5</b> milhão</td><td>Concorda com o inteiro: um = <b>singular</b></td></tr></tbody></table></div>",
+     1
+    ],
+    [
+     "Concordância nominal",
+     "<ul><li><b>Anexo, incluso, próprio, mesmo, obrigado</b>: <b>variam</b>. “<b>Anexas</b> as cópias”. “<b>Em anexo</b>” não varia.</li><li><b>É proibido, é necessário, é bom</b>: variam só com <b>artigo</b>. “É <b>proibido</b> entrada” × “É <b>proibida</b> <b>a</b> entrada”.</li><li><b>Menos</b> e <b>alerta</b>: não variam.</li><li><b>Bastante</b>: varia quando equivale a <b>muitos</b>: “<b>bastantes</b> erros”.</li></ul>",
+     1
+    ],
+    [
+     "5.6 Regência",
+     "<div class=\"te-tb\"><table><thead><tr><th>Verbo</th><th>Sentido e regência</th></tr></thead><tbody><tr><td><b>Assistir</b></td><td>Ver: <b>a</b> algo. Ajudar: sem preposição, de preferência</td></tr><tr><td><b>Visar</b></td><td>Ter como meta: <b>a</b>. Mirar ou dar visto: sem</td></tr><tr><td><b>Aspirar</b></td><td>Desejar: <b>a</b>. Respirar: sem</td></tr><tr><td><b>Obedecer</b></td><td><b>a</b></td></tr><tr><td><b>Preferir</b></td><td>uma coisa <b>a</b> outra (nunca “do que”)</td></tr><tr><td><b>Implicar</b></td><td>Acarretar: <b>sem</b> preposição: “implica multa”</td></tr><tr><td><b>Informar</b></td><td>algo <b>a</b> alguém ou alguém <b>de</b> algo</td></tr><tr><td><b>Lembrar</b></td><td>lembrar algo × lembrar-<b>se de</b> algo</td></tr><tr><td><b>Chegar, ir</b></td><td><b>a</b> um lugar (nunca “em”)</td></tr></tbody></table></div>",
+     1
+    ],
+    [
+     "5.7 Crase",
+     "<div class=\"te-tb\"><table><thead><tr><th>Há crase</th><th>Não há crase</th></tr></thead><tbody><tr><td>Antes de <b>feminina</b> com artigo: “Obedece <b>à</b> lei”</td><td>Antes de <b>masculina</b>: “a prazo”</td></tr><tr><td><b>Horas</b>: “às 14h”</td><td>Antes de <b>verbo</b>: “a partir”</td></tr><tr><td><b>Locuções</b> femininas: “à medida que”, “às vezes”</td><td>Antes de <b>pronome</b> pessoal, indefinido e “você”</td></tr><tr><td>“<b>Àquele, àquela</b>”</td><td>Entre <b>repetidas</b>: “cara a cara”</td></tr><tr><td>“À moda de”, mesmo oculto</td><td>“<b>a</b>” no singular + <b>plural</b>: “a pessoas”</td></tr></tbody></table></div><p><b>Facultativa</b>: antes de <b>nome feminino</b> de pessoa, de <b>possessivo</b> feminino no singular (“à/a sua chefe”) e depois de <b>até</b>.</p><p><i>Teste:</i> troque por masculino. Virou <b>ao</b>? Tem crase. “Obedece <b>ao</b> decreto” → “Obedece <b>à</b> lei”.</p><p>⚠️ Lugar: “<b>Volto da</b> Bahia → vou <b>à</b> Bahia”; “<b>volto de</b> Brasília → vou <b>a</b> Brasília”.</p>",
+     1
+    ],
+    [
+     "5.8 Colocação dos pronomes átonos",
+     "<div class=\"te-tb\"><table><thead><tr><th>Posição</th><th>Quando</th></tr></thead><tbody><tr><td><b>Próclise</b> (antes)</td><td>Palavra que <b>atrai</b>: negação, advérbio sem vírgula, relativo, conjunção subordinativa, indefinido, interrogativo</td></tr><tr><td><b>Mesóclise</b> (no meio)</td><td><b>Futuro</b> do presente ou do pretérito, <b>sem</b> atração: “dar-se-á”</td></tr><tr><td><b>Ênclise</b> (depois)</td><td><b>Início</b> de frase, imperativo afirmativo, gerúndio sem “em”</td></tr></tbody></table></div><p>⚠️ <b>Nunca</b> comece frase com pronome átono na norma-padrão. <b>Nunca</b> use ênclise com futuro nem com <b>particípio</b>.</p><p>⚠️ <b>Lhe</b> = a ele (indireto). <b>O, a</b> = direto. Verbo em -r, -s, -z: <b>lo, la</b> (“tratá-lo”). Som nasal: <b>no, na</b> (“tratam-no”).</p>",
+     1
+    ]
+   ],
+   "itens": [
+    [
+     "Em “Devem haver soluções”, a concordância está correta.",
+     "E",
+     "“Deve haver”: o auxiliar também fica no singular."
+    ],
+    [
+     "Em “Tratam-se de casos graves”, o verbo está corretamente flexionado.",
+     "E",
+     "“Trata-se de”: sujeito indeterminado, singular."
+    ],
+    [
+     "Em “O controlador, deve comunicar o incidente”, a vírgula está empregada corretamente.",
+     "E",
+     "Ela separa sujeito e verbo."
+    ],
+    [
+     "A retirada das vírgulas de uma oração adjetiva explicativa altera o sentido do período.",
+     "C",
+     "A oração passa a ser restritiva."
+    ],
+    [
+     "Em “A norma implica em multa”, a regência segue a norma-padrão.",
+     "E",
+     "No sentido de acarretar, “implica multa”."
+    ],
+    [
+     "Em “Refiro-me a pessoas idosas”, a ausência de crase está correta.",
+     "C",
+     "Há só preposição: “a” no singular antes de plural."
+    ],
+    [
+     "Em “Não informou-se o prazo”, a colocação pronominal está correta.",
+     "E",
+     "A negação atrai o pronome: “Não se informou”."
+    ]
+   ],
+   "questoes": "Caderno <b>LP 5</b>. É o maior bloco: divida em três dias. Dia 1: classes e orações. Dia 2: pontuação e concordância. Dia 3: regência, crase e pronomes.",
+   "falta": {
+    "ok": "nada em fonte única: são regras da gramática normativa, escritas de memória, com exemplos meus.",
+    "conferir": [
+     "<b>Todo o resumo</b>: escrito de memória. Se um gabarito divergir, vale o gabarito, e me avise para eu corrigir."
+    ],
+    "fora": [
+     "Lista completa das orações substantivas e adverbiais.",
+     "Regência nominal em lista.",
+     "Ainda não comparei este resumo com as questões do caderno do TEC."
+    ]
+   }
+  },
+  "6": {
+   "titulo": "Reescrita de frases e parágrafos",
+   "min": 4,
+   "essencia": [
+    "A Cebraspe pergunta duas coisas: <b>correção</b> gramatical e <b>sentido</b>.",
+    "As duas são <b>independentes</b>: pode manter uma e perder a outra.",
+    "Voz ativa → passiva mantém o sentido, com verbo no <b>mesmo tempo</b>.",
+    "Mudar <b>vírgula</b>, <b>conector</b> ou <b>posição</b> pode mudar tudo."
+   ],
+   "secoes": [
+    [
+     "Leia o que o comando exige",
+     "<div class=\"te-tb\"><table><thead><tr><th>O item diz</th><th>Verifique</th></tr></thead><tbody><tr><td>“Sem prejuízo da <b>correção gramatical</b>”</td><td>Só gramática; o sentido <b>pode</b> mudar</td></tr><tr><td>“Sem alteração do <b>sentido</b>”</td><td>Só o sentido</td></tr><tr><td>“<b>Correção</b> e <b>sentidos</b>”</td><td>As <b>duas</b>: uma falha já torna o item errado</td></tr></tbody></table></div>",
+     1
+    ],
+    [
+     "6.1 Significação das palavras",
+     "<div class=\"te-tb\"><table><thead><tr><th>Relação</th><th>Exemplo</th></tr></thead><tbody><tr><td><b>Sinônimos</b></td><td>mitigar = <b>atenuar</b>; ratificar = <b>confirmar</b></td></tr><tr><td><b>Antônimos</b></td><td>ratificar × <b>revogar</b></td></tr><tr><td><b>Parônimos</b> (parecidos)</td><td><b>ratificar</b> (confirmar) × <b>retificar</b> (corrigir); <b>infligir</b> (aplicar) × <b>infringir</b> (violar); <b>mandato</b> (cargo) × <b>mandado</b> (ordem); <b>descriminar</b> × <b>discriminar</b></td></tr><tr><td><b>Homônimos</b></td><td><b>sessão, seção, cessão</b></td></tr><tr><td><b>Polissemia</b></td><td>Uma palavra, vários sentidos ligados: <b>banco</b> de dados</td></tr></tbody></table></div>",
+     1
+    ],
+    [
+     "6.2 Substituições que funcionam",
+     "<ul><li>“<b>Apesar de</b> ser nova” = “<b>Embora</b> seja nova”.</li><li>“<b>Há</b> casos” = “<b>Existem</b> casos” (o verbo muda de número).</li><li>“<b>Todo</b> órgão” = qualquer; “<b>todo o</b> órgão” = inteiro.</li><li>“<b>Se</b> houver” = “<b>Caso</b> haja” (o tempo muda).</li><li>“<b>Cujo</b>” não se troca só por “que”.</li></ul>",
+     1
+    ],
+    [
+     "6.3 Reorganizar sem perder o sentido",
+     "<ul><li><b>Ativa → passiva</b>: “A ANPD <b>editou</b> a norma” → “A norma <b>foi editada</b> pela ANPD”.</li><li><b>Passiva sintética</b>: “<b>Editou-se</b> a norma” (sem dizer quem).</li><li><b>Oração desenvolvida → reduzida</b>: “<b>Quando</b> terminou” → “<b>Ao</b> terminar”.</li><li>Verbo → substantivo: “<b>tratar</b> dados” → “<b>o tratamento de</b> dados”.</li></ul><p>⚠️ Só verbo com <b>objeto direto</b> vai para a passiva. “Obedecer” é exceção aceita.</p><p>⚠️ Posição importa: “<b>Só</b> ele leu a lei” × “Ele <b>só</b> leu a lei”. “<b>Alguma</b> dúvida” × “dúvida <b>alguma</b>” (nenhuma).</p>",
+     1
+    ],
+    [
+     "6.4 Formalidade",
+     "<div class=\"te-tb\"><table><thead><tr><th>Informal</th><th>Formal</th></tr></thead><tbody><tr><td>a gente</td><td>nós</td></tr><tr><td>tem gente que</td><td>há quem</td></tr><tr><td>por conta de</td><td>em razão de, devido a</td></tr><tr><td>através de (meio)</td><td>por meio de</td></tr><tr><td>onde (sem lugar)</td><td>em que</td></tr><tr><td>ao invés de (troca)</td><td>em vez de</td></tr></tbody></table></div><p>⚠️ <b>Ao invés de</b> = ao contrário de. <b>Em vez de</b> = no lugar de.</p>",
+     1
+    ],
+    [
+     "Método",
+     "<p><b>1.</b> Marque o que mudou. <b>2.</b> Confira concordância, regência, crase e vírgula. <b>3.</b> Compare o sentido: quem fez, quando, com que certeza (<b>pode</b> × <b>deve</b>).</p>",
+     1
+    ]
+   ],
+   "itens": [
+    [
+     "A substituição de “há” por “existe” em “há regras claras” mantém a correção gramatical.",
+     "E",
+     "Seria “existem”."
+    ],
+    [
+     "“Ratificar o acordo” e “retificar o acordo” têm o mesmo sentido.",
+     "E",
+     "Confirmar × corrigir."
+    ],
+    [
+     "A forma passiva de “O controlador informou os titulares” é “Os titulares foram informados pelo controlador”.",
+     "C",
+     "O tempo verbal foi mantido."
+    ],
+    [
+     "Substituir “deve comunicar” por “pode comunicar” preserva os sentidos do texto.",
+     "E",
+     "Troca obrigação por possibilidade."
+    ],
+    [
+     "Uma reescrita pode ser gramaticalmente correta e, ainda assim, alterar o sentido original.",
+     "C",
+     "São exigências independentes."
+    ]
+   ],
+   "questoes": "Caderno <b>LP 6</b>. É a cara da Cebraspe: faça 50 e escreva, em cada erro, se falhou a <b>gramática</b> ou o <b>sentido</b>.",
+   "falta": {
+    "ok": "nada em fonte única: são regras da gramática normativa, escritas de memória, com exemplos meus.",
+    "conferir": [
+     "<b>Todo o resumo</b>: escrito de memória. Se um gabarito divergir, vale o gabarito, e me avise para eu corrigir."
+    ],
+    "fora": [
+     "Discurso direto e indireto.",
+     "Ainda não comparei este resumo com as questões do caderno do TEC."
+    ]
+   }
+  },
+  "7": {
+   "titulo": "Correspondência oficial: Manual de Redação da Presidência",
+   "min": 5,
+   "essencia": [
+    "Vale a <b>3ª edição</b> do Manual, de <b>2018</b>.",
+    "<b>Aviso e memorando acabaram</b>: tudo é <b>ofício</b>.",
+    "Só dois fechos: <b>Respeitosamente</b> (superior) e <b>Atenciosamente</b> (igual, inferior e demais).",
+    "Entre agentes do Executivo federal, o Decreto nº 9.758/2019 manda usar só <b>“senhor”</b>."
+   ],
+   "secoes": [
+    [
+     "7.1 Atributos da redação oficial",
+     "<ul><li><b>Clareza e precisão</b>.</li><li><b>Objetividade</b>: ir direto ao ponto.</li><li><b>Concisão</b>: dizer mais com menos palavras, sem cortar informação.</li><li><b>Coesão e coerência</b>.</li><li><b>Impessoalidade</b>: quem comunica é o <b>serviço público</b>.</li><li><b>Formalidade e padronização</b>.</li><li>Uso da <b>norma-padrão</b>.</li></ul><p>⚠️ Norma-padrão <b>não</b> é linguagem rebuscada: não existe um “padrão oficial de linguagem” com jargão próprio.</p>"
+    ],
+    [
+     "7.2 Para que serve cada expediente",
+     "<div class=\"te-tb\"><table><thead><tr><th>Documento</th><th>De quem para quem</th></tr></thead><tbody><tr><td><b>Ofício</b></td><td>Órgãos entre si e com particulares</td></tr><tr><td><b>Ofício circular</b></td><td><b>Um</b> remetente, <b>vários</b> destinatários</td></tr><tr><td><b>Ofício conjunto</b></td><td><b>Vários</b> remetentes, <b>um</b> destinatário</td></tr><tr><td><b>Ofício conjunto circular</b></td><td><b>Vários</b> para <b>vários</b></td></tr><tr><td><b>Exposição de motivos</b></td><td><b>Ministro</b> ao Presidente ou ao Vice</td></tr><tr><td><b>Mensagem</b></td><td>Entre <b>chefes de Poder</b></td></tr><tr><td><b>E-mail</b></td><td>Também é documento oficial, com linguagem formal</td></tr></tbody></table></div><p>⚠️ Exposição de motivos com mais de um ministério é <b>interministerial</b>.</p>"
+    ],
+    [
+     "7.4 Partes do padrão ofício",
+     "<div class=\"te-tb\"><table><thead><tr><th>Parte</th><th>Regra</th></tr></thead><tbody><tr><td><b>Cabeçalho</b></td><td>Só na <b>primeira</b> página, centralizado</td></tr><tr><td><b>Identificação</b></td><td>OFÍCIO Nº 652/2018/SAA/SE/MT, à <b>esquerda</b></td></tr><tr><td><b>Local e data</b></td><td>À <b>direita</b>; <b>sem</b> sigla do estado; mês minúsculo; <b>1º</b> só no primeiro dia; ponto final</td></tr><tr><td><b>Endereçamento</b></td><td>“<b>A Sua Excelência o Senhor</b>” ou “<b>Ao Senhor</b>”</td></tr><tr><td><b>Assunto</b></td><td>Negrito, <b>sem verbo</b>, 4 a 5 palavras, ponto final</td></tr><tr><td><b>Texto</b></td><td>Introdução, desenvolvimento e conclusão; numera parágrafos com <b>três ou mais</b></td></tr><tr><td><b>Fecho</b></td><td>Um dos <b>dois</b>, sem numeração</td></tr><tr><td><b>Signatário</b></td><td>Nome em <b>maiúsculas</b>, sem linha acima; cargo; centralizado</td></tr><tr><td><b>Página</b></td><td>Numera a partir da <b>segunda</b></td></tr></tbody></table></div><p>⚠️ O <b>Presidente da República</b> não se identifica abaixo da assinatura. A <b>mensagem</b> também não traz identificação do signatário.</p><p>Formatação: <b>Calibri ou Carlito 12</b>; citação recuada 11; rodapé 10; A4; margem esquerda <b>3 cm</b>, direita 1,5 cm; espaçamento <b>simples</b>.</p>"
+    ],
+    [
+     "7.3 Vocativo e tratamento",
+     "<div class=\"te-tb\"><table><thead><tr><th>Destinatário</th><th>Vocativo no Manual</th></tr></thead><tbody><tr><td><b>Chefe de Poder</b></td><td><b>Excelentíssimo Senhor</b> + cargo,</td></tr><tr><td><b>Demais autoridades</b></td><td><b>Senhor</b> + cargo,</td></tr><tr><td><b>Particular</b></td><td><b>Senhor</b> + nome, <b>Prezado Senhor</b>, ou contribuinte, beneficiário…</td></tr></tbody></table></div><ul><li><b>Abolidos</b>: <b>Digníssimo</b> e <b>Ilustríssimo</b>.</li><li><b>Doutor</b> é título acadêmico, e não tratamento.</li><li>Verbo e possessivo na <b>3ª pessoa</b>: “Vossa Senhoria <b>nomeará seu</b> substituto”.</li><li>Adjetivo concorda com o <b>sexo da pessoa</b>: “Vossa Excelência está <b>atarefada</b>”.</li></ul>"
+    ],
+    [
+     "Decreto nº 9.758/2019 × Manual",
+     "<p>Na comunicação com <b>agentes públicos federais</b> do Executivo, o único pronome é <b>“senhor”</b>, flexionado (senhora, senhores), em qualquer nível, <b>inclusive</b> com o Presidente. Ficam vedados Vossa Excelência, Vossa Senhoria, doutor, ilustríssimo e outros.</p><p><b>Não se aplica</b> a autoridade <b>estrangeira</b>, nem a outros Poderes, Ministério Público ou entes que <b>exijam</b> tratamento especial por norma.</p><p>⚠️ O edital cita o <b>Manual</b>. Se o enunciado mencionar o Manual, siga o Manual; se mencionar o Decreto, “senhor”.</p>"
+    ]
+   ],
+   "itens": [
+    [
+     "Segundo o Manual, o memorando é o expediente usado entre unidades do mesmo órgão.",
+     "E",
+     "A 3ª edição unificou os expedientes no ofício."
+    ],
+    [
+     "“Respeitosamente” é o fecho para autoridade de hierarquia superior à do remetente.",
+     "C",
+     "Inclui o Presidente da República."
+    ],
+    [
+     "O ofício circular é enviado por vários órgãos a um único destinatário.",
+     "E",
+     "Isso é ofício conjunto; o circular vai a vários destinatários."
+    ],
+    [
+     "O campo “assunto” deve trazer verbo que indique a providência pedida.",
+     "E",
+     "O assunto não leva verbo."
+    ],
+    [
+     "Está correta a construção “Vossa Senhoria deve enviar vosso relatório”.",
+     "E",
+     "O possessivo fica na terceira pessoa: “seu relatório”."
+    ],
+    [
+     "Pelo Decreto nº 9.758/2019, é vedado o uso de “Vossa Excelência” na comunicação com agentes públicos federais do Executivo.",
+     "C",
+     "Usa-se “senhor”."
+    ]
+   ],
+   "questoes": "Caderno <b>LP 7</b>. Questões <b>anteriores a 2019</b> usam a 2ª edição, com aviso e memorando: descarte ou resolva só pelos atributos.",
+   "falta": {
+    "ok": "Manual de Redação, 3ª edição (2018), lido em cópias publicadas por cursos em 22/12/2026, porque o site oficial não abre daqui; e Decreto nº 9.758/2019, lido no Planalto na mesma data, sem revogação indicada.",
+    "conferir": [],
+    "fora": [
+     "Segunda parte do Manual (atos normativos).",
+     "Regras completas da exposição de motivos.",
+     "Ainda não comparei este resumo com as questões do caderno do TEC."
     ]
    }
   }
@@ -4403,7 +5329,7 @@
     ],
     [
      "Conselho Diretor",
-     "<ul><li>Escolha e nomeação pelo <b>Presidente da República</b>, após aprovação do <b>Senado</b>. <button type=\"button\" class=\"te-l\" data-elaw=\"lgpd\" data-eu=\"a55d-p1\">📖 art. 55-D, § 1º</button></li><li>Brasileiro, reputação <b>ilibada</b>, nível <b>superior</b>, conceito na área. <button type=\"button\" class=\"te-l\" data-elaw=\"lgpd\" data-eu=\"a55d-p2\">📖 § 2º</button></li><li>Perde o cargo por <b>renúncia</b>, condenação <b>transitada em julgado</b> ou demissão em <b>processo disciplinar</b>. <button type=\"button\" class=\"te-l\" data-elaw=\"lgpd\" data-eu=\"a55e\">📖 art. 55-E</button></li><li>Primeiros mandatos: 2 a 6 anos, <b>escalonados</b>. <button type=\"button\" class=\"te-l\" data-elaw=\"lgpd\" data-eu=\"a55d-p4\">📖 § 4º</button></li></ul><p>⚠️ <b>Mandato</b>: a LGPD diz <b>4 anos</b>. <button type=\"button\" class=\"te-l\" data-elaw=\"lgpd\" data-eu=\"a55d-p3\">📖 § 3º</button> A Lei das Agências prevê <b>5 anos</b>, sem recondução. <button type=\"button\" class=\"te-l\" data-elaw=\"l9986\" data-eu=\"a6\">📖 Lei 9.986, art. 6º</button> Leia com atenção qual lei o enunciado cita.</p>",
+     "<ul><li>Escolha e nomeação pelo <b>Presidente da República</b>, após aprovação do <b>Senado</b>. <button type=\"button\" class=\"te-l\" data-elaw=\"lgpd\" data-eu=\"a55d-p1\">📖 art. 55-D, § 1º</button></li><li>Brasileiro, reputação <b>ilibada</b>, nível <b>superior</b>, conceito na área. <button type=\"button\" class=\"te-l\" data-elaw=\"lgpd\" data-eu=\"a55d-p2\">📖 § 2º</button></li><li>Perde o cargo por <b>renúncia</b>, condenação <b>transitada em julgado</b> ou demissão em <b>processo disciplinar</b>. <button type=\"button\" class=\"te-l\" data-elaw=\"lgpd\" data-eu=\"a55e\">📖 art. 55-E</button></li><li>Primeiros mandatos: 2 a 6 anos, <b>escalonados</b>. <button type=\"button\" class=\"te-l\" data-elaw=\"lgpd\" data-eu=\"a55d-p4\">📖 § 4º</button></li></ul><p>⚠️ <b>Mandato</b>: a LGPD diz <b>4 anos</b>. <button type=\"button\" class=\"te-l\" data-elaw=\"lgpd\" data-eu=\"a55d-p3\">📖 § 3º</button> A Lei das Agências prevê <b>5 anos</b>, sem recondução. <button type=\"button\" class=\"te-l\" data-elaw=\"l9986\" data-eu=\"a6\">📖 Lei 9.986, art. 6º</button> Mandatos antigos foram mantidos até o fim; as nomeações novas seguem as três leis. <button type=\"button\" class=\"te-l\" data-elaw=\"l15352\" data-eu=\"a12\">📖 Lei 15.352, art. 12</button> Leia com atenção qual lei o enunciado cita.</p>",
      1
     ],
     [
@@ -4454,7 +5380,7 @@
    "falta": {
     "ok": "LGPD, Lei nº 9.986/2000 e Decretos, no texto do app, conferidos com o Planalto em 22/12/2026.",
     "conferir": [
-     "<b>Mandato de 4 ou 5 anos</b>: as duas leis estão em vigor com textos diferentes; não achei decisão sobre qual prevalece."
+     "<b>Mandato de 4 ou 5 anos</b>: as duas leis estão em vigor com textos diferentes, e a Lei nº 15.352/2026 manda observar as duas; não achei decisão sobre qual prevalece."
     ],
     "fora": [
      "Cargos e funções do Decreto nº 12.881/2026.",
