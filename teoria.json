@@ -454,7 +454,7 @@
   },
   "7": {
    "titulo": "Controle da Administração e improbidade",
-   "min": 8,
+   "min": 9,
    "essencia": [
     "Controle <b>administrativo</b>: legalidade <b>e</b> mérito. <b>Judicial</b>: legalidade, só se <b>provocado</b>.",
     "TCU <b>julga</b> as contas dos administradores e só <b>aprecia</b> as do Presidente.",
@@ -486,7 +486,7 @@
     ],
     [
      "O que o STF mudou em 1º/7/2026",
-     "<p>No julgamento das ADIs 7.156 e 7.236, o Plenário alterou trechos da reforma de 2021. <b>O texto no app continua com a redação da lei.</b></p><div class=\"te-tb\"><table><thead><tr><th>Dispositivo</th><th>O texto diz</th><th>Depois do STF</th></tr></thead><tbody><tr><td>Art. 12, § 1º</td><td>Perda só do vínculo da época do fato</td><td>Alcança, <b>em regra, os demais vínculos</b></td></tr><tr><td>Art. 16, §§ 3º, 4º e 10</td><td>Bloqueio de bens com urgência demonstrada</td><td>Exigência <b>derrubada</b>; decisão precisa ser fundamentada</td></tr><tr><td>Art. 17-B, § 3º</td><td>Ouvir o Tribunal de Contas no acordo</td><td><b>Não é mais exigido</b></td></tr><tr><td>Art. 21, § 4º</td><td>Absolvição criminal colegiada barra a ação</td><td>Só em hipóteses <b>específicas</b>, como inexistência do fato</td></tr><tr><td>Art. 23, § 5º</td><td>Após interromper, prazo cai pela <b>metade</b></td><td>Volta a correr por <b>inteiro</b>, com teto de <b>20 anos</b></td></tr></tbody></table></div><p><b>Mantidos</b>: exigência de dolo e lista taxativa do art. 11.</p><p>⚠️ O edital permite cobrar jurisprudência <b>publicada até 30 dias antes da prova</b>. Leia o comando: “segundo a lei” ou “segundo o STF”?</p>",
+     "<p>No julgamento das ADIs 7.156 e 7.236, o Plenário alterou trechos da reforma de 2021. O texto da lei não foi reescrito, por isso o app mostra a redação original e, logo abaixo do dispositivo, uma <b>caixa de jurisprudência</b> com a decisão.</p><div class=\"te-tb\"><table><thead><tr><th>Dispositivo</th><th>O texto diz</th><th>Depois do STF</th></tr></thead><tbody><tr><td><button type=\"button\" class=\"te-l\" data-elaw=\"l8429\" data-eu=\"a1-p8\">📖 Art. 1º, § 8º</button></td><td>Divergência de interpretação afasta a improbidade</td><td>Só com jurisprudência <b>dos Tribunais Superiores</b> ou, na falta, decisão colegiada definitiva. Não protege <b>erro grosseiro</b></td></tr><tr><td><button type=\"button\" class=\"te-l\" data-elaw=\"l8429\" data-eu=\"a3-p1\">📖 Art. 3º, § 1º</button></td><td>Sócio responde se teve participação e <b>benefício direto</b></td><td>Basta a <b>participação dolosa</b></td></tr><tr><td><button type=\"button\" class=\"te-l\" data-elaw=\"l8429\" data-eu=\"a12-p1\">📖 Art. 12, § 1º</button></td><td>Perda só do vínculo da época do fato</td><td>Alcança, <b>em regra, os demais vínculos</b></td></tr><tr><td><button type=\"button\" class=\"te-l\" data-elaw=\"l8429\" data-eu=\"a12-p10\">📖 Art. 12, § 10</button></td><td>Desconta o tempo entre a decisão colegiada e o trânsito em julgado</td><td><b>Não desconta</b>: a suspensão dos direitos políticos corre por inteiro</td></tr><tr><td><button type=\"button\" class=\"te-l\" data-elaw=\"l8429\" data-eu=\"a16-p3\">📖 Art. 16, §§ 3º, 4º e 10</button></td><td>Bloqueio de bens só com urgência demonstrada</td><td>Urgência <b>presumida</b> é possível, em caráter <b>excepcional</b> e com decisão fundamentada. Pode cobrir a <b>multa civil</b></td></tr><tr><td><button type=\"button\" class=\"te-l\" data-elaw=\"l8429\" data-eu=\"a17-p10C\">📖 Art. 17, §§ 10-C, 10-D e 10-F, I</button></td><td>Juiz preso ao tipo indicado na inicial</td><td><b>Pode</b> dar outro enquadramento aos mesmos fatos</td></tr><tr><td><button type=\"button\" class=\"te-l\" data-elaw=\"l8429\" data-eu=\"a17b-p3\">📖 Art. 17-B, § 3º</button></td><td>Ouvir o Tribunal de Contas no acordo</td><td><b>Não é mais exigido</b></td></tr><tr><td><button type=\"button\" class=\"te-l\" data-elaw=\"l8429\" data-eu=\"a21-p4\">📖 Art. 21, § 4º</button></td><td>Absolvição criminal colegiada barra a ação</td><td>Só se negar o <b>fato</b> ou a <b>autoria</b> ou reconhecer <b>excludente de ilicitude</b></td></tr><tr><td><button type=\"button\" class=\"te-l\" data-elaw=\"l8429\" data-eu=\"a23-p5\">📖 Art. 23, § 5º</button></td><td>Após interromper, prazo cai pela <b>metade</b></td><td>Volta a correr por <b>inteiro</b>, com teto de <b>20 anos</b></td></tr></tbody></table></div><p><b>Mantidos</b>: exigência de dolo e lista taxativa do art. 11.</p><p>⚠️ O edital permite cobrar jurisprudência <b>publicada até 30 dias antes da prova</b>. Leia o comando: “segundo a lei” ou “segundo o STF”?</p>",
      1
     ]
    ],
@@ -521,7 +521,7 @@
    "falta": {
     "ok": "Lei nº 8.429/1992, no texto do app; arts. 70, 71 e 74 da Constituição, no Planalto; classificações do controle (Jus); decisão do STF de 1º/7/2026 (três fontes jurídicas: Mattos Filho, Atlas Público e MEGE); Tema 897 (Damásio).",
     "conferir": [
-     "<b>Decisão do STF de 2026</b>: não li o acórdão, porque o site do STF não abriu para mim. Uma das fontes dizia, em julho, que ele ainda não estava publicado.",
+     "<b>Decisão do STF de 2026</b>: não li o acórdão, porque o site do STF não abriu para mim. Usei resumos do Informativo 1.225 (24/8/2026) e notícias, que concordam entre si no essencial.",
      "<b>Ações judiciais</b> (mandado de segurança e outras): de memória."
     ],
     "fora": [
