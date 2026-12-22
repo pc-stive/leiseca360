@@ -10,13 +10,13 @@ def monta(f):
   g={'L':L,'tb':tb,'ul':ul,'p':p};exec(open(f).read(),g);T,F=g['T'],g['F'];assert set(T)==set(F),f
   for n,x in F.items():
     pre=x.pop('secoes')
-    for a in pre: assert sum(s[0].startswith(a) for s in T[n]['secoes'])==1,(f,n,a)
+    for a in pre: assert a=='' or sum(s[0].startswith(a) for s in T[n]['secoes'])==1,(f,n,a)  # '' marca todas as seções
     for s in T[n]['secoes']:
       if any(s[0].startswith(a) for a in pre): s.append(1)
     T[n]['falta']=x
   for t in T.values(): t['min']=max(1,round(len(re.sub('<[^>]+>',' ',json.dumps(t,ensure_ascii=False)).split())/130))
   return T
-out={'fontes':'Texto do mentor, orientado por uma amostra de questões do Cebraspe. O quadro “O que falta neste resumo” diz o que foi conferido na fonte e o que não foi. Os itens de treino são inéditos.'}
+out={'fontes':'Texto do mentor. A maior parte foi orientada por uma amostra de questões do Cebraspe; quando não foi, o quadro avisa. O quadro “O que falta neste resumo” diz o que foi conferido na fonte e o que não foi. Os itens de treino são inéditos.'}
 top={d['id']:{t['n'] for t in d['topicos']} for d in json.load(open('edital.json'))['disciplinas']}
 for f in sorted(glob.glob('build/teoria/*.py')):
   d=os.path.basename(f)[:-3];out[d]=T=monta(f);assert set(T)<=top[d],(d,set(T)-top[d])

@@ -40,7 +40,7 @@ with ThreadPoolExecutor(6) as ex:
         print(e['id'], 'ok' if not r else '%d diferença(s)' % len(r))
         for u in r: print('   ', u['id'], (u.get('x') or '')[:140])
         if not r and '--data' in sys.argv:
-            resto = re.sub(r'^Texto vigente[^.]*\.?\s*', '', re.sub(r'^Texto vigente em [\d/]+ \([^)]*\)', '', d['vigente']))
+            resto = re.sub(r'^(Texto (?:vigente|conferido com o Planalto)[^.]*\.?\s*)+', '', re.sub(r'^Texto vigente em [\d/]+ \([^)]*\)', '', d['vigente']))
             d['vigente'] = ('Texto conferido com o Planalto em %s. %s' % (hoje, resto)).strip()
             if d['vigente'].endswith('/' + hoje[-4:] + '.'): d['vigente'] = d['vigente'][:-1]
             json.dump(d, open(e['file'], 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
