@@ -803,6 +803,85 @@
    }
   }
  },
+ "ETICA": {
+  "1": {
+   "titulo": "Fundamentos da ética pública (Decreto nº 1.171/1994)",
+   "min": 6,
+   "essencia": [
+    "O servidor decide principalmente entre o <b>honesto e o desonesto</b>, e não só entre o legal e o ilegal.",
+    "O fim é sempre o <b>bem comum</b>.",
+    "A conduta na <b>vida privada</b> pode afetar o conceito funcional.",
+    "A Comissão de Ética aplica apenas <b>censura</b>."
+   ],
+   "secoes": [
+    [
+     "Ética, moral e as três lentes",
+     "<div class=\"te-tb\"><table><thead><tr><th>Termo</th><th>Ideia</th></tr></thead><tbody><tr><td><b>Moral</b></td><td>Costumes e regras de um grupo, em certo tempo</td></tr><tr><td><b>Ética</b></td><td><b>Reflexão</b> crítica sobre a moral; busca princípios</td></tr><tr><td><b>Direito</b></td><td>Norma com <b>sanção</b> do Estado</td></tr></tbody></table></div><div class=\"te-tb\"><table><thead><tr><th>Lente</th><th>Pergunta</th><th>Autor clássico</th></tr></thead><tbody><tr><td><b>Deveres</b></td><td>Cumpri meu dever, por ser o correto?</td><td>Kant</td></tr><tr><td><b>Consequências</b></td><td>Qual decisão gera o melhor resultado?</td><td>Bentham e Mill</td></tr><tr><td><b>Virtudes</b></td><td>O que faria uma pessoa íntegra?</td><td>Aristóteles</td></tr></tbody></table></div><p>⚠️ O edital pede a <b>relação</b> entre as três. Em decisão pública, elas se completam: respeitar o dever, pesar os efeitos e agir com caráter.</p>",
+     1
+    ],
+    [
+     "Os valores do edital",
+     "<div class=\"te-tb\"><table><thead><tr><th>Valor</th><th>No Decreto nº 1.171</th></tr></thead><tbody><tr><td><b>Interesse público</b></td><td>A moralidade tem por fim o <b>bem comum</b> <button type=\"button\" class=\"te-l\" data-elaw=\"d1171\" data-eu=\"x1-III\">📖 III</button></td></tr><tr><td><b>Dignidade</b></td><td>Norteia o servidor <b>dentro e fora</b> do cargo <button type=\"button\" class=\"te-l\" data-elaw=\"d1171\" data-eu=\"x1-I\">📖 I</button></td></tr><tr><td><b>Justiça</b></td><td>Ser probo, reto, leal e <b>justo</b> <button type=\"button\" class=\"te-l\" data-elaw=\"d1171\" data-eu=\"x1-XIV-c\">📖 XIV, c</button></td></tr><tr><td><b>Responsabilidade</b></td><td>Jamais retardar a <b>prestação de contas</b> <button type=\"button\" class=\"te-l\" data-elaw=\"d1171\" data-eu=\"x1-XIV-d\">📖 XIV, d</button></td></tr></tbody></table></div>"
+    ],
+    [
+     "Regras deontológicas que mais caem",
+     "<ul><li>Não basta ser legal: importa o <b>honesto</b>. <button type=\"button\" class=\"te-l\" data-elaw=\"d1171\" data-eu=\"x1-II\">📖 II</button></li><li>Vida <b>particular</b> pode aumentar ou diminuir o bom conceito funcional. <button type=\"button\" class=\"te-l\" data-elaw=\"d1171\" data-eu=\"x1-VI\">📖 VI</button></li><li><b>Publicidade</b> é requisito de eficácia e moralidade, salvo sigilo previsto em lei. <button type=\"button\" class=\"te-l\" data-elaw=\"d1171\" data-eu=\"x1-VII\">📖 VII</button></li><li>Toda pessoa tem <b>direito à verdade</b>, mesmo contra o interesse da Administração. <button type=\"button\" class=\"te-l\" data-elaw=\"d1171\" data-eu=\"x1-VIII\">📖 VIII</button></li><li>Longas <b>filas</b> e atraso causam grave <b>dano moral</b> ao usuário. <button type=\"button\" class=\"te-l\" data-elaw=\"d1171\" data-eu=\"x1-X\">📖 X</button></li><li><b>Ausência injustificada</b> desmoraliza o serviço público. <button type=\"button\" class=\"te-l\" data-elaw=\"d1171\" data-eu=\"x1-XII\">📖 XII</button></li></ul>"
+    ],
+    [
+     "Deveres e vedações",
+     "<div class=\"te-tb\"><table><thead><tr><th>Dever</th><th>Vedação</th></tr></thead><tbody><tr><td>Respeitar a hierarquia, <b>sem temor de representar</b> contra irregularidade <button type=\"button\" class=\"te-l\" data-elaw=\"d1171\" data-eu=\"x1-XIV-h\">📖 XIV, h</button></td><td>Usar o cargo para obter <b>favorecimento</b> <button type=\"button\" class=\"te-l\" data-elaw=\"d1171\" data-eu=\"x1-XV-a\">📖 XV, a</button></td></tr><tr><td><b>Resistir</b> a pressões e denunciá-las <button type=\"button\" class=\"te-l\" data-elaw=\"d1171\" data-eu=\"x1-XIV-i\">📖 XIV, i</button></td><td>Ser <b>conivente</b> por solidariedade <button type=\"button\" class=\"te-l\" data-elaw=\"d1171\" data-eu=\"x1-XV-c\">📖 XV, c</button></td></tr><tr><td>Não agir com <b>fim estranho</b> ao interesse público, mesmo dentro da forma legal <button type=\"button\" class=\"te-l\" data-elaw=\"d1171\" data-eu=\"x1-XIV-u\">📖 XIV, u</button></td><td>Usar <b>informação privilegiada</b> <button type=\"button\" class=\"te-l\" data-elaw=\"d1171\" data-eu=\"x1-XV-m\">📖 XV, m</button></td></tr><tr><td><b>Divulgar</b> o Código <button type=\"button\" class=\"te-l\" data-elaw=\"d1171\" data-eu=\"x1-XIV-v\">📖 XIV, v</button></td><td><b>Embriagar-se</b> no serviço ou, fora dele, <b>habitualmente</b> <button type=\"button\" class=\"te-l\" data-elaw=\"d1171\" data-eu=\"x1-XV-n\">📖 XV, n</button></td></tr></tbody></table></div><p>⚠️ Até deixar de usar os <b>avanços técnicos</b> ao seu alcance é vedado. <button type=\"button\" class=\"te-l\" data-elaw=\"d1171\" data-eu=\"x1-XV-e\">📖 XV, e</button></p>"
+    ],
+    [
+     "Comissão de Ética",
+     "<ul><li>Existe em todos os órgãos e entidades da administração federal <b>direta, autárquica e fundacional</b> e nos que exercem função delegada. <button type=\"button\" class=\"te-l\" data-elaw=\"d1171\" data-eu=\"x1-XVI\">📖 XVI</button></li><li><b>Orienta e aconselha</b> sobre ética profissional.</li><li>Pena: <b>censura</b>, com parecer assinado por todos e ciência do faltoso. <button type=\"button\" class=\"te-l\" data-elaw=\"d1171\" data-eu=\"x1-XXII\">📖 XXII</button></li><li>Servidor, para a ética, é conceito <b>amplo</b>: inclui temporário e até quem <b>não recebe</b>. <button type=\"button\" class=\"te-l\" data-elaw=\"d1171\" data-eu=\"x1-XXIV\">📖 XXIV</button></li></ul><div class=\"te-tb\"><table><thead><tr><th></th><th>Comissão de Ética do órgão</th><th>Comissão de Ética Pública (CEP)</th></tr></thead><tbody><tr><td>Membros</td><td><b>3</b> titulares e 3 suplentes, do quadro permanente</td><td><b>7</b> brasileiros designados pelo Presidente</td></tr><tr><td>Mandato</td><td>3 anos, não coincidentes</td><td>3 anos, <b>uma</b> recondução</td></tr><tr><td>Papel</td><td>Aplica o Decreto nº 1.171</td><td>Coordena o sistema e cuida da <b>alta administração</b></td></tr></tbody></table></div><p>⚠️ Advertência, suspensão e demissão são da Lei nº 8.112, por <b>processo disciplinar</b>, e não da Comissão de Ética.</p>"
+    ],
+    [
+     "Conflito entre valores: roteiro",
+     "<p><i>Caso:</i> um pedido de acesso envolve transparência e dados pessoais de terceiros.</p><p><b>1.</b> Quais fatos e normas se aplicam? <b>2.</b> Quais valores colidem? <b>3.</b> Quem é afetado? <b>4.</b> Há opção que preserve os dois? (ocultar os dados pessoais) <b>5.</b> Fundamente e registre. <b>6.</b> Na dúvida, consulte.</p><p>⚠️ Seguir ordem superior <b>não</b> afasta a responsabilidade se a ordem é <b>manifestamente ilegal</b>.</p>",
+     1
+    ]
+   ],
+   "itens": [
+    [
+     "A conduta do servidor em sua vida privada é irrelevante para seu conceito funcional.",
+     "E",
+     "O decreto diz que ela pode aumentar ou diminuir o bom conceito."
+    ],
+    [
+     "A Comissão de Ética pode aplicar a pena de advertência.",
+     "E",
+     "Só aplica censura."
+    ],
+    [
+     "O servidor deve omitir informação verdadeira quando ela contrariar os interesses da Administração.",
+     "E",
+     "Toda pessoa tem direito à verdade."
+    ],
+    [
+     "Quem presta serviço público temporário sem remuneração está sujeito ao Código de Ética.",
+     "C",
+     "O conceito de servidor, para fins éticos, é amplo."
+    ],
+    [
+     "Avaliar uma decisão pelos seus resultados é próprio da ética das virtudes.",
+     "E",
+     "É próprio do consequencialismo. A ética das virtudes olha para o caráter."
+    ]
+   ],
+   "questoes": "Caderno <b>ÉTICA 1</b> do TEC. Faça 30. O Cebraspe costuma trocar uma palavra do decreto: marque sempre os termos “jamais”, “habitualmente” e “censura”.",
+   "falta": {
+    "ok": "Decreto nº 1.171/1994, no texto do app; Decreto nº 6.029/2007 (comissões), no Planalto.",
+    "conferir": [
+     "<b>Ética × moral e as três lentes</b>: filosofia clássica, escrita de memória.",
+     "<b>Roteiro para conflito de valores</b>: criado por mim."
+    ],
+    "fora": [
+     "Código de Conduta da Alta Administração Federal.",
+     "Procedimento de apuração na Comissão de Ética."
+    ]
+   }
+  }
+ },
  "GP": {
   "1": {
    "titulo": "Planejamento estratégico, governança e gestão contemporânea",
@@ -832,7 +911,7 @@
      "<p><b>Valor público</b>, no Decreto nº 9.203/2017, são produtos e resultados que dão <b>respostas efetivas e úteis</b> às necessidades de interesse público e <b>modificam</b> aspectos da sociedade ou de grupos específicos.</p><ul><li><b>PPA</b> (4 anos): diretrizes, objetivos e metas. <b>LDO</b>: metas e prioridades do ano; orienta a LOA. <b>LOA</b>: estima a receita e fixa a despesa.</li><li>O <b>plano estratégico</b> do órgão deve conversar com o PPA. Nas agências, isso está na lei. <button type=\"button\" class=\"te-l\" data-elaw=\"l13848\" data-eu=\"a17-p1\">📖 Lei 13.848, art. 17, § 1º</button></li><li>A <b>gestão de riscos</b> protege os objetivos; a <b>integridade</b> protege os valores. As duas entram desde a elaboração do plano.</li><li><b>Gestão para resultados</b>: o foco sai do cumprimento da rotina e vai para o efeito na sociedade.</li></ul><p>A governança pública usa três mecanismos: <b>liderança, estratégia e controle</b>.</p>"
     ],
     [
-     "1.3 Cenários e <i>foresight</i>",
+     "1.3 Cenários e foresight",
      "<div class=\"te-tb\"><table><thead><tr><th>Termo</th><th>O que é</th></tr></thead><tbody><tr><td><b>Previsão</b> (<i>forecast</i>)</td><td>Estima <b>o</b> futuro provável, com dados do passado</td></tr><tr><td><b>Prospecção</b> (<i>foresight</i>)</td><td>Explora <b>vários</b> futuros possíveis para decidir hoje</td></tr><tr><td><b>Sinal fraco</b></td><td>Pista inicial de mudança, ainda pouco visível</td></tr><tr><td><b>Tendência</b></td><td>Vários sinais na mesma direção, com continuidade</td></tr><tr><td><b>Incerteza crítica</b></td><td><b>Alto impacto</b> e <b>alta incerteza</b></td></tr><tr><td><b>Cenário</b></td><td>Narrativa coerente de um futuro possível; <b>não é previsão</b></td></tr></tbody></table></div><p>Na <b>matriz 2×2</b>, cruzam-se duas incertezas críticas e surgem <b>quatro</b> cenários. A boa estratégia funciona razoavelmente em todos.</p><p><b>Resiliência institucional</b> é a capacidade de absorver o choque, adaptar-se e continuar entregando.</p>",
      1
     ],
@@ -1579,6 +1658,1257 @@
     "fora": [
      "Técnicas de causa-raiz, como 5 porquês e Ishikawa.",
      "Dosimetria das sanções da ANPD e termo de ajustamento de conduta."
+    ]
+   }
+  }
+ },
+ "MP": {
+  "1": {
+   "titulo": "Metodologia científica",
+   "min": 4,
+   "essencia": [
+    "<b>Problema</b> é pergunta. <b>Hipótese</b> é resposta provisória e <b>testável</b>.",
+    "Variável <b>independente</b> é a suposta causa; <b>dependente</b>, o efeito.",
+    "<b>Validade</b> = mede o que deve. <b>Confiabilidade</b> = repete o resultado.",
+    "Só o <b>experimento</b> com sorteio isola bem a causa."
+   ],
+   "secoes": [
+    [
+     "1.1 Problema de pesquisa",
+     "<p><b>Tema</b> é amplo; <b>problema</b> é a pergunta delimitada.</p><div class=\"te-tb\"><table><thead><tr><th>Tema</th><th>Problema</th></tr></thead><tbody><tr><td>Encarregado de dados</td><td>“Órgãos com encarregado em dedicação exclusiva respondem mais rápido aos titulares?”</td></tr></tbody></table></div><p>Bom problema: <b>claro, delimitado, relevante, viável e respondível por evidência</b>.</p><p>⚠️ “A ANPD deveria multar mais?” é juízo de <b>valor</b>. Para ser pesquisa, vira algo observável: “multas reduzem a reincidência?”</p>",
+     1
+    ],
+    [
+     "1.2 Hipóteses e variáveis",
+     "<div class=\"te-tb\"><table><thead><tr><th>Variável</th><th>Papel</th><th>No exemplo</th></tr></thead><tbody><tr><td><b>Independente</b></td><td>Causa suposta</td><td>Dedicação exclusiva</td></tr><tr><td><b>Dependente</b></td><td>Efeito</td><td>Tempo de resposta</td></tr><tr><td><b>Moderadora</b></td><td>Muda a <b>força</b> da relação</td><td>Porte do órgão</td></tr><tr><td><b>Mediadora</b></td><td>Explica o <b>caminho</b></td><td>Treinamento da equipe</td></tr><tr><td><b>De confusão</b></td><td>Afeta causa <b>e</b> efeito</td><td>Orçamento</td></tr><tr><td><b>De controle</b></td><td>Mantida constante</td><td>Tipo de órgão</td></tr></tbody></table></div><p>Hipótese <b>nula (H0)</b>: não há efeito ou diferença. <b>Alternativa (H1)</b>: há.</p><p>⚠️ Para <b>Popper</b>, hipótese científica é <b>falseável</b>: deve ser possível mostrar que está errada.</p>",
+     1
+    ],
+    [
+     "1.2 Desenho de pesquisa",
+     "<div class=\"te-tb\"><table><thead><tr><th>Critério</th><th>Tipos</th></tr></thead><tbody><tr><td>Objetivo</td><td><b>Exploratória</b> (conhecer) × <b>descritiva</b> (caracterizar) × <b>explicativa</b> (causas)</td></tr><tr><td>Finalidade</td><td><b>Básica</b> × <b>aplicada</b></td></tr><tr><td>Tempo</td><td><b>Transversal</b> (um momento) × <b>longitudinal</b> (vários)</td></tr><tr><td>Controle</td><td><b>Experimental</b> (sorteia) × <b>quase-experimental</b> (sem sorteio) × <b>observacional</b></td></tr></tbody></table></div>",
+     1
+    ],
+    [
+     "1.3 Métodos de raciocínio",
+     "<div class=\"te-tb\"><table><thead><tr><th>Método</th><th>Caminho</th></tr></thead><tbody><tr><td><b>Dedutivo</b></td><td>Do <b>geral</b> ao particular</td></tr><tr><td><b>Indutivo</b></td><td>Do <b>particular</b> ao geral</td></tr><tr><td><b>Hipotético-dedutivo</b></td><td>Hipótese → previsão → <b>teste</b></td></tr><tr><td><b>Dialético</b></td><td>Contradição e mudança</td></tr><tr><td><b>Comparativo</b></td><td>Semelhanças e diferenças</td></tr></tbody></table></div>",
+     1
+    ],
+    [
+     "1.3 Validação dos resultados",
+     "<div class=\"te-tb\"><table><thead><tr><th>Conceito</th><th>Pergunta</th></tr></thead><tbody><tr><td><b>Validade interna</b></td><td>A causa foi mesmo essa?</td></tr><tr><td><b>Validade externa</b></td><td>Vale para outros casos?</td></tr><tr><td><b>Validade de construto</b></td><td>O indicador mede o conceito?</td></tr><tr><td><b>Confiabilidade</b></td><td>Repetindo, dá o mesmo?</td></tr></tbody></table></div><p>⚠️ Balança que sempre erra 2 kg é <b>confiável</b>, mas <b>não válida</b>. Medida pode ser confiável sem ser válida.</p><p><b>Reprodutibilidade</b>: mesmos dados e método, mesmo resultado. <b>Replicabilidade</b>: novos dados, resultado compatível.</p>",
+     1
+    ]
+   ],
+   "itens": [
+    [
+     "A variável dependente é aquela que o pesquisador supõe ser a causa do fenômeno.",
+     "E",
+     "Essa é a independente."
+    ],
+    [
+     "Um instrumento pode ser confiável sem ser válido.",
+     "C",
+     "Pode repetir sempre o mesmo erro."
+    ],
+    [
+     "A pesquisa exploratória tem por objetivo principal comprovar relações de causa e efeito.",
+     "E",
+     "Esse é o objetivo da explicativa."
+    ],
+    [
+     "O método indutivo parte de casos particulares para chegar a uma conclusão geral.",
+     "C",
+     "O dedutivo faz o caminho inverso."
+    ],
+    [
+     "A hipótese científica deve ser formulada de modo que não possa ser refutada.",
+     "E",
+     "Deve ser falseável."
+    ]
+   ],
+   "questoes": "Caderno <b>MP 1 e 3</b> do TEC. Faça 30. Antes de responder, identifique a variável independente e a dependente do enunciado.",
+   "falta": {
+    "ok": "nenhuma norma se aplica a este tópico.",
+    "conferir": [
+     "<b>Todo o resumo</b>: conceitos consolidados de manuais de metodologia, escritos de memória: não abri um livro ou site para conferir.",
+     "<b>Exemplos</b>: criados por mim."
+    ],
+    "fora": [
+     "Normas da ABNT para trabalhos acadêmicos.",
+     "Correntes filosóficas em detalhe."
+    ]
+   }
+  },
+  "2": {
+   "titulo": "Pesquisa jurídica e direito comparado",
+   "min": 4,
+   "essencia": [
+    "Três fontes: <b>norma, jurisprudência e doutrina</b>. Cada uma tem peso próprio.",
+    "Norma: confira <b>vigência, alterações e hierarquia</b>.",
+    "Decisão: leia a <b>tese</b> e a razão de decidir, e não só a ementa.",
+    "Comparar não é <b>copiar</b>: observe o contexto do país."
+   ],
+   "secoes": [
+    [
+     "2.1 Pesquisa normativa",
+     "<p><b>Roteiro:</b> identificar o tema → localizar a norma <b>vigente</b> → ver alterações → ler o regulamento → checar compatibilidade com norma superior.</p><div class=\"te-tb\"><table><thead><tr><th>Situação</th><th>O que é</th></tr></thead><tbody><tr><td><b>Vigência</b></td><td>A norma existe e pode ser exigida no tempo</td></tr><tr><td><b>Eficácia</b></td><td>Produz efeitos</td></tr><tr><td><b><i>Vacatio legis</i></b></td><td>Espera entre publicar e vigorar: <b>45 dias</b>, se a lei nada diz <button type=\"button\" class=\"te-l\" data-elaw=\"lindb\" data-eu=\"a1\">📖 LINDB, art. 1º</button></td></tr><tr><td><b>Revogação</b></td><td><b>Ab-rogação</b> (total) × <b>derrogação</b> (parcial)</td></tr><tr><td><b>Repristinação</b></td><td>Lei revogada só volta com disposição <b>expressa</b> <button type=\"button\" class=\"te-l\" data-elaw=\"lindb\" data-eu=\"a2-p3\">📖 art. 2º, § 3º</button></td></tr></tbody></table></div><p>Conflito entre normas: <b>hierarquia, especialidade e cronologia</b>.</p>"
+    ],
+    [
+     "2.2 Pesquisa jurisprudencial",
+     "<div class=\"te-tb\"><table><thead><tr><th>Item</th><th>O que é</th></tr></thead><tbody><tr><td><b>Ementa</b></td><td>Resumo; ajuda a filtrar, <b>não substitui</b> o voto</td></tr><tr><td><b><i>Ratio decidendi</i></b></td><td>Razão que <b>sustenta</b> a decisão; é o que vincula</td></tr><tr><td><b><i>Obiter dictum</i></b></td><td>Comentário lateral; <b>não</b> vincula</td></tr><tr><td><b>Distinção</b> (<i>distinguishing</i>)</td><td>Caso diferente: o precedente não se aplica</td></tr><tr><td><b>Superação</b> (<i>overruling</i>)</td><td>O tribunal <b>abandona</b> o precedente</td></tr><tr><td><b>Modulação</b></td><td>Define <b>desde quando</b> a decisão vale</td></tr></tbody></table></div><p>Vinculam, entre outros: controle concentrado do STF, <b>súmula vinculante</b>, repercussão geral e recursos repetitivos.</p><p>⚠️ Decisão isolada <b>não</b> é jurisprudência consolidada. Confira data, órgão julgador e se ainda cabe recurso.</p>",
+     1
+    ],
+    [
+     "2.3 Pesquisa doutrinária",
+     "<ul><li>Fonte <b>secundária</b>: persuade, mas não obriga.</li><li>Compare posições: <b>majoritária × minoritária</b>.</li><li>Avalie autor, data, revisão por pares e argumento.</li><li><b>Revisão sistemática</b>: segue protocolo e pode ser repetida. <b>Narrativa</b>: escolha livre do autor.</li></ul>",
+     1
+    ],
+    [
+     "2.4 Direito comparado",
+     "<div class=\"te-tb\"><table><thead><tr><th>Abordagem</th><th>Compara</th></tr></thead><tbody><tr><td><b>Macrocomparação</b></td><td><b>Sistemas</b>: tradição romano-germânica × <i>common law</i></td></tr><tr><td><b>Microcomparação</b></td><td><b>Institutos</b>: encarregado na LGPD × no RGPD</td></tr><tr><td><b>Funcional</b></td><td>Como cada país resolve o <b>mesmo problema</b></td></tr></tbody></table></div><p><b>Roteiro:</b> definir o problema → escolher países comparáveis → fixar critérios iguais → ver o contexto → concluir com limites.</p><p>⚠️ <b>Transplante jurídico</b>: importar instituto sem adaptar pode falhar. Tradução literal também engana: nem sempre termos parecidos têm a mesma função.</p>",
+     1
+    ],
+    [
+     "Matriz para comparar marcos regulatórios",
+     "<div class=\"te-tb\"><table><thead><tr><th>Critério</th><th>LGPD</th><th>RGPD</th></tr></thead><tbody><tr><td>Autoridade</td><td>ANPD, federal</td><td>Autoridades nacionais + comitê europeu</td></tr><tr><td>Multa</td><td>Até 2%, faturamento no Brasil</td><td>Até 4%, faturamento mundial</td></tr><tr><td>Aplicação fora do território</td><td>Sim</td><td>Sim</td></tr></tbody></table></div><p>Use a mesma matriz para qualquer tema: <b>objetivo, alcance, autoridade, deveres, sanções e resultado</b>.</p>",
+     1
+    ]
+   ],
+   "itens": [
+    [
+     "O obiter dictum integra o fundamento vinculante do precedente.",
+     "E",
+     "O que vincula é a ratio decidendi."
+    ],
+    [
+     "Salvo disposição em contrário, a lei revogada não se restaura por ter a lei revogadora perdido a vigência.",
+     "C",
+     "A repristinação exige disposição expressa."
+    ],
+    [
+     "O direito comparado recomenda a adoção direta do modelo estrangeiro mais eficiente.",
+     "E",
+     "É preciso considerar o contexto jurídico, social e institucional."
+    ],
+    [
+     "A doutrina é fonte de natureza persuasiva, sem força obrigatória.",
+     "C",
+     "Ajuda a interpretar, mas não obriga."
+    ],
+    [
+     "A comparação entre o encarregado da LGPD e o do RGPD é exemplo de macrocomparação.",
+     "E",
+     "É microcomparação, pois trata de um instituto."
+    ]
+   ],
+   "questoes": "Não há caderno próprio no TEC. Treine com precedentes e com a LINDB (Regulação, tópico 13). O melhor exercício é montar, de memória, a matriz LGPD × RGPD.",
+   "falta": {
+    "ok": "arts. 1º e 2º da LINDB, no texto do app.",
+    "conferir": [
+     "<b>Precedentes, doutrina e direito comparado</b>: conceitos usuais, de memória.",
+     "<b>Coluna do RGPD</b>: de memória."
+    ],
+    "fora": [
+     "Como usar cada sistema de busca de tribunal."
+    ]
+   }
+  },
+  "3": {
+   "titulo": "Pesquisa empírica",
+   "min": 5,
+   "essencia": [
+    "<b>Quantitativo</b> mede e generaliza. <b>Qualitativo</b> compreende sentidos. <b>Misto</b> integra os dois.",
+    "Amostra <b>probabilística</b> usa sorteio e permite inferir para a população.",
+    "<b>Entrevista</b> aprofunda; <b>questionário</b> alcança muitos; <b>grupo focal</b> observa a interação.",
+    "Dado sem tratamento gera <b>conclusão errada</b>."
+   ],
+   "secoes": [
+    [
+     "3.1 a 3.3 As abordagens",
+     "<div class=\"te-tb\"><table><thead><tr><th></th><th>Quantitativa</th><th>Qualitativa</th></tr></thead><tbody><tr><td>Pergunta</td><td><b>Quanto?</b> Qual a relação?</td><td><b>Como?</b> Por quê?</td></tr><tr><td>Dado</td><td>Número</td><td>Texto, fala, imagem</td></tr><tr><td>Amostra</td><td>Grande, se possível <b>sorteada</b></td><td>Pequena e <b>intencional</b></td></tr><tr><td>Critério para parar</td><td>Tamanho calculado</td><td><b>Saturação</b>: nada novo aparece</td></tr><tr><td>Força</td><td>Generalizar</td><td>Aprofundar</td></tr></tbody></table></div><div class=\"te-tb\"><table><thead><tr><th>Desenho misto</th><th>Ordem</th></tr></thead><tbody><tr><td><b>Convergente</b></td><td>Os dois <b>ao mesmo tempo</b>, e depois compara</td></tr><tr><td><b>Explicativo sequencial</b></td><td><b>Quanti → quali</b>: explica os números</td></tr><tr><td><b>Exploratório sequencial</b></td><td><b>Quali → quanti</b>: explora e depois mede</td></tr></tbody></table></div><p><b>Triangulação</b>: combinar fontes, métodos ou pesquisadores para dar mais solidez.</p><p>⚠️ Método misto exige <b>integração</b>. Fazer as duas pesquisas e não as relacionar não basta.</p>",
+     1
+    ],
+    [
+     "Amostragem",
+     "<div class=\"te-tb\"><table><thead><tr><th>Probabilística (com sorteio)</th><th>Não probabilística</th></tr></thead><tbody><tr><td><b>Aleatória simples</b>: todos com a mesma chance</td><td><b>Por conveniência</b>: quem está à mão</td></tr><tr><td><b>Sistemática</b>: a cada <i>k</i> elementos</td><td><b>Intencional</b>: escolhidos pelo perfil</td></tr><tr><td><b>Estratificada</b>: sorteia <b>dentro</b> de cada grupo</td><td><b>Por cotas</b>: imita proporções, <b>sem</b> sorteio</td></tr><tr><td><b>Conglomerados</b>: sorteia <b>grupos</b> inteiros</td><td><b>Bola de neve</b>: um indica o outro</td></tr></tbody></table></div><p>⚠️ <b>Estratificada</b>: grupos diferentes entre si, e semelhantes por dentro. <b>Conglomerados</b>: cada grupo é uma miniatura do todo.</p><p>⚠️ Amostra <b>grande</b> não corrige amostra <b>enviesada</b>.</p>",
+     1
+    ],
+    [
+     "3.4 Técnicas de coleta",
+     "<div class=\"te-tb\"><table><thead><tr><th>Técnica</th><th>Quando usar</th></tr></thead><tbody><tr><td><b>Questionário</b></td><td>Muitas pessoas, perguntas padronizadas</td></tr><tr><td><b>Entrevista</b> estruturada, semiestruturada ou aberta</td><td>Aprofundar</td></tr><tr><td><b>Grupo focal</b></td><td>Ver a <b>interação</b> e as opiniões em debate</td></tr><tr><td><b>Observação</b></td><td>Ver o que as pessoas <b>fazem</b>, e não só o que dizem</td></tr><tr><td><b>Análise documental</b></td><td>Leis, processos, relatórios</td></tr><tr><td><b>Estudo de caso</b></td><td>Entender um caso em seu <b>contexto</b></td></tr></tbody></table></div><p><b>Pré-teste</b>: aplicar o questionário a poucas pessoas para corrigir perguntas confusas.</p>",
+     1
+    ],
+    [
+     "3.4 Tratamento e análise",
+     "<ul><li><b>Limpeza</b>: duplicados, erros e dados ausentes.</li><li><b>Codificação</b>: transformar respostas em categorias.</li><li><b>Quantitativa</b>: descrever (média, mediana, desvio) e inferir.</li><li><b>Qualitativa</b>: <b>análise de conteúdo</b> (categorias) e <b>análise do discurso</b> (sentido e contexto).</li></ul><div class=\"te-tb\"><table><thead><tr><th>Escala</th><th>Exemplo</th></tr></thead><tbody><tr><td><b>Nominal</b></td><td>Tipo de órgão</td></tr><tr><td><b>Ordinal</b></td><td>Ruim, regular, bom</td></tr><tr><td><b>Intervalar</b></td><td>Temperatura em °C (zero convencional)</td></tr><tr><td><b>Razão</b></td><td>Tempo, renda (zero real)</td></tr></tbody></table></div><p>⚠️ Com valores <b>extremos</b>, a <b>mediana</b> representa melhor que a média.</p>",
+     1
+    ],
+    [
+     "Ética e dados pessoais",
+     "<p>Consentimento informado, risco mínimo e sigilo. Na LGPD, <b>órgão de pesquisa</b> pode tratar dados com base legal própria, garantida, <b>sempre que possível</b>, a <b>anonimização</b>. <button type=\"button\" class=\"te-l\" data-elaw=\"lgpd\" data-eu=\"a7-IV\">📖 LGPD, art. 7º, IV</button></p>"
+    ]
+   ],
+   "itens": [
+    [
+     "Na amostragem por cotas, os participantes são escolhidos por sorteio dentro de cada grupo.",
+     "E",
+     "Com sorteio, seria estratificada. Cotas é não probabilística."
+    ],
+    [
+     "O grupo focal permite observar a interação entre os participantes.",
+     "C",
+     "É a sua principal diferença em relação à entrevista individual."
+    ],
+    [
+     "O aumento do tamanho da amostra elimina o viés de seleção.",
+     "E",
+     "Uma amostra enviesada continua enviesada, ainda que grande."
+    ],
+    [
+     "No desenho explicativo sequencial, a etapa quantitativa vem antes da qualitativa.",
+     "C",
+     "A etapa qualitativa explica os números."
+    ],
+    [
+     "A saturação é critério usado para encerrar a coleta em pesquisas qualitativas.",
+     "C",
+     "Ocorre quando novos casos não trazem informação nova."
+    ]
+   ],
+   "questoes": "Caderno <b>MP 1 e 3</b> do TEC. Faça 30. Revise duas vezes a diferença entre estratificada, conglomerados e cotas: é a troca favorita da banca.",
+   "falta": {
+    "ok": "base legal de pesquisa na LGPD, no texto do app.",
+    "conferir": [
+     "<b>Abordagens, amostragem, técnicas e escalas</b>: conceitos consolidados de manuais de metodologia, escritos de memória: não abri um livro ou site para conferir."
+    ],
+    "fora": [
+     "Cálculo do tamanho da amostra.",
+     "Programas de análise de dados."
+    ]
+   }
+  },
+  "4": {
+   "titulo": "Análise de dados: correlação, regressão e inferência",
+   "min": 5,
+   "essencia": [
+    "<b>Correlação não é causa.</b>",
+    "Coeficiente <b>r</b> vai de <b>−1 a +1</b>: sinal = direção; valor = força.",
+    "Regressão estima quanto <b>Y</b> muda, em média, quando <b>X</b> aumenta uma unidade.",
+    "<b>p-valor</b> pequeno indica pouca compatibilidade com a hipótese nula. Não mede importância."
+   ],
+   "secoes": [
+    [
+     "4.1 Correlação",
+     "<div class=\"te-tb\"><table><thead><tr><th>Valor de r</th><th>Leitura</th></tr></thead><tbody><tr><td><b>+1</b></td><td>Relação linear perfeita, no mesmo sentido</td></tr><tr><td><b>0</b></td><td>Sem relação <b>linear</b></td></tr><tr><td><b>−1</b></td><td>Relação linear perfeita, em sentido oposto</td></tr></tbody></table></div><p><i>Exemplo:</i> r = −0,8 é relação <b>forte</b> e inversa. É mais forte que r = +0,5.</p><p>⚠️ r = 0 <b>não</b> prova ausência de relação: ela pode ser <b>curva</b>.</p>",
+     1
+    ],
+    [
+     "4.1 Por que correlação não é causa",
+     "<div class=\"te-tb\"><table><thead><tr><th>Motivo</th><th>Exemplo</th></tr></thead><tbody><tr><td><b>Variável de confusão</b></td><td>Sorvete e afogamento sobem juntos por causa do <b>calor</b></td></tr><tr><td><b>Causalidade reversa</b></td><td>Mais fiscalização porque há mais infração, e não o contrário</td></tr><tr><td><b>Coincidência</b></td><td>Duas séries que crescem no tempo</td></tr><tr><td><b>Viés de seleção</b></td><td>Só respondeu quem estava insatisfeito</td></tr></tbody></table></div><p>Para falar em causa: a causa vem <b>antes</b>, há <b>associação</b> e outras explicações foram <b>afastadas</b>.</p>",
+     1
+    ],
+    [
+     "4.2 Regressão, sem susto",
+     "<p><b>Y = a + bX + erro</b></p><div class=\"te-tb\"><table><thead><tr><th>Termo</th><th>Significado</th></tr></thead><tbody><tr><td><b>a</b></td><td>Valor de Y quando X = 0</td></tr><tr><td><b>b</b></td><td>Mudança média em Y a cada <b>1</b> a mais em X</td></tr><tr><td><b>erro</b></td><td>O que o modelo não explica</td></tr><tr><td><b>R²</b></td><td>Parte da variação de Y <b>explicada</b> pelo modelo, de 0 a 1</td></tr></tbody></table></div><p><i>Exemplo:</i> dias de resposta = 20 − 3 × (treinamentos). Cada treinamento está <b>associado</b> a 3 dias a menos. Com 2, a previsão é <b>14 dias</b>.</p><p><b>Múltipla</b>: vários X; cada efeito é lido <b>mantendo os demais constantes</b>. <b>Logística</b>: Y é sim ou não.</p><p>⚠️ <b>R² alto não prova causa</b> nem garante boa previsão fora dos dados.</p>",
+     1
+    ],
+    [
+     "4.2 Inferência",
+     "<div class=\"te-tb\"><table><thead><tr><th>Termo</th><th>Em português simples</th></tr></thead><tbody><tr><td><b>Intervalo de confiança de 95%</b></td><td>Repetindo a amostragem muitas vezes, cerca de 95% dos intervalos conteriam o valor real</td></tr><tr><td><b>p-valor</b></td><td>Chance de ver dado tão ou mais extremo, <b>se H0 for verdadeira</b></td></tr><tr><td><b>Erro tipo I</b></td><td>Rejeitar H0 <b>verdadeira</b>: falso positivo</td></tr><tr><td><b>Erro tipo II</b></td><td>Não rejeitar H0 <b>falsa</b>: falso negativo</td></tr><tr><td><b>Poder</b></td><td>Capacidade de detectar efeito que existe</td></tr></tbody></table></div><p>⚠️ p-valor <b>não</b> é a probabilidade de H0 ser verdadeira. E “não rejeitar H0” <b>não</b> é provar H0.</p><p>⚠️ <b>Significância estatística</b> ≠ <b>relevância prática</b>. Com amostra enorme, efeito minúsculo pode ser significativo.</p>",
+     1
+    ],
+    [
+     "4.3 Padrões e tendências",
+     "<div class=\"te-tb\"><table><thead><tr><th>Componente da série</th><th>Exemplo</th></tr></thead><tbody><tr><td><b>Tendência</b></td><td>Crescimento ao longo de anos</td></tr><tr><td><b>Sazonalidade</b></td><td>Pico todo <b>dezembro</b></td></tr><tr><td><b>Ciclo</b></td><td>Oscilação longa, sem data fixa</td></tr><tr><td><b>Ruído</b></td><td>Variação ao acaso</td></tr></tbody></table></div><p>Dados: <b>classificação</b> usa categorias <b>conhecidas</b>; <b>agrupamento</b> (<i>clustering</i>) <b>descobre</b> grupos.</p>",
+     1
+    ],
+    [
+     "4.4 Limitações",
+     "<ul><li><b>Sobreajuste</b> (<i>overfitting</i>): decora os dados e erra nos novos.</li><li><b>Falácia ecológica</b>: concluir sobre <b>indivíduos</b> a partir de dados do <b>grupo</b>.</li><li><b>Viés de sobrevivência</b>: olhar só os casos que deram certo.</li><li><b>Paradoxo de Simpson</b>: a tendência se <b>inverte</b> ao juntar os grupos.</li><li><b>Garimpo de p-valor</b>: testar até achar algo “significativo”.</li></ul>",
+     1
+    ]
+   ],
+   "itens": [
+    [
+     "Um coeficiente de correlação de −0,9 indica relação linear mais fraca que um de +0,4.",
+     "E",
+     "A força é dada pelo valor absoluto: 0,9 é maior."
+    ],
+    [
+     "Um p-valor de 0,03 significa que há 3% de chance de a hipótese nula ser verdadeira.",
+     "E",
+     "É a chance de dados tão extremos, se H0 for verdadeira."
+    ],
+    [
+     "Rejeitar uma hipótese nula verdadeira é cometer erro do tipo I.",
+     "C",
+     "É o falso positivo."
+    ],
+    [
+     "Na equação Y = 10 + 2X, o aumento de uma unidade em X está associado a aumento médio de 2 em Y.",
+     "C",
+     "É a leitura do coeficiente b."
+    ],
+    [
+     "Um R² elevado comprova a relação de causa e efeito entre as variáveis.",
+     "E",
+     "Mede ajuste do modelo, e não causalidade."
+    ]
+   ],
+   "questoes": "Caderno <b>MP 4</b> do TEC. O edital pede <b>conceito</b>: pule contas longas. Faça 20 e explique em voz alta o que são r, b, R² e p-valor.",
+   "falta": {
+    "ok": "refiz as contas dos exemplos.",
+    "conferir": [
+     "<b>Todo o resumo</b>: conceitos consolidados de manuais de metodologia, escritos de memória: não abri um livro ou site para conferir."
+    ],
+    "fora": [
+     "Fórmulas e cálculos de regressão.",
+     "Pressupostos do modelo linear."
+    ]
+   }
+  },
+  "5": {
+   "titulo": "Avaliação de políticas públicas",
+   "min": 4,
+   "essencia": [
+    "Cadeia: <b>insumo → atividade → produto → resultado → impacto</b>.",
+    "Avaliação de <b>implementação</b>: foi feito como planejado?",
+    "<b>Impacto</b> = diferença em relação ao <b>contrafactual</b>.",
+    "Efetividade regulatória: a norma <b>resolveu o problema</b>?"
+   ],
+   "secoes": [
+    [
+     "5.1 Indicadores",
+     "<div class=\"te-tb\"><table><thead><tr><th>Tipo</th><th>Exemplo: fiscalização de dados</th></tr></thead><tbody><tr><td><b>Insumo</b></td><td>Número de fiscais</td></tr><tr><td><b>Processo</b></td><td>Prazo médio do processo</td></tr><tr><td><b>Produto</b></td><td>Fiscalizações concluídas</td></tr><tr><td><b>Resultado</b></td><td>% de empresas que se adequaram</td></tr><tr><td><b>Impacto</b></td><td>Redução dos incidentes</td></tr></tbody></table></div><p>Qualidades: <b>validade, confiabilidade, sensibilidade, simplicidade, custo viável, periodicidade</b>. Meta boa é <b>SMART</b>: específica, mensurável, alcançável, relevante e com prazo.</p><p>⚠️ <b>Lei de Goodhart</b>: quando a medida vira meta, deixa de ser boa medida. Cobrar só a <b>quantidade</b> de processos pode piorar a qualidade.</p>",
+     1
+    ],
+    [
+     "5.2 Implementação",
+     "<p>Verifica <b>fidelidade ao desenho, cobertura, foco, qualidade e gargalos</b>.</p><div class=\"te-tb\"><table><thead><tr><th>Modelo</th><th>Visão</th></tr></thead><tbody><tr><td><b>De cima para baixo</b> (<i>top-down</i>)</td><td>Executar o que foi decidido; desvio é falha</td></tr><tr><td><b>De baixo para cima</b> (<i>bottom-up</i>)</td><td>Quem está na ponta também faz a política: <b>burocrata de nível de rua</b> (Lipsky)</td></tr></tbody></table></div><p>⚠️ Se a implementação falhou, impacto nulo <b>não</b> prova que a ideia era ruim. Por isso se avalia a implementação <b>antes</b> de julgar o impacto.</p>",
+     1
+    ],
+    [
+     "5.3 Resultado e impacto",
+     "<p><b>Contrafactual</b>: o que teria acontecido <b>sem</b> a política. Como não se observa, usa-se grupo de comparação.</p><div class=\"te-tb\"><table><thead><tr><th>Método</th><th>Ideia</th></tr></thead><tbody><tr><td><b>Experimento aleatório</b></td><td><b>Sorteia</b> quem recebe; é o mais forte para causa</td></tr><tr><td><b>Diferença em diferenças</b></td><td>Compara a <b>mudança</b> dos dois grupos, antes e depois</td></tr><tr><td><b>Regressão descontínua</b></td><td>Compara quem ficou <b>logo acima e logo abaixo</b> do corte</td></tr><tr><td><b>Pareamento</b></td><td>Compara pessoas <b>parecidas</b></td></tr><tr><td><b>Variável instrumental</b></td><td>Usa fator externo que só afeta o resultado por meio da política</td></tr></tbody></table></div><p><i>Conta simples de diferença em diferenças:</i> tratados caíram de 50 para 30 (−20); comparação, de 50 para 42 (−8). Efeito estimado: <b>−12</b>.</p><p>⚠️ Comparar só <b>antes e depois</b> não basta: outra coisa pode ter mudado.</p>",
+     1
+    ],
+    [
+     "Análises econômicas",
+     "<div class=\"te-tb\"><table><thead><tr><th>Tipo</th><th>Compara custo com</th></tr></thead><tbody><tr><td><b>Custo-benefício</b></td><td>Benefícios em <b>dinheiro</b></td></tr><tr><td><b>Custo-efetividade</b></td><td>Resultado em <b>unidade física</b> (casos evitados)</td></tr><tr><td><b>Custo-utilidade</b></td><td>Medida de <b>bem-estar</b></td></tr></tbody></table></div>",
+     1
+    ],
+    [
+     "5.4 Efetividade regulatória",
+     "<p>Pergunta: a norma <b>reduziu o problema</b>, a custo razoável e sem efeito colateral grave? O instrumento é a <b>Avaliação de Resultado Regulatório (ARR)</b>, <b>posterior</b> à norma. A AIR é <b>anterior</b>.</p><p>⚠️ <b>Conformidade</b> não é efetividade: todos podem cumprir a regra, e o problema continuar.</p>",
+     1
+    ]
+   ],
+   "itens": [
+    [
+     "A quantidade de fiscalizações concluídas é indicador de impacto.",
+     "E",
+     "É indicador de produto."
+    ],
+    [
+     "O método de diferença em diferenças compara a variação dos grupos antes e depois da intervenção.",
+     "C",
+     "Supõe que, sem a política, os grupos teriam tendência semelhante."
+    ],
+    [
+     "A análise de custo-efetividade expressa os benefícios em valores monetários.",
+     "E",
+     "Essa é a de custo-benefício."
+    ],
+    [
+     "A simples comparação entre antes e depois é suficiente para atribuir o efeito à política.",
+     "E",
+     "Outros fatores podem explicar a mudança."
+    ],
+    [
+     "Para Lipsky, os servidores que atendem diretamente o público também moldam a política.",
+     "C",
+     "São os burocratas de nível de rua."
+    ]
+   ],
+   "questoes": "Caderno <b>MP 5</b> do TEC. Faça 30 e aproveite para Políticas Públicas, tópico 7. Classifique cada indicador do enunciado antes de ver as alternativas.",
+   "falta": {
+    "ok": "refiz a conta de diferença em diferenças.",
+    "conferir": [
+     "<b>Indicadores, métodos e análises econômicas</b>: conceitos consolidados de manuais de metodologia, escritos de memória: não abri um livro ou site para conferir."
+    ],
+    "fora": [
+     "Avaliação executiva e guias do governo federal.",
+     "Regras da AIR e da ARR, que estão em Regulação."
+    ]
+   }
+  },
+  "6": {
+   "titulo": "Prospecção, cenários e estudos de futuro",
+   "min": 4,
+   "essencia": [
+    "Cenário <b>não é previsão</b>: são futuros <b>plausíveis</b> para decidir melhor hoje.",
+    "<b>Sinal fraco</b> é indício inicial; <b>megatendência</b> é mudança ampla e longa.",
+    "<b>Delphi</b>: especialistas, anonimato e rodadas.",
+    "<b>TRL</b> mede maturidade tecnológica, de <b>1 a 9</b>."
+   ],
+   "secoes": [
+    [
+     "6.1 Cenários",
+     "<div class=\"te-tb\"><table><thead><tr><th></th><th>Projeção</th><th>Cenário</th></tr></thead><tbody><tr><td>Base</td><td><b>Passado</b></td><td>Várias forças e incertezas</td></tr><tr><td>Resultado</td><td><b>Um</b> valor provável</td><td><b>Várias</b> histórias coerentes</td></tr><tr><td>Horizonte</td><td>Curto prazo</td><td>Médio e longo prazos</td></tr></tbody></table></div><p><b>Passos</b> (escola de Schwartz): questão central → forças → <b>incertezas críticas</b> (alto impacto e alta incerteza) → matriz de <b>dois eixos</b> → quatro cenários → implicações → sinais para monitorar.</p><div class=\"te-tb\"><table><thead><tr><th>Escola</th><th>Marca</th></tr></thead><tbody><tr><td><b>Lógica intuitiva</b> (Shell, Schwartz)</td><td>Narrativas e dois eixos</td></tr><tr><td><b><i>La prospective</i></b> (Godet)</td><td>Análise estrutural, atores e futuro <b>desejado</b></td></tr></tbody></table></div><p><b><i>Backcasting</i></b>: parte do futuro desejado e volta ao presente. <b><i>Forecasting</i></b>: parte do presente e projeta.</p>",
+     1
+    ],
+    [
+     "6.2 Riscos emergentes",
+     "<p>Risco <b>novo</b>, ou <b>conhecido em contexto novo</b>, com pouca informação e alta incerteza. <i>Exemplo:</i> agentes de IA que atuam sozinhos com dados pessoais.</p><div class=\"te-tb\"><table><thead><tr><th>Termo</th><th>Ideia</th></tr></thead><tbody><tr><td><b>Sinal fraco</b></td><td>Indício inicial, disperso</td></tr><tr><td><b>Tendência</b></td><td>Direção já visível</td></tr><tr><td><b>Megatendência</b></td><td>Mudança global e duradoura</td></tr><tr><td><b>Carta selvagem</b> (<i>wild card</i>)</td><td><b>Pouco provável</b>, enorme impacto</td></tr></tbody></table></div><p>Ferramenta: <b><i>horizon scanning</i></b>, varredura sistemática de sinais.</p>",
+     1
+    ],
+    [
+     "6.3 Prospecção tecnológica",
+     "<div class=\"te-tb\"><table><thead><tr><th>Método</th><th>Ideia</th></tr></thead><tbody><tr><td><b>Delphi</b></td><td>Especialistas <b>anônimos</b>, rodadas, <b>retorno</b> controlado</td></tr><tr><td><b>Patentes e publicações</b></td><td>Onde a pesquisa cresce</td></tr><tr><td><b><i>Roadmap</i></b></td><td>Liga tecnologia, produto e objetivo no <b>tempo</b></td></tr><tr><td><b>Curva S</b></td><td>Início lento, aceleração, <b>maturidade</b></td></tr><tr><td><b>TRL</b></td><td>De <b>1</b> (princípio básico) a <b>9</b> (uso real)</td></tr></tbody></table></div><p>⚠️ No Delphi, o anonimato evita que a pessoa de <b>maior autoridade</b> puxe as respostas. Ele não obriga o consenso.</p>",
+     1
+    ],
+    [
+     "6.4 Estudos de futuro e monitoramento",
+     "<ul><li>Futuro <b>possível, plausível, provável e preferível</b>: do mais amplo ao desejado.</li><li><b><i>Foresight</i></b>: processo <b>participativo</b>, voltado à ação.</li><li><b>Vigilância tecnológica e regulatória</b>: definir fontes, periodicidade, responsável e critério de alerta.</li><li><b>Painel</b> de sinais ligado a <b>gatilhos</b>: se o sinal X aparecer, revisar a norma Y.</li></ul><p>Na ANPD, monitorar tendências tecnológicas cabe à <b>Superintendência de Inovação Tecnológica</b>. <button type=\"button\" class=\"te-l\" data-elaw=\"r36-2026\" data-eu=\"x1-a23-II\">📖 Regimento, art. 23, II</button></p>",
+     1
+    ]
+   ],
+   "itens": [
+    [
+     "A finalidade dos cenários é acertar qual futuro ocorrerá.",
+     "E",
+     "É preparar a decisão para futuros plausíveis."
+    ],
+    [
+     "O método Delphi pressupõe debate presencial aberto entre os especialistas.",
+     "E",
+     "Baseia-se no anonimato e em rodadas."
+    ],
+    [
+     "No backcasting, parte-se de um futuro desejado para definir as ações do presente.",
+     "C",
+     "É o inverso do forecasting."
+    ],
+    [
+     "Incertezas críticas são fatores de alto impacto e alta incerteza.",
+     "C",
+     "São elas que formam os eixos da matriz de cenários."
+    ],
+    [
+     "A tecnologia no nível TRL 9 ainda está na fase de observação dos princípios básicos.",
+     "E",
+     "Esse é o TRL 1. O 9 indica uso em ambiente real."
+    ]
+   ],
+   "questoes": "O botão TEC abre o caderno de <b>planejamento e cenários</b> (GP 1): filtre por cenários e faça 15. Estude junto com Gestão Pública, tópico 1.",
+   "falta": {
+    "ok": "competência da ANPD sobre tendências tecnológicas (Regimento Interno), no texto do app.",
+    "conferir": [
+     "<b>Cenários, Delphi, TRL e sinais</b>: conceitos consolidados de manuais de metodologia, escritos de memória: não abri um livro ou site para conferir."
+    ],
+    "fora": [
+     "Relatórios de tendências de organismos internacionais."
+    ]
+   }
+  },
+  "7": {
+   "titulo": "Comunicação e visualização de informações",
+   "min": 4,
+   "essencia": [
+    "O gráfico depende da <b>pergunta</b>: comparar, evoluir, compor, relacionar ou distribuir.",
+    "Barra começa no <b>zero</b>.",
+    "Conclusão <b>primeiro</b>; método depois.",
+    "Risco se comunica com <b>número absoluto, contexto e o que fazer</b>."
+   ],
+   "secoes": [
+    [
+     "7.1 Princípios",
+     "<ul><li><b>Mais dado, menos enfeite</b> (Tufte): tire 3D, sombra e grade pesada.</li><li><b>Uma mensagem</b> por gráfico, com título que <b>conclui</b>.</li><li>Posição e comprimento são lidos melhor que <b>ângulo e área</b>.</li><li><b>Acessibilidade</b>: contraste, texto alternativo e nunca depender <b>só da cor</b>.</li></ul>",
+     1
+    ],
+    [
+     "7.2 Qual gráfico usar",
+     "<div class=\"te-tb\"><table><thead><tr><th>Pergunta</th><th>Gráfico</th></tr></thead><tbody><tr><td><b>Comparar</b> categorias</td><td><b>Barras</b></td></tr><tr><td><b>Evolução</b> no tempo</td><td><b>Linhas</b></td></tr><tr><td><b>Relação</b> entre duas variáveis</td><td><b>Dispersão</b></td></tr><tr><td><b>Distribuição</b> de um número</td><td><b>Histograma</b>, <b><i>boxplot</i></b></td></tr><tr><td><b>Composição</b>, com poucas partes</td><td>Barras empilhadas ou <b>pizza</b></td></tr><tr><td><b>Território</b></td><td><b>Mapa</b></td></tr><tr><td><b>Causas</b> mais importantes</td><td><b>Pareto</b></td></tr></tbody></table></div><p>⚠️ <b>Histograma ≠ barras</b>: histograma mostra número contínuo em faixas, com colunas <b>juntas</b>; barras comparam <b>categorias</b>.</p><p>⚠️ No <i>boxplot</i>, a linha interna é a <b>mediana</b>, e não a média; a caixa contém os <b>50% centrais</b>.</p>",
+     1
+    ],
+    [
+     "Como o gráfico engana",
+     "<ul><li><b>Eixo cortado</b> em barras: exagera diferença pequena.</li><li><b>Dois eixos</b> com escalas diferentes: sugere relação falsa.</li><li><b>Recorte</b> de período conveniente.</li><li><b>Total</b> em vez de <b>taxa</b>: a cidade maior sempre “tem mais”.</li><li><b>Percentual sem base</b>: “cresceu 100%” pode ser de 1 para 2.</li></ul>",
+     1
+    ],
+    [
+     "Painéis",
+     "<div class=\"te-tb\"><table><thead><tr><th>Painel</th><th>Usuário</th><th>Conteúdo</th></tr></thead><tbody><tr><td><b>Estratégico</b></td><td>Direção</td><td>Poucos indicadores, metas</td></tr><tr><td><b>Tático</b></td><td>Gerência</td><td>Comparação e tendência</td></tr><tr><td><b>Operacional</b></td><td>Equipe</td><td>Atualização frequente e alertas</td></tr></tbody></table></div><p>Todo indicador do painel precisa de <b>meta, fonte, data e responsável</b>.</p>",
+     1
+    ],
+    [
+     "7.3 Comunicar resultados",
+     "<div class=\"te-tb\"><table><thead><tr><th>Produto</th><th>Para quem</th></tr></thead><tbody><tr><td><b>Artigo</b></td><td>Comunidade científica</td></tr><tr><td><b>Nota técnica</b></td><td>Área técnica</td></tr><tr><td><b>Sumário executivo</b></td><td>Decisor: problema, achado, recomendação</td></tr><tr><td><b><i>Policy brief</i></b></td><td>Decisor de política: opções e proposta</td></tr><tr><td><b>Texto em linguagem simples</b></td><td>Cidadão</td></tr></tbody></table></div><p>⚠️ Informe sempre <b>limitações e incerteza</b>. Escondê-las não dá força ao resultado: tira confiança.</p>",
+     1
+    ],
+    [
+     "7.4 Comunicar riscos",
+     "<ul><li><b>Risco percebido ≠ risco real</b>: medo, controle e novidade alteram a percepção.</li><li>Prefira <b>número absoluto</b>: “de 1 para 2 em 10 mil” diz mais que “dobrou”.</li><li>Diga <b>o que se sabe, o que não se sabe e o que fazer</b>.</li><li>Seja <b>rápido, honesto e empático</b>; adapte ao público e <b>ouça</b>.</li></ul><p><i>Na LGPD:</i> a comunicação de incidente informa natureza dos dados, <b>riscos</b> e <b>medidas</b> adotadas. <button type=\"button\" class=\"te-l\" data-elaw=\"lgpd\" data-eu=\"a48-p1\">📖 LGPD, art. 48, § 1º</button></p>",
+     1
+    ]
+   ],
+   "itens": [
+    [
+     "O gráfico de linhas é o mais adequado para mostrar a relação entre duas variáveis numéricas de uma mesma amostra.",
+     "E",
+     "Para isso, usa-se a dispersão. Linhas mostram evolução."
+    ],
+    [
+     "No boxplot, a linha no interior da caixa representa a mediana.",
+     "C",
+     "A caixa vai do primeiro ao terceiro quartil."
+    ],
+    [
+     "Cortar o eixo vertical de um gráfico de barras pode exagerar diferenças.",
+     "C",
+     "O comprimento da barra perde a proporção."
+    ],
+    [
+     "Ao comunicar riscos, recomenda-se omitir as incertezas para evitar alarme.",
+     "E",
+     "A omissão mina a confiança. A incerteza deve ser explicada."
+    ],
+    [
+     "O sumário executivo deve priorizar a descrição detalhada do método.",
+     "E",
+     "Prioriza problema, achados e recomendação."
+    ]
+   ],
+   "questoes": "Não há caderno próprio no TEC. Pegue três gráficos de notícias e critique: tipo certo? eixo no zero? taxa ou total? Vale por uma bateria de questões.",
+   "falta": {
+    "ok": "conteúdo da comunicação de incidente (LGPD, art. 48), no texto do app.",
+    "conferir": [
+     "<b>Gráficos, painéis e comunicação de riscos</b>: conceitos consolidados de manuais de metodologia, escritos de memória: não abri um livro ou site para conferir."
+    ],
+    "fora": [
+     "Ferramentas de painel (Power BI e outras)."
+    ]
+   }
+  }
+ },
+ "PD": {
+  "2.8": {
+   "titulo": "Encarregado: Resolução CD/ANPD nº 18/2024",
+   "min": 5,
+   "essencia": [
+    "Encarregado é o <b>canal de comunicação</b> entre agente de tratamento, titulares e ANPD.",
+    "Indicação por <b>ato formal</b>: escrito, datado e assinado. Para o <b>operador</b>, é facultativa.",
+    "Pode ser pessoa <b>natural ou jurídica</b>, interna ou externa, <b>sem certificação</b> obrigatória.",
+    "Quem responde pela conformidade é o <b>agente de tratamento</b>, e não o encarregado."
+   ],
+   "secoes": [
+    [
+     "Quem deve indicar",
+     "<div class=\"te-tb\"><table><thead><tr><th>Quem</th><th>Regra</th></tr></thead><tbody><tr><td><b>Controlador</b></td><td>Deve indicar, por ato formal, com formas de atuação e atividades</td></tr><tr><td><b>Operador</b></td><td><b>Facultativo</b>; conta como boa prática</td></tr><tr><td><b>Pequeno porte</b> dispensado</td><td>Não precisa de encarregado, mas mantém <b>canal de comunicação</b></td></tr><tr><td><b>Poder público</b></td><td>Deve indicar quando trata dados; <b>preferência</b> por servidor ou empregado de reputação ilibada; publica no <b>Diário Oficial</b></td></tr></tbody></table></div><p><button type=\"button\" class=\"te-l\" data-elaw=\"r18-2024\" data-eu=\"x1-a3\">📖 art. 3º</button> <button type=\"button\" class=\"te-l\" data-elaw=\"r18-2024\" data-eu=\"x1-a5\">📖 art. 5º</button> <button type=\"button\" class=\"te-l\" data-elaw=\"r18-2024\" data-eu=\"x1-a6\">📖 art. 6º</button></p><ul><li>O ato só vai à ANPD <b>quando ela pedir</b>. <button type=\"button\" class=\"te-l\" data-elaw=\"r18-2024\" data-eu=\"x1-a3-p2\">📖 art. 3º, § 2º</button></li><li>Ausência, impedimento ou vacância: assume o <b>substituto</b> formalmente designado. <button type=\"button\" class=\"te-l\" data-elaw=\"r18-2024\" data-eu=\"x1-a4\">📖 art. 4º</button></li><li>Quem define a qualificação necessária é o <b>agente de tratamento</b>. <button type=\"button\" class=\"te-l\" data-elaw=\"r18-2024\" data-eu=\"x1-a7\">📖 art. 7º</button></li></ul>"
+    ],
+    [
+     "Quem pode ser e o que divulgar",
+     "<ul><li>Pessoa <b>natural</b>, do quadro ou de fora, ou pessoa <b>jurídica</b>. <button type=\"button\" class=\"te-l\" data-elaw=\"r18-2024\" data-eu=\"x1-a12\">📖 art. 12</button></li><li>Deve comunicar-se com clareza e em <b>língua portuguesa</b>. <button type=\"button\" class=\"te-l\" data-elaw=\"r18-2024\" data-eu=\"x1-a13\">📖 art. 13</button></li><li><b>Não</b> se exige inscrição em entidade, certificação nem formação específica. <button type=\"button\" class=\"te-l\" data-elaw=\"r18-2024\" data-eu=\"x1-a14\">📖 art. 14</button></li></ul><p>Divulgação no site, em destaque: <b>nome completo</b>, se pessoa natural; <b>nome empresarial</b> ou título do estabelecimento <b>e</b> o nome da pessoa natural responsável, se jurídica; além dos meios de contato. <button type=\"button\" class=\"te-l\" data-elaw=\"r18-2024\" data-eu=\"x1-a9-p1\">📖 art. 9º, § 1º</button></p><p>⚠️ Sem site? Divulga por outro meio, sobretudo o que já usa com os titulares.</p>"
+    ],
+    [
+     "Deveres do agente × atividades do encarregado",
+     "<div class=\"te-tb\"><table><thead><tr><th>Agente de tratamento</th><th>Encarregado</th></tr></thead><tbody><tr><td>Dar <b>meios</b> humanos, técnicos e administrativos</td><td>Aceitar <b>reclamações</b> e prestar esclarecimentos</td></tr><tr><td><b>Pedir orientação</b> nas decisões estratégicas</td><td>Receber <b>comunicações da ANPD</b> e agir</td></tr><tr><td>Garantir <b>autonomia técnica</b></td><td><b>Orientar</b> funcionários e contratados</td></tr><tr><td>Dar acesso direto ao <b>maior nível hierárquico</b></td><td>Executar as demais atribuições definidas</td></tr></tbody></table></div><p><button type=\"button\" class=\"te-l\" data-elaw=\"r18-2024\" data-eu=\"x1-a10\">📖 art. 10</button> <button type=\"button\" class=\"te-l\" data-elaw=\"r18-2024\" data-eu=\"x1-a15\">📖 art. 15</button></p><p>Também <b>assiste e orienta</b> na elaboração de: comunicação de incidente, registro das operações, relatório de impacto, medidas de segurança, contratos, transferência internacional e privacidade por padrão. <button type=\"button\" class=\"te-l\" data-elaw=\"r18-2024\" data-eu=\"x1-a16\">📖 art. 16</button></p><p>⚠️ O encarregado <b>orienta</b> o relatório de impacto; quem responde por ele é o <b>controlador</b>. <button type=\"button\" class=\"te-l\" data-elaw=\"r18-2024\" data-eu=\"x1-a17\">📖 art. 17</button></p>"
+    ],
+    [
+     "Conflito de interesse",
+     "<p>Pode <b>acumular funções</b> e atender <b>mais de um agente</b>, se der conta de tudo e <b>não houver conflito</b>. <button type=\"button\" class=\"te-l\" data-elaw=\"r18-2024\" data-eu=\"x1-a19\">📖 art. 19</button></p><p>Há risco de conflito quando a pessoa também <b>toma decisões estratégicas</b> sobre o tratamento de dados. <i>Exemplo:</i> diretor que decide como a empresa usa os dados dos clientes.</p><ul><li>Analisa-se <b>caso a caso</b>. <button type=\"button\" class=\"te-l\" data-elaw=\"r18-2024\" data-eu=\"x1-a19-p2\">📖 art. 19, § 2º</button></li><li>O encarregado <b>declara</b> a situação. <button type=\"button\" class=\"te-l\" data-elaw=\"r18-2024\" data-eu=\"x1-a20\">📖 art. 20</button></li><li>O agente <b>não indica</b>, <b>afasta</b> o risco ou <b>substitui</b>. <button type=\"button\" class=\"te-l\" data-elaw=\"r18-2024\" data-eu=\"x1-a21-pu\">📖 art. 21, parágrafo único</button></li><li>A sanção, se houver, recai sobre o <b>agente de tratamento</b>.</li></ul>",
+     1
+    ]
+   ],
+   "itens": [
+    [
+     "A indicação de encarregado pelo operador é obrigatória.",
+     "E",
+     "É facultativa e vale como boa prática de governança."
+    ],
+    [
+     "A função de encarregado pode ser exercida por pessoa jurídica.",
+     "C",
+     "Nesse caso, divulga-se também a pessoa natural responsável."
+    ],
+    [
+     "O exercício da função de encarregado depende de certificação em proteção de dados.",
+     "E",
+     "O regulamento dispensa certificação e formação específica."
+    ],
+    [
+     "O encarregado responde perante a ANPD pela conformidade do tratamento realizado pelo controlador.",
+     "E",
+     "A responsabilidade é do agente de tratamento."
+    ],
+    [
+     "O encarregado pode atuar para mais de um agente de tratamento, se inexistir conflito de interesse.",
+     "C",
+     "Também precisa atender plenamente às atribuições de cada um."
+    ]
+   ],
+   "questoes": "O caderno <b>PD 2.7 e 2.8</b> junta LGPD e resolução e tem só 10 questões: faça <b>todas</b>. Se a questão for anterior a julho de 2024, confira se a resposta não mudou com o regulamento.",
+   "falta": {
+    "ok": "Resolução CD/ANPD nº 18/2024, no texto do app, artigo por artigo.",
+    "conferir": [
+     "<b>Exemplo de conflito de interesse</b>: criado por mim."
+    ],
+    "fora": [
+     "O art. 41 da LGPD, que fica no tópico 2.7.",
+     "Regras completas para agentes de pequeno porte (Resolução nº 2/2022)."
+    ]
+   }
+  },
+  "4.1": {
+   "titulo": "ANPD e Marco Civil: competências, mulheres e plataformas",
+   "min": 5,
+   "essencia": [
+    "O Decreto nº 12.975/2026 incluiu a <b>ANPD</b> na fiscalização do Marco Civil.",
+    "<b>Anatel</b>: rede. <b>Senacon</b>: consumidor. <b>Cade</b>: concorrência. <b>ANPD</b>: deveres das aplicações e dados.",
+    "O Decreto nº 12.976/2026 protege <b>mulheres</b>: conteúdo íntimo sai em até <b>2 horas</b>.",
+    "A ANPD avalia o <b>sistema</b>, e não postagens isoladas."
+   ],
+   "secoes": [
+    [
+     "Quem fiscaliza o quê",
+     "<div class=\"te-tb\"><table><thead><tr><th>Órgão</th><th>Assunto</th></tr></thead><tbody><tr><td><b>Anatel</b></td><td>Telecomunicações e requisitos técnicos da neutralidade de rede</td></tr><tr><td><b>Secretaria Nacional do Consumidor</b></td><td>Relações de consumo</td></tr><tr><td><b>Sistema de Defesa da Concorrência</b></td><td>Infrações à ordem econômica</td></tr><tr><td><b>ANPD</b></td><td>Direitos dos usuários e deveres dos provedores de <b>aplicações</b></td></tr><tr><td><b>CGI.br</b></td><td>Diretrizes, estudos e recomendações; <b>não</b> aplica sanção</td></tr></tbody></table></div><p><button type=\"button\" class=\"te-l\" data-elaw=\"d8771\" data-eu=\"a17\">📖 Decreto 8.771, art. 17</button> <button type=\"button\" class=\"te-l\" data-elaw=\"d8771\" data-eu=\"a18\">📖 art. 18</button> <button type=\"button\" class=\"te-l\" data-elaw=\"d8771\" data-eu=\"a19\">📖 art. 19</button> <button type=\"button\" class=\"te-l\" data-elaw=\"d8771\" data-eu=\"a19a\">📖 art. 19-A</button></p><p>A ANPD <b>regula, fiscaliza e apura</b> infrações com base no Marco Civil (sobretudo arts. 10 a 12), na LGPD e no ECA Digital.</p><p>A apuração pode começar <b>de ofício</b> ou a pedido de <b>qualquer interessado</b>. <button type=\"button\" class=\"te-l\" data-elaw=\"d8771\" data-eu=\"a21\">📖 art. 21</button></p>"
+    ],
+    [
+     "Regulação de plataformas: o limite da ANPD",
+     "<ul><li>Avalia se a atuação do provedor foi <b>diligente, proporcional e célere</b>. <button type=\"button\" class=\"te-l\" data-elaw=\"d8771\" data-eu=\"a16i\">📖 art. 16-I</button></li><li>⚠️ É <b>vedado</b> responsabilizar só pela manutenção ou remoção <b>isolada</b> de conteúdo.</li><li>⚠️ É <b>vedado</b> à autoridade notificar o provedor para moderar conteúdo <b>isolado</b>. <button type=\"button\" class=\"te-l\" data-elaw=\"d8771\" data-eu=\"a16i-pu\">📖 art. 16-I, parágrafo único</button></li><li>Pode fixar critérios <b>diferenciados</b> por porte, risco e interferência no conteúdo. <button type=\"button\" class=\"te-l\" data-elaw=\"d8771\" data-eu=\"a16p\">📖 art. 16-P</button></li></ul><p>Sanções do Marco Civil para violação dos arts. 10 e 11: advertência, multa de até <b>10%</b> do faturamento do grupo no Brasil, suspensão e proibição das atividades. <button type=\"button\" class=\"te-l\" data-elaw=\"l12965\" data-eu=\"a12\">📖 Marco Civil, art. 12</button></p>"
+    ],
+    [
+     "Proteção de mulheres: Decreto nº 12.976/2026",
+     "<p>Princípios: não discriminação, <b>centralidade da vítima</b>, proteção de dados, <b>não revitimização</b> e reconhecimento da <b>discriminação múltipla</b> como agravante. <button type=\"button\" class=\"te-l\" data-elaw=\"d12976\" data-eu=\"a2\">📖 art. 2º</button></p><div class=\"te-tb\"><table><thead><tr><th>Situação</th><th>Prazo contado da notificação</th></tr></thead><tbody><tr><td><b>Conteúdo íntimo</b> não autorizado</td><td>Até <b>2 horas</b></td></tr><tr><td>Conteúdo <b>manifestamente ilegal</b> dos crimes do art. 4º</td><td><b>6 horas</b> (regra provisória)</td></tr><tr><td>Demais casos de violência contra a mulher</td><td><b>24 horas</b> (regra provisória)</td></tr><tr><td>Resposta à contestação</td><td><b>24 horas</b></td></tr></tbody></table></div><p><button type=\"button\" class=\"te-l\" data-elaw=\"d12976\" data-eu=\"a7-p1\">📖 art. 7º, § 1º</button> <button type=\"button\" class=\"te-l\" data-elaw=\"d12976\" data-eu=\"a12\">📖 art. 12</button></p><p>⚠️ Os prazos de 6 e 24 horas valem <b>até a regulamentação</b>. O de 2 horas é fixo no decreto.</p>"
+    ],
+    [
+     "Outros deveres que protegem mulheres",
+     "<ul><li>Conteúdo íntimo inclui o <b>produzido por IA</b>. <button type=\"button\" class=\"te-l\" data-elaw=\"d12976\" data-eu=\"a3-I\">📖 art. 3º, I</button></li><li>Notificação pela <b>vítima ou representante</b>: advogado, polícia, Ministério Público, Defensoria. <button type=\"button\" class=\"te-l\" data-elaw=\"d12976\" data-eu=\"a7-p3\">📖 art. 7º, § 3º</button></li><li>Conteúdo íntimo é <b>marcado</b> para bloquear o reenvio. <button type=\"button\" class=\"te-l\" data-elaw=\"d12976\" data-eu=\"a7-p4\">📖 art. 7º, § 4º</button></li><li>Ataque coordenado: reduzir alcance <b>de ofício</b>, sem esperar denúncia. <button type=\"button\" class=\"te-l\" data-elaw=\"d12976\" data-eu=\"a8-p1\">📖 art. 8º, § 1º</button></li><li>É <b>vedado</b> gerar ou modificar conteúdo íntimo de terceiro por IA. <button type=\"button\" class=\"te-l\" data-elaw=\"d12976\" data-eu=\"a9\">📖 art. 9º</button></li><li>O canal de notificação exibe o <b>Ligue 180</b>. <button type=\"button\" class=\"te-l\" data-elaw=\"d12976\" data-eu=\"a5-p1\">📖 art. 5º, § 1º</button></li></ul><p>A regulação e a fiscalização cabem à <b>ANPD</b>. <button type=\"button\" class=\"te-l\" data-elaw=\"d12976\" data-eu=\"a14\">📖 art. 14</button></p>"
+    ]
+   ],
+   "itens": [
+    [
+     "Compete à ANPD fiscalizar os requisitos técnicos de gerenciamento de tráfego relativos à neutralidade de rede.",
+     "E",
+     "Essa competência é da Anatel."
+    ],
+    [
+     "A ANPD pode notificar o provedor para que remova postagem ilícita específica.",
+     "E",
+     "O decreto veda a notificação para moderação de conteúdo isolado."
+    ],
+    [
+     "Conteúdo íntimo não autorizado deve ser indisponibilizado em até duas horas da notificação.",
+     "C",
+     "Decreto nº 12.976/2026, art. 7º, § 1º."
+    ],
+    [
+     "Imagem íntima criada por IA não se enquadra no conceito de conteúdo íntimo, por não ser real.",
+     "E",
+     "O conceito inclui conteúdo produzido ou manipulado por IA."
+    ],
+    [
+     "A redução do alcance de ataques coordenados contra mulheres depende de denúncia da vítima.",
+     "E",
+     "O provedor deve agir de ofício ao identificar os indícios."
+    ]
+   ],
+   "questoes": "O caderno <b>PD 4</b> traz sobretudo o Marco Civil. Sobre os decretos de 2026 há pouca questão: refaça os itens acima amanhã e leia os dois textos no app.",
+   "falta": {
+    "ok": "Decreto nº 8.771/2016, já com o Decreto nº 12.975/2026, Decreto nº 12.976/2026 e Marco Civil, no texto do app.",
+    "conferir": [],
+    "fora": [
+     "A responsabilidade civil dos provedores (tópicos 4.2 e 4.3).",
+     "Projetos de lei sobre mercados digitais."
+    ]
+   }
+  },
+  "4.3": {
+   "titulo": "Deveres dos provedores: transparência, denúncia e risco sistêmico",
+   "min": 6,
+   "essencia": [
+    "Provedor de aplicações precisa de <b>sede e representante legal</b> no País e <b>canal de denúncia</b> permanente.",
+    "<b>Dever de cuidado</b>: responde por <b>falha sistêmica</b> em uma lista de crimes graves.",
+    "Post isolado <b>não</b> é, sozinho, falha sistêmica.",
+    "E-mail, mensagem privada e reunião fechada ficam <b>fora</b> desses deveres."
+   ],
+   "secoes": [
+    [
+     "Deveres gerais",
+     "<ul><li><b>Representante legal</b>, pessoa jurídica, com poder para responder, informar, cumprir decisões e pagar multas. <button type=\"button\" class=\"te-l\" data-elaw=\"d8771\" data-eu=\"a16a-I\">📖 art. 16-A, I</button></li><li><b>Canal de denúncia</b> permanente e de fácil acesso. <button type=\"button\" class=\"te-l\" data-elaw=\"d8771\" data-eu=\"a16a-II\">📖 II</button></li><li>Impedir <b>redes artificiais</b> de distribuição de conteúdo ilícito. <button type=\"button\" class=\"te-l\" data-elaw=\"d8771\" data-eu=\"a16a-III\">📖 III</button></li><li>Garantir <b>segurança e transparência</b>. <button type=\"button\" class=\"te-l\" data-elaw=\"d8771\" data-eu=\"a16a-IV\">📖 IV</button></li></ul><p>⚠️ O decreto aqui é o <b>nº 8.771/2016</b>, com as mudanças do <b>nº 12.975/2026</b>.</p>"
+    ],
+    [
+     "Dever de cuidado e falha sistêmica",
+     "<p>Há obrigação de <b>indisponibilização imediata</b> destes conteúdos: <button type=\"button\" class=\"te-l\" data-elaw=\"d8771\" data-eu=\"a16b\">📖 art. 16-B</button></p><ul><li><b>Terrorismo</b>.</li><li>Indução a <b>suicídio ou automutilação</b>.</li><li><b>Discriminação</b> por raça, cor, etnia, religião, procedência, sexualidade ou identidade de gênero.</li><li>Crimes contra a <b>mulher</b> em razão do sexo feminino.</li><li>Crimes sexuais contra <b>vulneráveis</b> e crimes graves contra <b>crianças e adolescentes</b>.</li><li><b>Tráfico de pessoas</b>.</li><li>Crimes contra as <b>instituições democráticas</b>.</li></ul><p><b>Falha sistêmica</b>: não comprovar medidas adequadas de prevenção ou remoção, com o nível de segurança que o <b>estado da técnica</b> permite e que <b>inibam a circulação massiva</b>. <button type=\"button\" class=\"te-l\" data-elaw=\"d8771\" data-eu=\"a16b-p1\">📖 art. 16-B, § 1º</button> <button type=\"button\" class=\"te-l\" data-elaw=\"d8771\" data-eu=\"a16b-p3\">📖 § 3º</button></p>"
+    ],
+    [
+     "Riscos sistêmicos",
+     "<p>O provedor deve <b>monitorar, identificar, avaliar e gerir</b> os riscos criados ou ampliados por suas atividades ou pela circulação dos conteúdos acima. <button type=\"button\" class=\"te-l\" data-elaw=\"d8771\" data-eu=\"a16c\">📖 art. 16-C</button></p><p><i>Exemplo:</i> o algoritmo de recomendação que impulsiona conteúdo de automutilação para adolescentes.</p><p>⚠️ Risco sistêmico olha para o <b>desenho e o funcionamento</b> do serviço. É a mesma lógica do regulamento europeu de serviços digitais.</p>",
+     1
+    ],
+    [
+     "Notificação: passo a passo",
+     "<p><b>1.</b> Notificação identifica o conteúdo, o motivo e o notificante, <b>sob pena de nulidade</b>. <button type=\"button\" class=\"te-l\" data-elaw=\"d8771\" data-eu=\"a16d\">📖 art. 16-D</button></p><p><b>2.</b> Provedor <b>confirma</b> o recebimento e <b>avalia</b>. <button type=\"button\" class=\"te-l\" data-elaw=\"d8771\" data-eu=\"a16e\">📖 art. 16-E</button></p><p><b>3.</b> Remove ou mantém, sempre <b>explicando</b> e informando como contestar.</p><p>⚠️ Pode <b>manter</b> se, após análise fundamentada, houver <b>dúvida razoável</b>. <button type=\"button\" class=\"te-l\" data-elaw=\"d8771\" data-eu=\"a16g-p1\">📖 art. 16-G, § 1º</button> Também deve coibir <b>notificação abusiva</b>. <button type=\"button\" class=\"te-l\" data-elaw=\"d8771\" data-eu=\"a16f\">📖 art. 16-F</button></p><div class=\"te-tb\"><table><thead><tr><th>Conteúdo</th><th>O que exige remoção</th></tr></thead><tbody><tr><td>Crime em geral</td><td><b>Notificação</b></td></tr><tr><td>Crimes graves da lista</td><td><b>Atuação própria</b>, sem esperar notificação</td></tr><tr><td><b>Honra</b></td><td>Para responsabilizar: <b>ordem judicial</b> específica</td></tr><tr><td><b>Réplica</b> de conteúdo já julgado ilícito</td><td>Notificação, <b>sem nova</b> decisão</td></tr><tr><td><b>Anúncio</b> ou impulsionamento pago</td><td>Culpa <b>presumida</b>, mesmo sem notificação</td></tr></tbody></table></div><p><button type=\"button\" class=\"te-l\" data-elaw=\"d8771\" data-eu=\"a16g\">📖 art. 16-G</button> <button type=\"button\" class=\"te-l\" data-elaw=\"d8771\" data-eu=\"a16j\">📖 art. 16-J</button> <button type=\"button\" class=\"te-l\" data-elaw=\"d8771\" data-eu=\"a16l\">📖 art. 16-L</button></p>"
+    ],
+    [
+     "Transparência e prestação de contas",
+     "<ul><li>Termos de uso com <b>sistema de notificações</b>, <b>devido processo</b> e <b>relatório anual</b> de transparência. <button type=\"button\" class=\"te-l\" data-elaw=\"d8771\" data-eu=\"a20a\">📖 art. 20-A</button></li><li>Dados de anúncios e anunciantes guardados por <b>1 ano</b> após o fim da veiculação. <button type=\"button\" class=\"te-l\" data-elaw=\"d8771\" data-eu=\"a16m\">📖 art. 16-M</button></li><li>Publicidade não identificada como tal é <b>enganosa</b>. <button type=\"button\" class=\"te-l\" data-elaw=\"d8771\" data-eu=\"a16n-p2\">📖 art. 16-N, § 2º</button></li><li>No ECA Digital, o relatório é <b>semestral</b>, para quem tem mais de <b>1 milhão</b> de usuários crianças e adolescentes. <button type=\"button\" class=\"te-l\" data-elaw=\"l15211\" data-eu=\"a31\">📖 Lei 15.211, art. 31</button></li></ul><p>⚠️ Compare: Marco Civil regulamentado = relatório <b>anual</b>. ECA Digital = <b>semestral</b>.</p>"
+    ],
+    [
+     "Quem fica fora",
+     "<p>Os deveres dos arts. 16-B a 16-J não se aplicam a <b>e-mail</b>, <b>mensagens interpessoais</b> e <b>reuniões fechadas</b>. <button type=\"button\" class=\"te-l\" data-elaw=\"d8771\" data-eu=\"a16o\">📖 art. 16-O</button></p><p>⚠️ Grupo <b>aberto</b> ou canal com <b>difusão pública</b> em aplicativo de mensagem <b>não</b> está nessa exceção.</p><p><b>STF:</b> nos Temas 987 e 533, com ajustes em <b>17/6/2026</b>, o Tribunal manteve dever de cuidado, lista fechada e falha sistêmica. Trocou “presunção de responsabilidade” por <b>presunção relativa de culpa</b> nos anúncios e admitiu a <b>dúvida razoável</b>. Não há responsabilidade <b>objetiva</b>.</p>",
+     1
+    ]
+   ],
+   "itens": [
+    [
+     "A existência de uma postagem criminosa isolada caracteriza falha sistêmica do provedor.",
+     "E",
+     "O decreto diz expressamente que o caso isolado não basta."
+    ],
+    [
+     "O provedor pode manter o conteúdo notificado quando concluir, de modo fundamentado, haver dúvida razoável sobre o crime.",
+     "C",
+     "Deve comunicar as razões ao notificante."
+    ],
+    [
+     "O dever de cuidado alcança o conteúdo de mensagens privadas trocadas entre usuários.",
+     "E",
+     "A comunicação interpessoal é protegida pelo sigilo e está excluída."
+    ],
+    [
+     "As informações sobre anúncios devem ser guardadas por um ano após o fim da veiculação.",
+     "C",
+     "Decreto nº 8.771/2016, art. 16-M."
+    ],
+    [
+     "Segundo o STF, a responsabilidade dos provedores por conteúdo de terceiros é objetiva.",
+     "E",
+     "O Tribunal afastou a responsabilidade objetiva."
+    ]
+   ],
+   "questoes": "Caderno <b>PD 4</b>. <b>Cuidado com o gabarito:</b> questões anteriores a junho de 2025 tratam a ordem judicial do art. 19 como regra geral, o que o STF mudou.",
+   "falta": {
+    "ok": "Decreto nº 8.771/2016 (com o Decreto nº 12.975/2026) e Lei nº 15.211/2025, no texto do app; ajustes do STF de 17/6/2026 (dois escritórios de advocacia).",
+    "conferir": [
+     "<b>Tese final do STF</b>: li resumos, e não o acórdão.",
+     "<b>Exemplo de risco sistêmico</b> e a comparação com a Europa: feitos por mim."
+    ],
+    "fora": [
+     "A tese completa do STF, que é do tópico 4.2."
+    ]
+   }
+  },
+  "5.2": {
+   "titulo": "Atuação regulatória e fiscalizatória da ANPD",
+   "min": 5,
+   "essencia": [
+    "A ANPD atua em <b>três frentes</b>: dados pessoais, crianças e adolescentes, plataformas.",
+    "Regula com <b>consulta, audiência e AIR</b>. Fiscaliza de forma <b>responsiva</b>.",
+    "Multa na LGPD: até <b>2%</b>. No ECA Digital e no Marco Civil: até <b>10%</b>.",
+    "No ECA Digital, <b>suspensão e proibição</b> cabem ao <b>Judiciário</b>."
+   ],
+   "secoes": [
+    [
+     "As três frentes",
+     "<div class=\"te-tb\"><table><thead><tr><th>Frente</th><th>Base</th><th>Quem é fiscalizado</th></tr></thead><tbody><tr><td><b>Dados pessoais</b></td><td>LGPD</td><td>Controlador e operador, <b>inclusive</b> o poder público</td></tr><tr><td><b>Crianças e adolescentes</b></td><td>Lei nº 15.211/2025 e Decreto nº 12.880/2026</td><td>Produtos de TI direcionados a esse público ou de <b>acesso provável</b></td></tr><tr><td><b>Plataformas</b></td><td>Marco Civil e Decretos nº 8.771/2016 e nº 12.976/2026</td><td>Provedores de <b>aplicações</b> de internet</td></tr></tbody></table></div><p><button type=\"button\" class=\"te-l\" data-elaw=\"lgpd\" data-eu=\"a55j\">📖 LGPD, art. 55-J</button> <button type=\"button\" class=\"te-l\" data-elaw=\"d12880\" data-eu=\"a1-pu\">📖 Decreto 12.880, art. 1º</button> <button type=\"button\" class=\"te-l\" data-elaw=\"d8771\" data-eu=\"a19a\">📖 Decreto 8.771, art. 19-A</button></p>"
+    ],
+    [
+     "Como regula",
+     "<ul><li>Regulamentos precedidos de <b>consulta e audiência públicas</b> e de <b>AIR</b>. <button type=\"button\" class=\"te-l\" data-elaw=\"lgpd\" data-eu=\"a55j-p2\">📖 LGPD, art. 55-J, § 2º</button></li><li>Condicionantes ao setor privado: <b>mínima intervenção</b>. <button type=\"button\" class=\"te-l\" data-elaw=\"lgpd\" data-eu=\"a55j-p1\">📖 § 1º</button></li><li>Regras <b>simplificadas</b> para microempresa, pequeno porte e <i>startups</i>. <button type=\"button\" class=\"te-l\" data-elaw=\"lgpd\" data-eu=\"a55j-XVIII\">📖 XVIII</button></li><li>Interpreta a LGPD em caráter <b>terminativo</b>, na esfera administrativa. <button type=\"button\" class=\"te-l\" data-elaw=\"lgpd\" data-eu=\"a55j-XX\">📖 XX</button></li><li>Coordena-se com outros reguladores, em <b>fórum permanente</b>. <button type=\"button\" class=\"te-l\" data-elaw=\"lgpd\" data-eu=\"a55j-p4\">📖 § 4º</button></li></ul><p>⚠️ As sanções da LGPD são <b>exclusivas</b> da ANPD, e sua competência <b>prevalece</b> em proteção de dados. <button type=\"button\" class=\"te-l\" data-elaw=\"lgpd\" data-eu=\"a55k\">📖 art. 55-K</button></p>"
+    ],
+    [
+     "Como fiscaliza",
+     "<p>Ideia de <b>regulação responsiva</b>: a resposta sobe de grau conforme o risco e a postura do agente.</p><div class=\"te-tb\"><table><thead><tr><th>Etapa</th><th>Finalidade</th></tr></thead><tbody><tr><td><b>Monitoramento</b></td><td>Reunir informação e definir prioridades</td></tr><tr><td><b>Orientação</b></td><td>Educar e prevenir</td></tr><tr><td><b>Prevenção</b></td><td>Reconduzir à conformidade</td></tr><tr><td><b>Repressão</b></td><td>Processo sancionador</td></tr></tbody></table></div><p>Pode iniciar de ofício ou por <b>denúncia</b> e <b>petição de titular</b>. ⚠️ Na petição, o titular comprova que <b>reclamou antes</b> ao controlador e não teve solução no prazo. <button type=\"button\" class=\"te-l\" data-elaw=\"lgpd\" data-eu=\"a55j-V\">📖 art. 55-J, V</button></p>"
+    ],
+    [
+     "Comparando as sanções",
+     "<div class=\"te-tb\"><table><thead><tr><th></th><th>LGPD</th><th>ECA Digital</th><th>Marco Civil (arts. 10 e 11)</th></tr></thead><tbody><tr><td><b>Multa</b></td><td>Até <b>2%</b> do faturamento no Brasil</td><td>Até <b>10%</b> do faturamento do grupo no Brasil</td><td>Até <b>10%</b> do faturamento do grupo no Brasil</td></tr><tr><td><b>Teto</b></td><td>R$ 50 milhões por infração</td><td>R$ 50 milhões por infração</td><td>A lei não fixa</td></tr><tr><td><b>Outras</b></td><td>Advertência, multa diária, publicização, bloqueio, eliminação, suspensão, proibição</td><td>Advertência, suspensão, proibição</td><td>Advertência, suspensão, proibição</td></tr><tr><td><b>Destino da multa</b></td><td>Fundo de Direitos Difusos</td><td>Fundo da Criança e do Adolescente, por 5 anos</td><td>—</td></tr></tbody></table></div><p><button type=\"button\" class=\"te-l\" data-elaw=\"lgpd\" data-eu=\"a52\">📖 LGPD, art. 52</button> <button type=\"button\" class=\"te-l\" data-elaw=\"l15211\" data-eu=\"a35\">📖 Lei 15.211, art. 35</button> <button type=\"button\" class=\"te-l\" data-elaw=\"l15211\" data-eu=\"a36a\">📖 art. 36-A</button> <button type=\"button\" class=\"te-l\" data-elaw=\"l12965\" data-eu=\"a12\">📖 Marco Civil, art. 12</button></p><ul><li>⚠️ <b>Órgão público</b> não recebe <b>multa</b> da LGPD; as demais sanções são possíveis. <button type=\"button\" class=\"te-l\" data-elaw=\"lgpd\" data-eu=\"a52-p3\">📖 LGPD, art. 52, § 3º</button></li><li>⚠️ No ECA Digital, a ANPD aplica <b>advertência e multa</b>; <b>suspensão e proibição</b> são do <b>Judiciário</b>. <button type=\"button\" class=\"te-l\" data-elaw=\"l15211\" data-eu=\"a35-p5\">📖 art. 35, § 5º</button></li><li>No ECA Digital, a advertência dá até <b>30 dias</b> para corrigir. <button type=\"button\" class=\"te-l\" data-elaw=\"l15211\" data-eu=\"a35-I\">📖 art. 35, I</button></li></ul>"
+    ],
+    [
+     "Limites da atuação",
+     "<p>Na regulamentação do ECA Digital, é <b>proibido</b> criar <b>vigilância massiva</b>, genérica ou indiscriminada. A atuação é <b>responsiva</b> e proporcional a risco, porte e modelo de negócio. <button type=\"button\" class=\"te-l\" data-elaw=\"l15211\" data-eu=\"a34-p1\">📖 art. 34, § 1º</button> <button type=\"button\" class=\"te-l\" data-elaw=\"l15211\" data-eu=\"a34-p2\">📖 § 2º</button></p>"
+    ]
+   ],
+   "itens": [
+    [
+     "A ANPD pode aplicar multa a órgão público que descumpra a LGPD.",
+     "E",
+     "As multas não estão entre as sanções aplicáveis a entidades e órgãos públicos."
+    ],
+    [
+     "A proibição de exercício das atividades prevista no ECA Digital é aplicada diretamente pela ANPD.",
+     "E",
+     "Suspensão e proibição cabem ao Poder Judiciário."
+    ],
+    [
+     "Os regulamentos da ANPD devem ser precedidos de consulta e audiência públicas e de análise de impacto regulatório.",
+     "C",
+     "LGPD, art. 55-J, § 2º."
+    ],
+    [
+     "O titular pode peticionar à ANPD sem ter procurado antes o controlador.",
+     "E",
+     "Deve comprovar a reclamação não solucionada no prazo."
+    ],
+    [
+     "O limite percentual da multa é o mesmo na LGPD e no ECA Digital.",
+     "E",
+     "São 2% na LGPD e 10% no ECA Digital, com teto de R$ 50 milhões por infração em ambos."
+    ]
+   ],
+   "questoes": "Caderno <b>PD 5</b> do TEC (15 questões): faça <b>todas</b> e confira o ano: até 2025, a ANPD era “Autoridade” e tinha outra estrutura.",
+   "falta": {
+    "ok": "LGPD, Lei nº 15.211/2025, Decretos nº 12.880/2026 e nº 8.771/2016, Marco Civil e etapas da fiscalização (Resolução CD/ANPD nº 1/2021), no texto do app.",
+    "conferir": [],
+    "fora": [
+     "Critérios de cálculo da multa (Resolução nº 4/2023).",
+     "Agenda Regulatória 2027-2028, publicada em 22/12/2026, depois do edital."
+    ]
+   }
+  },
+  "5.3": {
+   "titulo": "Regimento Interno da ANPD (Resolução nº 36/2026)",
+   "min": 6,
+   "essencia": [
+    "Aprovado em dezembro de 2026, entra em vigor em <b>2/1/2027</b>.",
+    "<b>Conselho Diretor</b>: 5 diretores, órgão <b>máximo</b>. <b>CNPD</b>: órgão <b>consultivo</b>.",
+    "Fiscalização decide em <b>1ª instância</b>; Conselho, em <b>última</b>.",
+    "Deliberação por <b>maioria absoluta</b>; empate, <b>voto de qualidade</b> do Diretor-Presidente."
+   ],
+   "secoes": [
+    [
+     "Estrutura: o mapa",
+     "<div class=\"te-tb\"><table><thead><tr><th>Tipo</th><th>Unidades</th></tr></thead><tbody><tr><td><b>Direção</b></td><td>Conselho Diretor</td></tr><tr><td><b>Consultivo</b></td><td>Conselho Nacional de Proteção de Dados Pessoais e da Privacidade</td></tr><tr><td><b>Seccionais</b></td><td>Procuradoria, Corregedoria, Ouvidoria, Auditoria</td></tr><tr><td><b>Assessoramento ao Conselho</b></td><td>Escritório do Encarregado, Comunicação Social, Assessoria Parlamentar</td></tr><tr><td><b>Específicos singulares</b></td><td><b>6 superintendências</b>: Executiva, Gestão Interna, Fiscalização, Regulação, Relações Institucionais e Internacionais, Inovação Tecnológica</td></tr></tbody></table></div><p><button type=\"button\" class=\"te-l\" data-elaw=\"r36-2026\" data-eu=\"x1-a3\">📖 art. 3º</button></p><p>⚠️ Superintendências subordinam-se <b>administrativamente</b> ao Diretor-Presidente e <b>tecnicamente</b> ao Conselho Diretor. <button type=\"button\" class=\"te-l\" data-elaw=\"r36-2026\" data-eu=\"x1-a3-p2\">📖 art. 3º, § 2º</button></p>"
+    ],
+    [
+     "Quem faz o quê",
+     "<div class=\"te-tb\"><table><thead><tr><th>Unidade</th><th>Competências que caem</th></tr></thead><tbody><tr><td><b>Conselho Diretor</b></td><td>Edita normas, decide recursos em última instância, interpreta a LGPD, aprova Agenda Regulatória e Regimento, delibera sobre TAC</td></tr><tr><td><b>Diretor-Presidente</b></td><td>Representa a ANPD, ordena despesas, convoca reuniões, exerce poder <b>disciplinar</b></td></tr><tr><td><b>Diretores</b></td><td>Votam, relatam e adotam <b>medidas preventivas</b> com multa diária nos seus processos</td></tr><tr><td><b>Regulação</b></td><td>Agenda Regulatória, <b>AIR e ARR</b>, consultas</td></tr><tr><td><b>Fiscalização</b></td><td>Denúncias, incidentes, processo sancionador, <b>1ª instância</b></td></tr><tr><td><b>Inovação Tecnológica</b></td><td>Pesquisa, tendências, <b><i>sandbox</i></b>, Núcleo de Inovação</td></tr><tr><td><b>Executiva</b></td><td>Organiza reuniões, planejamento estratégico, riscos, <b>secretaria o CNPD</b></td></tr></tbody></table></div><p><button type=\"button\" class=\"te-l\" data-elaw=\"r36-2026\" data-eu=\"x1-a7\">📖 art. 7º</button> <button type=\"button\" class=\"te-l\" data-elaw=\"r36-2026\" data-eu=\"x1-a8\">📖 art. 8º</button> <button type=\"button\" class=\"te-l\" data-elaw=\"r36-2026\" data-eu=\"x1-a9\">📖 art. 9º</button> <button type=\"button\" class=\"te-l\" data-elaw=\"r36-2026\" data-eu=\"x1-a24\">📖 art. 24</button> <button type=\"button\" class=\"te-l\" data-elaw=\"r36-2026\" data-eu=\"x1-a25\">📖 art. 25</button> <button type=\"button\" class=\"te-l\" data-elaw=\"r36-2026\" data-eu=\"x1-a23\">📖 art. 23</button> <button type=\"button\" class=\"te-l\" data-elaw=\"r36-2026\" data-eu=\"x1-a20\">📖 art. 20</button></p><p>⚠️ A Regulação <b>propõe</b> a Agenda; o Conselho <b>aprova</b>. O Diretor-Presidente <b>submete</b> o orçamento; o Conselho <b>delibera</b>.</p>"
+    ],
+    [
+     "Reuniões do Conselho",
+     "<div class=\"te-tb\"><table><thead><tr><th>Tipo</th><th>Características</th></tr></thead><tbody><tr><td><b>Reunião Deliberativa</b></td><td><b>Pública</b>; pauta com <b>3 dias úteis</b> de antecedência; aceita manifestação oral de até <b>15 minutos</b></td></tr><tr><td><b>Deliberativa extraordinária</b></td><td>Urgência; antecedência mínima de <b>24 horas</b></td></tr><tr><td><b>Reunião Administrativa</b></td><td>Gestão interna</td></tr><tr><td><b>Circuito Deliberativo</b></td><td><b>Eletrônico e assíncrono</b>; de <b>7 a 30 dias</b></td></tr><tr><td><b>Reunião Interna</b></td><td>Reservada e <b>sem</b> deliberação</td></tr></tbody></table></div><p><button type=\"button\" class=\"te-l\" data-elaw=\"r36-2026\" data-eu=\"x1-a29\">📖 art. 29</button> <button type=\"button\" class=\"te-l\" data-elaw=\"r36-2026\" data-eu=\"x1-a45\">📖 art. 45</button> <button type=\"button\" class=\"te-l\" data-elaw=\"r36-2026\" data-eu=\"x1-a44\">📖 art. 44</button> <button type=\"button\" class=\"te-l\" data-elaw=\"r36-2026\" data-eu=\"x1-a50-p5\">📖 art. 50, § 5º</button> <button type=\"button\" class=\"te-l\" data-elaw=\"r36-2026\" data-eu=\"x1-a67\">📖 art. 67</button></p><p>⚠️ Não cabe manifestação oral em procedimento <b>normativo</b>. <button type=\"button\" class=\"te-l\" data-elaw=\"r36-2026\" data-eu=\"x1-a50-p4\">📖 art. 50, § 4º</button></p>"
+    ],
+    [
+     "Regras de decisão",
+     "<ul><li>Instalação e deliberação: <b>maioria absoluta</b>. <button type=\"button\" class=\"te-l\" data-elaw=\"r36-2026\" data-eu=\"x1-a46\">📖 art. 46</button> <button type=\"button\" class=\"te-l\" data-elaw=\"r36-2026\" data-eu=\"x1-a33\">📖 art. 33</button></li><li>Diretor <b>não pode se abster</b>, salvo afastamento, licença, férias, impedimento ou suspeição. <button type=\"button\" class=\"te-l\" data-elaw=\"r36-2026\" data-eu=\"x1-a30\">📖 art. 30</button></li><li>O voto já dado <b>conta</b> mesmo após o fim do mandato, e o <b>sucessor não vota</b> na matéria. <button type=\"button\" class=\"te-l\" data-elaw=\"r36-2026\" data-eu=\"x1-a33-p1\">📖 art. 33, § 1º</button> <button type=\"button\" class=\"te-l\" data-elaw=\"r36-2026\" data-eu=\"x1-a33-p2\">📖 § 2º</button></li><li>Relator por <b>sorteio</b>; o Diretor-Presidente fica <b>fora</b>, em regra. <button type=\"button\" class=\"te-l\" data-elaw=\"r36-2026\" data-eu=\"x1-a39\">📖 art. 39</button> <button type=\"button\" class=\"te-l\" data-elaw=\"r36-2026\" data-eu=\"x1-a40\">📖 art. 40</button></li><li><b>Pedido de vista</b>: até <b>30 dias</b>, prorrogáveis uma vez. <button type=\"button\" class=\"te-l\" data-elaw=\"r36-2026\" data-eu=\"x1-a56\">📖 art. 56</button></li><li><b><i>Ad referendum</i></b>: urgência sem quórum, com anuência de <b>mais um diretor</b>. <button type=\"button\" class=\"te-l\" data-elaw=\"r36-2026\" data-eu=\"x1-a36\">📖 art. 36</button></li><li>Prazos em <b>dias corridos</b>, salvo disposição expressa. <button type=\"button\" class=\"te-l\" data-elaw=\"r36-2026\" data-eu=\"x1-a89\">📖 art. 89</button></li></ul>"
+    ],
+    [
+     "Atos normativos",
+     "<div class=\"te-tb\"><table><thead><tr><th>Ato</th><th>Quem edita</th><th>Para quê</th></tr></thead><tbody><tr><td><b>Resolução</b></td><td>Conselho Diretor</td><td>Regular a atividade-<b>fim</b></td></tr><tr><td><b>Resolução Administrativa</b></td><td>Conselho ou outro colegiado</td><td>Organização <b>interna</b></td></tr><tr><td><b>Portaria</b></td><td>Autoridade singular</td><td>Gestão interna e disciplina</td></tr><tr><td><b>Instrução Normativa</b></td><td>Autoridade singular</td><td><b>Orientar</b>, sem inovar</td></tr><tr><td><b>Enunciado</b></td><td>Conselho Diretor</td><td><b>Interpretação</b> terminativa, <b>vinculante</b> para a ANPD e os regulados</td></tr></tbody></table></div><p><button type=\"button\" class=\"te-l\" data-elaw=\"r36-2026\" data-eu=\"x1-a75\">📖 art. 75</button></p><p>⚠️ <b>Consulta e audiência públicas</b>: só o Conselho Diretor. <b>Tomada de subsídios</b>: pode ser decidida por uma <b>unidade</b>. <button type=\"button\" class=\"te-l\" data-elaw=\"r36-2026\" data-eu=\"x1-a77\">📖 art. 77</button></p>"
+    ],
+    [
+     "Recursos e delegação",
+     "<ul><li>Instância única do Conselho: cabe <b>reconsideração</b>, distribuída a diretor <b>diferente</b> do que conduziu a decisão. <button type=\"button\" class=\"te-l\" data-elaw=\"r36-2026\" data-eu=\"x1-a85\">📖 art. 85</button></li><li>Não se delega: ato <b>normativo</b>, recurso em <b>última instância</b> e matéria <b>exclusiva</b> do Diretor-Presidente, salvo gestão administrativa. <button type=\"button\" class=\"te-l\" data-elaw=\"r36-2026\" data-eu=\"x1-a83-p3\">📖 art. 83, § 3º</button></li><li>Delegar e avocar exigem análise prévia da <b>Procuradoria</b>. <button type=\"button\" class=\"te-l\" data-elaw=\"r36-2026\" data-eu=\"x1-a83-p1\">📖 art. 83, § 1º</button></li></ul>"
+    ]
+   ],
+   "itens": [
+    [
+     "O Conselho Nacional de Proteção de Dados é o órgão máximo de direção da ANPD.",
+     "E",
+     "É consultivo. O órgão máximo é o Conselho Diretor."
+    ],
+    [
+     "Compete à Superintendência de Fiscalização decidir, em primeira instância, os processos administrativos de sua competência.",
+     "C",
+     "A última instância é o Conselho Diretor."
+    ],
+    [
+     "O Circuito Deliberativo é realizado de forma eletrônica e assíncrona.",
+     "C",
+     "O prazo vai de sete a trinta dias."
+    ],
+    [
+     "O enunciado da ANPD tem caráter apenas orientativo, sem vincular os agentes regulados.",
+     "E",
+     "Vincula a ANPD e os regulados na esfera administrativa."
+    ],
+    [
+     "O Diretor-Presidente participa do sorteio de relatoria em igualdade com os demais diretores.",
+     "E",
+     "Em regra, ele é excluído da distribuição."
+    ]
+   ],
+   "questoes": "O regimento é de dezembro de 2026: <b>ainda não há questões</b>. Refaça estes itens em dias alternados e leia no app os arts. 3º, 7º, 24, 25, 33 e 75.",
+   "falta": {
+    "ok": "Resolução CD/ANPD nº 36/2026, no texto do app, artigo por artigo.",
+    "conferir": [],
+    "fora": [
+     "Competências de Gabinete, Ouvidoria, Corregedoria, Auditoria e Gestão Interna.",
+     "Requisitos e mandato dos diretores, que estão em Direito Administrativo, tópico 11."
+    ]
+   }
+  }
+ },
+ "PP": {
+  "3": {
+   "titulo": "Governança da internet e modelo multissetorial",
+   "min": 5,
+   "essencia": [
+    "Governança da internet é feita por <b>vários setores</b>, e não só pelo governo.",
+    "No Brasil, o fórum é o <b>CGI.br</b>, com <b>21 membros</b>.",
+    "O CGI.br <b>dá diretrizes</b>. Quem executa é o <b>NIC.br</b>.",
+    "<b>Multissetorial</b> ≠ <b>multilateral</b>: este é só entre Estados."
+   ],
+   "secoes": [
+    [
+     "Conceito e modelos",
+     "<p>Governança da internet: criação e aplicação de <b>princípios, normas, regras e procedimentos compartilhados</b> por governos, setor privado e sociedade civil, cada um em seu papel.</p><div class=\"te-tb\"><table><thead><tr><th>Modelo</th><th>Quem decide</th><th>Ponto fraco</th></tr></thead><tbody><tr><td><b>Multissetorial</b></td><td>Governo, empresas, sociedade civil e academia</td><td>Mais lento; peso desigual entre os atores</td></tr><tr><td><b>Multilateral</b></td><td>Apenas <b>Estados</b></td><td>Exclui quem opera e usa a rede</td></tr><tr><td><b>Autorregulação</b></td><td>As próprias empresas</td><td>Conflito de interesses</td></tr></tbody></table></div><p>⚠️ O governo <b>participa</b> do modelo multissetorial. Ele só não decide sozinho.</p>",
+     1
+    ],
+    [
+     "Camadas da internet",
+     "<div class=\"te-tb\"><table><thead><tr><th>Camada</th><th>Exemplos</th><th>Tema de governança</th></tr></thead><tbody><tr><td><b>Infraestrutura</b></td><td>Cabos, redes, provedores de conexão</td><td>Acesso, neutralidade</td></tr><tr><td><b>Lógica</b></td><td>Endereços IP, nomes de domínio, protocolos</td><td>Padrões, estabilidade</td></tr><tr><td><b>Aplicações e conteúdo</b></td><td>Redes sociais, buscadores</td><td>Moderação, dados, desinformação</td></tr></tbody></table></div>",
+     1
+    ],
+    [
+     "Atores globais",
+     "<div class=\"te-tb\"><table><thead><tr><th>Ator</th><th>Papel</th></tr></thead><tbody><tr><td><b>ICANN</b></td><td>Coordena nomes de domínio e números IP, no plano global</td></tr><tr><td><b>IETF</b></td><td>Cria os padrões técnicos, como os protocolos</td></tr><tr><td><b>W3C</b></td><td>Padrões da <i>web</i>, inclusive acessibilidade</td></tr><tr><td><b>IGF</b></td><td>Fórum da ONU para <b>debate</b>; não aprova regra obrigatória</td></tr><tr><td><b>UIT</b></td><td>Agência da ONU para telecomunicações; <b>multilateral</b></td></tr></tbody></table></div><p>Marco brasileiro: a reunião <b>NETmundial</b> (São Paulo, 2014) reafirmou o modelo multissetorial.</p>",
+     1
+    ],
+    [
+     "CGI.br: Decreto nº 4.829/2003",
+     "<p>Atribuições: diretrizes estratégicas, estudos e padrões de segurança, programas de pesquisa e representação em fóruns técnicos.</p><div class=\"te-tb\"><table><thead><tr><th>Segmento</th><th>Vagas</th></tr></thead><tbody><tr><td><b>Governo</b> (8 órgãos federais + 1 dos secretários estaduais de ciência e tecnologia)</td><td><b>9</b></td></tr><tr><td><b>Empresas</b></td><td><b>4</b></td></tr><tr><td><b>Terceiro setor</b></td><td><b>4</b></td></tr><tr><td><b>Comunidade científica e tecnológica</b></td><td><b>3</b></td></tr><tr><td><b>Notório saber</b> em internet</td><td><b>1</b></td></tr></tbody></table></div><ul><li>Representantes da sociedade: <b>eleitos</b>, mandato de <b>3 anos</b>, com reeleição.</li><li>Função <b>não remunerada</b>.</li><li>Coordenação: ministério da área de <b>Ciência e Tecnologia</b>.</li></ul><p>⚠️ O CGI.br <b>não é agência reguladora</b> e não aplica multa. O <b>NIC.br</b>, entidade privada sem fins lucrativos, registra os domínios <b>.br</b>, e abriga o CERT.br (incidentes) e o Cetic.br (pesquisas).</p>",
+     1
+    ],
+    [
+     "No Marco Civil",
+     "<ul><li>Diretriz do poder público: governança <b>multiparticipativa, transparente, colaborativa e democrática</b>, com governo, empresas, sociedade civil e academia. <button type=\"button\" class=\"te-l\" data-elaw=\"l12965\" data-eu=\"a24-I\">📖 art. 24, I</button></li><li>Exceções à <b>neutralidade</b>: decreto do Presidente, <b>ouvidos</b> o CGI.br e a Anatel. <button type=\"button\" class=\"te-l\" data-elaw=\"l12965\" data-eu=\"a9-p1\">📖 art. 9º, § 1º</button></li></ul><p>⚠️ “Ouvidos” não é “autorizados”: a decisão final é do decreto.</p>"
+    ]
+   ],
+   "itens": [
+    [
+     "No modelo multissetorial, o governo não participa das decisões sobre a internet.",
+     "E",
+     "Participa ao lado de empresas, sociedade civil e academia."
+    ],
+    [
+     "O CGI.br pode aplicar multa a provedor que descumpra suas diretrizes.",
+     "E",
+     "Emite diretrizes e recomendações; não tem poder sancionador."
+    ],
+    [
+     "O registro de domínios .br é executado pelo NIC.br.",
+     "C",
+     "O CGI.br define diretrizes; o NIC.br executa."
+    ],
+    [
+     "O IGF é instância da ONU que aprova normas obrigatórias sobre a internet.",
+     "E",
+     "É espaço de debate, sem poder normativo."
+    ],
+    [
+     "Os representantes do terceiro setor no CGI.br são nomeados livremente pelo Presidente da República.",
+     "E",
+     "São eleitos por colégio eleitoral do próprio segmento."
+    ]
+   ],
+   "questoes": "Não há caderno para este tópico no TEC. Refaça os itens e escreva em cinco linhas a diferença entre multissetorial e multilateral. É tema provável de <b>discursiva</b>.",
+   "falta": {
+    "ok": "Decreto nº 4.829/2003, no Planalto; Marco Civil, no texto do app.",
+    "conferir": [
+     "<b>Conceito de governança, camadas e atores globais</b>: de memória.",
+     "<b>NIC.br, CERT.br, Cetic.br e NETmundial</b>: de memória."
+    ],
+    "fora": [
+     "Os dez princípios do CGI.br, um a um.",
+     "Mudanças recentes na governança global, no âmbito da ONU."
+    ]
+   }
+  },
+  "4": {
+   "titulo": "Políticas de proteção de dados, infância digital e IA",
+   "min": 5,
+   "essencia": [
+    "<b>Dados</b>: LGPD, com ANPD e CNPD.",
+    "<b>Infância digital</b>: ECA Digital, em vigor desde <b>17/3/2026</b>.",
+    "<b>IA</b>: ainda <b>não há lei geral</b>. O PL nº 2.338/2023 estava na Câmara em dezembro de 2026.",
+    "Fio comum: <b>prevenção, risco, transparência e prestação de contas</b>."
+   ],
+   "secoes": [
+    [
+     "As três políticas lado a lado",
+     "<div class=\"te-tb\"><table><thead><tr><th></th><th>Dados pessoais</th><th>Crianças e adolescentes</th><th>Inteligência artificial</th></tr></thead><tbody><tr><td><b>Base</b></td><td>LGPD</td><td>Lei nº 15.211/2025 e Decreto nº 12.880/2026</td><td>Projeto de lei, planos e normas setoriais</td></tr><tr><td><b>Quem coordena</b></td><td>ANPD</td><td>ANPD, com a rede de proteção</td><td>Projeto do Senado previa a ANPD na coordenação</td></tr><tr><td><b>Valor central</b></td><td>Autodeterminação informativa</td><td><b>Melhor interesse</b> e proteção integral</td><td>Pessoa no centro e supervisão humana</td></tr><tr><td><b>Lógica</b></td><td>Princípios e bases legais</td><td>Prevenção desde a <b>concepção</b></td><td>Classificação por <b>risco</b></td></tr></tbody></table></div>"
+    ],
+    [
+     "Proteção de dados como política",
+     "<ul><li>A ANPD elabora <b>diretrizes</b> para a Política Nacional de Proteção de Dados Pessoais e da Privacidade. <button type=\"button\" class=\"te-l\" data-elaw=\"lgpd\" data-eu=\"a55j-III\">📖 LGPD, art. 55-J, III</button></li><li>O <b>CNPD</b> propõe diretrizes estratégicas e avalia a execução em relatório anual. <button type=\"button\" class=\"te-l\" data-elaw=\"lgpd\" data-eu=\"a58b\">📖 art. 58-B</button></li><li>Instrumentos: <b>normativo</b> (regulamentos), <b>informativo</b> (guias, educação) e <b>coercitivo</b> (sanções).</li></ul><p>⚠️ O CNPD é <b>consultivo</b>; não aplica sanção.</p>"
+    ],
+    [
+     "Infância no ambiente digital",
+     "<ul><li>Alcança produtos <b>direcionados</b> a crianças e adolescentes ou de <b>acesso provável</b> por eles.</li><li>Medidas <b>desde a concepção</b> para prevenir riscos. <button type=\"button\" class=\"te-l\" data-elaw=\"l15211\" data-eu=\"a6\">📖 Lei 15.211, art. 6º</button></li><li>Remoção após comunicação da <b>vítima, representantes, Ministério Público</b> ou entidades habilitadas. <button type=\"button\" class=\"te-l\" data-elaw=\"l15211\" data-eu=\"a29\">📖 art. 29</button></li><li>Regulação <b>responsiva</b>, sem vigilância massiva. <button type=\"button\" class=\"te-l\" data-elaw=\"l15211\" data-eu=\"a34\">📖 art. 34</button></li></ul><p>⚠️ A responsabilidade é <b>compartilhada</b>: Estado, família, sociedade e <b>empresas</b>. Não se transfere tudo aos pais.</p>"
+    ],
+    [
+     "Inteligência artificial",
+     "<p><b>PL nº 2.338/2023</b>: aprovado no <b>Senado</b> em 10/12/2024; em 16/12/2026, seguia na Câmara, sem votação.</p><div class=\"te-tb\"><table><thead><tr><th>Categoria no texto do Senado</th><th>Tratamento</th></tr></thead><tbody><tr><td><b>Risco excessivo</b></td><td><b>Proibido</b></td></tr><tr><td><b>Alto risco</b> (ex.: seleção de candidatos, diagnóstico)</td><td>Avaliação de impacto, supervisão humana e governança</td></tr><tr><td>Demais</td><td>Deveres gerais, como transparência</td></tr></tbody></table></div><p>Mesmo sem a lei, já vale a <b>LGPD</b>: o titular pode pedir <b>revisão</b> de decisão tomada <b>unicamente</b> por tratamento automatizado. <button type=\"button\" class=\"te-l\" data-elaw=\"lgpd\" data-eu=\"a20\">📖 LGPD, art. 20</button></p><p>⚠️ A lei <b>não</b> garante expressamente que a revisão seja feita por <b>pessoa</b>. Essa exigência foi vetada.</p><p>⚠️ Se a prova disser que o Brasil “possui lei geral de IA em vigor”, confira a data: até 16/12/2026, <b>não havia</b>.</p>",
+     1
+    ],
+    [
+     "Onde as políticas se encontram",
+     "<p><i>Exemplo:</i> uma rede social usa IA para recomendar vídeos a adolescentes. Há <b>dados pessoais</b> (LGPD), <b>público protegido</b> (ECA Digital) e <b>sistema de IA</b>. A mesma situação pede coordenação entre políticas para evitar regras contraditórias.</p>"
+    ]
+   ],
+   "itens": [
+    [
+     "O CNPD aplica as sanções administrativas previstas na LGPD.",
+     "E",
+     "É consultivo. As sanções cabem exclusivamente à ANPD."
+    ],
+    [
+     "O ECA Digital aplica-se somente a produtos criados especificamente para crianças.",
+     "E",
+     "Alcança também os de acesso provável por elas."
+    ],
+    [
+     "Classificar sistemas conforme o risco é a lógica central do PL nº 2.338/2023.",
+     "C",
+     "Quanto maior o risco, maiores os deveres."
+    ],
+    [
+     "A ausência de lei geral de IA deixa sem regra as decisões automatizadas com dados pessoais.",
+     "E",
+     "A LGPD já prevê o direito de pedir revisão."
+    ],
+    [
+     "A proteção digital de crianças é dever exclusivo da família.",
+     "E",
+     "É dever compartilhado, inclusive pelas empresas."
+    ]
+   ],
+   "questoes": "Não há caderno próprio no TEC. Use os de LGPD e ECA Digital e treine uma <b>discursiva</b>: “Como coordenar as políticas de dados, infância e IA?”",
+   "falta": {
+    "ok": "LGPD e Lei nº 15.211/2025, no texto do app; situação do PL nº 2.338/2023 em 16/12/2026 (notícia especializada).",
+    "conferir": [
+     "<b>Conteúdo do PL de IA</b>: li resumo, e não o texto. <b>Confira a votação antes da prova.</b>",
+     "<b>Veto à revisão por pessoa</b>: de memória."
+    ],
+    "fora": [
+     "Plano Brasileiro de Inteligência Artificial.",
+     "Instâncias e comitês do Decreto nº 12.880/2026."
+    ]
+   }
+  },
+  "5": {
+   "titulo": "Cidadania digital, inclusão e grupos vulneráveis",
+   "min": 5,
+   "essencia": [
+    "Incluir não é só <b>conectar</b>: exige acesso, equipamento, habilidade e segurança.",
+    "Em 2025, <b>65%</b> da população usava a internet <b>só pelo celular</b>, segundo a TIC Domicílios.",
+    "<b>Cidadania digital</b>: exercer direitos e deveres no ambiente digital.",
+    "Serviço digital <b>não elimina</b> o atendimento presencial."
+   ],
+   "secoes": [
+    [
+     "Cidadania digital",
+     "<p>O acesso à internet é <b>essencial ao exercício da cidadania</b>. <button type=\"button\" class=\"te-l\" data-elaw=\"l12965\" data-eu=\"a7\">📖 Marco Civil, art. 7º</button></p><div class=\"te-tb\"><table><thead><tr><th>Dimensão</th><th>Exemplo</th></tr></thead><tbody><tr><td><b>Acesso</b></td><td>Conexão e equipamento</td></tr><tr><td><b>Direitos</b></td><td>Privacidade, expressão, proteção de dados</td></tr><tr><td><b>Participação</b></td><td>Consulta pública <i>on-line</i></td></tr><tr><td><b>Responsabilidade</b></td><td>Respeito, combate a golpes e à desinformação</td></tr></tbody></table></div>"
+    ],
+    [
+     "As três camadas da exclusão",
+     "<div class=\"te-tb\"><table><thead><tr><th>Nível</th><th>Desigualdade de</th></tr></thead><tbody><tr><td><b>1º</b></td><td><b>Acesso</b>: ter ou não ter conexão</td></tr><tr><td><b>2º</b></td><td><b>Uso e habilidades</b>: saber usar</td></tr><tr><td><b>3º</b></td><td><b>Resultados</b>: tirar proveito real</td></tr></tbody></table></div><p><b>Conectividade significativa</b>: qualidade, custo possível, equipamento adequado e uso frequente.</p><p>⚠️ Ter um celular com pacote de dados que acaba no meio do mês é <b>acesso</b>, mas não é inclusão plena.</p>",
+     1
+    ],
+    [
+     "Retrato do Brasil (TIC Domicílios 2025)",
+     "<div class=\"te-tb\"><table><thead><tr><th>Indicador</th><th>Resultado</th></tr></thead><tbody><tr><td>População que usa a internet</td><td><b>85%</b> (157 milhões)</td></tr><tr><td>Usam só pelo celular</td><td><b>65%</b>; nas classes D e E, <b>87%</b></td></tr><tr><td>Domicílios com computador</td><td><b>32%</b>; classe A, 97%; D e E, 10%</td></tr><tr><td>Melhor nível de conectividade significativa</td><td><b>20%</b></td></tr><tr><td>Ficaram sem pacote de dados ao menos uma vez em três meses</td><td><b>39%</b> dos usuários de celular</td></tr></tbody></table></div><p>⚠️ Não decore todos os números. Guarde a <b>ideia</b>: muita gente conectada, pouca gente <b>bem</b> conectada.</p>",
+     1
+    ],
+    [
+     "Políticas de inclusão",
+     "<ul><li><b>Política Nacional de Educação Digital</b> (Lei nº 14.533/2023), com 4 eixos: <b>inclusão digital, educação digital escolar, capacitação e especialização, pesquisa e desenvolvimento</b>. Prioriza os <b>mais vulneráveis</b>.</li><li><b>Lei do Governo Digital</b>: serviço digital <b>sem prejuízo</b> do presencial. <button type=\"button\" class=\"te-l\" data-elaw=\"l14129\" data-eu=\"a14\">📖 Lei 14.129, art. 14</button></li><li><b>Marco Civil</b>: capacitação para uso da internet e serviço por <b>múltiplos canais</b>. <button type=\"button\" class=\"te-l\" data-elaw=\"l12965\" data-eu=\"a24-VIII\">📖 art. 24, VIII</button> <button type=\"button\" class=\"te-l\" data-elaw=\"l12965\" data-eu=\"a24-X\">📖 X</button></li><li><b>Linguagem simples</b> (Lei nº 15.263/2025) e acessibilidade.</li></ul>"
+    ],
+    [
+     "Grupos vulneráveis",
+     "<div class=\"te-tb\"><table><thead><tr><th>Grupo</th><th>Proteção</th></tr></thead><tbody><tr><td><b>Crianças e adolescentes</b></td><td>ECA Digital; LGPD, melhor interesse <button type=\"button\" class=\"te-l\" data-elaw=\"lgpd\" data-eu=\"a14\">📖 art. 14</button></td></tr><tr><td><b>Mulheres</b></td><td>Decreto nº 12.976/2026: conteúdo íntimo fora do ar em até 2 horas <button type=\"button\" class=\"te-l\" data-elaw=\"d12976\" data-eu=\"a7-p1\">📖 art. 7º</button></td></tr><tr><td><b>Idosos</b></td><td>Tratamento de dados simples, claro e acessível <button type=\"button\" class=\"te-l\" data-elaw=\"lgpd\" data-eu=\"a55j-XIX\">📖 LGPD, art. 55-J, XIX</button></td></tr><tr><td><b>Pessoas com deficiência</b></td><td>Acessibilidade nos sites e serviços</td></tr><tr><td><b>Baixa renda e áreas rurais</b></td><td>Conexão, equipamento e atendimento presencial</td></tr></tbody></table></div><p><b>Interseccionalidade</b>: uma pessoa pode somar vulnerabilidades. O Decreto nº 12.976 trata a discriminação por múltiplos critérios como <b>agravante</b>. <button type=\"button\" class=\"te-l\" data-elaw=\"d12976\" data-eu=\"a2-V\">📖 art. 2º, V</button></p>"
+    ]
+   ],
+   "itens": [
+    [
+     "A universalização da conexão é suficiente para assegurar a inclusão digital.",
+     "E",
+     "Faltam habilidades, equipamento, qualidade e uso proveitoso."
+    ],
+    [
+     "A Política Nacional de Educação Digital prioriza as populações mais vulneráveis.",
+     "C",
+     "Está no art. 1º da Lei nº 14.533/2023."
+    ],
+    [
+     "O segundo nível da exclusão digital refere-se às diferenças de uso e de habilidades.",
+     "C",
+     "O primeiro é acesso; o terceiro, resultados."
+    ],
+    [
+     "A oferta digital de um serviço autoriza o fim do atendimento presencial.",
+     "E",
+     "A Lei do Governo Digital preserva o atendimento presencial."
+    ],
+    [
+     "O tratamento de dados de pessoas idosas deve ser simples, claro e acessível.",
+     "C",
+     "Cabe à ANPD garantir isso, conforme a LGPD."
+    ]
+   ],
+   "questoes": "Não há caderno próprio no TEC. Este é um dos temas mais prováveis de <b>discursiva</b>: guarde um dado, uma lei e uma proposta.",
+   "falta": {
+    "ok": "Marco Civil, LGPD, Lei nº 14.129/2021 e Decreto nº 12.976/2026, no texto do app; Lei nº 14.533/2023, no Planalto; números da TIC Domicílios 2025 (Mobile Time).",
+    "conferir": [
+     "<b>Três níveis da exclusão digital</b>: conceito acadêmico, de memória.",
+     "<b>Números</b>: podem ser substituídos pela TIC Domicílios 2026."
+    ],
+    "fora": [
+     "Programas federais de conectividade.",
+     "Lei Brasileira de Inclusão, em detalhe."
+    ]
+   }
+  },
+  "6": {
+   "titulo": "Regulação de plataformas no mundo",
+   "min": 6,
+   "essencia": [
+    "<b>RGPD</b> = dados. <b>DSA</b> = serviços e plataformas. <b>AI Act</b> = inteligência artificial por risco.",
+    "Reino Unido: <b>dever de proteger</b>, fiscalizado pelo <b>Ofcom</b>.",
+    "Austrália: menor de <b>16 anos</b> não pode ter conta em rede social; pune-se a <b>plataforma</b>.",
+    "O AI Act foi <b>adiado</b> em parte: alto risco só em <b>dezembro de 2027</b>."
+   ],
+   "secoes": [
+    [
+     "União Europeia: os três regulamentos",
+     "<div class=\"te-tb\"><table><thead><tr><th></th><th>RGPD (2016/679)</th><th>Serviços Digitais, DSA (2022/2065)</th><th>IA, <i>AI Act</i> (2024/1689)</th></tr></thead><tbody><tr><td><b>Foco</b></td><td>Dados pessoais</td><td>Conteúdo ilegal, transparência e riscos</td><td>Sistemas e modelos de IA</td></tr><tr><td><b>Lógica</b></td><td>Princípios e bases legais</td><td>Deveres <b>em camadas</b>, conforme o tipo e o porte</td><td>Deveres conforme o <b>risco</b></td></tr><tr><td><b>Quem fiscaliza</b></td><td>Autoridades nacionais de dados</td><td>Coordenadores nacionais e, nas muito grandes, a <b>Comissão Europeia</b></td><td>Autoridades nacionais e Escritório de IA</td></tr><tr><td><b>Multa máxima</b></td><td>€ 20 milhões ou <b>4%</b></td><td><b>6%</b></td><td>€ 35 milhões ou <b>7%</b></td></tr></tbody></table></div><p>Percentuais sobre o <b>faturamento mundial</b>. Regulamento europeu vale <b>diretamente</b> nos países, sem lei nacional que o transforme.</p>",
+     1
+    ],
+    [
+     "RGPD × LGPD",
+     "<div class=\"te-tb\"><table><thead><tr><th>Ponto</th><th>RGPD</th><th>LGPD</th></tr></thead><tbody><tr><td>Comunicar incidente</td><td><b>72 horas</b> à autoridade</td><td><b>3 dias úteis</b> (regulamento da ANPD)</td></tr><tr><td>Encarregado</td><td>Obrigatório em certos casos</td><td>Controlador, em regra</td></tr><tr><td>Multa</td><td>Até 4%, mundial</td><td>Até 2%, no Brasil</td></tr></tbody></table></div><p>⚠️ A LGPD se <b>inspirou</b> no RGPD, mas não é cópia: a LGPD tem, por exemplo, base legal própria de <b>proteção do crédito</b>.</p>",
+     1
+    ],
+    [
+     "DSA: o que decorar",
+     "<ul><li>Mantém a isenção do hospedeiro que <b>não sabe</b> do ilícito ou que, ao saber, <b>age rápido</b>.</li><li><b>Não há</b> dever geral de monitorar tudo.</li><li>Decisão de moderação deve ser <b>explicada</b> ao usuário.</li><li>Relatório de transparência ao menos <b>anual</b>; nas muito grandes, <b>semestral</b>.</li><li><b>Muito grandes</b>: <b>45 milhões</b> ou mais de usuários ativos por mês na UE. Avaliam <b>riscos sistêmicos</b> todo ano, passam por <b>auditoria independente</b>, mantêm repositório de anúncios e dão acesso a pesquisadores.</li></ul><p>⚠️ DSA (<b>serviços</b>) não é DMA (<b>mercados</b>, concorrência). O edital cita só o DSA.</p>"
+    ],
+    [
+     "AI Act: a pirâmide de risco",
+     "<div class=\"te-tb\"><table><thead><tr><th>Risco</th><th>Tratamento</th><th>Exemplo</th></tr></thead><tbody><tr><td><b>Inaceitável</b></td><td><b>Proibido</b></td><td>Pontuação social</td></tr><tr><td><b>Alto</b></td><td>Gestão de risco, dados, registro, supervisão humana</td><td>Seleção de emprego</td></tr><tr><td><b>Transparência</b></td><td><b>Informar</b> que é IA</td><td><i>Chatbot</i>, <i>deepfake</i></td></tr><tr><td><b>Mínimo</b></td><td>Sem dever novo</td><td>Filtro de <i>spam</i></td></tr></tbody></table></div><p><b>Datas após o Regulamento (UE) 2026/1744:</b></p><div class=\"te-tb\"><table><thead><tr><th>Regra</th><th>Aplica-se desde</th></tr></thead><tbody><tr><td>Proibições e letramento em IA</td><td>2/2/2025</td></tr><tr><td>Modelos de uso geral</td><td>2/8/2025</td></tr><tr><td>Transparência</td><td>2/8/2026</td></tr><tr><td>Alto risco, <b>Anexo III</b></td><td><b>2/12/2027</b></td></tr><tr><td>Alto risco, <b>Anexo I</b> (produtos)</td><td><b>2/8/2028</b></td></tr></tbody></table></div><p>⚠️ O texto original previa agosto de 2026 para o Anexo III. Material antigo está <b>desatualizado</b>.</p>",
+     1
+    ],
+    [
+     "Reino Unido: Online Safety Act (2023)",
+     "<ul><li>Alcança serviços com <b>conteúdo de usuários</b> e <b>buscadores</b>.</li><li>Obriga a <b>avaliar o risco</b> de conteúdo ilegal e a adotar medidas proporcionais.</li><li>Crianças: <b>aferição de idade altamente eficaz</b>, <i>feeds</i> mais seguros.</li><li>Regulador: <b>Ofcom</b>. Multa: <b>£ 18 milhões ou 10%</b> da receita mundial, o que for <b>maior</b>.</li><li>Serviços <b>categorizados</b> têm deveres extras; o registro saiu em julho de 2026.</li></ul>"
+    ],
+    [
+     "Austrália",
+     "<ul><li>Regulador: <b><i>eSafety Commissioner</i></b>, primeiro do mundo dedicado à segurança <i>on-line</i>.</li><li>Desde <b>10/12/2025</b>, plataformas devem adotar <b>medidas razoáveis</b> para impedir contas de menores de <b>16 anos</b>.</li><li>Multa de até <b>49,5 milhões</b> de dólares australianos para a <b>plataforma</b>.</li><li>Crianças e pais <b>não</b> são punidos, e a autorização dos pais <b>não</b> libera a conta.</li><li>Fora da regra: mensagens, jogos, educação e saúde.</li></ul><p>⚠️ Compare com o Brasil: o ECA Digital <b>não</b> proíbe redes sociais a menores de 16; exige, entre outros, <b>vinculação à conta do responsável</b>. <button type=\"button\" class=\"te-l\" data-elaw=\"l15211\" data-eu=\"a24\">📖 Lei 15.211, art. 24</button></p>"
+    ]
+   ],
+   "itens": [
+    [
+     "O regulamento europeu de serviços digitais impõe aos provedores dever geral de monitorar todo o conteúdo.",
+     "E",
+     "Ele mantém a vedação ao monitoramento geral."
+    ],
+    [
+     "O AI Act proíbe os sistemas de IA de alto risco.",
+     "E",
+     "Proíbe os de risco inaceitável. Os de alto risco são permitidos, com exigências."
+    ],
+    [
+     "Na Austrália, os pais podem autorizar conta em rede social para filho menor de 16 anos.",
+     "E",
+     "A autorização não afasta a restrição de idade."
+    ],
+    [
+     "Compete ao Ofcom fiscalizar o cumprimento do Online Safety Act.",
+     "C",
+     "Pode aplicar multa de até £ 18 milhões ou 10% da receita mundial."
+    ],
+    [
+     "No DSA, plataformas muito grandes devem avaliar riscos sistêmicos.",
+     "C",
+     "São as que têm 45 milhões ou mais de usuários ativos na União Europeia."
+    ]
+   ],
+   "questoes": "Não há caderno próprio no TEC. O edital fala em <b>noções</b>: domine a tabela dos três regulamentos e a dupla Reino Unido e Austrália.",
+   "falta": {
+    "ok": "DSA (Comissão Europeia e um escritório de advocacia); novas datas do <i>AI Act</i> (análise especializada); Reino Unido (um escritório de advocacia); Austrália (site do <i>eSafety Commissioner</i>); prazo brasileiro de incidentes (Resolução CD/ANPD nº 15/2024).",
+    "conferir": [
+     "<b>RGPD</b>, <b>percentuais das multas europeias</b> e <b>pirâmide de risco</b>: de memória."
+    ],
+    "fora": [
+     "Regulamento europeu de mercados digitais (DMA), que o edital não cita.",
+     "Outras leis australianas de segurança <i>on-line</i>."
+    ]
+   }
+  },
+  "7": {
+   "titulo": "Monitoramento e avaliação de políticas digitais",
+   "min": 4,
+   "essencia": [
+    "<b>Monitorar</b> é acompanhar <b>durante</b>. <b>Avaliar</b> é <b>julgar</b> mérito e efeito.",
+    "Cadeia: <b>insumo → atividade → produto → resultado → impacto</b>.",
+    "Número de <i>downloads</i> é <b>produto</b>, e não impacto.",
+    "Avaliação de impacto exige <b>contrafactual</b>."
+   ],
+   "secoes": [
+    [
+     "Monitoramento × avaliação",
+     "<div class=\"te-tb\"><table><thead><tr><th></th><th>Monitoramento</th><th>Avaliação</th></tr></thead><tbody><tr><td>Quando</td><td><b>Contínuo</b></td><td>Em <b>momentos</b> definidos</td></tr><tr><td>Pergunta</td><td>Está andando como previsto?</td><td>Funcionou? Por quê? Valeu a pena?</td></tr><tr><td>Uso</td><td>Corrigir a rota</td><td>Manter, mudar ou encerrar</td></tr></tbody></table></div>",
+     1
+    ],
+    [
+     "Tipos de avaliação",
+     "<div class=\"te-tb\"><table><thead><tr><th>Critério</th><th>Tipos</th></tr></thead><tbody><tr><td>Momento</td><td><b><i>Ex ante</i></b> (antes) × <b><i>ex post</i></b> (depois)</td></tr><tr><td>Quem faz</td><td><b>Interna, externa, mista, participativa</b></td></tr><tr><td>Finalidade</td><td><b>Formativa</b> (melhorar) × <b>somativa</b> (julgar o resultado)</td></tr><tr><td>Objeto</td><td>Desenho, <b>implementação</b>, resultados, <b>impacto</b>, eficiência</td></tr></tbody></table></div><p>⚠️ Avaliação <b>externa</b> ganha isenção, mas conhece menos a rotina. A <b>interna</b>, o contrário.</p>",
+     1
+    ],
+    [
+     "Teoria do programa em caso digital",
+     "<div class=\"te-tb\"><table><thead><tr><th>Elo</th><th>Exemplo: aplicativo de denúncia</th></tr></thead><tbody><tr><td><b>Insumo</b></td><td>Verba e equipe</td></tr><tr><td><b>Atividade</b></td><td>Desenvolver e divulgar</td></tr><tr><td><b>Produto</b></td><td>Aplicativo no ar, 1 milhão de <i>downloads</i></td></tr><tr><td><b>Resultado</b></td><td>Mais denúncias tratadas no prazo</td></tr><tr><td><b>Impacto</b></td><td>Queda da violência digital</td></tr></tbody></table></div><p>⚠️ Mais denúncias pode significar <b>mais confiança</b> no canal, e não mais violência. O indicador precisa de interpretação.</p>",
+     1
+    ],
+    [
+     "Indicadores para políticas digitais",
+     "<div class=\"te-tb\"><table><thead><tr><th>Dimensão</th><th>Indicador</th></tr></thead><tbody><tr><td><b>Acesso</b></td><td>% que usa só o celular</td></tr><tr><td><b>Uso</b></td><td>Conclusão do serviço sem ajuda</td></tr><tr><td><b>Qualidade</b></td><td>Satisfação, tempo, abandono</td></tr><tr><td><b>Equidade</b></td><td>Diferença por renda, região, idade, deficiência</td></tr><tr><td><b>Proteção</b></td><td>Incidentes, tempo de remoção de conteúdo</td></tr></tbody></table></div><p>Bom indicador: <b>válido, confiável, sensível, simples e viável</b>. <b>Desagregue</b>: a média esconde quem ficou para trás.</p>",
+     1
+    ],
+    [
+     "Dificuldades próprias do digital",
+     "<ul><li>A tecnologia muda <b>mais rápido</b> que o ciclo da política.</li><li>Os dados estão com as <b>plataformas</b>: daí a importância de relatórios e acesso para pesquisa. <button type=\"button\" class=\"te-l\" data-elaw=\"l15211\" data-eu=\"a31-pu\">📖 Lei 15.211, art. 31, parágrafo único</button></li><li><b>Atribuição</b>: difícil separar o efeito da política de outras causas.</li><li>Os dados usados na avaliação também seguem a <b>LGPD</b>.</li></ul><p>Na regulação, a avaliação posterior é a <b>ARR</b>, e a anterior, a <b>AIR</b>. Na Lei do Governo Digital, os serviços são monitorados com base na <b>satisfação dos usuários</b>. <button type=\"button\" class=\"te-l\" data-elaw=\"l14129\" data-eu=\"a24-II\">📖 Lei 14.129, art. 24, II</button></p>"
+    ]
+   ],
+   "itens": [
+    [
+     "O número de downloads de um aplicativo público mede o impacto da política.",
+     "E",
+     "É indicador de produto."
+    ],
+    [
+     "A avaliação de impacto busca comparar o observado com o que teria ocorrido sem a intervenção.",
+     "C",
+     "É a ideia de contrafactual."
+    ],
+    [
+     "O monitoramento é atividade pontual, feita ao fim da política.",
+     "E",
+     "É contínuo, durante a execução."
+    ],
+    [
+     "A avaliação formativa tem por finalidade principal aperfeiçoar a política em curso.",
+     "C",
+     "A somativa julga o resultado final."
+    ],
+    [
+     "A média nacional basta para verificar se a política digital reduziu desigualdades.",
+     "E",
+     "É preciso desagregar por grupo e território."
+    ]
+   ],
+   "questoes": "Caderno de <b>avaliação de políticas públicas</b> do TEC. Faça 25. Depois, siga para Metodologia, tópico 5, que aprofunda a avaliação de impacto.",
+   "falta": {
+    "ok": "artigos citados das Leis nº 14.129/2021 e nº 15.211/2025, no texto do app.",
+    "conferir": [
+     "<b>Tipos de avaliação, cadeia de resultados e qualidades do indicador</b>: conceitos consolidados, de memória.",
+     "<b>Exemplos</b>: criados por mim."
+    ],
+    "fora": [
+     "Métodos estatísticos de avaliação (Metodologia, tópicos 4 e 5)."
     ]
    }
   }

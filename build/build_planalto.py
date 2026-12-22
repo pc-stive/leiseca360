@@ -107,3 +107,4 @@ for c in cfg:
     print(c['id'], len(units), 'dispositivos')
 json.dump(cat, open(idx_path, 'w', encoding='utf-8'), ensure_ascii=False)
 print(len(cat), 'normas no catálogo')
+print('Agora rode: python3 build/limpa_revogado.py')
