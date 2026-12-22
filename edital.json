@@ -13,43 +13,143 @@
 "n": "1",
 "x": "Compreensão e interpretação de textos de gêneros variados.",
 "leis": [],
-"tec": 112157160
+"tec": 112157160,
+"est": [
+{
+"c": "LP",
+"lb": "Compreensão e interpretação",
+"i": "4c38b35a-47b4-40ee-aed6-377ad8a4b68c"
+}
+]
 },
 {
 "n": "2",
 "x": "Reconhecimento de tipos e gêneros textuais.",
 "leis": [],
-"tec": 112157188
+"tec": 112157188,
+"est": [
+{
+"c": "LP",
+"lb": "Tipo x gênero",
+"i": "14ce508e-7da4-48c6-a5d8-382e72201f50"
+}
+]
 },
 {
 "n": "3",
 "x": "Domínio da ortografia oficial.",
 "leis": [],
-"tec": 112157231
+"tec": 112157231,
+"est": [
+{
+"c": "LP",
+"lb": "Ortografia oficial",
+"i": "e4fccc70-59c1-479b-89c5-5a676bf165eb"
+}
+]
 },
 {
 "n": "4",
 "x": "Domínio dos mecanismos de coesão textual. 4.1 Emprego de elementos de referenciação, substituição e repetição, de conectores e de outros elementos de sequenciação textual. 4.2 Emprego de tempos e modos verbais.",
 "leis": [],
-"tec": 112157276
+"tec": 112157276,
+"est": [
+{
+"c": "LP",
+"lb": "Coesão e coerência",
+"i": "ae19868e-9faa-4f7e-b359-33cd1779070e"
+},
+{
+"c": "LP",
+"lb": "Conjunções",
+"i": "4ccce6a7-ea13-4465-b781-9f50ee573c9a"
+},
+{
+"c": "LP",
+"lb": "Tempos e modos verbais",
+"i": "b0724e17-0f16-4368-b21d-d3f457ea219a"
+}
+]
 },
 {
 "n": "5",
 "x": "Domínio da estrutura morfossintática do período. 5.1 Emprego das classes de palavras. 5.2 Relações de coordenação entre orações e entre termos da oração. 5.3 Relações de subordinação entre orações e entre termos da oração. 5.4 Emprego dos sinais de pontuação. 5.5 Concordância verbal e nominal. 5.6 Regência verbal e nominal. 5.7 Emprego do sinal indicativo de crase. 5.8 Colocação dos pronomes átonos.",
 "leis": [],
-"tec": 112157372
+"tec": 112157372,
+"est": [
+{
+"c": "LP",
+"lb": "Classes de palavras",
+"i": "a5206959-422b-4ddf-b196-9001f03c0eeb"
+},
+{
+"c": "LP",
+"lb": "Coordenação e subordinação",
+"i": "b564be65-030c-448e-8aa2-da67e4c57266"
+},
+{
+"c": "LP",
+"lb": "Pontuação",
+"i": "474ad6c3-0627-4b06-816c-5b7102e7d177"
+},
+{
+"c": "LP",
+"lb": "Concordância",
+"i": "27faf7a9-bdec-449a-8b70-e8f2a11e09f5"
+},
+{
+"c": "LP",
+"lb": "Regência",
+"i": "ddbfc5a8-79db-4436-9469-b377848f742f"
+},
+{
+"c": "LP",
+"lb": "Crase",
+"i": "2fb09baf-ac5d-4fa2-82f1-1a361f5355c1"
+},
+{
+"c": "LP",
+"lb": "Colocação pronominal",
+"i": "977b26c7-a848-4396-8de2-c39debd5c544"
+}
+]
 },
 {
 "n": "6",
 "x": "Reescrita de frases e parágrafos do texto. 6.1 Significação das palavras. 6.2 Substituição de palavras ou de trechos de texto. 6.3 Reorganização da estrutura de orações e de períodos do texto. 6.4 Reescrita de textos de diferentes gêneros e níveis de formalidade.",
 "leis": [],
-"tec": 112157415
+"tec": 112157415,
+"est": [
+{
+"c": "LP",
+"lb": "Significação das palavras",
+"i": "3af9bd9b-e786-41ce-9991-981f11cf4fdb"
+},
+{
+"c": "LP",
+"lb": "Paralelismo",
+"i": "516d27b0-2822-43d8-8d6f-08743d0c6ac6"
+}
+]
 },
 {
 "n": "7",
 "x": "Correspondência oficial (conforme Manual de Redação da Presidência da República). 7.1 Aspectos gerais da redação oficial. 7.2 Finalidade dos expedientes oficiais. 7.3 Adequação da linguagem ao tipo de documento. 7.4 Adequação do formato do texto ao gênero.",
 "leis": [],
-"tec": 112157448
+"tec": 112157448,
+"est": [
+{
+"c": "LP",
+"lb": "Redação oficial",
+"i": "8741ee42-91f0-4170-84eb-cf930d6203f7"
+}
+]
+}
+],
+"est": [
+{
+"c": "LP",
+"lb": "Curso no Estratégia"
 }
 ]
 },
@@ -69,7 +169,14 @@
 "lb": "Decreto 1.171/1994 (Código de Ética)"
 }
 ],
-"tec": 112154320
+"tec": 112154320,
+"est": [
+{
+"c": "ETICA",
+"lb": "Sem aula ainda: ver o curso",
+"falta": 1
+}
+]
 },
 {
 "n": "2",
@@ -81,7 +188,14 @@
 "lb": "Lei 8.112, arts. 116 e 117"
 }
 ],
-"tec": 112154795
+"tec": 112154795,
+"est": [
+{
+"c": "ETICA",
+"lb": "Lei 8.112: regime disciplinar",
+"i": "070d9924-c554-454f-8f2b-80cc53e98955"
+}
+]
 },
 {
 "n": "3",
@@ -98,7 +212,20 @@
 "lb": "Lei 9.784, arts. 18 a 21"
 }
 ],
-"tec": 112154902
+"tec": 112154902,
+"est": [
+{
+"c": "ETICA",
+"lb": "Lei 9.784: impedimento e suspeição",
+"i": "8fa5537f-7ed8-42ac-809c-8f281afc410b"
+}
+]
+}
+],
+"est": [
+{
+"c": "ETICA",
+"lb": "Curso no Estratégia"
 }
 ]
 },
@@ -112,7 +239,24 @@
 "n": "1",
 "x": "O papel regulador do Estado. 1.1 pressupostos, objetivos e instrumentos. 1.2 conceitos básicos: regulação econômica e social; externalidades, bens públicos e bens comuns, assimetria de informação (seleção adversa e perigo moral); falhas de mercado (barreiras de entrada). 1.3 Estado e regulação; falhas de governo; conceitos de regulação, desregulação e re-regulação.",
 "leis": [],
-"tec": 112154987
+"tec": 112154987,
+"est": [
+{
+"c": "REG",
+"lb": "O Estado regulador",
+"i": "ca2feedd-3c96-4a2e-bcd7-d25a52d7c24e"
+},
+{
+"c": "REG",
+"lb": "Tipos de regulação",
+"i": "c556d7f7-e2a8-40f4-9b2f-a77ea58bbd8c"
+},
+{
+"c": "REG",
+"lb": "Desregulação",
+"i": "88e58c90-39fe-41c3-8f4a-b86effb26abf"
+}
+]
 },
 {
 "n": "2",
@@ -124,19 +268,45 @@
 "lb": "Lei 13.848/2019"
 }
 ],
-"tec": 112155045
+"tec": 112155045,
+"est": [
+{
+"c": "REG",
+"lb": "Agências reguladoras",
+"i": "62feb700-2875-4cd0-b7d6-9f30ab8a92d1"
+}
+]
 },
 {
 "n": "3",
 "x": "Governança regulatória.",
 "leis": [],
-"tec": 112155095
+"tec": 112155095,
+"est": [
+{
+"c": "PACOTE",
+"lb": "Sem aula ainda: ver se o pós-edital saiu",
+"falta": 1
+}
+]
 },
 {
 "n": "4",
 "x": "Intervenções e estratégias regulatórias.",
 "leis": [],
-"tec": 112155095
+"tec": 112155095,
+"est": [
+{
+"c": "REG",
+"lb": "Tipos de regulação",
+"i": "c556d7f7-e2a8-40f4-9b2f-a77ea58bbd8c"
+},
+{
+"c": "REG",
+"lb": "Instrumentos de regulação",
+"i": "b08b5409-e356-4c1a-84d9-2abf0875968d"
+}
+]
 },
 {
 "n": "5",
@@ -148,31 +318,66 @@
 "lb": "Lei 13.848, Agenda Regulatória"
 }
 ],
-"tec": 112155095
+"tec": 112155095,
+"est": [
+{
+"c": "REG",
+"lb": "Agências reguladoras",
+"i": "62feb700-2875-4cd0-b7d6-9f30ab8a92d1"
+}
+]
 },
 {
 "n": "6",
 "x": "Ferramentas de planejamento regulatório.",
 "leis": [],
-"tec": 112155095
+"tec": 112155095,
+"est": [
+{
+"c": "PACOTE",
+"lb": "Sem aula ainda: ver se o pós-edital saiu",
+"falta": 1
+}
+]
 },
 {
 "n": "7",
 "x": "Monitoramento e revisões da Agenda Regulatória.",
 "leis": [],
-"tec": 112155095
+"tec": 112155095,
+"est": [
+{
+"c": "PACOTE",
+"lb": "Sem aula ainda: ver se o pós-edital saiu",
+"falta": 1
+}
+]
 },
 {
 "n": "8",
 "x": "Métodos de avaliação de resultado regulatório.",
 "leis": [],
-"tec": 112155095
+"tec": 112155095,
+"est": [
+{
+"c": "PACOTE",
+"lb": "Sem aula ainda: ver se o pós-edital saiu",
+"falta": 1
+}
+]
 },
 {
 "n": "9",
 "x": "Regulação Responsiva.",
 "leis": [],
-"tec": 112155095
+"tec": 112155095,
+"est": [
+{
+"c": "PACOTE",
+"lb": "Sem aula ainda: ver se o pós-edital saiu",
+"falta": 1
+}
+]
 },
 {
 "n": "10",
@@ -184,7 +389,19 @@
 "lb": "Lei 13.848, art. 2º"
 }
 ],
-"tec": 112155136
+"tec": 112155136,
+"est": [
+{
+"c": "REG",
+"lb": "Agências reguladoras",
+"i": "62feb700-2875-4cd0-b7d6-9f30ab8a92d1"
+},
+{
+"c": "ADM",
+"lb": "Autarquias e agências",
+"i": "5d061a22-0aa7-4778-b37c-b6e07f6305e6"
+}
+]
 },
 {
 "n": "11",
@@ -196,12 +413,26 @@
 "lb": "Lei 13.848, autonomia"
 }
 ],
-"tec": 112155136
+"tec": 112155136,
+"est": [
+{
+"c": "REG",
+"lb": "Agências reguladoras",
+"i": "62feb700-2875-4cd0-b7d6-9f30ab8a92d1"
+}
+]
 },
 {
 "n": "12",
 "x": "Transformação digital e regulação. 12.1 Uso de dados, tecnologias digitais e inteligência artificial na atuação regulatória e fiscalizatória. 12.2 Limitações, riscos e problemas associados ao uso de novas tecnologias no setor público.",
-"leis": []
+"leis": [],
+"est": [
+{
+"c": "PACOTE",
+"lb": "Sem aula ainda: ver se o pós-edital saiu",
+"falta": 1
+}
+]
 },
 {
 "n": "13",
@@ -213,7 +444,14 @@
 "lb": "LINDB, arts. 20 a 30"
 }
 ],
-"tec": 112155190
+"tec": 112155190,
+"est": [
+{
+"c": "PACOTE",
+"lb": "Sem aula ainda: ver se o pós-edital saiu",
+"falta": 1
+}
+]
 },
 {
 "n": "14",
@@ -225,7 +463,20 @@
 "lb": "Lei 13.874/2019"
 }
 ],
-"tec": 112155250
+"tec": 112155250,
+"est": [
+{
+"c": "PACOTE",
+"lb": "Sem aula ainda: ver se o pós-edital saiu",
+"falta": 1
+}
+]
+}
+],
+"est": [
+{
+"c": "REG",
+"lb": "Curso no Estratégia (pré-edital)"
 }
 ]
 },
@@ -239,7 +490,24 @@
 "n": "1",
 "x": "Conceito e fontes do direito administrativo. 1.1 Regime jurídico administrativo: princípios do direito administrativo. 1.2 Princípios da administração pública.",
 "leis": [],
-"tec": 112155299
+"tec": 112155299,
+"est": [
+{
+"c": "ADM",
+"lb": "Conceito e introdução",
+"i": "75d0a975-8c05-44c8-a7dd-1c243b19e8f1"
+},
+{
+"c": "ADM",
+"lb": "Princípios expressos",
+"i": "1ec5c4ab-df94-47cc-8b7e-df4a4029b80d"
+},
+{
+"c": "ADM",
+"lb": "Princípios implícitos",
+"i": "975b2dbe-5898-418a-80e9-271de58f89d4"
+}
+]
 },
 {
 "n": "2",
@@ -251,7 +519,29 @@
 "lb": "Lei 9.784, arts. 53 a 55 (anulação, revogação, decadência)"
 }
 ],
-"tec": 112155349
+"tec": 112155349,
+"est": [
+{
+"c": "ADM",
+"lb": "Atributos e elementos",
+"i": "7b7cf961-9fc0-4c1e-9202-107077ec199d"
+},
+{
+"c": "ADM",
+"lb": "Classificação",
+"i": "d2bc2cf0-4123-438a-b327-aafa8ed060a5"
+},
+{
+"c": "ADM",
+"lb": "Espécies",
+"i": "ff47ce62-9805-4947-ab6a-8dd54e9ba7d9"
+},
+{
+"c": "ADM",
+"lb": "Desfazimento e convalidação",
+"i": "b8be6c3c-1079-4062-831c-abf31b97f7ce"
+}
+]
 },
 {
 "n": "3",
@@ -268,13 +558,62 @@
 "lb": "CF, arts. 37 a 41"
 }
 ],
-"tec": 112155394
+"tec": 112155394,
+"est": [
+{
+"c": "ADM",
+"lb": "Lei 8.112: provimento e vacância",
+"i": "c95b5e27-d759-46ae-b77a-f35e50ef1293"
+},
+{
+"c": "ADM",
+"lb": "Direitos e vantagens",
+"i": "9ed02088-c732-4abb-a844-55dfdd0062e1"
+},
+{
+"c": "ADM",
+"lb": "Regime disciplinar",
+"i": "070d9924-c554-454f-8f2b-80cc53e98955"
+},
+{
+"c": "ADM",
+"lb": "Processo disciplinar",
+"i": "126ed3d1-85e1-4233-a405-90fa09e517fd"
+},
+{
+"c": "ADM",
+"lb": "Seguridade social",
+"i": "a1da9136-b262-48ac-a85b-ec33cd47db5d"
+},
+{
+"c": "CONST",
+"lb": "Agentes públicos na CF",
+"i": "d13ce123-badf-437f-aabc-96d4f00179e4"
+}
+]
 },
 {
 "n": "4",
 "x": "Poderes da administração pública. 4.1 Hierárquico, disciplinar, regulamentar e de polícia. 4.2 Uso e abuso do poder.",
 "leis": [],
-"tec": 112155441
+"tec": 112155441,
+"est": [
+{
+"c": "ADM",
+"lb": "Poderes administrativos",
+"i": "4dbe6003-c720-4cdb-aaf5-53be951e0a64"
+},
+{
+"c": "ADM",
+"lb": "Poder de polícia",
+"i": "50b89b7d-dc6b-48e2-b5e0-3424c76b3d1b"
+},
+{
+"c": "ADM",
+"lb": "Uso e abuso de poder",
+"i": "790b78b3-40af-4cae-af2e-0887b9723431"
+}
+]
 },
 {
 "n": "5",
@@ -286,13 +625,52 @@
 "lb": "CF, art. 37"
 }
 ],
-"tec": 112155299
+"tec": 112155299,
+"est": [
+{
+"c": "ADM",
+"lb": "Princípios expressos",
+"i": "1ec5c4ab-df94-47cc-8b7e-df4a4029b80d"
+},
+{
+"c": "ADM",
+"lb": "Princípios implícitos",
+"i": "975b2dbe-5898-418a-80e9-271de58f89d4"
+}
+]
 },
 {
 "n": "6",
 "x": "Organização administrativa. 6.1 Centralização, descentralização, concentração e desconcentração. 6.2 Administração direta e indireta. 6.3 Autarquias, fundações, empresas públicas e sociedades de economia mista.",
 "leis": [],
-"tec": 112155476
+"tec": 112155476,
+"est": [
+{
+"c": "ADM",
+"lb": "Descentralização e desconcentração",
+"i": "c301bcb4-f966-4b95-8206-8d5d614cee2b"
+},
+{
+"c": "ADM",
+"lb": "Administração direta e indireta",
+"i": "c3c5ce5c-82d8-43fd-ac2a-073560c41348"
+},
+{
+"c": "ADM",
+"lb": "Autarquias",
+"i": "5d061a22-0aa7-4778-b37c-b6e07f6305e6"
+},
+{
+"c": "ADM",
+"lb": "Fundações públicas",
+"i": "00e4ee19-f966-4fc5-97a9-9322fb431055"
+},
+{
+"c": "ADM",
+"lb": "Empresas estatais",
+"i": "51f9b76f-6a02-4ace-8f81-4150de1c8a08"
+}
+]
 },
 {
 "n": "7",
@@ -304,7 +682,34 @@
 "lb": "Lei 8.429/1992 (improbidade)"
 }
 ],
-"tec": 112155511
+"tec": 112155511,
+"est": [
+{
+"c": "ADM",
+"lb": "Conceito e classificação",
+"i": "88dd25a8-f93c-46ad-a1d5-1c049224b241"
+},
+{
+"c": "ADM",
+"lb": "Controle administrativo, legislativo e judicial",
+"i": "08e8482f-a0bc-45e7-ba5e-7e26509ca25a"
+},
+{
+"c": "ADM",
+"lb": "Improbidade: introdução",
+"i": "babbd34b-18ce-451e-ac2f-3d8c5101fc5b"
+},
+{
+"c": "ADM",
+"lb": "Improbidade: atos e sanções",
+"i": "63171682-78f8-4712-82d9-890c4603d465"
+},
+{
+"c": "ADM",
+"lb": "Improbidade: prescrição e processo",
+"i": "6fe762fd-c464-454c-9ee7-b446d716d7fb"
+}
+]
 },
 {
 "n": "8",
@@ -316,7 +721,19 @@
 "lb": "Lei 9.784/1999"
 }
 ],
-"tec": 112155571
+"tec": 112155571,
+"est": [
+{
+"c": "ADM",
+"lb": "Lei 9.784: princípios, direitos e deveres",
+"i": "55e0a230-d8be-42eb-8c6e-e6b5cafd110b"
+},
+{
+"c": "ADM",
+"lb": "Lei 9.784: instrução, competência e anulação",
+"i": "8fa5537f-7ed8-42ac-809c-8f281afc410b"
+}
+]
 },
 {
 "n": "9",
@@ -328,7 +745,14 @@
 "lb": "Lei 9.784, arts. 11 a 17"
 }
 ],
-"tec": 112155613
+"tec": 112155613,
+"est": [
+{
+"c": "ADM",
+"lb": "Lei 9.784: competência, delegação e avocação",
+"i": "8fa5537f-7ed8-42ac-809c-8f281afc410b"
+}
+]
 },
 {
 "n": "10",
@@ -350,7 +774,14 @@
 "lb": "Decreto 7.845/2012"
 }
 ],
-"tec": 112154186
+"tec": 112154186,
+"est": [
+{
+"c": "ADM",
+"lb": "Lei de Acesso à Informação",
+"i": "69898741-dc0a-4316-9037-70f94cd60280"
+}
+]
 },
 {
 "n": "11",
@@ -362,7 +793,20 @@
 "lb": "Lei 9.986/2000"
 }
 ],
-"tec": 112155662
+"tec": 112155662,
+"est": [
+{
+"c": "ADM",
+"lb": "Autarquias e agências",
+"i": "5d061a22-0aa7-4778-b37c-b6e07f6305e6"
+}
+]
+}
+],
+"est": [
+{
+"c": "ADM",
+"lb": "Curso no Estratégia"
 }
 ]
 },
@@ -383,7 +827,14 @@
 "x": "Privacidade e proteção de dados pessoais.",
 "leis": [],
 "sub": 1,
-"tec": 112156249
+"tec": 112156249,
+"est": [
+{
+"c": "PD",
+"lb": "LGPD",
+"i": "7fe302b1-f783-44c0-942d-f4f4942d5d12"
+}
+]
 },
 {
 "n": "1.2",
@@ -396,13 +847,27 @@
 }
 ],
 "sub": 1,
-"tec": 112156249
+"tec": 112156249,
+"est": [
+{
+"c": "PD",
+"lb": "LGPD",
+"i": "7fe302b1-f783-44c0-942d-f4f4942d5d12"
+}
+]
 },
 {
 "n": "2",
 "x": "Lei Geral de Proteção de Dados Pessoais (Lei nº 13.709/2018 e alterações).",
 "leis": [],
-"tec": 112155722
+"tec": 112155722,
+"est": [
+{
+"c": "PD",
+"lb": "LGPD",
+"i": "7fe302b1-f783-44c0-942d-f4f4942d5d12"
+}
+]
 },
 {
 "n": "2.1",
@@ -415,7 +880,14 @@
 }
 ],
 "sub": 1,
-"tec": 112155766
+"tec": 112155766,
+"est": [
+{
+"c": "PD",
+"lb": "LGPD",
+"i": "7fe302b1-f783-44c0-942d-f4f4942d5d12"
+}
+]
 },
 {
 "n": "2.2",
@@ -428,7 +900,14 @@
 }
 ],
 "sub": 1,
-"tec": 112155766
+"tec": 112155766,
+"est": [
+{
+"c": "PD",
+"lb": "LGPD",
+"i": "7fe302b1-f783-44c0-942d-f4f4942d5d12"
+}
+]
 },
 {
 "n": "2.3",
@@ -441,7 +920,14 @@
 }
 ],
 "sub": 1,
-"tec": 112155766
+"tec": 112155766,
+"est": [
+{
+"c": "PD",
+"lb": "LGPD",
+"i": "7fe302b1-f783-44c0-942d-f4f4942d5d12"
+}
+]
 },
 {
 "n": "2.4",
@@ -454,7 +940,14 @@
 }
 ],
 "sub": 1,
-"tec": 112155804
+"tec": 112155804,
+"est": [
+{
+"c": "PD",
+"lb": "LGPD",
+"i": "7fe302b1-f783-44c0-942d-f4f4942d5d12"
+}
+]
 },
 {
 "n": "2.5",
@@ -467,7 +960,14 @@
 }
 ],
 "sub": 1,
-"tec": 112155837
+"tec": 112155837,
+"est": [
+{
+"c": "PD",
+"lb": "LGPD",
+"i": "7fe302b1-f783-44c0-942d-f4f4942d5d12"
+}
+]
 },
 {
 "n": "2.6",
@@ -480,7 +980,14 @@
 }
 ],
 "sub": 1,
-"tec": 112155864
+"tec": 112155864,
+"est": [
+{
+"c": "PD",
+"lb": "LGPD",
+"i": "7fe302b1-f783-44c0-942d-f4f4942d5d12"
+}
+]
 },
 {
 "n": "2.7",
@@ -493,7 +1000,14 @@
 }
 ],
 "sub": 1,
-"tec": 112155898
+"tec": 112155898,
+"est": [
+{
+"c": "PD",
+"lb": "LGPD",
+"i": "7fe302b1-f783-44c0-942d-f4f4942d5d12"
+}
+]
 },
 {
 "n": "2.8",
@@ -506,7 +1020,14 @@
 }
 ],
 "sub": 1,
-"tec": 112155898
+"tec": 112155898,
+"est": [
+{
+"c": "PD",
+"lb": "Sem aula ainda: ver o curso",
+"falta": 1
+}
+]
 },
 {
 "n": "2.9",
@@ -519,7 +1040,14 @@
 }
 ],
 "sub": 1,
-"tec": 112155940
+"tec": 112155940,
+"est": [
+{
+"c": "PD",
+"lb": "LGPD",
+"i": "7fe302b1-f783-44c0-942d-f4f4942d5d12"
+}
+]
 },
 {
 "n": "2.10",
@@ -532,7 +1060,14 @@
 }
 ],
 "sub": 1,
-"tec": 112155978
+"tec": 112155978,
+"est": [
+{
+"c": "PD",
+"lb": "LGPD",
+"i": "7fe302b1-f783-44c0-942d-f4f4942d5d12"
+}
+]
 },
 {
 "n": "2.11",
@@ -545,7 +1080,14 @@
 }
 ],
 "sub": 1,
-"tec": 112156037
+"tec": 112156037,
+"est": [
+{
+"c": "PD",
+"lb": "LGPD",
+"i": "7fe302b1-f783-44c0-942d-f4f4942d5d12"
+}
+]
 },
 {
 "n": "2.12",
@@ -558,7 +1100,14 @@
 }
 ],
 "sub": 1,
-"tec": 112156076
+"tec": 112156076,
+"est": [
+{
+"c": "PD",
+"lb": "LGPD",
+"i": "7fe302b1-f783-44c0-942d-f4f4942d5d12"
+}
+]
 },
 {
 "n": "3",
@@ -575,28 +1124,56 @@
 "lb": "Decreto 12.880/2026"
 }
 ],
-"tec": 112156166
+"tec": 112156166,
+"est": [
+{
+"c": "PD",
+"lb": "ECA Digital: noções gerais",
+"i": "550bc5aa-24bb-4d49-bfb4-3d7036b4747d"
+}
+]
 },
 {
 "n": "3.1",
 "x": "Doutrina da proteção integral.",
 "leis": [],
 "sub": 1,
-"tec": 112156166
+"tec": 112156166,
+"est": [
+{
+"c": "PD",
+"lb": "ECA Digital: disposições preliminares",
+"i": "128d139c-b7f0-4dfa-9e46-f383a4850953"
+}
+]
 },
 {
 "n": "3.2",
 "x": "Princípio do melhor interesse da criança e do adolescente.",
 "leis": [],
 "sub": 1,
-"tec": 112156166
+"tec": 112156166,
+"est": [
+{
+"c": "PD",
+"lb": "ECA Digital: disposições preliminares",
+"i": "128d139c-b7f0-4dfa-9e46-f383a4850953"
+}
+]
 },
 {
 "n": "3.3",
 "x": "Direitos de crianças e adolescentes no ambiente digital.",
 "leis": [],
 "sub": 1,
-"tec": 112156166
+"tec": 112156166,
+"est": [
+{
+"c": "PD",
+"lb": "ECA Digital: disposições preliminares",
+"i": "128d139c-b7f0-4dfa-9e46-f383a4850953"
+}
+]
 },
 {
 "n": "3.4",
@@ -609,21 +1186,52 @@
 }
 ],
 "sub": 1,
-"tec": 112156166
+"tec": 112156166,
+"est": [
+{
+"c": "PD",
+"lb": "LGPD",
+"i": "7fe302b1-f783-44c0-942d-f4f4942d5d12"
+}
+]
 },
 {
 "n": "3.5",
 "x": "Âmbito de aplicação e conceitos: produtos e serviços direcionados a crianças e adolescentes ou de acesso provável por eles; perfilamento; caixas de recompensa; lojas de aplicações.",
 "leis": [],
 "sub": 1,
-"tec": 112156166
+"tec": 112156166,
+"est": [
+{
+"c": "PD",
+"lb": "ECA Digital: disposições preliminares",
+"i": "128d139c-b7f0-4dfa-9e46-f383a4850953"
+},
+{
+"c": "PD",
+"lb": "ECA Digital: produtos e serviços",
+"i": "eeaa6a81-3ba2-414b-81d4-5b4e1e78be29"
+},
+{
+"c": "PD",
+"lb": "Jogos eletrônicos",
+"i": "214d9754-86f4-4068-83c5-a6d45b8c0db2"
+}
+]
 },
 {
 "n": "3.6",
 "x": "Deveres de prevenção: configurações padrão mais protetivas, gestão de riscos e uso compulsivo.",
 "leis": [],
 "sub": 1,
-"tec": 112156166
+"tec": 112156166,
+"est": [
+{
+"c": "PD",
+"lb": "ECA Digital: produtos e serviços",
+"i": "eeaa6a81-3ba2-414b-81d4-5b4e1e78be29"
+}
+]
 },
 {
 "n": "3.7",
@@ -636,7 +1244,14 @@
 }
 ],
 "sub": 1,
-"tec": 112156166
+"tec": 112156166,
+"est": [
+{
+"c": "PD",
+"lb": "Aferição de idade",
+"i": "04f4bc89-1d38-45cb-8a83-9de82c50dbad"
+}
+]
 },
 {
 "n": "3.8",
@@ -649,7 +1264,14 @@
 }
 ],
 "sub": 1,
-"tec": 112156166
+"tec": 112156166,
+"est": [
+{
+"c": "PD",
+"lb": "Supervisão parental",
+"i": "3e0f13ab-6a3b-4c09-b6cb-837647819080"
+}
+]
 },
 {
 "n": "3.9",
@@ -662,21 +1284,57 @@
 }
 ],
 "sub": 1,
-"tec": 112156166
+"tec": 112156166,
+"est": [
+{
+"c": "PD",
+"lb": "Jogos eletrônicos",
+"i": "214d9754-86f4-4068-83c5-a6d45b8c0db2"
+},
+{
+"c": "PD",
+"lb": "Publicidade digital",
+"i": "61edaf45-3362-4394-ae2d-e3dcba1d2355"
+},
+{
+"c": "PD",
+"lb": "Redes sociais",
+"i": "c2e9bf01-ef62-4e58-8ab2-c30d63f81e8e"
+}
+]
 },
 {
 "n": "3.10",
 "x": "Prevenção de violações graves, canais de notificação e remoção de conteúdo.",
 "leis": [],
 "sub": 1,
-"tec": 112156166
+"tec": 112156166,
+"est": [
+{
+"c": "PD",
+"lb": "Violações graves",
+"i": "0bf7940d-5e13-45f7-b62c-604def9ea739"
+},
+{
+"c": "PD",
+"lb": "Reporte de violações",
+"i": "531278a1-603c-48fc-a5ec-fcba2a077a0d"
+}
+]
 },
 {
 "n": "3.11",
 "x": "Transparência e prestação de contas.",
 "leis": [],
 "sub": 1,
-"tec": 112156166
+"tec": 112156166,
+"est": [
+{
+"c": "PD",
+"lb": "Transparência",
+"i": "e4320493-baf5-4ec9-8821-be2f9f8b16cf"
+}
+]
 },
 {
 "n": "3.12",
@@ -689,7 +1347,19 @@
 }
 ],
 "sub": 1,
-"tec": 112156166
+"tec": 112156166,
+"est": [
+{
+"c": "PD",
+"lb": "Governança",
+"i": "396782a1-76e2-44c7-8199-014c16227b18"
+},
+{
+"c": "PD",
+"lb": "Sanções",
+"i": "03f332ef-7142-4d57-a6c3-bbe7ac7f6a77"
+}
+]
 },
 {
 "n": "4",
@@ -711,14 +1381,33 @@
 "lb": "Decreto 12.976/2026"
 }
 ],
-"tec": 112156199
+"tec": 112156199,
+"est": [
+{
+"c": "PD",
+"lb": "Marco Civil: noções gerais",
+"i": "9fbf0304-533d-4397-8558-7a159f435a5c"
+},
+{
+"c": "PD",
+"lb": "Direitos dos usuários",
+"i": "845f15ba-369b-4d02-b025-6041035d1b61"
+}
+]
 },
 {
 "n": "4.1",
 "x": "Competências da ANPD na implementação do Marco Civil da Internet; proteção de mulheres no ambiente digital; regulação de plataformas digitais.",
 "leis": [],
 "sub": 1,
-"tec": 112156199
+"tec": 112156199,
+"est": [
+{
+"c": "PD",
+"lb": "Sem aula ainda: ver o curso",
+"falta": 1
+}
+]
 },
 {
 "n": "4.2",
@@ -731,14 +1420,28 @@
 }
 ],
 "sub": 1,
-"tec": 112156199
+"tec": 112156199,
+"est": [
+{
+"c": "PD",
+"lb": "Conexão e aplicações de internet",
+"i": "331dd313-e6c5-458f-82b0-2c43727975e5"
+}
+]
 },
 {
 "n": "4.3",
 "x": "Obrigações de transparência, prestação de contas, canais de denúncia e gestão de riscos sistêmicos dos provedores.",
 "leis": [],
 "sub": 1,
-"tec": 112156199
+"tec": 112156199,
+"est": [
+{
+"c": "PD",
+"lb": "Sem aula ainda: ver o curso",
+"falta": 1
+}
+]
 },
 {
 "n": "5",
@@ -762,14 +1465,28 @@
 }
 ],
 "sub": 1,
-"tec": 112156122
+"tec": 112156122,
+"est": [
+{
+"c": "PD",
+"lb": "LGPD",
+"i": "7fe302b1-f783-44c0-942d-f4f4942d5d12"
+}
+]
 },
 {
 "n": "5.2",
 "x": "Atuação regulatória e fiscalizatória em matéria de proteção de dados pessoais, de proteção de crianças e adolescentes no ambiente digital e de obrigações de plataformas digitais.",
 "leis": [],
 "sub": 1,
-"tec": 112156122
+"tec": 112156122,
+"est": [
+{
+"c": "PD",
+"lb": "Sem aula ainda: ver o curso",
+"falta": 1
+}
+]
 },
 {
 "n": "5.3",
@@ -782,7 +1499,20 @@
 }
 ],
 "sub": 1,
-"tec": 112156122
+"tec": 112156122,
+"est": [
+{
+"c": "PD",
+"lb": "Sem aula ainda: ver o curso",
+"falta": 1
+}
+]
+}
+],
+"est": [
+{
+"c": "PD",
+"lb": "Curso no Estratégia"
 }
 ]
 },
@@ -796,25 +1526,53 @@
 "n": "1",
 "x": "Fundamentos da gestão de riscos. 1.1 Identificação, análise, avaliação, tratamento e monitoramento de riscos. 1.2 Probabilidade, impacto e níveis de risco. 1.3 Riscos inerentes e residuais. 1.4 Riscos individuais, coletivos e sistêmicos.",
 "leis": [],
-"tec": 112156298
+"tec": 112156298,
+"est": [
+{
+"c": "PACOTE",
+"lb": "Sem aula ainda: ver se a matéria saiu",
+"falta": 1
+}
+]
 },
 {
 "n": "2",
 "x": "Gestão de riscos e direitos fundamentais. 2.1 Riscos aos direitos e liberdades fundamentais. 2.2 Igualdade, não discriminação e proteção de grupos vulneráveis. 2.3 Apetite ao risco, tolerância ao risco e limites jurídicos.",
 "leis": [],
-"tec": 112156298
+"tec": 112156298,
+"est": [
+{
+"c": "PACOTE",
+"lb": "Sem aula ainda: ver se a matéria saiu",
+"falta": 1
+}
+]
 },
 {
 "n": "3",
 "x": "Controles e monitoramento. 3.1 Controles preventivos, detectivos e corretivos. 3.2 Monitoramento contínuo de controles. 3.3 Indicadores de risco, conformidade e efetividade.",
 "leis": [],
-"tec": 112156371
+"tec": 112156371,
+"est": [
+{
+"c": "PACOTE",
+"lb": "Sem aula ainda: ver se a matéria saiu",
+"falta": 1
+}
+]
 },
 {
 "n": "4",
 "x": "Tratamento de riscos e remediação. 4.1 Estratégias de resposta ao risco. 4.2 Planos de tratamento de riscos. 4.3 Medidas corretivas e preventivas. 4.4 Remediação de irregularidades. 4.5 Acompanhamento e avaliação da efetividade das medidas implementadas.",
 "leis": [],
-"tec": 112156298
+"tec": 112156298,
+"est": [
+{
+"c": "PACOTE",
+"lb": "Sem aula ainda: ver se a matéria saiu",
+"falta": 1
+}
+]
 }
 ]
 },
@@ -828,41 +1586,121 @@
 "n": "1",
 "x": "Metodologia científica. 1.1 Formulação de problemas de pesquisa. 1.2 Hipóteses, variáveis e desenho de pesquisa. 1.3 Métodos de investigação e validação de resultados.",
 "leis": [],
-"tec": 112156407
+"tec": 112156407,
+"est": [
+{
+"c": "MP",
+"lb": "Aula 00",
+"cap": 1,
+"em": "2026-12-28"
+},
+{
+"c": "MP",
+"lb": "Aula 01",
+"cap": 2,
+"em": "2026-12-29"
+}
+]
 },
 {
 "n": "2",
 "x": "Pesquisa jurídica. 2.1 Pesquisa normativa. 2.2 Pesquisa jurisprudencial. 2.3 Pesquisa doutrinária. 2.4 Direito comparado e análise comparativa de marcos regulatórios.",
-"leis": []
+"leis": [],
+"est": [
+{
+"c": "MP",
+"lb": "Aula 02",
+"cap": 3,
+"em": "2027-01-01"
+}
+]
 },
 {
 "n": "3",
 "x": "Pesquisa empírica. 3.1 Métodos quantitativos. 3.2 Métodos qualitativos. 3.3 Métodos mistos. 3.4 Técnicas de coleta, tratamento e análise de dados.",
 "leis": [],
-"tec": 112156407
+"tec": 112156407,
+"est": [
+{
+"c": "MP",
+"lb": "Aula 03",
+"cap": 4,
+"em": "2027-01-04"
+},
+{
+"c": "MP",
+"lb": "Aula 04",
+"cap": 5,
+"em": "2027-01-07"
+}
+]
 },
 {
 "n": "4",
 "x": "Análise de dados e produção de evidências. 4.1 Correlação e causalidade. 4.2 Regressão e inferência. 4.3 Identificação de padrões e tendências. 4.4 Limitações metodológicas e validade dos resultados.",
 "leis": [],
-"tec": 112156474
+"tec": 112156474,
+"est": [
+{
+"c": "MP",
+"lb": "Aula 05",
+"cap": 6,
+"em": "2027-01-11"
+}
+]
 },
 {
 "n": "5",
 "x": "Avaliação de políticas públicas. 5.1 Indicadores e métricas de desempenho. 5.2 Avaliação de implementação. 5.3 Avaliação de resultados e impacto. 5.4 Análise de efetividade regulatória.",
 "leis": [],
-"tec": 112156518
+"tec": 112156518,
+"est": [
+{
+"c": "MP",
+"lb": "Aula 06",
+"cap": 7,
+"em": "2027-01-14"
+},
+{
+"c": "MP",
+"lb": "Aula 07",
+"cap": 8,
+"em": "2027-01-19"
+}
+]
 },
 {
 "n": "6",
 "x": "Prospecção e análise de cenários. 6.1 Construção e análise de cenários. 6.2 Identificação de riscos emergentes. 6.3 Prospecção tecnológica. 6.4 Estudos de Futuro e monitoramento de tendências científicas, tecnológicas e regulatórias.",
 "leis": [],
-"tec": 112156703
+"tec": 112156703,
+"est": [
+{
+"c": "MP",
+"lb": "Aula 08",
+"cap": 9,
+"em": "2027-01-27"
+}
+]
 },
 {
 "n": "7",
 "x": "Comunicação e visualização de informações. 7.1 Visualização de dados. 7.2 Gráficos, painéis e indicadores. 7.3 Comunicação de resultados de pesquisa. 7.4 Comunicação de riscos.",
-"leis": []
+"leis": [],
+"est": [
+{
+"c": "MP",
+"lb": "Aula 09",
+"cap": 10,
+"em": "2027-01-31"
+}
+]
+}
+],
+"est": [
+{
+"c": "MP",
+"lb": "Curso no Estratégia"
 }
 ]
 },
@@ -876,7 +1714,29 @@
 "n": "1",
 "x": "Políticas públicas: conceitos, ciclo, atores e instrumentos.",
 "leis": [],
-"tec": 112156570
+"tec": 112156570,
+"est": [
+{
+"c": "PP",
+"lb": "Conceito de políticas públicas",
+"i": "50a02ea5-1df4-4fbb-9570-80779c6b4ca6"
+},
+{
+"c": "PP",
+"lb": "Tipos",
+"i": "71b53483-78f1-44e9-9c50-2908f5660bf5"
+},
+{
+"c": "PP",
+"lb": "Ciclo",
+"i": "28eb7388-6814-4162-a904-d1e39477f3da"
+},
+{
+"c": "PP",
+"lb": "Atores e controle social",
+"i": "d542eebd-f079-4792-b817-72ac79456a87"
+}
+]
 },
 {
 "n": "2",
@@ -888,33 +1748,86 @@
 "lb": "Lei 14.129/2021 (Governo Digital)"
 }
 ],
-"tec": 112156637
+"tec": 112156637,
+"est": [
+{
+"c": "PP",
+"lb": "Estágios do governo eletrônico",
+"i": "0dd75fff-e913-4fbb-89be-30de8a9d9dd9"
+},
+{
+"c": "PP",
+"lb": "Governo Digital",
+"i": "95cd6839-ec99-4f15-8ec7-dda2317034c3"
+}
+]
 },
 {
 "n": "3",
 "x": "Governança da internet e modelo multissetorial.",
-"leis": []
+"leis": [],
+"est": [
+{
+"c": "PP",
+"lb": "Sem aula ainda: ver o curso",
+"falta": 1
+}
+]
 },
 {
 "n": "4",
 "x": "Políticas públicas de proteção de dados pessoais, de proteção de crianças e adolescentes no ambiente digital e de inteligência artificial.",
-"leis": []
+"leis": [],
+"est": [
+{
+"c": "PP",
+"lb": "Sem aula ainda: ver o curso",
+"falta": 1
+}
+]
 },
 {
 "n": "5",
 "x": "Cidadania digital, inclusão digital e proteção de grupos vulneráveis no ambiente digital.",
-"leis": []
+"leis": [],
+"est": [
+{
+"c": "PP",
+"lb": "Sem aula ainda: ver o curso",
+"falta": 1
+}
+]
 },
 {
 "n": "6",
 "x": "Regulação de plataformas digitais: noções das experiências da União Europeia (Regulamento Geral sobre a Proteção de Dados, Regulamento dos Serviços Digitais e Regulamento da Inteligência Artificial), do Reino Unido (Online Safety Act) e da Austrália.",
-"leis": []
+"leis": [],
+"est": [
+{
+"c": "PP",
+"lb": "Sem aula ainda: ver o curso",
+"falta": 1
+}
+]
 },
 {
 "n": "7",
 "x": "Monitoramento e avaliação de políticas públicas digitais.",
 "leis": [],
-"tec": 112156518
+"tec": 112156518,
+"est": [
+{
+"c": "PP",
+"lb": "Sem aula ainda: ver o curso",
+"falta": 1
+}
+]
+}
+],
+"est": [
+{
+"c": "PP",
+"lb": "Curso no Estratégia"
 }
 ]
 },
@@ -928,19 +1841,95 @@
 "n": "1",
 "x": "Planejamento Estratégico, Governança e Gestão Contemporânea. 1.1 Planejamento estratégico no setor público: evolução conceitual, estratégia deliberada vs. emergente, métodos clássicos (SWOT, PESTEL) e ágeis (OKRs, cenários prospectivos). 1.2 Planejamento organizacional integrado: alinhamento entre estratégia, gestão de riscos, integridade e instrumentos governamentais (PPA/Orçamento), gestão orientada para resultados e Valor Público. 1.3 Planejamento baseado em cenários e prospecção estratégica (Strategic Foresight): análise de tendências, incertezas críticas e resiliência institucional. 1.4 Sistemas contemporâneos de medição de desempenho: Balanced Scorecard (BSC) público, OKRs, Business Intelligence (BI) e gestão orientada por dados (data-driven). 1.5 Indicadores de desempenho (KPIs): tipologias na cadeia de valor (insumo, processo, produto, resultado e impacto), atributos de qualidade e monitoramento de políticas e regulação.",
 "leis": [],
-"tec": 112156703
+"tec": 112156703,
+"est": [
+{
+"c": "GP",
+"lb": "Planejamento",
+"i": "c9c85c9b-9a54-41f2-a9f6-d29413f7abae"
+},
+{
+"c": "GP",
+"lb": "Planejamento estratégico",
+"i": "a9c28dfc-77b9-46b7-bb63-51c509b1571a"
+},
+{
+"c": "GP",
+"lb": "Cenários",
+"i": "2d8c64bc-f4d4-4a5b-8145-92486c5ffd16"
+},
+{
+"c": "GP",
+"lb": "Diagnóstico organizacional",
+"i": "0fe8a98d-4b71-4edc-8cc1-f23d26018078"
+},
+{
+"c": "GP",
+"lb": "Análise de desempenho",
+"i": "c6b2eadf-304b-45ed-b71d-67634b63e25b"
+},
+{
+"c": "GP",
+"lb": "OKR",
+"i": "d6c277ef-6cb2-459a-a6ab-942a3f3509e0"
+},
+{
+"c": "GP",
+"lb": "KPIs",
+"i": "a197bc8a-b5e3-472e-905e-2c6f069767ac"
+},
+{
+"c": "GP",
+"lb": "Governança",
+"i": "33bce540-e7c3-4ad8-81b1-224267655039"
+}
+]
 },
 {
 "n": "2",
 "x": "Gestão de projetos. 2.1 Elaboração, análise e avaliação de projetos. 2.2 Projetos e suas etapas.",
 "leis": [],
-"tec": 112156773
+"tec": 112156773,
+"est": [
+{
+"c": "GP",
+"lb": "Gestão de projetos",
+"i": "f708a2da-aeeb-462b-8e98-8db018e788bd"
+},
+{
+"c": "GP",
+"lb": "Guia PMBOK",
+"i": "7d8c9ebb-af2e-463f-8fab-b095b08f37a4"
+}
+]
 },
 {
 "n": "3",
 "x": "Gestão de qualidade. 3.1 Conceitos básicos de excelência na Gestão e geração de valor público. 3.2 Gestão por Processos (BPM), BPMN, Lean, Process Mining e Automação (RPA). 3.3 Ferramentas modernas para o gerenciamento de processos no atual Governo Digital.",
 "leis": [],
-"tec": 112156854
+"tec": 112156854,
+"est": [
+{
+"c": "GP",
+"lb": "Gestão da qualidade",
+"i": "6d371aee-bd31-4c1c-b90a-58a43d021342"
+},
+{
+"c": "GP",
+"lb": "Gestão de processos",
+"i": "73117f3a-0546-4391-ad4a-e6dff6c3a191"
+},
+{
+"c": "GP",
+"lb": "Mapeamento e modelagem",
+"i": "499c4f9f-f5ff-4ebc-8d38-6749fa89b645"
+},
+{
+"c": "GP",
+"lb": "Automatização (BPMS)",
+"i": "898ed679-a566-4e8c-a797-995a1d8b6837"
+}
+]
 },
 {
 "n": "4",
@@ -952,19 +1941,56 @@
 "lb": "Lei 14.133/2021"
 }
 ],
-"tec": 112156920
+"tec": 112156920,
+"est": [
+{
+"c": "GP",
+"lb": "Indicadores de desempenho",
+"i": "46568f6f-0086-4cb2-bff9-b177663f352f"
+},
+{
+"c": "GP",
+"lb": "Gestão para resultados",
+"i": "f23b8713-d03e-405c-b748-6cbbc07065bb"
+},
+{
+"c": "ADM",
+"lb": "Controle administrativo, legislativo e judicial",
+"i": "08e8482f-a0bc-45e7-ba5e-7e26509ca25a"
+}
+]
 },
 {
 "n": "5",
 "x": "Inovação na gestão pública.",
 "leis": [],
-"tec": 112156964
+"tec": 112156964,
+"est": [
+{
+"c": "GP",
+"lb": "Empreendedorismo governamental",
+"i": "bb5e1aaa-c3bf-49ed-b992-2ee52c1ed3cc"
+}
+]
 },
 {
 "n": "6",
 "x": "Mentalidade digital. 6.1 Integração de tecnologias digitais aos modelos de gestão, à tomada de decisão, à geração de produtos e serviços e ao relacionamento com usuários. 6.2 Serviços públicos digitais centrados no usuário: design de serviços, jornada e experiência do usuário, acessibilidade digital e linguagem simples. 6.3 Gestão orientada por dados: dados como ativo institucional, qualidade e governança de dados, interoperabilidade e uso de evidências na tomada de decisão. 6.4 Digitalização, redesenho e automação de processos de trabalho. 6.5 Uso de inteligência artificial no trabalho do setor público: aplicações de IA generativa, supervisão humana, verificação de resultados e proteção de dados pessoais e de informações sigilosas.",
 "leis": [],
-"tec": 112156637
+"tec": 112156637,
+"est": [
+{
+"c": "PP",
+"lb": "Governo Digital",
+"i": "95cd6839-ec99-4f15-8ec7-dda2317034c3"
+}
+]
+}
+],
+"est": [
+{
+"c": "GP",
+"lb": "Curso no Estratégia"
 }
 ]
 },
@@ -984,13 +2010,52 @@
 "lb": "CF, art. 37"
 }
 ],
-"tec": 112155299
+"tec": 112155299,
+"est": [
+{
+"c": "ADMQF",
+"lb": "Princípios expressos",
+"i": "1ec5c4ab-df94-47cc-8b7e-df4a4029b80d"
+},
+{
+"c": "ADMQF",
+"lb": "Princípios implícitos",
+"i": "975b2dbe-5898-418a-80e9-271de58f89d4"
+},
+{
+"c": "ADMQF",
+"lb": "Poderes administrativos",
+"i": "4dbe6003-c720-4cdb-aaf5-53be951e0a64"
+},
+{
+"c": "ADMQF",
+"lb": "Poder de polícia",
+"i": "50b89b7d-dc6b-48e2-b5e0-3424c76b3d1b"
+},
+{
+"c": "ADMQF",
+"lb": "Uso e abuso de poder",
+"i": "790b78b3-40af-4cae-af2e-0887b9723431"
+}
+]
 },
 {
 "n": "2",
 "x": "Organização administrativa: descentralização, desconcentração e órgãos públicos.",
 "leis": [],
-"tec": 112155476
+"tec": 112155476,
+"est": [
+{
+"c": "ADMQF",
+"lb": "Descentralização e desconcentração",
+"i": "c301bcb4-f966-4b95-8206-8d5d614cee2b"
+},
+{
+"c": "ADMQF",
+"lb": "Órgãos públicos",
+"i": "382979d5-8d27-4a78-a7c6-8c99c497ba7c"
+}
+]
 },
 {
 "n": "3",
@@ -1007,7 +2072,14 @@
 "lb": "Lei 15.352/2026"
 }
 ],
-"tec": 112155045
+"tec": 112155045,
+"est": [
+{
+"c": "ADMQF",
+"lb": "Autarquias e agências",
+"i": "5d061a22-0aa7-4778-b37c-b6e07f6305e6"
+}
+]
 },
 {
 "n": "4",
@@ -1019,7 +2091,34 @@
 "lb": "CF, arts. 18 e 19"
 }
 ],
-"tec": 112157058
+"tec": 112157058,
+"est": [
+{
+"c": "CONST",
+"lb": "O Estado",
+"i": "2eb7aa49-c03f-43c4-93fa-ec6729834f9c"
+},
+{
+"c": "CONST",
+"lb": "Federação brasileira e União",
+"i": "be363d8a-d935-4267-a7eb-de918c2fb508"
+},
+{
+"c": "CONST",
+"lb": "Vedações federativas",
+"i": "0fa2d091-8ef8-4e13-bf86-7872856dfc25"
+},
+{
+"c": "CONST",
+"lb": "Bens da União",
+"i": "242dd22c-bd4f-4f9c-86b0-ada7bee2f1bc"
+},
+{
+"c": "CONST",
+"lb": "Competências da União",
+"i": "258dcbe7-b21d-4a95-a89c-264761b3e612"
+}
+]
 },
 {
 "n": "5",
@@ -1031,7 +2130,39 @@
 "lb": "CF, arts. 37 a 41"
 }
 ],
-"tec": 112157112
+"tec": 112157112,
+"est": [
+{
+"c": "CONST",
+"lb": "Administração Pública",
+"i": "00fa1a05-fe62-4068-b127-898e7e9e354f"
+},
+{
+"c": "CONST",
+"lb": "Princípios explícitos",
+"i": "dc7af65f-f252-4b10-a9d6-fb8c33da71ea"
+},
+{
+"c": "CONST",
+"lb": "Agentes públicos",
+"i": "d13ce123-badf-437f-aabc-96d4f00179e4"
+},
+{
+"c": "CONST",
+"lb": "Outras disposições",
+"i": "a4bfa1ee-a5c8-4c94-ac4e-fb3ae86b6e63"
+}
+]
+}
+],
+"est": [
+{
+"c": "CONST",
+"lb": "Constitucional no Estratégia"
+},
+{
+"c": "ADMQF",
+"lb": "Administrativo no Estratégia"
 }
 ]
 }
@@ -1406,5 +2537,19 @@
 "Em cada D, toque num bloco para ver só os tópicos dele. Estude a partir do tópico indicado como “próximo” e marque T (fase 1), Q (fase 2) ou R (fase 3).",
 "Na próxima vez que o bloco aparecer, ele continua de onde parou. Quando terminar o D, marque Concluído."
 ]
+},
+"estrategia": {
+"LP": "lingua-portuguesa-para-anpd-pos-edital",
+"ETICA": "etica-publica-e-responsabilidade-profissional-lei-8-112-1990-para-anpd-pos-edital",
+"REG": "regulacao-e-agencias-reguladoras-para-anpd-especialista-em-regulacao-de-protecao-de-dados-pre-edital",
+"ADM": "nocoes-de-direito-administrativo-para-anpd-pos-edital",
+"PD": "nocoes-de-protecao-de-dados-pessoas-e-protecao-de-criancas-e-adolescentes-no-ambiente-digital-para-anpd-pos-edital",
+"MP": "metodologia-de-pesquisa-e-producao-de-conhecimento-para-anpd-especialista-em-regulacao-de-protecao-de-dados-qualquer-formacao-pos-edital",
+"PP": "politicas-publicas-digitais-para-anpd-especialista-em-regulacao-de-protecao-de-dados-qualquer-formacao-pos-edital",
+"GP": "gestao-publica-para-anpd-especialista-em-regulacao-de-protecao-de-dados-qualquer-formacao-pos-edital",
+"CONST": "direito-constitucional-para-anpd-especialista-em-regulacao-de-protecao-de-dados-qualquer-formacao-pos-edital",
+"ADMQF": "direito-administrativo-para-anpd-especialista-em-regulacao-de-protecao-de-dados-qualquer-formacao-pos-edital",
+"DISC": "discursiva-para-anpd-especialista-em-regulacao-de-protecao-de-dados-qualquer-formacao-pos-edital",
+"PACOTE": "43fd688a-c614-41c8-a407-b7c7cc610af9"
 }
 }
