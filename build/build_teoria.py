@@ -67,8 +67,33 @@ T['4']={'titulo':'Tratamento de riscos e remediação','min':7,
 ['A ação corretiva busca eliminar a causa de uma não conformidade já ocorrida.','C','Remover apenas o efeito é correção.'],
 ['A execução integral do plano de tratamento basta para comprovar a efetividade das medidas.','E','É preciso demonstrar que o risco residual caiu ao nível aceitável.']],
 'questoes':'Use o mesmo caderno do tópico 1. Em <b>Modelos do COSO</b>, dê atenção às questões de <b>resposta a risco</b>. Para medidas da ANPD, complete com o caderno <b>PD 2.11</b> (fiscalização e sanções).'}
+# O que falta em cada tópico: ok = conferido na fonte; conferir = está no texto, mas sem conferência na fonte; fora = não entrou no resumo;
+# secoes = início do título das seções que recebem a marca "falta conferir".
+F={
+'1':{'ok':'COSO I e II (aula do TEC), componentes do COSO 2017 (versão divulgada pela CGU) e risco inerente e residual (referencial do TCU).',
+ 'conferir':['<b>ISO 31000</b> (conceito de risco, etapas e 8 princípios): escrevi de memória, porque a norma é paga. Confira na aula.','<b>1.4 Riscos individuais, coletivos e sistêmicos</b>: não achei definição única em norma. A tabela é uma explicação minha.'],
+ 'fora':['A <b>estrutura</b> da ISO 31000 (liderança, integração, concepção, implementação, avaliação e melhoria).','A lista dos 17 princípios do COSO 2013 e dos 20 do COSO 2017.','A Instrução Normativa Conjunta MP/CGU nº 1/2016.'],
+ 'secoes':['O que é risco','1.1','Os 8','1.4']},
+'2':{'ok':'todos os artigos da LGPD e do ECA Digital citados e os critérios de alto risco da Resolução nº 2/2022.',
+ 'conferir':['<b>Apetite, tolerância e capacidade</b>: as definições são de memória; não consegui confirmá-las no texto do TCU nem no do COSO.','<b>Limite jurídico do apetite</b>: é conclusão minha, a partir da LGPD. Não há artigo que diga isso com essas palavras.','<b>Igualdade, discriminação direta e indireta e viés algorítmico</b>: doutrina, escrita de memória.'],
+ 'fora':['Jurisprudência do STF sobre igualdade e proteção de dados.','Tratados e normas específicas sobre discriminação.','Orientações da ANPD sobre como elaborar o RIPD.'],
+ 'secoes':['2.2','2.3']},
+'3':{'ok':'componentes, limites e tipos de avaliação do COSO (aula do TEC), Decreto nº 9.203/2017 e LGPD.',
+ 'conferir':['<b>Controle corretivo e compensatório</b>: escrevi de memória; a aula do TEC que li só cita preventivo e de detecção.','<b>Três linhas</b>: de memória, sem conferir no documento original.','<b>Indicadores de risco, conformidade e efetividade</b>: de memória. Vi só 4 questões de indicadores, e a aula do TEC ficou bloqueada pelo limite diário.'],
+ 'fora':['Controle interno na Constituição e decretos federais, que aparecem no mesmo caderno do TEC.','BSC e outros modelos de medição de desempenho.'],
+ 'secoes':['3.1','3.2','3.3']},
+'4':{'ok':'as quatro respostas clássicas (COSO II e TCU), a LGPD, a Lei nº 13.848/2019 e as medidas da Resolução nº 1/2021.',
+ 'conferir':['<b>Lista ampliada de respostas</b> da ISO 31000 e a resposta “buscar” do COSO 2017: de memória.','<b>Conteúdo do plano de tratamento</b>: a lista da ISO é de memória. O TCU confirma prioridade, responsáveis, recursos, cronograma e monitoramento.','<b>Correção × ação corretiva × ação preventiva</b>: conceitos de gestão da qualidade, de memória.','<b>Sequência da remediação</b> (6 passos): organização didática minha, e não rol de norma.'],
+ 'fora':['Técnicas de causa-raiz, como 5 porquês e Ishikawa.','Dosimetria das sanções da ANPD e termo de ajustamento de conduta.'],
+ 'secoes':['4.1','4.2','4.3','4.4']}}
+for n,x in F.items():
+  pre=x.pop('secoes')
+  for a in pre: assert sum(s[0].startswith(a) for s in T[n]['secoes'])==1,(n,a)
+  for s in T[n]['secoes']:
+    if any(s[0].startswith(a) for a in pre): s.append(1)
+  T[n]['falta']=x
 for t in T.values(): t['min']=max(1,round(len(re.sub('<[^>]+>',' ',json.dumps(t,ensure_ascii=False)).split())/130))
-out={'fontes':'Escrito pelo mentor com base na ABNT NBR ISO 31000:2018, no COSO (2004, 2013 e 2017), no Referencial Básico de Gestão de Riscos do TCU, no Decreto nº 9.203/2017, na LGPD e nas resoluções da ANPD, e orientado por uma amostra de questões do Cebraspe. Os itens de treino são inéditos.','GR':T}
+out={'fontes':'Texto do mentor, orientado por uma amostra de questões do Cebraspe. O quadro “O que falta neste resumo” diz o que foi conferido na fonte e o que não foi. Os itens de treino são inéditos.','GR':T}
 json.dump(out,open('teoria.json','w'),ensure_ascii=False,indent=1)
 for n,t in T.items():
   s=json.dumps(t,ensure_ascii=False);print(n,len(re.sub('<[^>]+>',' ',s).split()),'palavras')

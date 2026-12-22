@@ -1,5 +1,5 @@
 {
- "fontes": "Escrito pelo mentor com base na ABNT NBR ISO 31000:2018, no COSO (2004, 2013 e 2017), no Referencial Básico de Gestão de Riscos do TCU, no Decreto nº 9.203/2017, na LGPD e nas resoluções da ANPD, e orientado por uma amostra de questões do Cebraspe. Os itens de treino são inéditos.",
+ "fontes": "Texto do mentor, orientado por uma amostra de questões do Cebraspe. O quadro “O que falta neste resumo” diz o que foi conferido na fonte e o que não foi. Os itens de treino são inéditos.",
  "GR": {
   "1": {
    "titulo": "Fundamentos da gestão de riscos",
@@ -13,15 +13,18 @@
    "secoes": [
     [
      "O que é risco",
-     "<p>Na <b>ISO 31000:2018</b>, risco é o efeito da incerteza nos objetivos, e esse efeito pode ser <b>positivo, negativo ou ambos</b>. No <b>COSO II (2004)</b>, risco é só o evento de impacto <b>negativo</b>; o de impacto positivo chama-se <b>oportunidade</b>.</p><p>O risco costuma ser descrito por quatro elementos: <b>fonte</b>, <b>evento potencial</b>, <b>consequência</b> e <b>probabilidade</b>. Já <b>controle</b> é a medida que mantém ou modifica o risco, e nem sempre produz o efeito esperado.</p><p><i>Exemplo:</i> servidor desatualizado (fonte) → invasão (evento) → vazamento de dados de saúde (consequência).</p>"
+     "<p>Na <b>ISO 31000:2018</b>, risco é o efeito da incerteza nos objetivos, e esse efeito pode ser <b>positivo, negativo ou ambos</b>. No <b>COSO II (2004)</b>, risco é só o evento de impacto <b>negativo</b>; o de impacto positivo chama-se <b>oportunidade</b>.</p><p>O risco costuma ser descrito por quatro elementos: <b>fonte</b>, <b>evento potencial</b>, <b>consequência</b> e <b>probabilidade</b>. Já <b>controle</b> é a medida que mantém ou modifica o risco, e nem sempre produz o efeito esperado.</p><p><i>Exemplo:</i> servidor desatualizado (fonte) → invasão (evento) → vazamento de dados de saúde (consequência).</p>",
+     1
     ],
     [
      "1.1 As etapas do processo (ISO 31000)",
-     "<div class=\"te-tb\"><table><thead><tr><th>Etapa</th><th>Pergunta que responde</th><th>Palavra-chave</th></tr></thead><tbody><tr><td>Identificação</td><td>O que pode acontecer, e por quê?</td><td>encontrar, reconhecer, <b>descrever</b></td></tr><tr><td>Análise</td><td>Qual é a natureza e o tamanho do risco?</td><td><b>compreender</b>: probabilidade, consequência, nível</td></tr><tr><td>Avaliação</td><td>Esse nível é aceitável?</td><td><b>comparar</b> com os critérios e decidir</td></tr><tr><td>Tratamento</td><td>O que faremos com ele?</td><td><b>selecionar e implementar</b> opções</td></tr><tr><td>Monitoramento e análise crítica</td><td>Continua funcionando?</td><td><b>todas</b> as etapas, de forma contínua</td></tr></tbody></table></div><p>Antes de tudo vem <b>escopo, contexto e critérios</b>. Em volta de tudo ficam <b>comunicação e consulta</b> e <b>registro e relato</b>.</p><p>⚠️ Identificação, análise e avaliação formam juntas o chamado <b>processo de avaliação de riscos</b>. O tratamento fica <b>fora</b> desse grupo.</p>"
+     "<div class=\"te-tb\"><table><thead><tr><th>Etapa</th><th>Pergunta que responde</th><th>Palavra-chave</th></tr></thead><tbody><tr><td>Identificação</td><td>O que pode acontecer, e por quê?</td><td>encontrar, reconhecer, <b>descrever</b></td></tr><tr><td>Análise</td><td>Qual é a natureza e o tamanho do risco?</td><td><b>compreender</b>: probabilidade, consequência, nível</td></tr><tr><td>Avaliação</td><td>Esse nível é aceitável?</td><td><b>comparar</b> com os critérios e decidir</td></tr><tr><td>Tratamento</td><td>O que faremos com ele?</td><td><b>selecionar e implementar</b> opções</td></tr><tr><td>Monitoramento e análise crítica</td><td>Continua funcionando?</td><td><b>todas</b> as etapas, de forma contínua</td></tr></tbody></table></div><p>Antes de tudo vem <b>escopo, contexto e critérios</b>. Em volta de tudo ficam <b>comunicação e consulta</b> e <b>registro e relato</b>.</p><p>⚠️ Identificação, análise e avaliação formam juntas o chamado <b>processo de avaliação de riscos</b>. O tratamento fica <b>fora</b> desse grupo.</p>",
+     1
     ],
     [
      "Os 8 princípios da ISO 31000",
-     "<p>O propósito é a <b>criação e proteção de valor</b>. A gestão de riscos deve ser:</p><ul><li><b>Integrada</b>: faz parte de todas as atividades da organização.</li><li><b>Estruturada e abrangente</b>: gera resultados consistentes e comparáveis.</li><li><b>Personalizada</b>: proporcional ao contexto e aos objetivos.</li><li><b>Inclusiva</b>: envolve as partes interessadas no momento oportuno.</li><li><b>Dinâmica</b>: antecipa, detecta e responde às mudanças.</li><li><b>Melhor informação disponível</b>: usa dados históricos, atuais e projeções, e reconhece seus limites.</li><li><b>Fatores humanos e culturais</b>: influenciam todas as etapas.</li><li><b>Melhoria contínua</b>: aprende com a experiência.</li></ul><p>⚠️ A banca troca o nome pela definição. A troca clássica é <b>integrada × estruturada e abrangente</b>.</p>"
+     "<p>O propósito é a <b>criação e proteção de valor</b>. A gestão de riscos deve ser:</p><ul><li><b>Integrada</b>: faz parte de todas as atividades da organização.</li><li><b>Estruturada e abrangente</b>: gera resultados consistentes e comparáveis.</li><li><b>Personalizada</b>: proporcional ao contexto e aos objetivos.</li><li><b>Inclusiva</b>: envolve as partes interessadas no momento oportuno.</li><li><b>Dinâmica</b>: antecipa, detecta e responde às mudanças.</li><li><b>Melhor informação disponível</b>: usa dados históricos, atuais e projeções, e reconhece seus limites.</li><li><b>Fatores humanos e culturais</b>: influenciam todas as etapas.</li><li><b>Melhoria contínua</b>: aprende com a experiência.</li></ul><p>⚠️ A banca troca o nome pela definição. A troca clássica é <b>integrada × estruturada e abrangente</b>.</p>",
+     1
     ],
     [
      "1.2 Probabilidade, impacto e nível de risco",
@@ -33,7 +36,8 @@
     ],
     [
      "1.4 Riscos individuais, coletivos e sistêmicos",
-     "<div class=\"te-tb\"><table><thead><tr><th>Tipo</th><th>Quem é atingido</th><th>Exemplo em dados pessoais</th></tr></thead><tbody><tr><td>Individual</td><td>Uma pessoa determinada</td><td>Crédito negado por cadastro errado</td></tr><tr><td>Coletivo</td><td>Um grupo ou uma comunidade</td><td>Algoritmo que prejudica moradores de um bairro</td></tr><tr><td>Sistêmico</td><td>O sistema inteiro, por <b>propagação em cadeia</b></td><td>Falha em um provedor usado por bancos, hospitais e governo</td></tr></tbody></table></div><p>⚠️ Sistêmico não é só “muita gente atingida”: o traço distintivo é a <b>interdependência</b>, o efeito dominó. Esta divisão é doutrinária, sem definição única em norma, e por isso eu espero cobrança por exemplo ou caso.</p>"
+     "<div class=\"te-tb\"><table><thead><tr><th>Tipo</th><th>Quem é atingido</th><th>Exemplo em dados pessoais</th></tr></thead><tbody><tr><td>Individual</td><td>Uma pessoa determinada</td><td>Crédito negado por cadastro errado</td></tr><tr><td>Coletivo</td><td>Um grupo ou uma comunidade</td><td>Algoritmo que prejudica moradores de um bairro</td></tr><tr><td>Sistêmico</td><td>O sistema inteiro, por <b>propagação em cadeia</b></td><td>Falha em um provedor usado por bancos, hospitais e governo</td></tr></tbody></table></div><p>⚠️ Sistêmico não é só “muita gente atingida”: o traço distintivo é a <b>interdependência</b>, o efeito dominó. Esta divisão é doutrinária, sem definição única em norma, e por isso eu espero cobrança por exemplo ou caso.</p>",
+     1
     ],
     [
      "COSO em uma tabela",
@@ -67,7 +71,19 @@
      "O impacto pode ser elevado e a probabilidade muda com o tempo."
     ]
    ],
-   "questoes": "No caderno do TEC, comece por <b>Gestão de Riscos - ABNT NBR ISO 31000</b> (36 questões) e siga para <b>Modelos do COSO</b> (141). Deixe HAZOP, FMEA, APR e árvore de falhas para o fim: são técnicas de segurança do trabalho, que o edital não cita."
+   "questoes": "No caderno do TEC, comece por <b>Gestão de Riscos - ABNT NBR ISO 31000</b> (36 questões) e siga para <b>Modelos do COSO</b> (141). Deixe HAZOP, FMEA, APR e árvore de falhas para o fim: são técnicas de segurança do trabalho, que o edital não cita.",
+   "falta": {
+    "ok": "COSO I e II (aula do TEC), componentes do COSO 2017 (versão divulgada pela CGU) e risco inerente e residual (referencial do TCU).",
+    "conferir": [
+     "<b>ISO 31000</b> (conceito de risco, etapas e 8 princípios): escrevi de memória, porque a norma é paga. Confira na aula.",
+     "<b>1.4 Riscos individuais, coletivos e sistêmicos</b>: não achei definição única em norma. A tabela é uma explicação minha."
+    ],
+    "fora": [
+     "A <b>estrutura</b> da ISO 31000 (liderança, integração, concepção, implementação, avaliação e melhoria).",
+     "A lista dos 17 princípios do COSO 2013 e dos 20 do COSO 2017.",
+     "A Instrução Normativa Conjunta MP/CGU nº 1/2016."
+    ]
+   }
   },
   "2": {
    "titulo": "Gestão de riscos e direitos fundamentais",
@@ -93,11 +109,13 @@
     ],
     [
      "2.2 Igualdade, não discriminação e grupos vulneráveis",
-     "<ul><li><b>Igualdade formal</b>: a mesma regra para todos. <b>Igualdade material</b>: tratar desigualmente os desiguais, na medida da desigualdade.</li><li><b>Discriminação direta</b>: o critério exclui de forma expressa. <b>Indireta</b>: o critério parece neutro, mas prejudica um grupo de forma desproporcional. <i>Exemplo:</i> usar o CEP para definir crédito.</li><li><b>Viés algorítmico</b>: dados históricos distorcidos ou variáveis substitutas (<i>proxies</i>) reproduzem a discriminação, mesmo sem intenção.</li></ul><p>Na lei:</p><ul><li>Princípio da <b>não discriminação</b>. <button type=\"button\" class=\"te-l\" data-elaw=\"lgpd\" data-eu=\"a6-IX\">📖 art. 6º, IX</button></li><li>Plano de saúde <b>não pode</b> usar dados de saúde para selecionar riscos. <button type=\"button\" class=\"te-l\" data-elaw=\"lgpd\" data-eu=\"a11-p5\">📖 art. 11, § 5º</button></li><li>Se a empresa negar informações alegando segredo comercial, a ANPD <b>poderá</b> realizar auditoria para verificar aspectos discriminatórios. <button type=\"button\" class=\"te-l\" data-elaw=\"lgpd\" data-eu=\"a20-p2\">📖 art. 20, § 2º</button></li><li>Crianças e adolescentes: tratamento em seu <b>melhor interesse</b>. <button type=\"button\" class=\"te-l\" data-elaw=\"lgpd\" data-eu=\"a14\">📖 art. 14</button></li><li>ECA Digital: gerenciamento de riscos dos recursos e sistemas quanto à segurança e à saúde de crianças e adolescentes. <button type=\"button\" class=\"te-l\" data-elaw=\"l15211\" data-eu=\"a8-I\">📖 art. 8º, I</button></li></ul><p>⚠️ A LGPD não proíbe toda diferenciação: proíbe a que tem fim <b>ilícito ou abusivo</b>. Ação afirmativa, por exemplo, diferencia para promover igualdade.</p>"
+     "<ul><li><b>Igualdade formal</b>: a mesma regra para todos. <b>Igualdade material</b>: tratar desigualmente os desiguais, na medida da desigualdade.</li><li><b>Discriminação direta</b>: o critério exclui de forma expressa. <b>Indireta</b>: o critério parece neutro, mas prejudica um grupo de forma desproporcional. <i>Exemplo:</i> usar o CEP para definir crédito.</li><li><b>Viés algorítmico</b>: dados históricos distorcidos ou variáveis substitutas (<i>proxies</i>) reproduzem a discriminação, mesmo sem intenção.</li></ul><p>Na lei:</p><ul><li>Princípio da <b>não discriminação</b>. <button type=\"button\" class=\"te-l\" data-elaw=\"lgpd\" data-eu=\"a6-IX\">📖 art. 6º, IX</button></li><li>Plano de saúde <b>não pode</b> usar dados de saúde para selecionar riscos. <button type=\"button\" class=\"te-l\" data-elaw=\"lgpd\" data-eu=\"a11-p5\">📖 art. 11, § 5º</button></li><li>Se a empresa negar informações alegando segredo comercial, a ANPD <b>poderá</b> realizar auditoria para verificar aspectos discriminatórios. <button type=\"button\" class=\"te-l\" data-elaw=\"lgpd\" data-eu=\"a20-p2\">📖 art. 20, § 2º</button></li><li>Crianças e adolescentes: tratamento em seu <b>melhor interesse</b>. <button type=\"button\" class=\"te-l\" data-elaw=\"lgpd\" data-eu=\"a14\">📖 art. 14</button></li><li>ECA Digital: gerenciamento de riscos dos recursos e sistemas quanto à segurança e à saúde de crianças e adolescentes. <button type=\"button\" class=\"te-l\" data-elaw=\"l15211\" data-eu=\"a8-I\">📖 art. 8º, I</button></li></ul><p>⚠️ A LGPD não proíbe toda diferenciação: proíbe a que tem fim <b>ilícito ou abusivo</b>. Ação afirmativa, por exemplo, diferencia para promover igualdade.</p>",
+     1
     ],
     [
      "2.3 Apetite, tolerância e limites jurídicos",
-     "<div class=\"te-tb\"><table><thead><tr><th>Conceito</th><th>Ideia</th><th>Exemplo</th></tr></thead><tbody><tr><td><b>Apetite</b></td><td>Quanto risco a organização <b>aceita buscar ou manter</b>, em nível amplo e estratégico</td><td>“Aceitamos risco baixo em dados pessoais.”</td></tr><tr><td><b>Tolerância</b></td><td><b>Variação aceitável</b> em torno do objetivo, em nível mais operacional</td><td>“Até 2% dos pedidos fora do prazo.”</td></tr><tr><td><b>Capacidade</b></td><td>Máximo que a organização <b>consegue suportar</b></td><td>Acima disso, a missão fica comprometida</td></tr></tbody></table></div><p>O apetite é definido pela <b>alta administração</b> e orienta a escolha da resposta. Deve ficar abaixo da capacidade.</p><p><b>Limite jurídico:</b> aceitar risco não autoriza descumprir a lei. A organização pode aceitar o residual de um tratamento lícito e protegido, mas não pode “aceitar” tratar dados sem hipótese legal ou sem medidas de segurança, ainda que a multa saia mais barata.</p>"
+     "<div class=\"te-tb\"><table><thead><tr><th>Conceito</th><th>Ideia</th><th>Exemplo</th></tr></thead><tbody><tr><td><b>Apetite</b></td><td>Quanto risco a organização <b>aceita buscar ou manter</b>, em nível amplo e estratégico</td><td>“Aceitamos risco baixo em dados pessoais.”</td></tr><tr><td><b>Tolerância</b></td><td><b>Variação aceitável</b> em torno do objetivo, em nível mais operacional</td><td>“Até 2% dos pedidos fora do prazo.”</td></tr><tr><td><b>Capacidade</b></td><td>Máximo que a organização <b>consegue suportar</b></td><td>Acima disso, a missão fica comprometida</td></tr></tbody></table></div><p>O apetite é definido pela <b>alta administração</b> e orienta a escolha da resposta. Deve ficar abaixo da capacidade.</p><p><b>Limite jurídico:</b> aceitar risco não autoriza descumprir a lei. A organização pode aceitar o residual de um tratamento lícito e protegido, mas não pode “aceitar” tratar dados sem hipótese legal ou sem medidas de segurança, ainda que a multa saia mais barata.</p>",
+     1
     ]
    ],
    "itens": [
@@ -127,11 +145,24 @@
      "É o que prevê o art. 50, § 1º, da LGPD."
     ]
    ],
-   "questoes": "O caderno do TEC é o mesmo do tópico 1 e trata pouco de direitos fundamentais. Faça nele as de <b>apetite e tolerância</b> e complete com os cadernos <b>PD 2.9</b> (segurança e boas práticas) e <b>PD 2.1-2.3</b> (princípios)."
+   "questoes": "O caderno do TEC é o mesmo do tópico 1 e trata pouco de direitos fundamentais. Faça nele as de <b>apetite e tolerância</b> e complete com os cadernos <b>PD 2.9</b> (segurança e boas práticas) e <b>PD 2.1-2.3</b> (princípios).",
+   "falta": {
+    "ok": "todos os artigos da LGPD e do ECA Digital citados e os critérios de alto risco da Resolução nº 2/2022.",
+    "conferir": [
+     "<b>Apetite, tolerância e capacidade</b>: as definições são de memória; não consegui confirmá-las no texto do TCU nem no do COSO.",
+     "<b>Limite jurídico do apetite</b>: é conclusão minha, a partir da LGPD. Não há artigo que diga isso com essas palavras.",
+     "<b>Igualdade, discriminação direta e indireta e viés algorítmico</b>: doutrina, escrita de memória."
+    ],
+    "fora": [
+     "Jurisprudência do STF sobre igualdade e proteção de dados.",
+     "Tratados e normas específicas sobre discriminação.",
+     "Orientações da ANPD sobre como elaborar o RIPD."
+    ]
+   }
   },
   "3": {
    "titulo": "Controles e monitoramento",
-   "min": 5,
+   "min": 6,
    "essencia": [
     "<b>Preventivo</b> age antes, <b>detectivo</b> descobre, <b>corretivo</b> conserta.",
     "Monitorar é atividade <b>permanente</b>, e não reação a problema.",
@@ -141,7 +172,8 @@
    "secoes": [
     [
      "3.1 Controles preventivos, detectivos e corretivos",
-     "<div class=\"te-tb\"><table><thead><tr><th>Tipo</th><th>Momento</th><th>Exemplos</th></tr></thead><tbody><tr><td><b>Preventivo</b></td><td><b>Antes</b> do evento; reduz a probabilidade</td><td>Segregação de funções, senha e perfil de acesso, autorização prévia, treinamento, criptografia</td></tr><tr><td><b>Detectivo</b></td><td><b>Durante ou depois</b>; identifica o que ocorreu</td><td>Conciliação, inventário, análise de <i>logs</i>, alerta de intrusão, auditoria</td></tr><tr><td><b>Corretivo</b></td><td><b>Depois</b>; corrige e reduz o efeito</td><td>Restauração de backup, correção de falha, plano de resposta a incidentes</td></tr></tbody></table></div><p>Se um controle ideal for inviável (equipe pequena, sem segregação de funções), adota-se um <b>controle compensatório</b>, como a revisão por um superior.</p><p>⚠️ Pergunte sempre “qual é a <b>função</b> aqui?”. Câmera que inibe o invasor previne; câmera usada para descobrir quem entrou detecta.</p>"
+     "<div class=\"te-tb\"><table><thead><tr><th>Tipo</th><th>Momento</th><th>Exemplos</th></tr></thead><tbody><tr><td><b>Preventivo</b></td><td><b>Antes</b> do evento; reduz a probabilidade</td><td>Segregação de funções, senha e perfil de acesso, autorização prévia, treinamento, criptografia</td></tr><tr><td><b>Detectivo</b></td><td><b>Durante ou depois</b>; identifica o que ocorreu</td><td>Conciliação, inventário, análise de <i>logs</i>, alerta de intrusão, auditoria</td></tr><tr><td><b>Corretivo</b></td><td><b>Depois</b>; corrige e reduz o efeito</td><td>Restauração de backup, correção de falha, plano de resposta a incidentes</td></tr></tbody></table></div><p>Se um controle ideal for inviável (equipe pequena, sem segregação de funções), adota-se um <b>controle compensatório</b>, como a revisão por um superior.</p><p>⚠️ Pergunte sempre “qual é a <b>função</b> aqui?”. Câmera que inibe o invasor previne; câmera usada para descobrir quem entrou detecta.</p>",
+     1
     ],
     [
      "Controle interno segundo o COSO",
@@ -149,11 +181,13 @@
     ],
     [
      "3.2 Monitoramento contínuo",
-     "<div class=\"te-tb\"><table><thead><tr><th></th><th>Contínua</th><th>Independente (separada)</th></tr></thead><tbody><tr><td>Quando</td><td>No dia a dia, dentro do processo</td><td>Periodicamente</td></tr><tr><td>Quem</td><td>A própria gestão, muitas vezes de forma automatizada</td><td>Quem não executa a atividade, como a auditoria interna</td></tr><tr><td>Vantagem</td><td>Descobre <b>cedo</b></td><td>Olhar <b>objetivo</b></td></tr></tbody></table></div><p>As duas se <b>combinam</b>. As deficiências são comunicadas <b>em tempo hábil</b> a quem pode corrigi-las.</p><p><b>Modelo das três linhas:</b> 1ª, a <b>gestão</b>, dona do risco; 2ª, <b>riscos e conformidade</b>, que apoia e questiona; 3ª, <b>auditoria interna</b>, que avalia com independência. ⚠️ A auditoria interna <b>não</b> implementa o controle que vai avaliar.</p><p>Na LGPD, o programa de governança em privacidade é atualizado com base em <b>monitoramento contínuo e avaliações periódicas</b>. <button type=\"button\" class=\"te-l\" data-elaw=\"lgpd\" data-eu=\"a50-p2-I-h\">📖 art. 50, § 2º, I, h</button></p>"
+     "<div class=\"te-tb\"><table><thead><tr><th></th><th>Contínua</th><th>Independente (separada)</th></tr></thead><tbody><tr><td>Quando</td><td>No dia a dia, dentro do processo</td><td>Periodicamente</td></tr><tr><td>Quem</td><td>A própria gestão, muitas vezes de forma automatizada</td><td>Quem não executa a atividade, como a auditoria interna</td></tr><tr><td>Vantagem</td><td>Descobre <b>cedo</b></td><td>Olhar <b>objetivo</b></td></tr></tbody></table></div><p>As duas se <b>combinam</b>. As deficiências são comunicadas <b>em tempo hábil</b> a quem pode corrigi-las.</p><p><b>Modelo das três linhas:</b> 1ª, a <b>gestão</b>, dona do risco; 2ª, <b>riscos e conformidade</b>, que apoia e questiona; 3ª, <b>auditoria interna</b>, que avalia com independência. ⚠️ A auditoria interna <b>não</b> implementa o controle que vai avaliar.</p><p>Na LGPD, o programa de governança em privacidade é atualizado com base em <b>monitoramento contínuo e avaliações periódicas</b>. <button type=\"button\" class=\"te-l\" data-elaw=\"lgpd\" data-eu=\"a50-p2-I-h\">📖 art. 50, § 2º, I, h</button></p>",
+     1
     ],
     [
      "3.3 Indicadores de risco, conformidade e efetividade",
-     "<div class=\"te-tb\"><table><thead><tr><th>Indicador</th><th>O que mede</th><th>Exemplo</th></tr></thead><tbody><tr><td><b>Risco</b> (KRI)</td><td>Sinal de que a exposição está <b>subindo</b>; olha para a frente</td><td>Sistemas sem atualização há mais de 30 dias</td></tr><tr><td><b>Conformidade</b></td><td>Cumprimento de norma ou procedimento</td><td>% de contratos com cláusula de proteção de dados</td></tr><tr><td><b>Efetividade</b></td><td>Se o problema <b>diminuiu de fato</b></td><td>Queda no número de titulares afetados por incidentes</td></tr><tr><td><b>Desempenho</b> (KPI)</td><td>Alcance de meta</td><td>% de pedidos de titulares respondidos no prazo</td></tr></tbody></table></div><p>Os “3 E” que a banca mistura: <b>eficiência</b> = relação entre recursos e produtos; <b>eficácia</b> = alcance da meta; <b>efetividade</b> = impacto na realidade.</p><p><i>Exemplo:</i> 100% dos servidores treinados é conformidade e eficácia. Se os incidentes por <i>phishing</i> caíram, há efetividade.</p><p>⚠️ Indicador mal desenhado gera comportamento <b>disfuncional</b>: a equipe passa a cumprir o número, e não o objetivo. O bom indicador tem fórmula clara, fonte confiável, meta, periodicidade e <b>responsável</b>.</p>"
+     "<div class=\"te-tb\"><table><thead><tr><th>Indicador</th><th>O que mede</th><th>Exemplo</th></tr></thead><tbody><tr><td><b>Risco</b> (KRI)</td><td>Sinal de que a exposição está <b>subindo</b>; olha para a frente</td><td>Sistemas sem atualização há mais de 30 dias</td></tr><tr><td><b>Conformidade</b></td><td>Cumprimento de norma ou procedimento</td><td>% de contratos com cláusula de proteção de dados</td></tr><tr><td><b>Efetividade</b></td><td>Se o problema <b>diminuiu de fato</b></td><td>Queda no número de titulares afetados por incidentes</td></tr><tr><td><b>Desempenho</b> (KPI)</td><td>Alcance de meta</td><td>% de pedidos de titulares respondidos no prazo</td></tr></tbody></table></div><p>Os “3 E” que a banca mistura: <b>eficiência</b> = relação entre recursos e produtos; <b>eficácia</b> = alcance da meta; <b>efetividade</b> = impacto na realidade.</p><p><i>Exemplo:</i> 100% dos servidores treinados é conformidade e eficácia. Se os incidentes por <i>phishing</i> caíram, há efetividade.</p><p>⚠️ Indicador mal desenhado gera comportamento <b>disfuncional</b>: a equipe passa a cumprir o número, e não o objetivo. O bom indicador tem fórmula clara, fonte confiável, meta, periodicidade e <b>responsável</b>.</p>",
+     1
     ]
    ],
    "itens": [
@@ -183,11 +217,23 @@
      "O conluio é uma das limitações do controle interno."
     ]
    ],
-   "questoes": "O caderno do TEC tem 921 questões, mais do que você precisa agora. Faça primeiro <b>Normas Internacionais sobre Controle Interno (COSO, Intosai)</b> (113) e depois <b>Indicadores de Desempenho</b> (219). Os decretos sobre o sistema de controle interno federal ficam para o fim."
+   "questoes": "O caderno do TEC tem 921 questões, mais do que você precisa agora. Faça primeiro <b>Normas Internacionais sobre Controle Interno (COSO, Intosai)</b> (113) e depois <b>Indicadores de Desempenho</b> (219). Os decretos sobre o sistema de controle interno federal ficam para o fim.",
+   "falta": {
+    "ok": "componentes, limites e tipos de avaliação do COSO (aula do TEC), Decreto nº 9.203/2017 e LGPD.",
+    "conferir": [
+     "<b>Controle corretivo e compensatório</b>: escrevi de memória; a aula do TEC que li só cita preventivo e de detecção.",
+     "<b>Três linhas</b>: de memória, sem conferir no documento original.",
+     "<b>Indicadores de risco, conformidade e efetividade</b>: de memória. Vi só 4 questões de indicadores, e a aula do TEC ficou bloqueada pelo limite diário."
+    ],
+    "fora": [
+     "Controle interno na Constituição e decretos federais, que aparecem no mesmo caderno do TEC.",
+     "BSC e outros modelos de medição de desempenho."
+    ]
+   }
   },
   "4": {
    "titulo": "Tratamento de riscos e remediação",
-   "min": 6,
+   "min": 7,
    "essencia": [
     "Quatro respostas clássicas: <b>evitar, reduzir, compartilhar e aceitar</b>.",
     "Todo plano de tratamento responde a: <b>o quê, quem, quando, com que recursos e como medir</b>.",
@@ -197,19 +243,23 @@
    "secoes": [
     [
      "4.1 Estratégias de resposta",
-     "<div class=\"te-tb\"><table><thead><tr><th>Resposta</th><th>O que faz</th><th>Exemplo</th></tr></thead><tbody><tr><td><b>Evitar</b></td><td>Não inicia ou <b>encerra</b> a atividade</td><td>Deixar de coletar biometria</td></tr><tr><td><b>Reduzir</b> (mitigar)</td><td>Diminui probabilidade, impacto ou ambos</td><td>Criptografia, controle de acesso</td></tr><tr><td><b>Compartilhar</b> (transferir)</td><td>Divide o risco com terceiro</td><td>Seguro, terceirização</td></tr><tr><td><b>Aceitar</b> (reter)</td><td>Convive com o risco, por decisão <b>consciente</b></td><td>Risco baixo, controle caro demais</td></tr></tbody></table></div><p>A <b>ISO 31000</b> amplia a lista: remover a fonte do risco e até <b>assumir ou aumentar</b> o risco para aproveitar uma oportunidade. O COSO 2017 também inclui <b>buscar</b> o risco.</p><ul><li>As opções <b>não são excludentes</b>: é possível reduzir e contratar seguro.</li><li>O tratamento pode <b>gerar novos riscos</b>.</li><li>A escolha equilibra benefício, custo e esforço, e respeita as <b>obrigações legais</b>.</li><li>Risco aceito continua <b>registrado e monitorado</b>.</li></ul><p>⚠️ Terceirizar <b>não</b> transfere a responsabilidade legal. Na LGPD, controlador e operador podem responder <b>solidariamente</b>. <button type=\"button\" class=\"te-l\" data-elaw=\"lgpd\" data-eu=\"a42\">📖 art. 42</button></p>"
+     "<div class=\"te-tb\"><table><thead><tr><th>Resposta</th><th>O que faz</th><th>Exemplo</th></tr></thead><tbody><tr><td><b>Evitar</b></td><td>Não inicia ou <b>encerra</b> a atividade</td><td>Deixar de coletar biometria</td></tr><tr><td><b>Reduzir</b> (mitigar)</td><td>Diminui probabilidade, impacto ou ambos</td><td>Criptografia, controle de acesso</td></tr><tr><td><b>Compartilhar</b> (transferir)</td><td>Divide o risco com terceiro</td><td>Seguro, terceirização</td></tr><tr><td><b>Aceitar</b> (reter)</td><td>Convive com o risco, por decisão <b>consciente</b></td><td>Risco baixo, controle caro demais</td></tr></tbody></table></div><p>A <b>ISO 31000</b> amplia a lista: remover a fonte do risco e até <b>assumir ou aumentar</b> o risco para aproveitar uma oportunidade. O COSO 2017 também inclui <b>buscar</b> o risco.</p><ul><li>As opções <b>não são excludentes</b>: é possível reduzir e contratar seguro.</li><li>O tratamento pode <b>gerar novos riscos</b>.</li><li>A escolha equilibra benefício, custo e esforço, e respeita as <b>obrigações legais</b>.</li><li>Risco aceito continua <b>registrado e monitorado</b>.</li></ul><p>⚠️ Terceirizar <b>não</b> transfere a responsabilidade legal. Na LGPD, controlador e operador podem responder <b>solidariamente</b>. <button type=\"button\" class=\"te-l\" data-elaw=\"lgpd\" data-eu=\"a42\">📖 art. 42</button></p>",
+     1
     ],
     [
      "4.2 Plano de tratamento de riscos",
-     "<p>Diz <b>como</b> a opção escolhida será implementada. Conteúdo típico na ISO 31000:</p><ul><li>justificativa da opção e <b>benefícios esperados</b>;</li><li><b>responsáveis</b> por aprovar e por implementar;</li><li>ações propostas, <b>recursos</b> e contingências;</li><li>medidas de desempenho e <b>restrições</b>;</li><li>relatos e monitoramento requeridos;</li><li><b>prazos</b> de início e conclusão.</li></ul><p>Prioridade: primeiro os riscos cujo residual está <b>acima do apetite</b>. O plano se integra aos processos de gestão e envolve as partes interessadas.</p>"
+     "<p>Diz <b>como</b> a opção escolhida será implementada. Conteúdo típico na ISO 31000:</p><ul><li>justificativa da opção e <b>benefícios esperados</b>;</li><li><b>responsáveis</b> por aprovar e por implementar;</li><li>ações propostas, <b>recursos</b> e contingências;</li><li>medidas de desempenho e <b>restrições</b>;</li><li>relatos e monitoramento requeridos;</li><li><b>prazos</b> de início e conclusão.</li></ul><p>Prioridade: primeiro os riscos cujo residual está <b>acima do apetite</b>. O plano se integra aos processos de gestão e envolve as partes interessadas.</p>",
+     1
     ],
     [
      "4.3 Medidas corretivas e preventivas",
-     "<div class=\"te-tb\"><table><thead><tr><th>Termo</th><th>Atua sobre</th><th>Exemplo</th></tr></thead><tbody><tr><td><b>Correção</b></td><td>O <b>efeito</b> imediato</td><td>Tirar do ar a planilha exposta</td></tr><tr><td><b>Ação corretiva</b></td><td>A <b>causa</b> de falha que <b>já ocorreu</b>, para não se repetir</td><td>Rever o fluxo de publicação</td></tr><tr><td><b>Ação preventiva</b></td><td>A causa de falha <b>potencial</b></td><td>Bloqueio automático antes de publicar CPF</td></tr></tbody></table></div><p><b>Na LGPD e nas normas da ANPD</b>, os termos têm sentido próprio:</p><ul><li>A <b>advertência</b> vem com prazo para adoção de <b>medidas corretivas</b>. <button type=\"button\" class=\"te-l\" data-elaw=\"lgpd\" data-eu=\"a52-I\">📖 art. 52, I</button></li><li>A <b>pronta adoção</b> de medidas corretivas é critério na aplicação da sanção. <button type=\"button\" class=\"te-l\" data-elaw=\"lgpd\" data-eu=\"a52-p1-X\">📖 art. 52, § 1º, X</button></li><li><b>Medidas preventivas</b> da fiscalização (Res. nº 1/2021, arts. 31 e 32): divulgação de informações, aviso, solicitação de regularização ou informe, e plano de conformidade. <b>Não são sanção</b>, mas o não atendimento é <b>agravante</b> em eventual processo sancionador.</li></ul>"
+     "<div class=\"te-tb\"><table><thead><tr><th>Termo</th><th>Atua sobre</th><th>Exemplo</th></tr></thead><tbody><tr><td><b>Correção</b></td><td>O <b>efeito</b> imediato</td><td>Tirar do ar a planilha exposta</td></tr><tr><td><b>Ação corretiva</b></td><td>A <b>causa</b> de falha que <b>já ocorreu</b>, para não se repetir</td><td>Rever o fluxo de publicação</td></tr><tr><td><b>Ação preventiva</b></td><td>A causa de falha <b>potencial</b></td><td>Bloqueio automático antes de publicar CPF</td></tr></tbody></table></div><p><b>Na LGPD e nas normas da ANPD</b>, os termos têm sentido próprio:</p><ul><li>A <b>advertência</b> vem com prazo para adoção de <b>medidas corretivas</b>. <button type=\"button\" class=\"te-l\" data-elaw=\"lgpd\" data-eu=\"a52-I\">📖 art. 52, I</button></li><li>A <b>pronta adoção</b> de medidas corretivas é critério na aplicação da sanção. <button type=\"button\" class=\"te-l\" data-elaw=\"lgpd\" data-eu=\"a52-p1-X\">📖 art. 52, § 1º, X</button></li><li><b>Medidas preventivas</b> da fiscalização (Res. nº 1/2021, arts. 31 e 32): divulgação de informações, aviso, solicitação de regularização ou informe, e plano de conformidade. <b>Não são sanção</b>, mas o não atendimento é <b>agravante</b> em eventual processo sancionador.</li></ul>",
+     1
     ],
     [
      "4.4 Remediação de irregularidades",
-     "<p>Remediar é mais do que punir. Sequência lógica:</p><ol><li><b>Conter</b> o dano.</li><li><b>Apurar</b> os fatos e a <b>causa-raiz</b>.</li><li><b>Comunicar</b> a quem de direito.</li><li><b>Reparar</b> os atingidos.</li><li><b>Corrigir</b> processos e responsabilizar, se for o caso.</li><li><b>Verificar</b> e registrar as lições aprendidas.</li></ol><ul><li>Agências reguladoras devem adotar gestão de riscos e controle interno e ter <b>programa de integridade</b>, voltado a <b>prevenção, detecção, punição e remediação</b> de fraudes e atos de corrupção. <button type=\"button\" class=\"te-l\" data-elaw=\"l13848\" data-eu=\"a3-p3\">📖 Lei 13.848, art. 3º, § 3º</button></li><li>O programa de governança em privacidade deve contar com <b>planos de resposta a incidentes e remediação</b>. <button type=\"button\" class=\"te-l\" data-elaw=\"lgpd\" data-eu=\"a50-p2-I-g\">📖 art. 50, § 2º, I, g</button></li></ul><p><b>Plano de conformidade</b> (Res. nº 1/2021, art. 36): objeto, prazos, ações para reverter a situação, critérios de acompanhamento e trajetória de alcance dos resultados. ⚠️ Ele <b>não exime</b> o agente das demais obrigações, e cabe ao agente <b>comprovar</b> o resultado.</p>"
+     "<p>Remediar é mais do que punir. Sequência lógica:</p><ol><li><b>Conter</b> o dano.</li><li><b>Apurar</b> os fatos e a <b>causa-raiz</b>.</li><li><b>Comunicar</b> a quem de direito.</li><li><b>Reparar</b> os atingidos.</li><li><b>Corrigir</b> processos e responsabilizar, se for o caso.</li><li><b>Verificar</b> e registrar as lições aprendidas.</li></ol><ul><li>Agências reguladoras devem adotar gestão de riscos e controle interno e ter <b>programa de integridade</b>, voltado a <b>prevenção, detecção, punição e remediação</b> de fraudes e atos de corrupção. <button type=\"button\" class=\"te-l\" data-elaw=\"l13848\" data-eu=\"a3-p3\">📖 Lei 13.848, art. 3º, § 3º</button></li><li>O programa de governança em privacidade deve contar com <b>planos de resposta a incidentes e remediação</b>. <button type=\"button\" class=\"te-l\" data-elaw=\"lgpd\" data-eu=\"a50-p2-I-g\">📖 art. 50, § 2º, I, g</button></li></ul><p><b>Plano de conformidade</b> (Res. nº 1/2021, art. 36): objeto, prazos, ações para reverter a situação, critérios de acompanhamento e trajetória de alcance dos resultados. ⚠️ Ele <b>não exime</b> o agente das demais obrigações, e cabe ao agente <b>comprovar</b> o resultado.</p>",
+     1
     ],
     [
      "4.5 Acompanhar e avaliar a efetividade",
@@ -243,7 +293,20 @@
      "É preciso demonstrar que o risco residual caiu ao nível aceitável."
     ]
    ],
-   "questoes": "Use o mesmo caderno do tópico 1. Em <b>Modelos do COSO</b>, dê atenção às questões de <b>resposta a risco</b>. Para medidas da ANPD, complete com o caderno <b>PD 2.11</b> (fiscalização e sanções)."
+   "questoes": "Use o mesmo caderno do tópico 1. Em <b>Modelos do COSO</b>, dê atenção às questões de <b>resposta a risco</b>. Para medidas da ANPD, complete com o caderno <b>PD 2.11</b> (fiscalização e sanções).",
+   "falta": {
+    "ok": "as quatro respostas clássicas (COSO II e TCU), a LGPD, a Lei nº 13.848/2019 e as medidas da Resolução nº 1/2021.",
+    "conferir": [
+     "<b>Lista ampliada de respostas</b> da ISO 31000 e a resposta “buscar” do COSO 2017: de memória.",
+     "<b>Conteúdo do plano de tratamento</b>: a lista da ISO é de memória. O TCU confirma prioridade, responsáveis, recursos, cronograma e monitoramento.",
+     "<b>Correção × ação corretiva × ação preventiva</b>: conceitos de gestão da qualidade, de memória.",
+     "<b>Sequência da remediação</b> (6 passos): organização didática minha, e não rol de norma."
+    ],
+    "fora": [
+     "Técnicas de causa-raiz, como 5 porquês e Ishikawa.",
+     "Dosimetria das sanções da ANPD e termo de ajustamento de conduta."
+    ]
+   }
   }
  }
 }
