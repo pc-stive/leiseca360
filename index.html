@@ -975,6 +975,8 @@ const ek=(d,n)=>'e:'+d+':'+n, elk=d=>'e:link:'+d;
 function eDone(d,t){const v=get(ek(d,t.n))||{};return v}
 let PLOPEN=false;const PST=['Não iniciado','Iniciado','Em andamento','Concluído'],pk=id=>'e:plan:'+id;
 function planLetter(){const P=ED.plano;const i=P.fases.findIndex(f=>((get(pk(f.id))||{}).s||0)!==3);return ['t','q','r'][i<0?2:i]}
+/* blocos com soq (só questões) pulam a letra T */
+function blocoLetter(b){const L=planLetter();return b.soq&&L==='t'?'q':L}
 function planBloco(id){return (ED.plano.blocos||[]).find(b=>b.id===id)}
 function blocoTopics(b){const out=[];for(const [di,ns] of b.itens){const d=ED.disciplinas.find(x=>x.id===di);if(!d)continue;for(const n of ns){const t=d.topicos.find(x=>x.n===n);if(t)out.push({d:di,t})}}return out}
 function blocoProg(b,L){const ts=blocoTopics(b);let done=0,next=null;for(const o of ts){if(eDone(o.d,o.t)[L])done++;else if(!next)next=o}return {tot:ts.length,done,next}}
@@ -989,7 +991,7 @@ function renderPlan(){
  PLOPEN=false;
  h+='<h3>Fases</h3>'+P.fases.map(f=>'<div class="ed-pr" data-st="'+st(f.id)+'"><div><b>'+esc(f.nome)+'</b> <span class="small">'+esc(f.quando)+'</span></div>'+sel(f.id)+'<div class="small">'+esc(f.x)+'</div></div>').join('');
  h+='<h3>Como usar</h3><ul>'+(P.como||[]).map(r=>'<li>'+esc(r)+'</li>').join('')+'</ul>';
- h+='<h3>Sequência da semana (25 h) · marcando '+LN+'</h3>'+P.dias.map(x=>{const hs=x.blocos.reduce((a,b)=>a+b[1],0);return '<div class="ed-pr dy'+(nx&&nx.id===x.id?' next':'')+'" data-st="'+st(x.id)+'"><div><b>'+x.id+'</b> <span class="small">'+String(hs).replace('.',',')+' h</span></div>'+sel(x.id)+'<div class="ed-bl">'+x.blocos.map(([bid,hh])=>{const b=planBloco(bid);if(!b)return '';const pr=blocoProg(b,L);const hx=String(hh).replace('.',',')+' h';if(!pr.tot)return '<span class="ed-bk off"><b>'+esc(b.nome)+'</b> · '+hx+'<small>Textos da discursiva (Doc com os 10 temas)</small></span>';return '<button type="button" class="ed-bk" data-pblk="'+bid+'"><b>'+esc(b.nome)+'</b> · '+hx+' · '+pr.done+'/'+pr.tot+'<small>'+(pr.next?'Próximo: '+esc(pr.next.d)+' '+esc(pr.next.t.n)+' – '+esc(pr.next.t.x.slice(0,70))+(pr.next.t.x.length>70?'…':''):'Bloco completo nesta fase ✓')+'</small></button>'}).join('')+'</div></div>'}).join('');
+ h+='<h3>Sequência da semana (25 h) · marcando '+LN+'</h3>'+P.dias.map(x=>{const hs=x.blocos.reduce((a,b)=>a+b[1],0);return '<div class="ed-pr dy'+(nx&&nx.id===x.id?' next':'')+'" data-st="'+st(x.id)+'"><div><b>'+x.id+'</b> <span class="small">'+String(hs).replace('.',',')+' h</span></div>'+sel(x.id)+'<div class="ed-bl">'+x.blocos.map(([bid,hh])=>{const b=planBloco(bid);if(!b)return '';const pr=blocoProg(b,blocoLetter(b));const hx=String(hh).replace('.',',')+' h';if(!pr.tot)return '<span class="ed-bk off"><b>'+esc(b.nome)+'</b> · '+hx+'<small>Textos da discursiva (Doc com os 10 temas)</small></span>';return '<button type="button" class="ed-bk" data-pblk="'+bid+'"><b>'+esc(b.nome)+'</b> · '+hx+(b.soq?' · só questões':'')+' · '+pr.done+'/'+pr.tot+'<small>'+(pr.next?'Próximo: '+esc(pr.next.d)+' '+esc(pr.next.t.n)+' – '+esc(pr.next.t.x.slice(0,70))+(pr.next.t.x.length>70?'…':''):'Bloco completo nesta fase ✓')+'</small></button>'}).join('')+'</div></div>'}).join('');
  h+='<div class="ed-pa"><button type="button" data-pnew>↻ Nova semana (zera D1 a D6)</button>'+(window.top===window?'<button type="button" data-pprint>🖨 Imprimir o plano</button>':'')+'</div>';
  h+='<h3>Regras</h3><ul>'+P.regras.map(r=>'<li>'+esc(r)+'</li>').join('')+'</ul></details>';
  return h;
@@ -1006,7 +1008,7 @@ function renderE(){
  h+='<div class="ed-f">'+[['todas','Todas'],['P1','Básicos (P1)'],['P2','Específicos (P2)'],['pend','Só pendentes']].map(([k,l])=>'<button type="button" data-edf="'+k+'" aria-pressed="'+(EDF===k)+'">'+l+'</button>').join('')+'</div>';
  const BK=EDF.startsWith('b:')&&ED.plano?planBloco(EDF.slice(2)):null;
  let bset=null;
- if(BK){const L=planLetter(),pr=blocoProg(BK,L);bset=new Set(blocoTopics(BK).map(o=>o.d+'|'+o.t.n));h+='<div class="ed-bban"><button type="button" data-edf="todas">← Voltar ao plano</button><div><b>Bloco: '+esc(BK.nome)+'</b><span class="small">'+pr.done+' de '+pr.tot+' tópicos com '+L.toUpperCase()+(pr.next?' · próximo: '+esc(pr.next.d)+' '+esc(pr.next.t.n):' · bloco completo nesta fase')+'</span></div></div>'}
+ if(BK){const L=blocoLetter(BK),pr=blocoProg(BK,L);bset=new Set(blocoTopics(BK).map(o=>o.d+'|'+o.t.n));h+='<div class="ed-bban"><button type="button" data-edf="todas">← Voltar ao plano</button><div><b>Bloco: '+esc(BK.nome)+'</b><span class="small">'+pr.done+' de '+pr.tot+' tópicos com '+L.toUpperCase()+(pr.next?' · próximo: '+esc(pr.next.d)+' '+esc(pr.next.t.n):' · bloco completo nesta fase')+'</span></div></div>'}
  else h+=renderPlan();
  for(const d of ED.disciplinas){
   if((EDF==='P1'||EDF==='P2')&&d.prova!==EDF)continue;
