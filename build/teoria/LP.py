@@ -16,7 +16,7 @@ T['1']={'titulo':'Compreensão e interpretação de textos','min':5,
 ['Se o texto diz “alguns órgãos aderiram”, é correto inferir que a maioria não aderiu.','E','“Alguns” não informa a proporção: é extrapolação.'],
 ['Itens com “depreende-se” exigem que a informação esteja escrita literalmente no texto.','E','Exigem dedução apoiada no texto.'],
 ['Em “A máquina pública emperrou”, há emprego de linguagem figurada.','C','“Emperrou” foi usado em sentido conotativo.']],
-'questoes':'Caderno <b>LP 1</b>. Melhor treinar <b>todo dia</b>: 10 itens por dia rendem mais do que 60 de uma vez.'}
+}
 F['1']={'ok':GR,'conferir':[GC],'fora':['Textos comentados.',SEM_AMOSTRA],'secoes':['']}
 T['2']={'titulo':'Tipos e gêneros textuais','min':4,
 'essencia':['<b>Tipo</b> é a <b>estrutura</b>: são poucos. <b>Gênero</b> é o <b>uso social</b>: são muitos.','Narrar tem <b>ação no tempo</b>; descrever tem <b>características</b>.','<b>Expor</b> informa; <b>argumentar</b> defende tese.','Um gênero pode misturar <b>vários tipos</b>: vale o <b>predominante</b>.'],
@@ -30,7 +30,7 @@ T['2']={'titulo':'Tipos e gêneros textuais','min':4,
 ['Um texto argumentativo não pode conter trechos narrativos.','E','Tipos se combinam; importa o predominante.'],
 ['A bula de remédio é exemplo de texto com predomínio injuntivo nas instruções de uso.','C','Orienta o leitor sobre como agir.'],
 ['Tipo textual e gênero textual são expressões sinônimas.','E','Tipo é a estrutura; gênero é a forma de uso social.']],
-'questoes':'Caderno <b>LP 2</b>. Cai pouco: faça 20 e siga.'}
+}
 F['2']={'ok':GR,'conferir':[GC],'fora':['Gêneros literários e funções da linguagem.',SEM_AMOSTRA],'secoes':['']}
 T['3']={'titulo':'Ortografia oficial','min':6,
 'essencia':['O <b>Acordo Ortográfico</b> é obrigatório desde <b>2016</b>.','<b>Ideia, voo, veem, para</b> (verbo): sem acento.','<b>Pôde, pôr, têm, vêm</b>: com acento.','Hífen: <b>iguais se separam, diferentes se juntam</b>.'],
@@ -46,7 +46,7 @@ T['3']={'titulo':'Ortografia oficial','min':6,
 ['Está correta a grafia “auto-regulação”.','E','O correto é “autorregulação”.'],
 ['Em “Eles tem dúvidas”, falta o acento circunflexo no verbo.','C','No plural, “têm”.'],
 ['Em “Não sei por que ele saiu”, a grafia está correta.','C','Equivale a “por qual motivo”.']],
-'questoes':'Caderno <b>LP 3</b>. A Cebraspe costuma perguntar se duas palavras são acentuadas pela <b>mesma regra</b>: decore a primeira tabela.'}
+}
 F['3']={'ok':GR,'conferir':[GC],'fora':['Hífen em nomes compostos (couve-flor, dia a dia) e emprego detalhado de S, Z, X, CH.',SEM_AMOSTRA],'secoes':['']}
 T['4']={'titulo':'Coesão, conectores e tempos verbais','min':7,
 'essencia':['<b>Coesão</b> é ligação entre as partes; <b>coerência</b> é sentido.','<b>Anáfora</b> retoma o que já foi dito; <b>catáfora</b> anuncia.','Conector se identifica pela <b>relação de sentido</b>, e não por lista decorada.','<b>Embora</b> pede <b>subjuntivo</b>: “embora <b>seja</b>”.'],
@@ -62,7 +62,7 @@ T['4']={'titulo':'Coesão, conectores e tempos verbais','min':7,
 ['A forma verbal “tem crescido” indica ação concluída no passado.','E','Indica repetição ou continuidade até o presente.'],
 ['“Conquanto” pode substituir “embora” sem prejuízo de sentido.','C','As duas têm valor concessivo.'],
 ['O futuro do pretérito em “o banco teria vazado os dados” sugere informação não confirmada.','C','É uso típico do jornalismo.']],
-'questoes':'Caderno <b>LP 4</b>. É dos que mais caem na Cebraspe: faça 50 e refaça as de conectores.'}
+}
 F['4']={'ok':GR,'conferir':[GC],'fora':['Conjugação de verbos irregulares e vozes verbais em detalhe.',SEM_AMOSTRA],'secoes':['']}
 T['5']={'titulo':'Morfossintaxe: classes, orações, pontuação, concordância, regência, crase e pronomes','min':14,
 'essencia':['Primeiro passo de toda questão: ache o <b>verbo</b>, depois o <b>sujeito</b>.','<b>Nunca</b> separe sujeito do verbo com uma vírgula.','<b>Haver</b> (existir) e <b>fazer</b> (tempo) ficam no <b>singular</b>.','Crase = <b>preposição a</b> + <b>artigo a</b>. Falhou um, não há crase.'],
@@ -84,7 +84,7 @@ T['5']={'titulo':'Morfossintaxe: classes, orações, pontuação, concordância,
 ['Em “A norma implica em multa”, a regência segue a norma-padrão.','E','No sentido de acarretar, “implica multa”.'],
 ['Em “Refiro-me a pessoas idosas”, a ausência de crase está correta.','C','Há só preposição: “a” no singular antes de plural.'],
 ['Em “Não informou-se o prazo”, a colocação pronominal está correta.','E','A negação atrai o pronome: “Não se informou”.']],
-'questoes':'Caderno <b>LP 5</b>. É o maior bloco: divida em três dias. Dia 1: classes e orações. Dia 2: pontuação e concordância. Dia 3: regência, crase e pronomes.'}
+}
 F['5']={'ok':GR,'conferir':[GC],'fora':['Lista completa das orações substantivas e adverbiais.','Regência nominal em lista.',SEM_AMOSTRA],'secoes':['']}
 T['6']={'titulo':'Reescrita de frases e parágrafos','min':6,
 'essencia':['A Cebraspe pergunta duas coisas: <b>correção</b> gramatical e <b>sentido</b>.','As duas são <b>independentes</b>: pode manter uma e perder a outra.','Voz ativa → passiva mantém o sentido, com verbo no <b>mesmo tempo</b>.','Mudar <b>vírgula</b>, <b>conector</b> ou <b>posição</b> pode mudar tudo.'],
@@ -101,7 +101,7 @@ T['6']={'titulo':'Reescrita de frases e parágrafos','min':6,
 ['A forma passiva de “O controlador informou os titulares” é “Os titulares foram informados pelo controlador”.','C','O tempo verbal foi mantido.'],
 ['Substituir “deve comunicar” por “pode comunicar” preserva os sentidos do texto.','E','Troca obrigação por possibilidade.'],
 ['Uma reescrita pode ser gramaticalmente correta e, ainda assim, alterar o sentido original.','C','São exigências independentes.']],
-'questoes':'Caderno <b>LP 6</b>. É a cara da Cebraspe: faça 50 e escreva, em cada erro, se falhou a <b>gramática</b> ou o <b>sentido</b>.'}
+}
 F['6']={'ok':GR,'conferir':[GC],'fora':['Discurso direto e indireto.',SEM_AMOSTRA],'secoes':['']}
 T['7']={'titulo':'Correspondência oficial: Manual de Redação da Presidência','min':8,
 'essencia':['Vale a <b>3ª edição</b> do Manual, de <b>2018</b>.','<b>Aviso e memorando acabaram</b>: tudo é <b>ofício</b>.','Só dois fechos: <b>Respeitosamente</b> (superior) e <b>Atenciosamente</b> (igual, inferior e demais).','Entre agentes do Executivo federal, o Decreto nº 9.758/2019 manda usar só <b>“senhor”</b>.'],
@@ -118,5 +118,5 @@ T['7']={'titulo':'Correspondência oficial: Manual de Redação da Presidência'
 ['O campo “assunto” deve trazer verbo que indique a providência pedida.','E','O assunto não leva verbo.'],
 ['Está correta a construção “Vossa Senhoria deve enviar vosso relatório”.','E','O possessivo fica na terceira pessoa: “seu relatório”.'],
 ['Pelo Decreto nº 9.758/2019, é vedado o uso de “Vossa Excelência” na comunicação com agentes públicos federais do Executivo.','C','Usa-se “senhor”.']],
-'questoes':'Caderno <b>LP 7</b>. Questões <b>anteriores a 2019</b> usam a 2ª edição, com aviso e memorando: descarte ou resolva só pelos atributos.'}
+}
 F['7']={'ok':'Manual de Redação, 3ª edição (2018), lido em cópias publicadas por cursos em 22/12/2026, porque o site oficial não abre daqui; e Decreto nº 9.758/2019, lido no Planalto na mesma data, sem revogação indicada.','conferir':[],'fora':['Segunda parte do Manual (atos normativos).','Regras completas da exposição de motivos.',SEM_AMOSTRA],'secoes':[]}

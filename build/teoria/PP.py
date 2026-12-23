@@ -13,7 +13,7 @@ T['3']={'titulo':'Governança da internet e modelo multissetorial','min':6,
 ['O registro de domínios .br é executado pelo NIC.br.','C','O CGI.br define diretrizes; o NIC.br executa.'],
 ['O IGF é instância da ONU que aprova normas obrigatórias sobre a internet.','E','É espaço de debate, sem poder normativo.'],
 ['Os representantes do terceiro setor no CGI.br são nomeados livremente pelo Presidente da República.','E','São eleitos por colégio eleitoral do próprio segmento.']],
-'questoes':'Não há caderno para este tópico no TEC. Refaça os itens e escreva em cinco linhas a diferença entre multissetorial e multilateral. É tema provável de <b>discursiva</b>.'}
+}
 T['4']={'titulo':'Políticas de proteção de dados, infância digital e IA','min':8,
 'essencia':['<b>Dados</b>: LGPD, com ANPD e CNPD.','<b>Infância digital</b>: ECA Digital, em vigor desde <b>17/3/2026</b>.','<b>IA</b>: ainda <b>não há lei geral</b>. O PL nº 2.338/2023 estava na Câmara em dezembro de 2026.','Fio comum: <b>prevenção, risco, transparência e prestação de contas</b>.'],
 'secoes':[
@@ -28,7 +28,7 @@ T['4']={'titulo':'Políticas de proteção de dados, infância digital e IA','mi
 ['Classificar sistemas conforme o risco é a lógica central do PL nº 2.338/2023.','C','Quanto maior o risco, maiores os deveres.'],
 ['A ausência de lei geral de IA deixa sem regra as decisões automatizadas com dados pessoais.','E','A LGPD já prevê o direito de pedir revisão.'],
 ['A proteção digital de crianças é dever exclusivo da família.','E','É dever compartilhado, inclusive pelas empresas.']],
-'questoes':'Não há caderno próprio no TEC. Use os de LGPD e ECA Digital e treine uma <b>discursiva</b>: “Como coordenar as políticas de dados, infância e IA?”'}
+}
 T['5']={'titulo':'Cidadania digital, inclusão e grupos vulneráveis','min':7,
 'essencia':['Incluir não é só <b>conectar</b>: exige acesso, equipamento, habilidade e segurança.','Em 2025, <b>65%</b> da população usava a internet <b>só pelo celular</b>, segundo a TIC Domicílios.','<b>Cidadania digital</b>: exercer direitos e deveres no ambiente digital.','Serviço digital <b>não elimina</b> o atendimento presencial.'],
 'secoes':[
@@ -43,7 +43,7 @@ T['5']={'titulo':'Cidadania digital, inclusão e grupos vulneráveis','min':7,
 ['O segundo nível da exclusão digital refere-se às diferenças de uso e de habilidades.','C','O primeiro é acesso; o terceiro, resultados.'],
 ['A oferta digital de um serviço autoriza o fim do atendimento presencial.','E','A Lei do Governo Digital preserva o atendimento presencial.'],
 ['O tratamento de dados de pessoas idosas deve ser simples, claro e acessível.','C','Cabe à ANPD garantir isso, conforme a LGPD.']],
-'questoes':'Não há caderno próprio no TEC. Este é um dos temas mais prováveis de <b>discursiva</b>: guarde um dado, uma lei e uma proposta.'}
+}
 T['6']={'titulo':'Regulação de plataformas no mundo','min':9,
 'essencia':['<b>RGPD</b> = dados. <b>DSA</b> = serviços e plataformas. <b>AI Act</b> = inteligência artificial por risco.','Reino Unido: <b>dever de proteger</b>, fiscalizado pelo <b>Ofcom</b>.','Austrália: menor de <b>16 anos</b> não pode ter conta em rede social; pune-se a <b>plataforma</b>.','O AI Act foi <b>adiado</b> em parte: alto risco só em <b>dezembro de 2027</b>.'],
 'secoes':[
@@ -59,7 +59,7 @@ T['6']={'titulo':'Regulação de plataformas no mundo','min':9,
 ['Na Austrália, os pais podem autorizar conta em rede social para filho menor de 16 anos.','E','A autorização não afasta a restrição de idade.'],
 ['Compete ao Ofcom fiscalizar o cumprimento do Online Safety Act.','C','Pode aplicar multa de até £ 18 milhões ou 10% da receita mundial.'],
 ['No DSA, plataformas muito grandes devem avaliar riscos sistêmicos.','C','São as que têm 45 milhões ou mais de usuários ativos na União Europeia.']],
-'questoes':'Não há caderno próprio no TEC. O edital fala em <b>noções</b>: domine a tabela dos três regulamentos e a dupla Reino Unido e Austrália.'}
+}
 T['7']={'titulo':'Monitoramento e avaliação de políticas digitais','min':6,
 'essencia':['<b>Monitorar</b> é acompanhar <b>durante</b>. <b>Avaliar</b> é <b>julgar</b> mérito e efeito.','Cadeia: <b>insumo → atividade → produto → resultado → impacto</b>.','Número de <i>downloads</i> é <b>produto</b>, e não impacto.','Avaliação de impacto exige <b>contrafactual</b>.'],
 'secoes':[
@@ -74,7 +74,7 @@ T['7']={'titulo':'Monitoramento e avaliação de políticas digitais','min':6,
 ['O monitoramento é atividade pontual, feita ao fim da política.','E','É contínuo, durante a execução.'],
 ['A avaliação formativa tem por finalidade principal aperfeiçoar a política em curso.','C','A somativa julga o resultado final.'],
 ['A média nacional basta para verificar se a política digital reduziu desigualdades.','E','É preciso desagregar por grupo e território.']],
-'questoes':'Caderno de <b>avaliação de políticas públicas</b> do TEC. Faça 25. Depois, siga para Metodologia, tópico 5, que aprofunda a avaliação de impacto.'}
+}
 F={
 '3':{'ok':'Decreto nº 4.829/2003, no Planalto; Marco Civil, no texto do app.','conferir':['<b>Conceito de governança, camadas e atores globais</b>: de memória.','<b>NIC.br, CERT.br, Cetic.br e NETmundial</b>: de memória.'],'fora':['Os dez princípios do CGI.br, um a um.','Mudanças recentes na governança global, no âmbito da ONU.'],'secoes':['Conceito e modelos','Camadas','Atores globais','CGI.br']},
 '4':{'ok':'LGPD e Lei nº 15.211/2025, no texto do app; situação do PL nº 2.338/2023 em 16/12/2026 (notícia especializada).','conferir':['<b>Conteúdo do PL de IA</b>: li resumo, e não o texto. <b>Confira a votação antes da prova.</b>','<b>Veto à revisão por pessoa</b>: de memória.'],'fora':['Plano Brasileiro de Inteligência Artificial.','Instâncias e comitês do Decreto nº 12.880/2026.'],'secoes':['Inteligência artificial']},
@@ -99,7 +99,7 @@ T['1']={'titulo':'Políticas públicas: conceitos, ciclo, atores e instrumentos'
 ['Na prática, as fases do ciclo de políticas públicas ocorrem sempre em ordem linear.','E','O ciclo é modelo de análise; as fases se sobrepõem.'],
 ['A avaliação de políticas públicas só pode ser feita após a conclusão da implementação.','E','Existe avaliação ex ante, durante e ex post.'],
 ['Os agentes que atendem diretamente o cidadão não têm discricionariedade na implementação.','E','A burocracia de nível de rua decide no caso concreto.']],
-'questoes':'Caderno <b>PP 1</b>. Faça 30 e anote os autores que mais aparecem: a banca cobra o <b>nome ligado à ideia</b>.'}
+}
 F['1']={'ok':'nada ainda, porque o tópico não tem lei. O apoio é a teoria clássica.','conferir':['<b>Todo o tópico</b> é teoria clássica (Dye, Lowi, Kingdon, Simon, Lindblom, Lipsky), escrita de memória: não há lei para conferir.','<b>Exemplos</b>: criados por mim.'],'fora':['Avaliação de impacto e indicadores em detalhe.','Federalismo e coordenação de políticas.',SEM_AMOSTRA],'secoes':['Conceitos que a banca','Tipos de política','O ciclo','Como um tema','Modelos de decisão','Implementação e atores','Instrumentos']}
 T['2']={'titulo':'Governo digital (Lei nº 14.129/2021)','min':10,
 'essencia':['Objetivo: <b>eficiência</b>, com desburocratização, inovação, transformação digital e participação.','Vale para a União; Estados e Municípios precisam <b>adotar</b> a lei por ato próprio.','Digital é a regra, mas o <b>atendimento presencial permanece</b>.','<b>CPF ou CNPJ</b> basta como número de identificação nos cadastros de serviços.'],
@@ -118,5 +118,5 @@ T['2']={'titulo':'Governo digital (Lei nº 14.129/2021)','min':10,
 ['O usuário pode, a qualquer momento e sem fundamentação, deixar de receber intimações eletrônicas.','C','Art. 42, § 2º.'],
 ['A existência de inconsistências autoriza o órgão a negar a abertura da base de dados.','E','Inconsistência não impede o atendimento do pedido.'],
 ['Estatal que não presta serviço público está sujeita à Lei do Governo Digital.','E','O art. 2º, § 1º, a exclui.']],
-'questoes':'Caderno <b>PP 2</b>. Faça 30. Atenção aos verbos: “poderá” (laboratórios, base nacional) e “deverá” (gestão de riscos).'}
+}
 F['2']={'ok':'Lei nº 14.129/2021, no texto do app, conferido com o Planalto em 22/12/2026; Decreto nº 13.201/2026, no Planalto.','conferir':[],'fora':['Estratégia Federal de Governo Digital e assinaturas eletrônicas (Lei nº 14.063/2020).','Demais regras do Decreto nº 13.201/2026, que o edital não cita.',SEM_AMOSTRA],'secoes':[]}

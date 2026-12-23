@@ -12,7 +12,7 @@ T['1']={'titulo':'Conceito, fontes e regime jurídico administrativo','min':5,
 ['A exigência de concurso público é decorrência da indisponibilidade do interesse público.','C','É uma sujeição imposta ao administrador.'],
 ['A supremacia do interesse público está expressa no art. 37, caput, da Constituição.','E','É princípio implícito.'],
 ['O costume administrativo pode prevalecer sobre a lei quando for reiterado.','E','O costume não pode contrariar a lei.']],
-'questoes':'Caderno <b>ADM 1 e 5 - Regime jurídico-administrativo e princípios</b> (762 questões). Agora, faça 15 sobre conceito, sentidos, fontes e regime. As de princípios ficam para o tópico 5.'}
+}
 T['5']={'titulo':'Princípios expressos e implícitos','min':6,
 'essencia':['Expressos na Constituição: <b>LIMPE</b>, para toda a Administração <b>direta e indireta</b>, de todos os Poderes.','A <b>eficiência</b> entrou pela Emenda Constitucional nº 19/1998.','A Lei nº 9.784/1999 traz <b>onze</b> princípios expressos para o processo federal.','Não há hierarquia entre princípios: o conflito se resolve por <b>ponderação</b>.'],
 'secoes':[
@@ -27,7 +27,7 @@ T['5']={'titulo':'Princípios expressos e implícitos','min':6,
 ['A autotutela permite que a Administração anule os próprios atos ilegais sem provocação.','C','Ela pode agir de ofício, respeitados contraditório e ampla defesa quando houver interesse atingido.'],
 ['O princípio da eficiência autoriza o administrador a afastar exigência legal que atrase o resultado.','E','A eficiência atua dentro da legalidade.'],
 ['No processo administrativo federal, nova interpretação da norma pode ser aplicada retroativamente se for mais benéfica ao interesse público.','E','A lei veda a aplicação retroativa de nova interpretação.']],
-'questoes':'Volte ao caderno <b>ADM 1 e 5</b> e faça 30 questões de princípios, em blocos de 10. Se errar uma por causa de “expresso × implícito”, anote na teoria.'}
+}
 T['2']={'titulo':'Ato administrativo','min':9,
 'essencia':['Elementos: <b>competência, finalidade, forma, motivo e objeto</b> (CO-FI-FO-MO-OB).','Atributos: <b>presunção de legitimidade, autoexecutoriedade, tipicidade e imperatividade</b> (PATI).','<b>Anula-se</b> o ilegal, com efeito retroativo; <b>revoga-se</b> o válido e inconveniente, dali em diante.','Convalidam-se vícios <b>sanáveis</b>, em regra de <b>competência</b> e de <b>forma</b>. Prazo para anular ato favorável: <b>5 anos</b>.'],
 'secoes':[
@@ -45,7 +45,7 @@ T['2']={'titulo':'Ato administrativo','min':9,
 ['A imperatividade é atributo presente em todos os atos administrativos.','E','Atos negociais e enunciativos não se impõem.'],
 ['A extinção da licença porque o particular descumpriu suas condições denomina-se cassação.','C','Na caducidade, a causa seria uma lei nova.'],
 ['O ato editado por órgão colegiado é classificado como complexo.','E','É simples: há vontade de um único órgão.']],
-'questoes':'Caderno <b>ADM 2 - Ato administrativo</b> (1.729 questões). Faça 40, em blocos: elementos e atributos (15), extinção e convalidação (15), classificação e espécies (10). É dos assuntos mais cobrados da matéria.'}
+}
 F={
 '1':{'ok':'lei como fonte primária e demais fontes como secundárias (comentário de professor do TEC).',
  'conferir':['<b>Sentidos da Administração, os dois pilares e a relação com o regime privado</b>: doutrina clássica, escrita de memória.','<b>Interesse primário e secundário</b>: também de memória.'],
@@ -72,7 +72,7 @@ T['3']={'titulo':'Agentes públicos e Lei nº 8.112/1990','min':10,
 ['A absolvição criminal por insuficiência de provas afasta a responsabilidade administrativa do servidor.','E','Só a que nega o fato ou a autoria afasta.'],
 ['As funções de confiança podem ser exercidas por pessoas sem vínculo com a Administração.','E','São exclusivas de servidores ocupantes de cargo efetivo.'],
 ['O julgamento do processo disciplinar fora do prazo legal acarreta sua nulidade.','E','A lei diz expressamente que não implica nulidade.']],
-'questoes':'Caderno de <b>agentes públicos</b> do TEC. Faça 40, em três blocos: provimento e vacância; Constituição; penalidades e PAD. Escreva os “RE” de memória antes de começar.'}
+}
 T['4']={'titulo':'Poderes administrativos','min':6,
 'essencia':['Poderes são <b>instrumentais</b>: poder-<b>dever</b>, irrenunciável e limitado pela lei.','<b>Hierárquico</b> organiza; <b>disciplinar</b> pune quem tem vínculo; <b>regulamentar</b> detalha a lei; <b>polícia</b> limita o particular.','Abuso de poder = <b>excesso</b> (competência) ou <b>desvio</b> (finalidade).'],
 'secoes':[
@@ -87,7 +87,7 @@ T['4']={'titulo':'Poderes administrativos','min':6,
 ['Decreto autônomo pode criar órgão público, desde que não haja aumento de despesa.','E','A Constituição veda criar ou extinguir órgão por decreto.'],
 ['É absolutamente vedada a delegação da sanção de polícia a entidade de direito privado.','E','O STF admite para estatal que atenda aos requisitos do Tema 532.'],
 ['O excesso de poder é vício relacionado à finalidade do ato.','E','É vício de competência. O de finalidade é o desvio.']],
-'questoes':'Caderno de <b>poderes administrativos</b> do TEC. Faça 30. Antes de responder, pergunte: existe vínculo especial com a Administração? Isso resolve metade das questões.'}
+}
 T['6']={'titulo':'Organização administrativa','min':6,
 'essencia':['<b>Desconcentração</b> cria <b>órgãos</b> (mesma pessoa jurídica). <b>Descentralização</b> envolve <b>outra pessoa</b>.','Órgão <b>não tem</b> personalidade jurídica; entidade <b>tem</b>.','Autarquia é <b>criada</b> por lei; as demais têm a criação <b>autorizada</b> por lei.','Entre direta e indireta há <b>vinculação</b> (tutela), e não hierarquia.'],
 'secoes':[
@@ -101,7 +101,7 @@ T['6']={'titulo':'Organização administrativa','min':6,
 ['A sociedade de economia mista pode adotar qualquer forma societária admitida em direito.','E','Deve ser sociedade anônima. A liberdade de forma é da empresa pública.'],
 ['Há subordinação hierárquica entre o ministério e a autarquia a ele vinculada.','E','Há tutela, ou supervisão, nos limites da lei.'],
 ['A demissão de empregado concursado de sociedade de economia mista exige motivação formal.','C','Tema 1.022 do STF. Não é preciso haver justa causa.']],
-'questoes':'Caderno de <b>organização administrativa</b> do TEC. Faça 35: dez de concentração × centralização e vinte e cinco comparando entidades. Refaça a tabela de cabeça ao terminar.'}
+}
 T['7']={'titulo':'Controle da Administração e improbidade','min':10,
 'essencia':['Controle <b>administrativo</b>: legalidade <b>e</b> mérito. <b>Judicial</b>: legalidade, só se <b>provocado</b>.','TCU <b>julga</b> as contas dos administradores e só <b>aprecia</b> as do Presidente.','Improbidade exige <b>dolo</b>. Culpa não basta.','O STF mudou pontos da lei em <b>1º/7/2026</b>: o texto da lei, sozinho, engana.'],
 'secoes':[
@@ -117,7 +117,7 @@ T['7']={'titulo':'Controle da Administração e improbidade','min':10,
 ['O ato de improbidade que atenta contra os princípios sujeita o agente à suspensão dos direitos políticos.','E','No art. 11, restam multa e proibição de contratar.'],
 ['O herdeiro responde pela reparação do dano até o limite do valor da herança.','C','Não sofre as demais sanções.'],
 ['O Judiciário pode revogar, por inconveniência, ato administrativo do Poder Executivo.','E','Só examina legalidade. A revogação cabe a quem praticou o ato.']],
-'questoes':'Caderno de <b>controle e improbidade</b> do TEC. Faça 40, metade para cada tema. <b>Desconfie do gabarito antigo</b>: questões de improbidade anteriores a 2021 podem estar superadas, e as anteriores a julho de 2026 não trazem a decisão do STF.'}
+}
 T['8']={'titulo':'Processo administrativo (Lei nº 9.784/1999)','min':8,
 'essencia':['Vale para a Administração <b>federal</b> direta e indireta, e para Legislativo e Judiciário na função administrativa.','Processo pode começar <b>de ofício</b> ou a pedido. Advogado é <b>facultativo</b>.','Decidir: <b>30 + 30 dias</b>. Recorrer: <b>10 dias</b>. Reconsiderar: <b>5 dias</b>.','Recurso: até <b>3 instâncias</b>, em regra <b>sem efeito suspensivo</b>.'],
 'secoes':[
@@ -132,7 +132,7 @@ T['8']={'titulo':'Processo administrativo (Lei nº 9.784/1999)','min':8,
 ['O recurso administrativo tem, em regra, efeito suspensivo.','E','Em regra, não tem. Pode ser concedido se houver justo receio de prejuízo.'],
 ['A decisão coordenada pode ser usada em processos de licitação.','E','A lei exclui licitação, poder sancionador e Poderes distintos.'],
 ['A amizade íntima entre a autoridade e o interessado é causa de impedimento.','E','É causa de suspeição.']],
-'questoes':'Caderno da <b>Lei nº 9.784</b> no TEC. Faça 40 em dois dias. Copie a tabela de prazos de memória antes do segundo bloco.'}
+}
 T['9']={'titulo':'Competência administrativa: delegação e avocação','min':4,
 'essencia':['Competência é <b>irrenunciável</b>, mas pode ser <b>delegada</b> ou <b>avocada</b> nos casos da lei.','<b>Delegar</b>: não exige hierarquia. <b>Avocar</b>: só de órgão <b>hierarquicamente inferior</b>, em caráter excepcional.','Não se delega <b>CE-NO-RA</b>: competência <b>e</b>xclusiva, atos <b>no</b>rmativos, <b>r</b>ecursos <b>a</b>dministrativos.'],
 'secoes':[
@@ -145,7 +145,7 @@ T['9']={'titulo':'Competência administrativa: delegação e avocação','min':4
 ['A decisão adotada por delegação considera-se editada pelo delegado.','C','Art. 14, § 3º.'],
 ['A avocação é medida de caráter excepcional e temporário.','C','Exige motivo relevante e justificado, e órgão inferior.'],
 ['O servidor pode renunciar à competência que a lei lhe atribui.','E','A competência é irrenunciável.']],
-'questoes':'Assunto curto: junte com o tópico 8. Faça 15 questões do caderno e encerre no mesmo dia.'}
+}
 T['10']={'titulo':'Lei de Acesso à Informação e seus decretos','min':9,
 'essencia':['Publicidade é a <b>regra</b>; sigilo, a <b>exceção</b>.','Resposta: <b>imediata</b> ou em <b>20 dias</b>, + <b>10</b> com justificativa. <b>Não se exige motivo</b>.','Sigilo: ultrassecreta <b>25</b>, secreta <b>15</b>, reservada <b>5</b> anos. Pessoal: até <b>100</b>.','Recurso em <b>10 dias</b>: chefe superior → autoridade máxima → <b>CGU</b> → <b>CMRI</b>.'],
 'secoes':[
@@ -161,7 +161,7 @@ T['10']={'titulo':'Lei de Acesso à Informação e seus decretos','min':9,
 ['Informações pessoais relativas à intimidade têm acesso restrito mesmo sem classificação de sigilo.','C','A restrição decorre da lei, por até 100 anos.'],
 ['Negado o acesso pela CGU, cabe recurso à Comissão Mista de Reavaliação de Informações.','C','É a última instância administrativa federal.'],
 ['A LAI alcança somente o Poder Executivo.','E','Alcança todos os Poderes, entes e a administração indireta.']],
-'questoes':'Caderno <b>ADM 10 - LAI</b> (505 questões). Faça 40: pedido e prazos (15), classificação (15), informação pessoal e recursos (10). Este tópico conversa com <b>Proteção de Dados</b>, então vale por dois.'}
+}
 T['11']={'titulo':'Dirigentes das agências (Lei nº 9.986/2000)','min':6,
 'essencia':['Presidente da República <b>indica e nomeia</b>; Senado <b>aprova</b>.','Mandato de <b>5 anos</b>, <b>sem recondução</b>, em regra, e <b>não coincidente</b>.','Quarentena de <b>6 meses</b>, com remuneração compensatória.','Perda do mandato só por <b>renúncia, condenação ou violação das vedações</b>.'],
 'secoes':[
@@ -176,7 +176,7 @@ T['11']={'titulo':'Dirigentes das agências (Lei nº 9.986/2000)','min':6,
 ['O dirigente pode exercer o magistério, se houver compatibilidade de horários.','C','É a exceção prevista no art. 8º-B.'],
 ['Durante a quarentena, o ex-dirigente não recebe remuneração.','E','Recebe remuneração compensatória equivalente à do cargo.'],
 ['É vedada a indicação de ministro de Estado para diretoria de agência, salvo se estiver licenciado.','E','A vedação vale ainda que licenciado.']],
-'questoes':'Caderno <b>ADM 11 - Lei 9.986</b> (21 questões): faça <b>todas</b> no mesmo dia em que ler. Depois, compare com o mandato do <b>ouvidor</b>, que é de 3 anos (Regulação, tópicos 2 e 5).'}
+}
 F.update({
 '3':{'ok':'artigos da Constituição e da Lei nº 8.112/1990 citados, no texto do app.',
  'conferir':['<b>Espécies de agentes públicos</b>: doutrina, escrita de memória.','<b>Estágio probatório de 3 anos</b>: entendimento da jurisprudência, de memória; o app indica o prazo de 3 anos só para a estabilidade.'],

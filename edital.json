@@ -318,7 +318,7 @@
 "lb": "Lei 13.848, Agenda Regulatória"
 }
 ],
-"tec": 112155095,
+"tec": 112155045,
 "est": [
 {
 "c": "REG",
@@ -344,7 +344,6 @@
 "n": "7",
 "x": "Monitoramento e revisões da Agenda Regulatória.",
 "leis": [],
-"tec": 112155095,
 "est": [
 {
 "c": "PACOTE",
@@ -847,7 +846,6 @@
 }
 ],
 "sub": 1,
-"tec": 112156249,
 "est": [
 {
 "c": "PD",
@@ -1499,7 +1497,6 @@
 }
 ],
 "sub": 1,
-"tec": 112156122,
 "est": [
 {
 "c": "PD",

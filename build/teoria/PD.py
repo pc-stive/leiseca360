@@ -12,7 +12,7 @@ T['2.8']={'titulo':'Encarregado: Resolução CD/ANPD nº 18/2024','min':7,
 ['O exercício da função de encarregado depende de certificação em proteção de dados.','E','O regulamento dispensa certificação e formação específica.'],
 ['O encarregado responde perante a ANPD pela conformidade do tratamento realizado pelo controlador.','E','A responsabilidade é do agente de tratamento.'],
 ['O encarregado pode atuar para mais de um agente de tratamento, se inexistir conflito de interesse.','C','Também precisa atender plenamente às atribuições de cada um.']],
-'questoes':'O caderno <b>PD 2.7 e 2.8</b> junta LGPD e resolução e tem só 10 questões: faça <b>todas</b>. Se a questão for anterior a julho de 2024, confira se a resposta não mudou com o regulamento.'}
+}
 T['4.1']={'titulo':'ANPD e Marco Civil: competências, mulheres e plataformas','min':7,
 'essencia':['O Decreto nº 12.975/2026 incluiu a <b>ANPD</b> na fiscalização do Marco Civil.','<b>Anatel</b>: rede. <b>Senacon</b>: consumidor. <b>Cade</b>: concorrência. <b>ANPD</b>: deveres das aplicações e dados.','O Decreto nº 12.976/2026 protege <b>mulheres</b>: conteúdo íntimo sai em até <b>2 horas</b>.','A ANPD avalia o <b>sistema</b>, e não postagens isoladas.'],
 'secoes':[
@@ -26,7 +26,7 @@ T['4.1']={'titulo':'ANPD e Marco Civil: competências, mulheres e plataformas','
 ['Conteúdo íntimo não autorizado deve ser indisponibilizado em até duas horas da notificação.','C','Decreto nº 12.976/2026, art. 7º, § 1º.'],
 ['Imagem íntima criada por IA não se enquadra no conceito de conteúdo íntimo, por não ser real.','E','O conceito inclui conteúdo produzido ou manipulado por IA.'],
 ['A redução do alcance de ataques coordenados contra mulheres depende de denúncia da vítima.','E','O provedor deve agir de ofício ao identificar os indícios.']],
-'questoes':'O caderno <b>PD 4</b> traz sobretudo o Marco Civil. Sobre os decretos de 2026 há pouca questão: refaça os itens acima amanhã e leia os dois textos no app.'}
+}
 T['4.3']={'titulo':'Deveres dos provedores: transparência, denúncia e risco sistêmico','min':8,
 'essencia':['Provedor de aplicações precisa de <b>sede e representante legal</b> no País e <b>canal de denúncia</b> permanente.','<b>Dever de cuidado</b>: responde por <b>falha sistêmica</b> em uma lista de crimes graves.','Post isolado <b>não</b> é, sozinho, falha sistêmica.','E-mail, mensagem privada e reunião fechada ficam <b>fora</b> desses deveres.'],
 'secoes':[
@@ -42,7 +42,7 @@ T['4.3']={'titulo':'Deveres dos provedores: transparência, denúncia e risco si
 ['O dever de cuidado alcança o conteúdo de mensagens privadas trocadas entre usuários.','E','A comunicação interpessoal é protegida pelo sigilo e está excluída.'],
 ['As informações sobre anúncios devem ser guardadas por um ano após o fim da veiculação.','C','Decreto nº 8.771/2016, art. 16-M.'],
 ['Segundo o STF, a responsabilidade dos provedores por conteúdo de terceiros é objetiva.','E','O Tribunal afastou a responsabilidade objetiva.']],
-'questoes':'Caderno <b>PD 4</b>. <b>Cuidado com o gabarito:</b> questões anteriores a junho de 2025 tratam a ordem judicial do art. 19 como regra geral, o que o STF mudou.'}
+}
 T['5.2']={'titulo':'Atuação regulatória e fiscalizatória da ANPD','min':8,
 'essencia':['A ANPD atua em <b>três frentes</b>: dados pessoais, crianças e adolescentes, plataformas.','Regula com <b>consulta, audiência e AIR</b>. Fiscaliza de forma <b>responsiva</b>.','Multa na LGPD: até <b>2%</b>. No ECA Digital e no Marco Civil: até <b>10%</b>.','No ECA Digital, <b>suspensão e proibição</b> cabem ao <b>Judiciário</b>.'],
 'secoes':[
@@ -57,7 +57,7 @@ T['5.2']={'titulo':'Atuação regulatória e fiscalizatória da ANPD','min':8,
 ['Os regulamentos da ANPD devem ser precedidos de consulta e audiência públicas e de análise de impacto regulatório.','C','LGPD, art. 55-J, § 2º.'],
 ['O titular pode peticionar à ANPD sem ter procurado antes o controlador.','E','Deve comprovar a reclamação não solucionada no prazo.'],
 ['O limite percentual da multa é o mesmo na LGPD e no ECA Digital.','E','São 2% na LGPD e 10% no ECA Digital, com teto de R$ 50 milhões por infração em ambos.']],
-'questoes':'Caderno <b>PD 5</b> do TEC (15 questões): faça <b>todas</b> e confira o ano: até 2025, a ANPD era “Autoridade” e tinha outra estrutura.'}
+}
 T['5.3']={'titulo':'Regimento Interno da ANPD (Resolução nº 36/2026)','min':9,
 'essencia':['Aprovado em dezembro de 2026, entra em vigor em <b>2/1/2027</b>.','<b>Conselho Diretor</b>: 5 diretores, órgão <b>máximo</b>. <b>CNPD</b>: órgão <b>consultivo</b>.','Fiscalização decide em <b>1ª instância</b>; Conselho, em <b>última</b>.','Deliberação por <b>maioria absoluta</b>; empate, <b>voto de qualidade</b> do Diretor-Presidente.'],
 'secoes':[
@@ -73,7 +73,7 @@ T['5.3']={'titulo':'Regimento Interno da ANPD (Resolução nº 36/2026)','min':9
 ['O Circuito Deliberativo é realizado de forma eletrônica e assíncrona.','C','O prazo vai de sete a trinta dias.'],
 ['O enunciado da ANPD tem caráter apenas orientativo, sem vincular os agentes regulados.','E','Vincula a ANPD e os regulados na esfera administrativa.'],
 ['O Diretor-Presidente participa do sorteio de relatoria em igualdade com os demais diretores.','E','Em regra, ele é excluído da distribuição.']],
-'questoes':'O regimento é de dezembro de 2026: <b>ainda não há questões</b>. Refaça estes itens em dias alternados e leia no app os arts. 3º, 7º, 24, 25, 33 e 75.'}
+}
 F={
 '2.8':{'ok':'Resolução CD/ANPD nº 18/2024, no texto do app, artigo por artigo.','conferir':['<b>Exemplo de conflito de interesse</b>: criado por mim.'],'fora':['O art. 41 da LGPD, que fica no tópico 2.7.','Regras completas para agentes de pequeno porte (Resolução nº 2/2022).'],'secoes':['Conflito de interesse']},
 '4.1':{'ok':'Decreto nº 8.771/2016, já com o Decreto nº 12.975/2026, Decreto nº 12.976/2026 e Marco Civil, no texto do app.','conferir':[],'fora':['A responsabilidade civil dos provedores (tópicos 4.2 e 4.3).','Projetos de lei sobre mercados digitais.'],'secoes':[]},
@@ -94,7 +94,7 @@ T['1.1']={'titulo':'Privacidade e proteção de dados: a diferença','min':4,
 ['A autodeterminação informativa é um dos fundamentos da LGPD.','C','Art. 2º, II.'],
 ['O desenvolvimento econômico e a inovação são estranhos aos fundamentos da LGPD.','E','Estão no art. 2º, V.'],
 ['Dado pessoal de acesso público pode ser tratado livremente, para qualquer fim.','E','Devem ser considerados a finalidade, a boa-fé e o interesse público da divulgação.']],
-'questoes':'Caderno <b>PD 1</b>. É curto: faça todas, junto com o tópico 1.2.'}
+}
 F['1.1']={'ok':LEI,'conferir':['<b>Histórico</b> (Warren e Brandeis, tribunal alemão) e o quadro comparativo: doutrina, escrita de memória.'],'fora':['Teorias sobre esferas da privacidade.',SEM_AMOSTRA],'secoes':['Lado a lado','Evolução']}
 T['1.2']={'titulo':'Proteção de dados como direito fundamental','min':4,
 'essencia':['Está no <b>art. 5º, LXXIX</b>, pela <b>EC nº 115/2022</b>.','União <b>organiza e fiscaliza</b> (art. 21) e <b>legisla privativamente</b> (art. 22).','O STF já reconhecia o direito <b>antes</b> da emenda.','É direito <b>autônomo</b>, e não absoluto.'],
@@ -108,7 +108,7 @@ T['1.2']={'titulo':'Proteção de dados como direito fundamental','min':4,
 ['Compete concorrentemente à União e aos Estados legislar sobre proteção e tratamento de dados pessoais.','E','A competência é privativa da União.'],
 ['O direito fundamental à proteção de dados abrange também os meios não digitais.','C','O texto diz “inclusive nos meios digitais”.'],
 ['O STF proibiu o compartilhamento de dados pessoais entre órgãos públicos.','E','Permitiu, com condições.']],
-'questoes':'Caderno <b>PD 1</b>, junto com o 1.1. Decore o trio: <b>5º, LXXIX; 21, XXVI; 22, XXX</b>.'}
+}
 F['1.2']={'ok':'Constituição e LGPD, no texto do app, conferido com o Planalto em 22/12/2026.','conferir':['<b>Decisões do STF</b>: lidas em resumos, e não nos acórdãos.','<b>Exemplo da remuneração</b>: resumo meu.'],'fora':['Eficácia dos direitos fundamentais entre particulares.',SEM_AMOSTRA],'secoes':['O que decidiu','Colisão']}
 T['2.1']={'titulo':'LGPD: âmbito de aplicação e exceções','min':6,
 'essencia':['Vale para pessoa <b>natural ou jurídica</b>, pública ou privada, em <b>qualquer meio</b>.','Não importa a <b>sede</b> da empresa nem onde os dados estão.','Protege dado de <b>pessoa natural</b>, não de empresa.','Pessoa natural, fim <b>particular e não econômico</b>: LGPD <b>não</b> se aplica.'],
@@ -123,7 +123,7 @@ T['2.1']={'titulo':'LGPD: âmbito de aplicação e exceções','min':6,
 ['A LGPD protege os dados cadastrais de pessoas jurídicas.','E','Titular é a pessoa natural.'],
 ['O simples armazenamento de dados pessoais não configura tratamento.','E','Está no rol do art. 5º, X.'],
 ['A LGPD não alcança registros mantidos em papel.','E','Vale para qualquer meio, físico ou digital.']],
-'questoes':'Caderno <b>PD 2.1 a 2.3</b>. Faça 40, e para cada erro volte ao inciso do art. 4º.'}
+}
 F['2.1']={'ok':LEI,'conferir':['<b>Exemplos</b>: criados por mim.'],'fora':['Conceitos do art. 5º que ficam nos tópicos 2.2, 2.6 e 2.10.',SEM_AMOSTRA],'secoes':['Quando a LGPD']}
 T['2.2']={'titulo':'Dados pessoais, sensíveis, anonimizados e pseudonimizados','min':6,
 'essencia':['<b>Pessoal</b>: identifica ou <b>pode</b> identificar.','<b>Sensível</b>: lista <b>fechada</b> do art. 5º, II.','<b>Anonimizado</b> sai da LGPD; <b>pseudonimizado</b> continua nela.','Anonimização que pode ser <b>revertida</b> com esforço razoável não vale.'],
@@ -138,7 +138,7 @@ T['2.2']={'titulo':'Dados pessoais, sensíveis, anonimizados e pseudonimizados',
 ['Dados anonimizados nunca voltam a ser considerados dados pessoais.','E','Voltam se o processo for ou puder ser revertido.'],
 ['Biometria é dado pessoal sensível quando vinculada a uma pessoa natural.','C','Art. 5º, II.'],
 ['Dado pessoal é somente aquele que identifica diretamente a pessoa, como nome e CPF.','E','Basta que a pessoa seja identificável.']],
-'questoes':'Caderno <b>PD 2.1 a 2.3</b>. A banca adora pôr CPF, renda ou conta bancária como dado sensível.'}
+}
 F['2.2']={'ok':LEI,'conferir':['<b>Exemplos</b> da farmácia e da pesquisa: criados por mim.'],'fora':['Técnicas de anonimização (generalização, supressão, privacidade diferencial).',SEM_AMOSTRA],'secoes':['A lista','Pseudonimização na prática']}
 T['2.3']={'titulo':'Princípios da LGPD','min':5,
 'essencia':['São <b>10 princípios</b> mais a <b>boa-fé</b>, que está no <i>caput</i>.','Trio mais cobrado: <b>finalidade, adequação, necessidade</b>.','<b>Segurança</b> protege; <b>prevenção</b> evita o dano.','Princípio vale <b>mesmo com</b> base legal ou dado público.'],
@@ -152,7 +152,7 @@ T['2.3']={'titulo':'Princípios da LGPD','min':5,
 ['Dispensado o consentimento, dispensa-se também a observância dos princípios.','E','A dispensa não afasta as demais obrigações.'],
 ['A responsabilização e prestação de contas exige que o agente demonstre a eficácia das medidas adotadas.','C','Art. 6º, X.'],
 ['A transparência obriga o controlador a revelar segredos comerciais ao titular.','E','Os segredos comercial e industrial são resguardados.']],
-'questoes':'Caderno <b>PD 2.1 a 2.3</b>. Treino rápido: cubra a coluna da direita e diga a palavra-chave de cada princípio.'}
+}
 F['2.3']={'ok':LEI,'conferir':['<b>Pares que confundem</b> e o <b>caso da farmácia</b>: explicação minha.'],'fora':[SEM_AMOSTRA],'secoes':['Pares','Aplicação']}
 T['2.4']={'titulo':'Bases legais: quando o tratamento é permitido','min':8,
 'essencia':['Art. 7º: <b>10 bases</b> para dados comuns. Art. 11: as dos <b>sensíveis</b>.','<b>Não há hierarquia</b>: consentimento não é superior às demais.','<b>Legítimo interesse</b> e <b>proteção do crédito</b> não servem para dado sensível.','Consentimento genérico é <b>nulo</b>.'],
@@ -169,7 +169,7 @@ T['2.4']={'titulo':'Bases legais: quando o tratamento é permitido','min':8,
 ['A revogação do consentimento torna ilícitos os tratamentos já realizados.','E','Eles ficam ratificados.'],
 ['O consentimento deve ser sempre fornecido por escrito.','E','Pode ser por outro meio que demonstre a vontade do titular.'],
 ['Operadora de plano de saúde pode usar dados de saúde para selecionar riscos na contratação.','E','Vedação do art. 11, § 5º.']],
-'questoes':'Caderno <b>PD 2.4</b>. É dos mais cobrados: faça 50 e monte de memória a tabela das bases.'}
+}
 F['2.4']={'ok':LEI,'conferir':['<b>Falta de hierarquia entre as bases</b>: entendimento da doutrina e da ANPD; a lei não diz com essas palavras.'],'fora':['Teste de proporcionalidade do legítimo interesse, no guia da ANPD.','Dados de crianças (tópico 3.4).',SEM_AMOSTRA],'secoes':['As bases']}
 T['2.5']={'titulo':'Direitos dos titulares','min':6,
 'essencia':['Pedido ao <b>controlador</b>, a qualquer momento e <b>sem custo</b>.','Acesso simplificado: <b>imediato</b>. Declaração completa: até <b>15 dias</b>.','Decisão <b>só</b> automatizada: direito de pedir <b>revisão</b>.','À ANPD, só <b>depois</b> de reclamar ao controlador.'],
@@ -184,7 +184,7 @@ T['2.5']={'titulo':'Direitos dos titulares','min':6,
 ['A portabilidade abrange os dados já anonimizados pelo controlador.','E','O art. 18, § 7º, os exclui.'],
 ['O controlador pode cobrar pelo atendimento do requerimento do titular.','E','É sem custos.'],
 ['O titular pode peticionar contra o controlador perante a ANPD e os órgãos de defesa do consumidor.','C','Art. 18, §§ 1º e 8º.']],
-'questoes':'Caderno <b>PD 2.5</b>. Faça 40. Atenção ao par <b>imediato × 15 dias</b> e à palavra <b>unicamente</b>.'}
+}
 F['2.5']={'ok':LEI,'conferir':['<b>Veto à revisão humana</b>: o texto vigente não a prevê; o histórico do veto foi escrito de memória.'],'fora':['Regulamento da ANPD sobre direitos dos titulares, se editado antes da prova.',SEM_AMOSTRA],'secoes':['Decisão automatizada']}
 T['2.6']={'titulo':'Agentes de tratamento e responsabilidade','min':7,
 'essencia':['<b>Controlador decide</b>. <b>Operador executa</b> em nome dele.','Encarregado <b>não</b> é agente de tratamento.','Operador responde <b>solidariamente</b> se descumprir a lei ou as instruções lícitas.','Três excludentes no <b>art. 43</b>, com prova pelo <b>agente</b>.'],
@@ -200,7 +200,7 @@ T['2.6']={'titulo':'Agentes de tratamento e responsabilidade','min':7,
 ['Apenas o controlador deve manter registro das operações de tratamento.','E','O dever é dos dois.'],
 ['A culpa concorrente do titular exclui a responsabilidade do agente de tratamento.','E','Só a culpa exclusiva do titular ou de terceiro.'],
 ['A inversão do ônus da prova em favor do titular é automática.','E','O juiz poderá inverter, conforme o caso.']],
-'questoes':'Caderno <b>PD 2.6</b>. Faça 40. Marque sempre <b>quem decide</b> no enunciado: é o controlador.'}
+}
 F['2.6']={'ok':LEI,'conferir':['<b>Empregado não é operador</b>: orientação de guia da ANPD, escrita de memória.','<b>Decisão do STJ</b>: lida em resumo.'],'fora':['Debate sobre responsabilidade objetiva ou subjetiva na LGPD.','Controladoria conjunta e suboperador.',SEM_AMOSTRA],'secoes':['Quem é quem','Tratamento irregular']}
 T['2.7']={'titulo':'Encarregado na LGPD','min':3,
 'essencia':['O <b>controlador</b> deve indicar encarregado.','É <b>canal</b> entre controlador, titulares e ANPD.','Identidade e contato são <b>públicos</b>.','A ANPD pode <b>dispensar</b> a indicação conforme porte e volume.'],
@@ -213,7 +213,7 @@ T['2.7']={'titulo':'Encarregado na LGPD','min':3,
 ['A ANPD pode estabelecer hipóteses de dispensa da indicação de encarregado.','C','Art. 41, § 3º.'],
 ['A LGPD exige que o encarregado seja pessoa natural do quadro do controlador.','E','Não há essa exigência.'],
 ['Orientar os contratados da entidade sobre proteção de dados é atividade do encarregado.','C','Art. 41, § 2º, III.']],
-'questoes':'Caderno <b>PD 2.7 e 2.8</b>: são poucas questões, faça depois de ler também a teoria 2.8.'}
+}
 F['2.7']={'ok':'LGPD e Resolução CD/ANPD nº 18/2024, no texto do app.','conferir':[],'fora':['Detalhes da Resolução nº 18/2024, que estão no tópico 2.8.',SEM_AMOSTRA],'secoes':[]}
 T['2.9']={'titulo':'Segurança, boas práticas e incidentes','min':7,
 'essencia':['Segurança desde a <b>concepção</b> até depois do <b>término</b> do tratamento.','Só se comunica incidente com <b>risco ou dano relevante</b>.','Prazo da ANPD: <b>3 dias úteis</b>, a ela <b>e</b> aos titulares.','<b>Todo</b> incidente é registrado, por no mínimo <b>5 anos</b>.'],
@@ -229,7 +229,7 @@ T['2.9']={'titulo':'Segurança, boas práticas e incidentes','min':7,
 ['A LGPD fixa em três dias úteis o prazo de comunicação do incidente.','E','A lei fala em prazo razoável; os três dias úteis estão na resolução.'],
 ['O dever de garantir a segurança cessa com o término do tratamento.','E','Permanece mesmo após o término.'],
 ['A comunicação à ANPD dispensa a comunicação aos titulares.','E','O controlador comunica aos dois.']],
-'questoes':'Caderno <b>PD 2.9</b>. Atenção ao ano: antes de abril de 2024, o prazo era só orientação da ANPD.'}
+}
 F['2.9']={'ok':'LGPD, conferida com o Planalto em 22/12/2026; Resolução CD/ANPD nº 15/2024 (arts. 5º, 6º, 9º e 10), no texto já extraído para o app.','conferir':[],'fora':['A Resolução nº 15/2024 não está no edital nem no catálogo do app: usei só os prazos.','Tipos de ataque e controles técnicos.',SEM_AMOSTRA],'secoes':[]}
 T['2.10']={'titulo':'Transferência internacional de dados','min':5,
 'essencia':['Só é permitida nas hipóteses do <b>art. 33</b>.','Três caminhos: país <b>adequado</b>, <b>garantias</b> do controlador, <b>situações específicas</b>.','Quem avalia o país é a <b>ANPD</b>.','Desde 2026, a <b>União Europeia</b> é reconhecida como adequada.'],
@@ -243,7 +243,7 @@ T['2.10']={'titulo':'Transferência internacional de dados','min':5,
 ['O nível de proteção do país estrangeiro é avaliado pela ANPD.','C','Art. 34.'],
 ['O legítimo interesse do controlador autoriza, por si só, a transferência internacional.','E','Não consta do art. 33.'],
 ['As normas corporativas globais são forma de o controlador oferecer garantias.','C','Art. 33, II, c.']],
-'questoes':'Caderno <b>PD 2.10</b>. O edital pede <b>noções</b>: domine o art. 33 e siga.'}
+}
 F['2.10']={'ok':'LGPD, conferida com o Planalto em 22/12/2026; Resolução CD/ANPD nº 32/2026, no texto já extraído para o app.','conferir':['<b>Coleta direta × transferência</b>: regra da Resolução nº 19/2024, escrita de memória.'],'fora':['Conteúdo das cláusulas-padrão.',SEM_AMOSTRA],'secoes':['Atualização']}
 T['2.11']={'titulo':'Fiscalização e sanções administrativas','min':6,
 'essencia':['Nove sanções, aplicadas só pela <b>ANPD</b>, após processo com <b>ampla defesa</b>.','Multa: até <b>2%</b> do faturamento no Brasil, teto de <b>R$ 50 milhões por infração</b>.','Órgão público <b>não</b> paga multa.','Suspensão e proibição exigem sanção <b>anterior</b> no mesmo caso.'],
@@ -258,7 +258,7 @@ T['2.11']={'titulo':'Fiscalização e sanções administrativas','min':6,
 ['A publicização da infração pode ser aplicada a órgão público.','C','Só as multas ficam de fora.'],
 ['O produto das multas aplicadas pela ANPD é receita própria da agência.','E','Vai para o Fundo de Defesa de Direitos Difusos.'],
 ['A adoção de política de boas práticas é considerada na definição da sanção.','C','Art. 52, § 1º, IX.']],
-'questoes':'Caderno <b>PD 2.11</b>. Compare com as sanções do ECA Digital na teoria <b>5.2</b>.'}
+}
 F['2.11']={'ok':'LGPD, conferida com o Planalto em 22/12/2026; Resoluções CD/ANPD nº 1/2021 e nº 4/2023, no texto já extraído para o app.','conferir':[],'fora':['Fases do processo sancionador e fórmula da multa: o edital pede só noções.',SEM_AMOSTRA],'secoes':[]}
 T['2.12']={'titulo':'Proteção de dados no setor público','min':7,
 'essencia':['Tratamento para <b>finalidade pública</b>, na execução de competência legal.','Compartilhar entre órgãos: <b>finalidade específica</b>.','Passar a <b>privado</b>: vedado, com <b>quatro exceções</b>.','Estatal em <b>concorrência</b> segue a regra das empresas privadas.'],
@@ -275,7 +275,7 @@ T['2.12']={'titulo':'Proteção de dados no setor público','min':7,
 ['Os serviços notariais estão sujeitos ao regime das empresas privadas.','E','Seguem o regime do poder público.'],
 ['A LGPD impede o fornecimento de documento que contenha dado pessoal.','E','É possível ocultar o dado pessoal e entregar o restante.'],
 ['O tratamento de dados pelo poder público depende, em regra, do consentimento do titular.','E','A base usual é a execução de políticas públicas ou a obrigação legal.']],
-'questoes':'Caderno <b>PD 2.12</b>. Desconfie de questões sobre o Decreto nº 10.046: ele foi revogado em dezembro de 2026.'}
+}
 F['2.12']={'ok':'LGPD, no texto do app, e Decreto nº 13.201/2026, no Planalto, ambos lidos em 22/12/2026.','conferir':['<b>LGPD × LAI</b> e o papel do consentimento no setor público: explicação minha, na linha do guia da ANPD.','<b>Exemplo do banco</b>: criado por mim.'],'fora':['Estrutura de comitês do Decreto nº 13.201/2026.',SEM_AMOSTRA],'secoes':['Condições','Estatais','LGPD × LAI']}
 
 ECA='ECA Digital e Decreto nº 12.880/2026, no texto do app, conferido com o Planalto em 22/12/2026.'
@@ -290,7 +290,7 @@ T['3.1']={'titulo':'Doutrina da proteção integral','min':4,
 ['Para o ECA Digital, adolescente é a pessoa entre 12 e 18 anos de idade.','C','A lei adota o conceito do Estatuto da Criança e do Adolescente.'],
 ['O respeito à autonomia e ao desenvolvimento progressivo é fundamento do ECA Digital.','C','Art. 4º, V.'],
 ['As obrigações dos fornecedores afastam a responsabilidade dos pais.','E','A responsabilidade é compartilhada.']],
-'questoes':'Caderno <b>PD 3</b> (ECA Digital, todas as bancas). Tema novo e com poucas questões: leia toda a sequência 3.1 a 3.12 e depois faça o caderno inteiro.'}
+}
 F['3.1']={'ok':ECA,'conferir':['<b>Quadro da evolução</b> e <b>prioridade absoluta</b>: CF, art. 227, e ECA, escritos de memória, porque não estão no app.'],'fora':['Texto completo do Estatuto da Criança e do Adolescente.',SEM_AMOSTRA],'secoes':['De objeto','Os três']}
 T['3.2']={'titulo':'Princípio do melhor interesse','min':4,
 'essencia':['Na dúvida, vale a solução que <b>mais protege</b> a criança.','A lei diz o que o <b>expressa</b>: privacidade, segurança, saúde, informação, participação, acesso e bem-estar.','Inclui <b>acesso</b> à tecnologia, e não só restrição.','Aparece na LGPD (art. 14) e no ECA Digital (arts. 3º e 5º).'],
@@ -304,7 +304,7 @@ T['3.2']={'titulo':'Princípio do melhor interesse','min':4,
 ['O melhor interesse restringe-se à proteção da integridade física.','E','Inclui saúde mental, privacidade, informação e participação.'],
 ['Na LGPD, o melhor interesse aplica-se somente às crianças, e não aos adolescentes.','E','O art. 14 fala em crianças e adolescentes.'],
 ['Havendo divergência entre sinais de idade, o fornecedor deve adotar a alternativa mais protetiva.','C','Decreto nº 12.880, art. 25, § 4º.']],
-'questoes':'Caderno <b>PD 3</b>, depois de terminar a sequência 3.1 a 3.12.'}
+}
 F['3.2']={'ok':ECA,'conferir':['<b>Três funções</b>: Comentário Geral nº 14 da ONU, escrito de memória.','<b>Caso do aplicativo</b>: criado por mim.'],'fora':[SEM_AMOSTRA],'secoes':['Três funções','Aplicação']}
 T['3.3']={'titulo':'Direitos no ambiente digital','min':4,
 'essencia':['Direito de ser <b>educado, orientado e acompanhado</b> no uso da internet.','Direito a experiências <b>adequadas à idade</b>.','Direito de <b>contestar</b> idade aferida e retirada de conteúdo.','Privacidade <b>por padrão</b>, sem vigilância massiva.'],
@@ -318,7 +318,7 @@ T['3.3']={'titulo':'Direitos no ambiente digital','min':4,
 ['A proteção de crianças autoriza mecanismos de vigilância massiva, desde que previstos em regulamento.','E','A lei os proíbe em qualquer hipótese.'],
 ['O plano trienal é instrumento da Política Nacional instituída pelo Decreto nº 12.880/2026.','C','Art. 6º, I.'],
 ['Os chatbots estão fora do Decreto nº 12.880/2026.','E','O art. 11 trata deles.']],
-'questoes':'Caderno <b>PD 3</b>, depois de terminar a sequência.'}
+}
 F['3.3']={'ok':ECA,'conferir':[],'fora':['Direitos do Estatuto da Criança e do Adolescente fora do ambiente digital.',SEM_AMOSTRA],'secoes':[]}
 T['3.4']={'titulo':'Dados pessoais de crianças e adolescentes','min':6,
 'essencia':['Sempre no <b>melhor interesse</b>.','<b>Criança</b>: consentimento específico e em destaque de <b>um</b> dos pais ou do responsável.','A ANPD admite <b>outras bases legais</b>, se prevalecer o melhor interesse.','Dado colhido para verificar <b>idade</b> só serve para isso.'],
@@ -332,7 +332,7 @@ T['3.4']={'titulo':'Dados pessoais de crianças e adolescentes','min':6,
 ['Segundo a ANPD, o consentimento é a única base legal para tratar dados de crianças.','E','O Enunciado nº 1/2023 admite as bases dos arts. 7º e 11, observado o melhor interesse.'],
 ['É possível coletar dados de criança sem consentimento para contatar os pais, uma única vez e sem armazenamento.','C','Art. 14, § 3º.'],
 ['Dados obtidos na verificação de idade podem ser usados para personalizar anúncios.','E','O uso é exclusivo para verificar a idade.']],
-'questoes':'Cadernos <b>PD 3</b> e <b>PD 2.4</b>. O art. 14 é cobrado desde 2021, então há questões mesmo antes do ECA Digital.'}
+}
 F['3.4']={'ok':'LGPD, ECA Digital e Decreto nº 12.880/2026, no texto do app, conferidos com o Planalto em 22/12/2026.','conferir':['<b>Enunciado CD/ANPD nº 1/2023</b>: escrito de memória; o texto não está no app.','<b>Caso do jogo</b>: criado por mim.'],'fora':['Estudos e guias da ANPD sobre crianças.',SEM_AMOSTRA],'secoes':['Criança × adolescente','Caso prático']}
 T['3.5']={'titulo':'ECA Digital: aplicação e conceitos','min':6,
 'essencia':['Vale para produto <b>direcionado</b> a crianças <b>ou de acesso provável</b> por elas.','Não importa <b>onde</b> o produto foi feito ou de onde é operado.','Loja de aplicativos e <b>sistema operacional</b> também entram.','Está em vigor desde <b>17/3/2026</b>.'],
@@ -346,7 +346,7 @@ T['3.5']={'titulo':'ECA Digital: aplicação e conceitos','min':6,
 ['O perfilamento pressupõe tratamento automatizado de dados.','E','Pode ser automatizado ou não.'],
 ['Item de jogo comprado com conteúdo totalmente conhecido antes da compra não se enquadra no conceito de caixa de recompensa.','C','O conceito exige vantagem aleatória, sem conhecimento prévio.'],
 ['Uma plataforma sediada no exterior está sujeita ao ECA Digital se for de acesso provável por crianças no País.','C','Art. 1º: a localização não importa.']],
-'questoes':'Caderno <b>PD 3</b>. Os conceitos do art. 2º são candidatos fortes a “troca de definição”.'}
+}
 F['3.5']={'ok':ECA,'conferir':['<b>Termos de uso com “proibido para menores”</b>: conclusão minha a partir do art. 1º.'],'fora':[SEM_AMOSTRA],'secoes':['Âmbito']}
 T['3.6']={'titulo':'Deveres de prevenção: padrão protetivo, riscos e uso compulsivo','min':5,
 'essencia':['Proteção <b>desde a concepção</b> e <b>por padrão</b>.','O padrão é o <b>mais protetivo</b>; reduzir exige escolha <b>informada</b>.','Gerenciar <b>riscos</b> à segurança e à saúde é obrigação contínua.','Rolagem infinita, <i>autoplay</i> e notificação em excesso são alvo da norma.'],
@@ -361,7 +361,7 @@ T['3.6']={'titulo':'Deveres de prevenção: padrão protetivo, riscos e uso comp
 ['A configuração mais protetiva não pode ser alterada em nenhuma hipótese.','E','Admite-se escolha informada por opções menos protetivas.'],
 ['A ocultação de pontos naturais de parada é mecanismo de incentivo ao uso excessivo.','C','Decreto nº 12.880, art. 9º.'],
 ['Só há prática manipulativa quando provada a intenção do fornecedor.','E','A norma alcança o objetivo ou o efeito.']],
-'questoes':'Caderno <b>PD 3</b>. Decore os quatro mecanismos do uso compulsivo.'}
+}
 F['3.6']={'ok':ECA,'conferir':['<b>Exemplos</b> (conta privada, rolagem infinita, <i>autoplay</i>): ligação feita por mim com o texto da norma.'],'fora':['Regulamento da ANPD sobre segurança por padrão, se editado antes da prova.',SEM_AMOSTRA],'secoes':['Configuração padrão','Uso compulsivo']}
 T['3.7']={'titulo':'Aferição de idade','min':7,
 'essencia':['<b>Aferição</b> é o gênero; <b>verificação</b> é a espécie de alta confiabilidade.','Conteúdo proibido: verificação <b>a cada acesso</b>, <b>vedada a autodeclaração</b>.','Loja e sistema operacional enviam <b>sinal de idade</b>, gratuito e mínimo.','Documento usado para provar idade <b>não</b> pode ser guardado.'],
@@ -377,7 +377,7 @@ T['3.7']={'titulo':'Aferição de idade','min':7,
 ['O sinal de idade deve conter a data de nascimento do usuário.','E','É vedado enviar a data exata.'],
 ['O fornecedor pode guardar a cópia do documento para futuras auditorias.','E','A eliminação é imediata e irreversível.'],
 ['A falta de resposta dos pais não equivale a autorização para download.','C','Art. 12, § 2º, do ECA Digital.']],
-'questoes':'Caderno <b>PD 3</b>. É o tópico mais detalhado do Decreto: grife a tabela “Impróprio × proibido”.'}
+}
 F['3.7']={'ok':ECA,'conferir':[],'fora':['Normas da ANPD sobre certificação e etapas de implementação, se editadas antes da prova.',SEM_AMOSTRA],'secoes':[]}
 T['3.8']={'titulo':'Supervisão parental','min':5,
 'essencia':['<b>Fornecedor</b> oferece a ferramenta; <b>pais</b> exercem a supervisão.','Padrão no <b>mais alto</b> nível de proteção.','Aviso <b>visível</b> quando o controle está ativo.','Conta de até <b>16 anos</b> fica vinculada à do responsável.'],
@@ -392,7 +392,7 @@ T['3.8']={'titulo':'Supervisão parental','min':5,
 ['As ferramentas devem permitir identificar os adultos com quem a criança se comunica.','C','Art. 18, III.'],
 ['A supervisão parental pode ser exercida de forma oculta, sem aviso.','E','O serviço deve exibir aviso claro e visível.'],
 ['Contas de usuários de até 16 anos devem estar vinculadas à conta de um responsável legal.','C','Art. 24.']],
-'questoes':'Caderno <b>PD 3</b>. Separe o que é dever do <b>fornecedor</b> (17) do que é poder dos <b>pais</b> (18).'}
+}
 F['3.8']={'ok':ECA,'conferir':[],'fora':['Diretrizes da ANPD sobre padrões mínimos, se editadas antes da prova.',SEM_AMOSTRA],'secoes':[]}
 T['3.9']={'titulo':'Jogos, publicidade e redes sociais','min':6,
 'essencia':['<b><i>Loot boxes</i></b>: vedadas em jogos para crianças ou de acesso provável.','Publicidade por <b>perfilamento</b>: vedada.','Conta até <b>16 anos</b>: vinculada ao responsável.','Conteúdo que <b>erotiza</b> criança não pode ser monetizado nem impulsionado.'],
@@ -406,7 +406,7 @@ T['3.9']={'titulo':'Jogos, publicidade e redes sociais','min':6,
 ['É vedado o uso de análise emocional para direcionar publicidade a adolescentes.','C','Art. 22.'],
 ['Jogo com caixas de recompensa bloqueadas totalmente por padrão está dispensado da verificação de idade.','C','Decreto nº 12.880, art. 23, § 1º.'],
 ['Qualquer postagem com a imagem de criança exige autorização judicial.','E','Exige-se quando há monetização ou impulsionamento e exploração habitual da imagem ou da rotina.']],
-'questoes':'Caderno <b>PD 3</b>. Pegadinha típica: transformar uma <b>condição</b> em <b>proibição total</b>.'}
+}
 F['3.9']={'ok':ECA,'conferir':[],'fora':['Marco Legal dos Jogos Eletrônicos (Lei nº 14.852/2024), citado pelo art. 21.',SEM_AMOSTRA],'secoes':[]}
 T['3.10']={'titulo':'Violações graves, notificação e remoção','min':6,
 'essencia':['Exploração, abuso, sequestro e aliciamento: <b>remover e comunicar</b>.','Quem recebe os relatórios é a <b>Polícia Federal</b>.','Notificação qualificada: retirada <b>sem ordem judicial</b>.','<b>Denúncia anônima</b> é vedada nesse procedimento.'],
@@ -422,7 +422,7 @@ T['3.10']={'titulo':'Violações graves, notificação e remoção','min':6,
 ['A notificação para retirada pode ser anônima.','E','A lei veda a denúncia anônima.'],
 ['O usuário deve ser informado se a remoção decorreu de análise humana ou automatizada.','C','Art. 30, II.'],
 ['O Conselho Tutelar deve provocar o Ministério Público para que este notifique o fornecedor.','C','Decreto nº 12.880, art. 43, parágrafo único.']],
-'questoes':'Caderno <b>PD 3</b>. Compare com a regra geral do Marco Civil na teoria <b>4.2</b>.'}
+}
 F['3.10']={'ok':ECA,'conferir':[],'fora':['Crimes do Estatuto da Criança e do Adolescente (arts. 240 a 241-E).',SEM_AMOSTRA],'secoes':[]}
 T['3.11']={'titulo':'Transparência e prestação de contas','min':4,
 'essencia':['Relatório <b>semestral</b> para quem tem <b>mais de 1 milhão</b> de usuários crianças e adolescentes.','Em <b>português</b> e publicado no <b>site</b>.','Pesquisadores têm acesso <b>gratuito</b> a dados, sem uso comercial.','Fornecedor mantém <b>representante legal</b> no País.'],
@@ -436,7 +436,7 @@ T['3.11']={'titulo':'Transparência e prestação de contas','min':4,
 ['A obrigação do relatório alcança provedor com mais de um milhão de usuários de qualquer idade.','E','Contam os usuários crianças e adolescentes.'],
 ['Instituições jornalísticas podem ter acesso gratuito a dados para pesquisa sobre impactos em crianças.','C','Art. 31, parágrafo único.'],
 ['O relatório de impacto é enviado periodicamente à ANPD, sem necessidade de pedido.','E','Na lei, é compartilhado sob requisição.']],
-'questoes':'Caderno <b>PD 3</b>. Guarde: <b>1 milhão, semestral, português</b>.'}
+}
 F['3.11']={'ok':ECA,'conferir':[],'fora':['Transparência das plataformas em geral, que está no tópico 4.3.',SEM_AMOSTRA],'secoes':[]}
 T['3.12']={'titulo':'Governança e sanções do ECA Digital','min':5,
 'essencia':['Autoridade: <b>ANPD</b>.','Multa: até <b>10%</b> do faturamento no Brasil, teto de <b>R$ 50 milhões</b> por infração.','<b>ANPD</b>: advertência e multa. <b>Judiciário</b>: suspensão e proibição.','Dinheiro das multas: <b>Fundo da Criança e do Adolescente</b>, por 5 anos.'],
@@ -450,7 +450,7 @@ T['3.12']={'titulo':'Governança e sanções do ECA Digital','min':5,
 ['A multa do ECA Digital pode chegar a 10% do faturamento do grupo econômico no Brasil, limitada a R$ 50 milhões por infração.','C','Art. 35, II.'],
 ['As multas do ECA Digital são destinadas ao Fundo de Defesa de Direitos Difusos.','E','Vão ao Fundo Nacional para a Criança e o Adolescente, por cinco anos.'],
 ['A filial brasileira responde solidariamente pela multa aplicada à empresa estrangeira.','C','Art. 35, § 2º.']],
-'questoes':'Caderno <b>PD 3</b>. A tabela ECA Digital × LGPD é a que mais rende: refaça de memória.'}
+}
 F['3.12']={'ok':'ECA Digital, Decreto nº 12.880/2026 e LGPD, no texto do app, conferidos com o Planalto em 22/12/2026.','conferir':[],'fora':['Rito do processo no Estatuto da Criança e do Adolescente, a que remete o art. 35, § 3º.',SEM_AMOSTRA],'secoes':[]}
 T['4.2']={'titulo':'Responsabilidade dos provedores e o STF','min':7,
 'essencia':['Provedor de <b>conexão</b> não responde por conteúdo de terceiro.','O art. 19 foi declarado <b>parcialmente inconstitucional</b> pelo STF em 2025.','Crime ou ato ilícito: responde se <b>notificado</b> e não remover.','Crime contra a <b>honra</b>: ainda depende de <b>ordem judicial</b>.'],
@@ -466,7 +466,7 @@ T['4.2']={'titulo':'Responsabilidade dos provedores e o STF','min':7,
 ['Nos crimes contra a honra, segue aplicável a exigência de ordem judicial para responsabilizar o provedor.','C','É a ressalva da tese do STF.'],
 ['Em anúncios pagos ilícitos, há presunção absoluta de responsabilidade do provedor.','E','A presunção é relativa.'],
 ['O STF declarou a inconstitucionalidade total do art. 19 do Marco Civil da Internet.','E','A inconstitucionalidade é parcial.']],
-'questoes':'Caderno <b>PD 4</b>. Olhe sempre o <b>ano</b> da questão antes de anotar o gabarito.'}
+}
 F['4.2']={'ok':'Marco Civil e Decreto nº 8.771/2016, no texto do app, conferidos com o Planalto em 22/12/2026.','conferir':['<b>Tese do STF</b>, com os ajustes de 17/6/2026: lida em resumos de escritórios de advocacia; não consegui abrir o acórdão.','<b>Ordem das perguntas</b>: método meu.'],'fora':['Votos dos ministros.','Prazos de adaptação dados às plataformas.',SEM_AMOSTRA],'secoes':['O que o STF','Três ideias','Linha do tempo','Como responder']}
 T['5.1']={'titulo':'ANPD: natureza, composição e competências','min':7,
 'essencia':['É <b>autarquia de natureza especial</b>, com nome de <b>Agência</b>.','Conselho Diretor: <b>5</b> diretores, com aprovação do <b>Senado</b>.','<b>CNPD</b>: 23 representantes, <b>consultivo</b>, sem remuneração.','Palavra <b>final administrativa</b> sobre a LGPD.'],
@@ -483,5 +483,5 @@ T['5.1']={'titulo':'ANPD: natureza, composição e competências','min':7,
 ['Compete ao CNPD aplicar sanções por descumprimento da LGPD.','E','A competência é exclusiva da ANPD.'],
 ['Os regulamentos da ANPD devem ser precedidos de consulta e audiência públicas e de análise de impacto regulatório.','C','Art. 55-J, § 2º.'],
 ['A ANPD pode auditar o tratamento de dados feito pelo poder público.','C','Art. 55-J, XVI.']],
-'questoes':'Caderno <b>PD 5</b>. Questões antigas trazem a natureza jurídica anterior: use o gabarito delas só para as competências.'}
+}
 F['5.1']={'ok':'LGPD, Lei nº 9.986/2000 e Decretos, no texto do app, conferidos com o Planalto em 22/12/2026.','conferir':['<b>Mandato de 4 ou 5 anos</b>: as duas leis estão em vigor com textos diferentes, e a Lei nº 15.352/2026 manda observar as duas; não achei decisão sobre qual prevalece.'],'fora':['Cargos e funções do Decreto nº 12.881/2026.',SEM_AMOSTRA],'secoes':['Conselho Diretor']}

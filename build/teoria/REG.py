@@ -15,7 +15,7 @@ T['1']={'titulo':'O papel regulador do Estado','min':8,
 ['A seleção adversa decorre de informação oculta antes da celebração do contrato.','C','Depois do contrato, o problema é o perigo moral.'],
 ['A captura do regulador pressupõe a prática de corrupção.','E','Pode ocorrer por influência técnica, política ou de carreira, sem crime.'],
 ['A privatização de um setor implica, necessariamente, a redução da atividade regulatória do Estado.','E','É comum que a atividade regulatória aumente: o Estado deixa de produzir e passa a regular.']],
-'questoes':'Abra o caderno <b>REG 1 - Teoria da regulação e falhas de mercado</b>. Priorize externalidades, bens públicos, assimetria e captura. Pule as questões com gráficos e cálculo de equilíbrio: o edital pede <b>conceitos básicos</b>.'}
+}
 T['2']={'titulo':'Lei nº 13.848/2019 (Lei das Agências Reguladoras)','min':8,
 'essencia':['A ANPD <b>está na lista</b> das agências reguladoras do art. 2º, inciso XII.','A natureza especial significa <b>ausência de tutela e de subordinação hierárquica</b>, com autonomia e mandato fixo.','Norma de interesse geral passa por <b>AIR</b> e por <b>consulta pública</b>; a audiência pública é <b>facultativa</b>.','Quatro instrumentos se encaixam: plano <b>estratégico</b> (4 anos), plano de <b>gestão anual</b>, <b>agenda regulatória</b> e relatório anual.'],
 'secoes':[
@@ -33,7 +33,7 @@ T['2']={'titulo':'Lei nº 13.848/2019 (Lei das Agências Reguladoras)','min':8,
 ['A agenda regulatória integra o plano de gestão anual da agência.','C','É o que dizem os arts. 18, § 1º, e 21, § 1º.'],
 ['O ouvidor da agência tem mandato de três anos, admitida uma recondução.','E','A recondução é vedada. A exceção é a do sucessor que completa mandato de até 2 anos.'],
 ['É possível delegar a agência estadual, mediante acordo de cooperação, a edição de normas regulatórias federais.','E','A lei veda delegar competência normativa. Fiscalização pode ser descentralizada.']],
-'questoes':'O caderno <b>REG 2 - Lei 13.848</b> é curto: resolva todo. Depois, no app, releia os arts. 6º a 10 e 17 a 23 e marque o que errou.'}
+}
 T['3']={'titulo':'Governança regulatória','min':5,
 'essencia':['Governança regulatória é <b>como se decide regular</b>: regras, estruturas e relações entre regulador, governo, setor e sociedade.','Boa governança equilibra <b>autonomia</b> e <b>prestação de contas</b>.','A OCDE resume o tema em <b>7 princípios</b> para os reguladores.','No Brasil, a base são a <b>Lei nº 13.848/2019</b>, o <b>Decreto nº 10.411/2020</b> e o <b>Decreto nº 9.203/2017</b>.'],
 'secoes':[
@@ -48,7 +48,7 @@ T['3']={'titulo':'Governança regulatória','min':5,
 ['A autonomia da agência reguladora é incompatível com a prestação de contas ao Congresso Nacional.','E','As duas se complementam: a lei prevê autonomia e controle externo.'],
 ['A avaliação de resultado regulatório é realizada antes da edição da norma, para comparar alternativas.','E','Essa é a AIR. A ARR verifica os efeitos da norma já editada.'],
 ['Entre os princípios da OCDE para a governança de reguladores estão a clareza de papéis e o financiamento.','C','Os dois integram a lista de sete princípios.']],
-'questoes':'O caderno <b>REG 3-9 - Governança, AIR e agenda regulatória</b> reúne sete tópicos. Neste momento, faça só as questões de <b>governança e boas práticas regulatórias</b>, umas 15, e deixe AIR e agenda para os próximos tópicos.'}
+}
 T['4']={'titulo':'Intervenções e estratégias regulatórias','min':6,
 'essencia':['Antes de criar norma, defina o <b>problema</b>. A solução pode ser <b>não normativa</b>, e “não agir” também é uma opção.','<b>Comando e controle</b>: a regra obriga e pune. <b>Incentivos</b>: a regra estimula.','<b>Autorregulação</b>: o setor cria e aplica suas regras. <b>Corregulação</b>: o Estado fixa a base, e o setor participa.','A estratégia deve ser <b>proporcional ao risco</b> e ao comportamento do regulado.'],
 'secoes':[
@@ -64,7 +64,7 @@ T['4']={'titulo':'Intervenções e estratégias regulatórias','min':6,
 ['A norma por desempenho especifica a tecnologia que o regulado deve adotar.','E','Ela define o resultado. Quem define o meio é a norma prescritiva.'],
 ['O regime de preço-teto tende a estimular mais a redução de custos do que o de custo do serviço.','C','No teto, a empresa fica com parte do ganho de eficiência.'],
 ['As metodologias de AIR previstas em decreto federal incluem a análise multicritério e a de custo-efetividade.','C','As duas estão no art. 7º do Decreto nº 10.411/2020.']],
-'questoes':'No mesmo caderno <b>REG 3-9</b>, faça as questões de <b>AIR e instrumentos regulatórios</b>. As de preço-teto e tarifa costumam estar no caderno <b>REG 1</b>.'}
+}
 F={
 '1':{'ok':'regulação econômica, social e administrativa, captura, agente-principal e monopólio natural (aula e comentários de professores do TEC); bens públicos e bens comuns (comentário do TEC); seleção adversa, perigo moral e barreiras de entrada (material da Capes); desregulação e re-regulação (Revista do Serviço Público, da Enap).',
  'conferir':['<b>Regulação da ANPD como “social”</b>: é classificação minha. Não vi esse rótulo em norma.','<b>Exemplos das tabelas</b>: são meus.'],
@@ -90,7 +90,7 @@ T['5']={'titulo':'Agenda Regulatória, participação e controle social','min':6
 ['O período de consulta pública terá duração mínima de 30 dias, sem exceções.','E','São 45 dias, e a lei admite exceções.'],
 ['As contribuições recebidas em consulta pública vinculam a decisão do conselho diretor.','E','Não vinculam. A agência deve apresentar seu posicionamento.'],
 ['A inclusão de tema na agenda obriga a agência a editar norma sobre ele.','E','A agenda planeja o estudo do tema; a análise pode indicar outra solução.']],
-'questoes':'Use o caderno <b>REG 3-9</b> (340 questões) e responda às que falam em consulta, audiência, participação e agenda. Os prazos em dias úteis e em dias corridos são a pegadinha preferida.'}
+}
 T['6']={'titulo':'Ferramentas de planejamento regulatório','min':5,
 'essencia':['<b>Antes</b> da norma: agenda, participação e <b>AIR</b>. <b>Depois</b>: monitoramento e <b>ARR</b>.','<b>AIR</b> parte do <b>problema</b>, compara alternativas (inclusive <b>não agir</b>) e <b>não vincula</b> a decisão.','<b>Dispensa</b> de AIR exige decisão fundamentada e <b>nota técnica</b>.','Também são ferramentas o <b>plano estratégico</b>, o <b>plano de gestão anual</b> e a revisão do <b>estoque</b>.'],
 'secoes':[
@@ -103,7 +103,7 @@ T['6']={'titulo':'Ferramentas de planejamento regulatório','min':5,
 ['Norma cuja AIR foi dispensada por urgência deve passar por ARR em até três anos da entrada em vigor.','C','Art. 12 do Decreto nº 10.411/2020.'],
 ['A inobservância das regras do decreto sobre AIR torna nula a norma editada.','E','O próprio decreto afirma que isso não acarreta invalidade.'],
 ['O plano de gestão anual é elaborado para cada período quadrienal.','E','Quadrienal é o plano estratégico.']],
-'questoes':'No caderno <b>REG 3-9</b>, faça 15 questões de AIR. Marque quais tratam de “não se aplica” e quais tratam de “dispensa”: a troca entre as duas é constante.'}
+}
 T['7']={'titulo':'Monitoramento e revisões da Agenda Regulatória','min':4,
 'essencia':['Monitorar é <b>acompanhar de forma contínua</b>; revisar é <b>ajustar</b> temas, prazos e prioridades.','A agenda <b>não é imutável</b>, mas mudança precisa de <b>motivo, decisão colegiada e publicidade</b>.','A lei prevê <b>relatório anual de atividades</b>, enviado aos órgãos de controle.'],
 'secoes':[
@@ -115,7 +115,7 @@ T['7']={'titulo':'Monitoramento e revisões da Agenda Regulatória','min':4,
 ['O monitoramento é uma verificação contínua, enquanto a avaliação é feita em momento determinado.','C','Essa é a distinção clássica entre os dois.'],
 ['A conclusão de todos os temas da agenda comprova a efetividade das normas editadas.','E','Comprova execução. A efetividade depende de avaliar os resultados.'],
 ['O plano de gestão anual deve ser levado ao conhecimento do TCU.','C','Também do Senado e da Câmara, em até 20 dias úteis.']],
-'questoes':'Quase não há questões só deste tópico. Leia aqui, faça as de planejamento do caderno <b>REG 3-9</b> e siga para o tópico 8.'}
+}
 T['8']={'titulo':'Métodos de avaliação de resultado regulatório','min':6,
 'essencia':['<b>ARR</b> é avaliação <b><i>ex post</i></b>: a norma atingiu o objetivo e que outros efeitos produziu?','<b>AIR</b> estima efeitos <b>prováveis</b>; <b>ARR</b> verifica efeitos <b>ocorridos</b>.','O desafio é a <b>causalidade</b>: comparar com o <b>contrafactual</b>, isto é, o que teria acontecido sem a norma.'],
 'secoes':[
@@ -129,7 +129,7 @@ T['8']={'titulo':'Métodos de avaliação de resultado regulatório','min':6,
 ['Somente normas com pelo menos cinco anos de vigência podem ser submetidas à ARR.','E','A vigência mínima é um dos critérios preferenciais de escolha.'],
 ['A simples comparação entre antes e depois da norma comprova relação de causa e efeito.','E','Outros fatores podem ter causado a mudança. Falta o contrafactual.'],
 ['Na análise de custo-efetividade, os benefícios precisam ser expressos em unidades monetárias.','E','Isso é característica do custo-benefício.']],
-'questoes':'No caderno <b>REG 3-9</b>, filtre as questões de avaliação e de ARR. Se houver poucas, revise os critérios de escolha e refaça o exemplo de diferença em diferenças sem olhar.'}
+}
 T['9']={'titulo':'Regulação responsiva','min':6,
 'essencia':['Obra de <b>Ayres e Braithwaite</b> (1992): a resposta do regulador depende do <b>comportamento</b> do regulado.','<b>Pirâmide</b>: começa na <b>persuasão</b> e sobe até a <b>incapacitação</b>.','<b>Não é</b> regulação leve: a base só funciona porque o <b>topo</b> é forte.','A ANPD adota atuação responsiva: <b>monitora, orienta, previne e reprime</b>.'],
 'secoes':[
@@ -144,7 +144,7 @@ T['9']={'titulo':'Regulação responsiva','min':6,
 ['Na fiscalização da ANPD, as medidas de orientação têm natureza de sanção.','E','O regulamento diz que orientação e prevenção não constituem sanção.'],
 ['A atuação responsiva impede a instauração imediata de processo sancionador em caso grave.','E','A gravidade pode justificar a abertura imediata.'],
 ['A regulação responsiva equivale à desregulação do setor.','E','Ela busca superar a oposição entre regular e desregular.']],
-'questoes':'Poucas bancas cobraram o tema, mas ele combina com a ANPD, inclusive na <b>discursiva</b>. Faça as do caderno <b>REG 3-9</b> e treine explicar a pirâmide em cinco linhas.'}
+}
 T['10']={'titulo':'Agências: histórico, conceito, características e controle','min':6,
 'essencia':['Agência reguladora é <b>autarquia de regime especial</b>.','O especial vem da <b>autonomia reforçada</b> e do <b>mandato fixo</b> dos dirigentes.','<b>Autonomia não é soberania</b>: há controle do Congresso, do TCU, do Judiciário e da sociedade.','No Brasil, o modelo ganhou força nos anos <b>1990</b>, com a desestatização.'],
 'secoes':[
@@ -158,7 +158,7 @@ T['10']={'titulo':'Agências: histórico, conceito, características e controle'
 ['A investidura a termo dos dirigentes é um dos elementos da natureza especial das agências.','C','Está no art. 3º da Lei nº 13.848/2019.'],
 ['Captura regulatória é a transferência da agência de um ministério para outro.','E','É o desvio da atuação em favor de interesses do regulado.'],
 ['A Constituição prevê expressamente a criação de todas as agências reguladoras federais.','E','Prevê órgão regulador para telecomunicações e petróleo. As demais resultam de lei.']],
-'questoes':'Caderno <b>REG 10-11</b> (331 questões). Faça 25: conceito, regime especial, mandato e controle. Guarde as de poder normativo para o tópico 11.'}
+}
 T['11']={'titulo':'Entidades reguladoras federais: estrutura, autonomia e poder normativo','min':6,
 'essencia':['Forma jurídica: <b>autarquia especial</b>, com personalidade de direito <b>público</b>, criada por <b>lei específica</b>.','Funções: <b>normatizar, fiscalizar, sancionar, outorgar e resolver conflitos</b>.','Poder normativo é <b>técnico e limitado pela lei</b>: a agência não legisla.'],
 'secoes':[
@@ -172,7 +172,7 @@ T['11']={'titulo':'Entidades reguladoras federais: estrutura, autonomia e poder 
 ['A autonomia administrativa permite que a agência crie cargos por resolução.','E','Criação de cargos depende de lei.'],
 ['A agência pode delegar competência normativa a agência estadual, mediante acordo de cooperação.','E','A lei permite descentralizar fiscalização e veda delegar competência normativa.'],
 ['As decisões das agências na solução de conflitos não podem ser revistas pelo Judiciário.','E','A apreciação judicial é sempre possível.']],
-'questoes':'Volte ao caderno <b>REG 10-11</b> e faça 25 sobre poder normativo, estrutura e dirigentes. Combine com o tópico <b>11 de Direito Administrativo</b>, que detalha a Lei nº 9.986/2000.'}
+}
 T['12']={'titulo':'Transformação digital e regulação','min':6,
 'essencia':['Digitalizar não é só trocar o papel: é <b>redesenhar</b> a forma de regular e de fiscalizar.','<b>SupTech</b>: tecnologia do <b>supervisor</b>. <b>RegTech</b>: tecnologia do <b>regulado</b> para cumprir regras.','A IA <b>apoia</b> a decisão. A responsabilidade continua sendo <b>humana</b>.','Riscos centrais: <b>viés, opacidade, dado ruim, segurança e dependência</b>.'],
 'secoes':[
@@ -186,7 +186,7 @@ T['12']={'titulo':'Transformação digital e regulação','min':6,
 ['O sandbox regulatório confere autorização permanente para testar modelos inovadores.','E','A autorização é temporária, com critérios e limites.'],
 ['Modelos treinados com dados históricos podem reproduzir discriminações existentes nesses dados.','C','É o viés algorítmico.'],
 ['A LGPD garante, expressamente, que a revisão de decisão automatizada seja feita por pessoa natural.','E','O art. 20 assegura a revisão, mas não traz essa exigência.']],
-'questoes':'Não há caderno para este tópico. Use os cadernos de <b>governo digital</b> e de LGPD, art. 20. Este é um tema forte para a <b>discursiva</b>: treine um parágrafo com um benefício, um risco e uma salvaguarda.'}
+}
 T['13']={'titulo':'LINDB, arts. 20 a 30','min':7,
 'essencia':['Incluídos em 2018 para dar <b>segurança jurídica</b> às decisões nas esferas <b>administrativa, controladora e judicial</b>.','Palavra-chave do art. 20: <b>consequências práticas</b>. Do art. 22: <b>dificuldades reais do gestor</b>.','O agente responde pessoalmente por <b>dolo ou erro grosseiro</b>. Culpa simples não basta.','Orientação nova, com dever novo: <b>regime de transição</b>. Mudou a orientação: <b>não retroage</b>.'],
 'secoes':[
@@ -200,7 +200,7 @@ T['13']={'titulo':'LINDB, arts. 20 a 30','min':7,
 ['A revisão da validade de ato já completado deve observar as orientações gerais vigentes à época de sua produção.','C','Art. 24.'],
 ['O compromisso do art. 26 pode conferir desoneração permanente de dever reconhecido por orientação geral.','E','O § 1º, III, proíbe.'],
 ['As súmulas administrativas vinculam o órgão a que se destinam, até ulterior revisão.','C','Art. 30, parágrafo único.']],
-'questoes':'Caderno <b>REG 13</b> (47 questões): dá para fazer <b>todas</b>, em dois dias. É letra de lei com retorno alto. Marque os verbos “poderá” e “deverá”.'}
+}
 T['14']={'titulo':'Lei da Liberdade Econômica (Lei nº 13.874/2019)','min':7,
 'essencia':['Princípios: <b>liberdade, boa-fé do particular, intervenção subsidiária e excepcional, vulnerabilidade do particular</b>.','Atividade de <b>baixo risco</b> dispensa ato público de liberação.','Prazo máximo e <b>aprovação tácita</b>: o silêncio pode valer como sim, <b>com exceções</b>.','A lei proíbe o <b>abuso do poder regulatório</b> e exige <b>AIR</b>.'],
 'secoes':[
@@ -215,7 +215,7 @@ T['14']={'titulo':'Lei da Liberdade Econômica (Lei nº 13.874/2019)','min':7,
 ['A aprovação tácita aplica-se à concessão de registro de marca.','E','É uma das exceções expressas.'],
 ['O exercício de atividade de baixo risco impede qualquer fiscalização pelo poder público.','E','A fiscalização é posterior, de ofício ou por denúncia.'],
 ['A dupla visita é critério aplicável a atividade de baixo ou médio risco.','C','Art. 4º-A, III.']],
-'questoes':'O caderno <b>REG 14</b> tem só 3 questões de Cebraspe. Faça as três e complete com leitura da lei no app, focando os arts. 1º a 5º.'}
+}
 F.update({
 '5':{'ok':'arts. 9º a 12, 14, 16, 21 a 23 da Lei nº 13.848/2019, no texto do app; etapas da agenda da ANPD (minuta oficial de 2026) e aprovação da Resolução nº 37/2026 (notícia do Tele.Síntese).',
  'conferir':['<b>Resolução CD/ANPD nº 37/2026</b>: li a notícia, e não o texto no Diário Oficial.','<b>Tomada de subsídios</b> como etapa inicial: explicação minha.'],

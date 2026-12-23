@@ -16,7 +16,7 @@ T['1']={'titulo':'Fundamentos da gestão de riscos','min':8,
 ['Para a ISO 31000, o efeito da incerteza sobre os objetivos pode ser positivo.','C','O efeito pode ser positivo, negativo ou ambos. No COSO II, o lado positivo recebe o nome de oportunidade.'],
 ['O risco residual é aferido depois de consideradas as respostas adotadas pela administração.','C','Antes das respostas, o risco é inerente.'],
 ['Riscos de baixa probabilidade podem ser excluídos do registro e do monitoramento.','E','O impacto pode ser elevado e a probabilidade muda com o tempo.']],
-'questoes':'No caderno do TEC, comece por <b>Gestão de Riscos - ABNT NBR ISO 31000</b> (36 questões) e siga para <b>Modelos do COSO</b> (141). Deixe HAZOP, FMEA, APR e árvore de falhas para o fim: são técnicas de segurança do trabalho, que o edital não cita.'}
+}
 T['2']={'titulo':'Gestão de riscos e direitos fundamentais','min':7,
 'essencia':['Aqui muda a vítima: o foco é o risco <b>para o titular</b>, e não só para a organização.','O instrumento central é o <b>relatório de impacto</b> (RIPD): descreve o tratamento, os riscos e as medidas de mitigação.','A LGPD veda o tratamento para fins discriminatórios <b>ilícitos ou abusivos</b>.','O apetite a risco da organização termina onde começa a <b>lei</b>.'],
 'secoes':[
@@ -31,7 +31,7 @@ T['2']={'titulo':'Gestão de riscos e direitos fundamentais','min':7,
 ['Se o custo da multa for inferior ao da adequação, a organização pode, com base em seu apetite a risco, manter tratamento sem hipótese legal.','E','O apetite atua dentro da legalidade; não a substitui.'],
 ['Apetite a risco e tolerância a risco são expressões sinônimas.','E','O apetite é amplo e estratégico; a tolerância é a variação aceitável em torno do objetivo.'],
 ['Nas regras de boas práticas, consideram-se tanto os riscos quanto os benefícios do tratamento para o titular.','C','É o que prevê o art. 50, § 1º, da LGPD.']],
-'questoes':'O caderno do TEC é o mesmo do tópico 1 e trata pouco de direitos fundamentais. Faça nele as de <b>apetite e tolerância</b> e complete com os cadernos <b>PD 2.9</b> (segurança e boas práticas) e <b>PD 2.1-2.3</b> (princípios).'}
+}
 T['3']={'titulo':'Controles e monitoramento','min':7,
 'essencia':['<b>Preventivo</b> age antes, <b>detectivo</b> descobre, <b>corretivo</b> conserta.','Monitorar é atividade <b>permanente</b>, e não reação a problema.','Avaliação <b>contínua</b> está embutida na rotina; a <b>independente</b> é periódica.','<b>Efetividade</b> mede a mudança na realidade; conformidade mede o cumprimento da regra.'],
 'secoes':[
@@ -45,7 +45,7 @@ T['3']={'titulo':'Controles e monitoramento','min':7,
 ['Os componentes do controle interno são independentes entre si.','E','São interdependentes e operam de forma integrada.'],
 ['Alcançar 100% da meta de treinamentos comprova a efetividade do controle.','E','Comprova eficácia. A efetividade exige mudança na realidade, como a queda dos incidentes.'],
 ['A segregação de funções é controle tipicamente preventivo, mas pode ser neutralizada por conluio.','C','O conluio é uma das limitações do controle interno.']],
-'questoes':'O caderno do TEC tem 921 questões, mais do que você precisa agora. Faça primeiro <b>Normas Internacionais sobre Controle Interno (COSO, Intosai)</b> (113) e depois <b>Indicadores de Desempenho</b> (219). Os decretos sobre o sistema de controle interno federal ficam para o fim.'}
+}
 T['4']={'titulo':'Tratamento de riscos e remediação','min':7,
 'essencia':['Quatro respostas clássicas: <b>evitar, reduzir, compartilhar e aceitar</b>.','Todo plano de tratamento responde a: <b>o quê, quem, quando, com que recursos e como medir</b>.','<b>Correção</b> resolve o efeito; <b>ação corretiva</b> elimina a <b>causa</b>.','Medida implementada não é medida efetiva: é preciso <b>verificar</b> o risco residual.'],
 'secoes':[
@@ -60,7 +60,7 @@ T['4']={'titulo':'Tratamento de riscos e remediação','min':7,
 ['Descontinuar a atividade que dá origem ao risco é estratégia de redução.','E','Descontinuar é evitar.'],
 ['A ação corretiva busca eliminar a causa de uma não conformidade já ocorrida.','C','Remover apenas o efeito é correção.'],
 ['A execução integral do plano de tratamento basta para comprovar a efetividade das medidas.','E','É preciso demonstrar que o risco residual caiu ao nível aceitável.']],
-'questoes':'Use o mesmo caderno do tópico 1. Em <b>Modelos do COSO</b>, dê atenção às questões de <b>resposta a risco</b>. Para medidas da ANPD, complete com o caderno <b>PD 2.11</b> (fiscalização e sanções).'}
+}
 # O que falta em cada tópico: ok = conferido na fonte; conferir = está no texto, mas sem conferência na fonte; fora = não entrou no resumo;
 # secoes = início do título das seções que recebem a marca "falta conferir".
 F={
