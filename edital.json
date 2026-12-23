@@ -2208,15 +2208,15 @@
 "blocos": [
 [
 "GP",
-1.5
+2
 ],
 [
 "REG",
 1.5
 ],
 [
-"ADM",
-1
+"ADMQ",
+0.5
 ]
 ]
 },
@@ -2225,7 +2225,7 @@
 "blocos": [
 [
 "MCA",
-2
+1.5
 ],
 [
 "PP",
@@ -2233,7 +2233,7 @@
 ],
 [
 "LP",
-0.5
+1
 ]
 ]
 },
@@ -2258,20 +2258,20 @@
 "id": "D5",
 "blocos": [
 [
-"REG",
-1
-],
-[
 "ADM",
 1.5
 ],
 [
-"PP",
+"REG",
 1
 ],
 [
-"LP",
+"PP",
 0.5
+],
+[
+"LP",
+1
 ]
 ]
 },
@@ -2299,12 +2299,14 @@
 ],
 "regras": [
 "Os dias são uma sequência, não dias fixos: se um falhar, retome do próximo D.",
-"Fase 1: dois terços de teoria e um terço de itens; na fase 2, inverta. Os 30 min de Português são só questões.",
+"Fase 1: dois terços de teoria e um terço de itens; na fase 2, inverta.",
+"Português (3 h por semana) é só questões, porque é o seu acerto mais baixo: comece pela pontuação (tópico 5.4), depois interpretação e tipos textuais. Volte à teoria só no que errar.",
+"Blocos “só questões”: marque Q. Se um tópico ficar abaixo de 80% em 20 questões, leia a teoria dele antes de seguir. Bloco completo: refaça as questões que errou.",
 "Domingo (1 a 3 h): o que ficou para trás; se a meta foi batida, caderno de erros, resumos e 30 itens. Sem matéria nova.",
 "Nunca pague horas atrasadas. Dia ruim: mínimo de 1 hora, com 30 itens e o caderno de erros.",
 "Não se cortam nunca: os 2 textos semanais e, a partir de 22/03, o simulado de 5 horas.",
 "Rampa: 3 h por dia até 03/01, 3,5 a 4 h até 17/01, ritmo cheio (4 h + sábado de 5 h) a partir de 18/01.",
-"Semana da Receita (21/03): faça só D1, D3 e D6."
+"Semana da Receita (21/03), se for fazer a prova como treino: faça só D1, D3 e D6. Sem horas de estudo próprias para ela."
 ],
 "blocos": [
 {
@@ -2425,22 +2427,34 @@
 },
 {
 "id": "ADM",
-"nome": "Direito Administrativo",
+"nome": "Administrativo: o que falta",
+"itens": [
+[
+"ADM",
+[
+"7",
+"3",
+"8",
+"9",
+"10",
+"11"
+]
+]
+]
+},
+{
+"id": "ADMQ",
+"nome": "Administrativo: parte geral",
+"soq": true,
 "itens": [
 [
 "ADM",
 [
 "1",
 "2",
-"3",
 "4",
 "5",
-"6",
-"7",
-"8",
-"9",
-"10",
-"11"
+"6"
 ]
 ]
 ]
@@ -2488,11 +2502,9 @@
 [
 "CA",
 [
-"1",
-"2",
-"3",
 "4",
-"5"
+"5",
+"3"
 ]
 ],
 [
@@ -2501,6 +2513,13 @@
 "1",
 "2",
 "3"
+]
+],
+[
+"CA",
+[
+"1",
+"2"
 ]
 ]
 ]
@@ -2512,16 +2531,17 @@
 [
 "LP",
 [
+"5",
 "1",
 "2",
-"3",
 "4",
-"5",
 "6",
+"3",
 "7"
 ]
 ]
-]
+],
+"soq": true
 },
 {
 "id": "DIS",
@@ -2531,7 +2551,7 @@
 ],
 "como": [
 "Fase = o período (o que fazer: teoria, questões ou revisão). Ciclo = a semana, que se repete: D1 a D6.",
-"Em cada D, toque num bloco para ver só os tópicos dele. Estude a partir do tópico indicado como “próximo” e marque T (fase 1), Q (fase 2) ou R (fase 3).",
+"Em cada D, toque num bloco para ver só os tópicos dele. Estude a partir do tópico indicado como “próximo” e marque T (fase 1), Q (fase 2 e blocos “só questões”) ou R (fase 3).",
 "Na próxima vez que o bloco aparecer, ele continua de onde parou. Quando terminar o D, marque Concluído."
 ]
 },
