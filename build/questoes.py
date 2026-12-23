@@ -12,11 +12,11 @@ for c, a, n in csv.reader(open(D + '/tec_indice.tsv', encoding='utf-8'), delimit
 
 Q = {
 'LP': {
- '1': ('Interpretação de textos', [('LP 1', [('Interpretação', 10, 'por dia')])], 'Treine <b>todo dia</b>: 10 itens por dia rendem mais do que 60 de uma vez.'),
+ '1': ('Interpretação de textos', [('LP 1', [('Interpretação', 10, 'por dia de Português')])], 'Comece depois do tópico 5. Faça 10 em <b>cada dia de Português</b>: rendem mais do que 60 de uma vez.'),
  '2': ('Tipos e gêneros textuais', [('LP 2', [('Tipologia', 20)])], 'Cai pouco: faça as 20 e siga.'),
  '3': ('Ortografia oficial', [('LP 3', [('Acentuação', 10), ('Fatos da Língua', 5), ('Ortografia - Casos', 5)])], 'A banca costuma perguntar se duas palavras são acentuadas pela <b>mesma regra</b>.'),
  '4': ('Coesão textual; tempos e modos verbais', [('LP 4', [('Coerência', 40)]), ('LP 5', [('Conjugação', 10, 'item 4.2')])], 'Está entre os que mais caem: refaça as de <b>conectores</b>.'),
- '5': ('Morfossintaxe do período', [('LP 5', [('Conjunção', 10, 'dia 1'), ('Orações Coordenadas', 5, 'dia 1'), ('Orações Subordinadas Adverbiais', 5, 'dia 1'), ('Pontuação', 10, 'dia 2'), ('Concordância', 10, 'dia 2'), ('Regência Nominal', 5, 'dia 3'), ('Crase', 10, 'dia 3')]), ('LP 5.8', [('Colocação', 5, 'dia 3')])], 'É o maior bloco: divida em <b>três dias</b> de 20 questões.'),
+ '5': ('Morfossintaxe do período', [('LP 5', [('Pontuação', 10, 'dia 1'), ('Conjunção', 10, 'dia 1'), ('Orações Coordenadas', 5, 'dia 2'), ('Orações Subordinadas Adverbiais', 5, 'dia 2'), ('Concordância', 10, 'dia 2'), ('Regência Nominal', 5, 'dia 3'), ('Crase', 10, 'dia 3')]), ('LP 5.8', [('Colocação', 5, 'dia 3')])], '<b>Comece o Português por aqui</b>, pela pontuação. É o maior bloco: divida em <b>três dias</b> de 20 questões.'),
  '6': ('Reescrita de frases', [('LP 6', [('Reescrita', 40), ('Significação', 10)])], 'Em cada erro, anote se falhou a <b>gramática</b> ou o <b>sentido</b>.'),
  '7': ('Correspondência oficial', [('LP 7', [('Definição', 10), ('Partes', 5), ('Fechos', 5), ('Vocativos', 5), ('Exposição', 5)])], 'Questões <b>anteriores a 2019</b> usam o Manual antigo, com aviso e memorando: pule.'),
 },
@@ -42,7 +42,7 @@ Q = {
  '14': ('Lei nº 13.874/2019', [('REG 14', [('Lei', 'T')])], 'Complete com a leitura da lei, arts. 1º a 5º.'),
 },
 'ADM': {
- '1': ('Conceito e fontes', [('ADM 1 e 5', [('Regime', 15)])], 'Conceito, sentidos, fontes e regime. Os princípios ficam para o tópico 5.'),
+ '1': ('Conceito e fontes', [('ADM 1 e 5', [('Regime', 20)])], 'Conceito, sentidos, fontes e regime. Os princípios ficam para o tópico 5.'),
  '2': ('Ato administrativo', [('ADM 2', [('Elementos', 8), ('Atributos', 7), ('Desfazimento', 10), ('Convalidação', 5), ('Atos Administrativos', 10)])], 'É dos assuntos mais cobrados da matéria. A decadência (2.3) aparece no caderno ADM 8.'),
  '3': ('Agentes públicos', [('ADM 3', [('Formas de Provimento', 10), ('Vacância', 5), ('Acumulação', 5), ('Estabilidade', 5), ('Do Regime', 10), ('Do Processo', 5)])], 'Escreva os “RE” do provimento de memória antes de começar.'),
  '4': ('Poderes da administração', [('ADM 4', [('Poder de Polícia', 10), ('Poder Hierárquico', 5), ('Poder Disciplinar', 5), ('Poder Regulamentar', 5), ('Abuso', 5)])], 'Antes de responder, pergunte: existe <b>vínculo especial</b> com a Administração?'),
