@@ -13,7 +13,7 @@ T['1']={'titulo':'Metodologia científica','min':7,
 ['A pesquisa exploratória tem por objetivo principal comprovar relações de causa e efeito.','E','Esse é o objetivo da explicativa.'],
 ['O método indutivo parte de casos particulares para chegar a uma conclusão geral.','C','O dedutivo faz o caminho inverso.'],
 ['A hipótese científica deve ser formulada de modo que não possa ser refutada.','E','Deve ser falseável.']],
-'questoes':'Caderno <b>MP 1 e 3</b> do TEC. Faça 30. Antes de responder, identifique a variável independente e a dependente do enunciado.'}
+}
 T['2']={'titulo':'Pesquisa jurídica e direito comparado','min':6,
 'essencia':['Três fontes: <b>norma, jurisprudência e doutrina</b>. Cada uma tem peso próprio.','Norma: confira <b>vigência, alterações e hierarquia</b>.','Decisão: leia a <b>tese</b> e a razão de decidir, e não só a ementa.','Comparar não é <b>copiar</b>: observe o contexto do país.'],
 'secoes':[
@@ -28,7 +28,7 @@ T['2']={'titulo':'Pesquisa jurídica e direito comparado','min':6,
 ['O direito comparado recomenda a adoção direta do modelo estrangeiro mais eficiente.','E','É preciso considerar o contexto jurídico, social e institucional.'],
 ['A doutrina é fonte de natureza persuasiva, sem força obrigatória.','C','Ajuda a interpretar, mas não obriga.'],
 ['A comparação entre o encarregado da LGPD e o do RGPD é exemplo de macrocomparação.','E','É microcomparação, pois trata de um instituto.']],
-'questoes':'Não há caderno próprio no TEC. Treine com precedentes e com a LINDB (Regulação, tópico 13). O melhor exercício é montar, de memória, a matriz LGPD × RGPD.'}
+}
 T['3']={'titulo':'Pesquisa empírica','min':7,
 'essencia':['<b>Quantitativo</b> mede e generaliza. <b>Qualitativo</b> compreende sentidos. <b>Misto</b> integra os dois.','Amostra <b>probabilística</b> usa sorteio e permite inferir para a população.','<b>Entrevista</b> aprofunda; <b>questionário</b> alcança muitos; <b>grupo focal</b> observa a interação.','Dado sem tratamento gera <b>conclusão errada</b>.'],
 'secoes':[
@@ -43,7 +43,7 @@ T['3']={'titulo':'Pesquisa empírica','min':7,
 ['O aumento do tamanho da amostra elimina o viés de seleção.','E','Uma amostra enviesada continua enviesada, ainda que grande.'],
 ['No desenho explicativo sequencial, a etapa quantitativa vem antes da qualitativa.','C','A etapa qualitativa explica os números.'],
 ['A saturação é critério usado para encerrar a coleta em pesquisas qualitativas.','C','Ocorre quando novos casos não trazem informação nova.']],
-'questoes':'Caderno <b>MP 1 e 3</b> do TEC. Faça 30. Revise duas vezes a diferença entre estratificada, conglomerados e cotas: é a troca favorita da banca.'}
+}
 T['4']={'titulo':'Análise de dados: correlação, regressão e inferência','min':8,
 'essencia':['<b>Correlação não é causa.</b>','Coeficiente <b>r</b> vai de <b>−1 a +1</b>: sinal = direção; valor = força.','Regressão estima quanto <b>Y</b> muda, em média, quando <b>X</b> aumenta uma unidade.','<b>p-valor</b> pequeno indica pouca compatibilidade com a hipótese nula. Não mede importância.'],
 'secoes':[
@@ -59,7 +59,7 @@ T['4']={'titulo':'Análise de dados: correlação, regressão e inferência','mi
 ['Rejeitar uma hipótese nula verdadeira é cometer erro do tipo I.','C','É o falso positivo.'],
 ['Na equação Y = 10 + 2X, o aumento de uma unidade em X está associado a aumento médio de 2 em Y.','C','É a leitura do coeficiente b.'],
 ['Um R² elevado comprova a relação de causa e efeito entre as variáveis.','E','Mede ajuste do modelo, e não causalidade.']],
-'questoes':'Caderno <b>MP 4</b> do TEC. O edital pede <b>conceito</b>: pule contas longas. Faça 20 e explique em voz alta o que são r, b, R² e p-valor.'}
+}
 T['5']={'titulo':'Avaliação de políticas públicas','min':7,
 'essencia':['Cadeia: <b>insumo → atividade → produto → resultado → impacto</b>.','Avaliação de <b>implementação</b>: foi feito como planejado?','<b>Impacto</b> = diferença em relação ao <b>contrafactual</b>.','Efetividade regulatória: a norma <b>resolveu o problema</b>?'],
 'secoes':[
@@ -74,7 +74,7 @@ T['5']={'titulo':'Avaliação de políticas públicas','min':7,
 ['A análise de custo-efetividade expressa os benefícios em valores monetários.','E','Essa é a de custo-benefício.'],
 ['A simples comparação entre antes e depois é suficiente para atribuir o efeito à política.','E','Outros fatores podem explicar a mudança.'],
 ['Para Lipsky, os servidores que atendem diretamente o público também moldam a política.','C','São os burocratas de nível de rua.']],
-'questoes':'Caderno <b>MP 5</b> do TEC. Faça 30 e aproveite para Políticas Públicas, tópico 7. Classifique cada indicador do enunciado antes de ver as alternativas.'}
+}
 T['6']={'titulo':'Prospecção, cenários e estudos de futuro','min':6,
 'essencia':['Cenário <b>não é previsão</b>: são futuros <b>plausíveis</b> para decidir melhor hoje.','<b>Sinal fraco</b> é indício inicial; <b>megatendência</b> é mudança ampla e longa.','<b>Delphi</b>: especialistas, anonimato e rodadas.','<b>TRL</b> mede maturidade tecnológica, de <b>1 a 9</b>.'],
 'secoes':[
@@ -88,7 +88,7 @@ T['6']={'titulo':'Prospecção, cenários e estudos de futuro','min':6,
 ['No backcasting, parte-se de um futuro desejado para definir as ações do presente.','C','É o inverso do forecasting.'],
 ['Incertezas críticas são fatores de alto impacto e alta incerteza.','C','São elas que formam os eixos da matriz de cenários.'],
 ['A tecnologia no nível TRL 9 ainda está na fase de observação dos princípios básicos.','E','Esse é o TRL 1. O 9 indica uso em ambiente real.']],
-'questoes':'O botão TEC abre o caderno de <b>planejamento e cenários</b> (GP 1): filtre por cenários e faça 15. Estude junto com Gestão Pública, tópico 1.'}
+}
 T['7']={'titulo':'Comunicação e visualização de informações','min':6,
 'essencia':['O gráfico depende da <b>pergunta</b>: comparar, evoluir, compor, relacionar ou distribuir.','Barra começa no <b>zero</b>.','Conclusão <b>primeiro</b>; método depois.','Risco se comunica com <b>número absoluto, contexto e o que fazer</b>.'],
 'secoes':[
@@ -104,7 +104,7 @@ T['7']={'titulo':'Comunicação e visualização de informações','min':6,
 ['Cortar o eixo vertical de um gráfico de barras pode exagerar diferenças.','C','O comprimento da barra perde a proporção.'],
 ['Ao comunicar riscos, recomenda-se omitir as incertezas para evitar alarme.','E','A omissão mina a confiança. A incerteza deve ser explicada.'],
 ['O sumário executivo deve priorizar a descrição detalhada do método.','E','Prioriza problema, achados e recomendação.']],
-'questoes':'Não há caderno próprio no TEC. Pegue três gráficos de notícias e critique: tipo certo? eixo no zero? taxa ou total? Vale por uma bateria de questões.'}
+}
 C='conceitos consolidados de manuais de metodologia, escritos de memória: não abri um livro ou site para conferir.'
 F={
 '1':{'ok':'nenhuma norma se aplica a este tópico.','conferir':['<b>Todo o resumo</b>: '+C,'<b>Exemplos</b>: criados por mim.'],'fora':['Normas da ABNT para trabalhos acadêmicos.','Correntes filosóficas em detalhe.'],'secoes':['1.1','1.2 Hip','1.2 Des','1.3 M','1.3 V']},

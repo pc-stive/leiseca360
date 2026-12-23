@@ -15,7 +15,7 @@ T['1']={'titulo':'Planejamento estratégico, governança e gestão contemporâne
 ['Cenários prospectivos têm por finalidade prever, com precisão, o futuro mais provável.','E','Exploram futuros possíveis para preparar decisões. Prever é o papel do forecast.'],
 ['Na adaptação do BSC ao setor público, a perspectiva financeira deixa de ser o fim principal.','C','O topo costuma ser a sociedade; o orçamento funciona como meio.'],
 ['O número de servidores capacitados é indicador de impacto.','E','É indicador de produto. Impacto é a mudança ampla e duradoura.']],
-'questoes':'Caderno <b>GP 1 - Planejamento estratégico, governança e cenários</b>: 943 questões, então não tente esgotar. Faça 20 de SWOT e conceitos, 15 de BSC, 15 de indicadores e 10 de cenários. OKR aparece pouco.'}
+}
 T['2']={'titulo':'Gestão de projetos','min':6,
 'essencia':['Projeto é <b>temporário</b> e gera resultado <b>único</b>. Processo é <b>contínuo</b> e repetitivo.','Projeto → <b>programa</b> (benefícios integrados) → <b>portfólio</b> (alinhamento à estratégia).','Os cinco grupos: <b>iniciação, planejamento, execução, monitoramento e controle, encerramento</b>.','O PMBOK mudou: a <b>6ª edição</b> é de processos; a <b>7ª</b>, de princípios; a <b>8ª</b> combina princípios e orientação de processos.'],
 'secoes':[
@@ -31,7 +31,7 @@ T['2']={'titulo':'Gestão de projetos','min':6,
 ['Os componentes de um portfólio devem, necessariamente, ser interdependentes.','E','Eles se unem pela estratégia. Relação entre os projetos é característica do programa.'],
 ['O caminho crítico corresponde à sequência de atividades que determina a duração mínima do projeto.','C','É o caminho mais longo da rede.'],
 ['O monitoramento e controle ocorre somente após a conclusão da execução.','E','Acompanha o projeto inteiro.']],
-'questoes':'Caderno <b>GP 2 - Gestão de projetos</b> (1.366 questões). Faça 30: conceito de projeto × processo, grupos de processos, EAP e caminho crítico. Deixe os detalhes de entradas e saídas do PMBOK 6 para o fim.'}
+}
 T['3']={'titulo':'Gestão da qualidade e por processos','min':8,
 'essencia':['Qualidade é atender às <b>necessidades de quem usa</b>, com melhoria contínua e foco em <b>valor público</b>.','Gestão <b>por</b> processos enxerga o fluxo de ponta a ponta, atravessando os departamentos.','<b>BPM</b> é a disciplina de gestão; <b>BPMN</b> é a notação; <b>BPMS</b> é o sistema.','Primeiro <b>melhore</b>, depois <b>automatize</b>: robô em processo ruim só acelera o erro.'],
 'secoes':[
@@ -48,7 +48,7 @@ T['3']={'titulo':'Gestão da qualidade e por processos','min':8,
 ['A automação robótica de processos dispensa a revisão prévia do processo a ser automatizado.','E','Automatizar um processo ruim mantém o problema, só que mais rápido.'],
 ['A mineração de processos do tipo descoberta exige um modelo prévio do processo.','E','A descoberta parte só dos registros. Quem usa modelo prévio é a conformidade.'],
 ['Processos de suporte entregam valor diretamente ao usuário final.','E','Esse é o papel dos finalísticos.']],
-'questoes':'Caderno <b>GP 3 - Qualidade e processos</b> (3.101 questões): é o maior da matéria. Faça 40: ferramentas da qualidade, PDCA, tipos de processo, BPM e BPMN. Mineração e RPA quase não têm questões, por isso leia com calma aqui.'}
+}
 F={
 '1':{'ok':'Mintzberg (comentário de professor do TEC), fases do planejamento, níveis, SWOT e PESTEL (materiais da Enap e da Capes), <i>foresight</i> e cenários (guia da Enap, 2026), BSC no setor público (Revista do Serviço Público), estrutura do OKR (apresentação do governo federal), valor público (Decreto nº 9.203/2017) e tipos de indicador (aula do TEC).',
  'conferir':['<b>Nomes dos cruzamentos da SWOT</b>: de memória. Alguns autores usam outros nomes.','<b>Ciclo trimestral do OKR</b>: é a prática mais comum, mas as fontes que li não fixam o prazo.','<b>Atributos do bom indicador e definição de resiliência</b>: de memória.'],
@@ -74,7 +74,7 @@ T['4']={'titulo':'Desempenho, compras, contratos, controles e prestação de con
 ['O diálogo competitivo substituiu o convite como modalidade para compras de pequeno valor.','E','Serve a objetos complexos, em que a solução precisa ser construída com licitantes.'],
 ['A declaração de inidoneidade impede contratar com toda a Administração Pública, de todos os entes.','C','O impedimento, ao contrário, fica restrito ao ente que o aplicou.'],
 ['O tribunal de contas integra a segunda linha de defesa nas contratações públicas.','E','Integra a terceira, com o órgão central de controle interno.']],
-'questoes':'Caderno <b>GP 4</b> (462 questões). Faça 30: dez de eficiência, eficácia e efetividade; quinze da Lei nº 14.133/2021; cinco de <i>accountability</i>. Os três primeiros conceitos caem quase sempre com exemplo.'}
+}
 T['5']={'titulo':'Inovação na gestão pública','min':6,
 'essencia':['Inovar é <b>implementar</b> algo novo ou significativamente melhorado que <b>gere valor</b>. Ideia sozinha não é inovação.','No setor público, o fim é <b>valor público</b>, e não lucro.','Inovação <b>não precisa ser tecnológica</b>: pode ser de processo, serviço ou organização.','Barreiras típicas: <b>aversão ao risco, hierarquia rígida, medo de punição e troca de gestão</b>.'],
 'secoes':[
@@ -89,7 +89,7 @@ T['5']={'titulo':'Inovação na gestão pública','min':6,
 ['No contrato público para solução inovadora, o edital pode limitar-se a indicar o problema e os resultados esperados.','C','É a lógica do marco legal das startups.'],
 ['A inovação incremental rompe com o modelo existente e cria outro inteiramente novo.','E','Essa é a radical. A incremental aperfeiçoa.'],
 ['A aversão ao risco é uma barreira à inovação no setor público.','C','É uma das mais citadas.']],
-'questoes':'Caderno <b>GP 5</b> (332 questões). Faça 20 e separe as que confundem invenção, inovação e digitalização. É um bom tema de <b>discursiva</b>.'}
+}
 T['6']={'titulo':'Mentalidade digital','min':9,
 'essencia':['Mentalidade digital é <b>cultura</b>: começar pelo <b>usuário</b>, decidir com <b>dados</b> e melhorar em ciclos.','<b>Digitizar</b> é trocar o papel; <b>digitalizar</b> é melhorar o processo; <b>transformar</b> é mudar o modelo.','Dados são <b>ativo estratégico</b>: exigem governança, qualidade e responsáveis.','IA generativa: <b>não</b> insira dado sigiloso ou pessoal, <b>confira</b> tudo e <b>assuma</b> a autoria.'],
 'secoes':[
@@ -105,7 +105,7 @@ T['6']={'titulo':'Mentalidade digital','min':9,
 ['O encarregado pelo tratamento de dados pessoais pode acumular a função de executivo de dados.','E','O Decreto nº 13.201/2026 veda a acumulação.'],
 ['A responsabilidade pelo conteúdo produzido com IA generativa é da ferramenta, quando o servidor informa que a utilizou.','E','O servidor revisa e responde pelo resultado.'],
 ['A Política Nacional de Linguagem Simples aplica-se a órgãos de todos os entes federativos.','C','Alcança União, Estados, Distrito Federal e Municípios.']],
-'questoes':'Caderno <b>GP 6 e PP 2 - Governo digital</b> (89 questões): faça todas. Para linguagem simples, IA e o decreto de dados, quase não há questões: confie nesta teoria e treine em <b>discursiva</b>.'}
+}
 F.update({
 '4':{'ok':'6 Es (guia federal de indicadores), arts. 7º, 11, 17, 28, 54, 74, 75, 95, 104, 106, 107, 117, 125, 156 e 169 da Lei nº 14.133/2021, no texto do app, e arts. 70, 71 e 74 da Constituição, no Planalto.',
  'conferir':['<b>Tipos de <i>accountability</i></b>: classificação clássica, escrita de memória. Autores usam nomes diferentes.','<b>Exemplos de eficiência, eficácia e efetividade</b>: adaptados por mim.'],

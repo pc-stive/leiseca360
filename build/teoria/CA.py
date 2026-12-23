@@ -16,7 +16,7 @@ T['1']={'titulo':'Princípios e poderes da Administração','min':6,
 ['A Administração pode revogar seus atos por conveniência ou oportunidade.','C','É a autotutela; a lei ressalva os direitos adquiridos.'],
 ['Remover servidor para outra cidade como forma de punição configura excesso de poder.','E','É desvio de poder, porque o vício está na finalidade.'],
 ['A decisão de recurso administrativo pode ser delegada.','E','A Lei nº 9.784/1999 proíbe.']],
-'questoes':'Caderno <b>CA 1</b>. Matéria básica e muito cobrada: faça 40 e refaça as erradas no fim da semana.'}
+}
 F['1']={'ok':'Constituição e Lei nº 9.784/1999, no texto do app, conferidos com o Planalto em 22/12/2026.','conferir':['<b>Conceitos dos poderes</b>: doutrina, escrita de memória.'],'fora':['Delegação do poder de polícia e nepotismo (estão em Direito Administrativo 4 e 5).',SEM_AMOSTRA],'secoes':['Os poderes','Abuso']}
 T['2']={'titulo':'Descentralização, desconcentração e órgãos','min':5,
 'essencia':['Des<b>CO</b>ncentração = <b>C</b>ria <b>Ó</b>rgão. Des<b>CE</b>ntralização = <b>C</b>ria ou usa outra <b>E</b>ntidade.','Órgão <b>não tem</b> personalidade jurídica.','Órgão superior: <b>hierarquia</b>. Entidade: <b>vinculação</b> (tutela).','Autarquia é <b>criada</b> por lei; as demais, <b>autorizadas</b>.'],
@@ -31,7 +31,7 @@ T['2']={'titulo':'Descentralização, desconcentração e órgãos','min':5,
 ['Os órgãos públicos têm personalidade jurídica própria.','E','Quem tem é a entidade a que pertencem.'],
 ['A relação entre ministério e autarquia vinculada é de tutela, e não de hierarquia.','C','O controle ocorre nos limites da lei.'],
 ['A empresa pública é criada diretamente pela lei específica.','E','A lei autoriza a instituição.']],
-'questoes':'Caderno <b>CA 2</b>. Faça 30. Se errar a pergunta “surgiu outra pessoa?”, volte à primeira tabela.'}
+}
 F['2']={'ok':CF,'conferir':['<b>Órgãos públicos</b> e <b>hierarquia × tutela</b>: doutrina, escrita de memória.'],'fora':['Terceiro setor e regime das estatais (estão em Direito Administrativo 6).',SEM_AMOSTRA],'secoes':['Órgãos públicos','Hierarquia']}
 T['3']={'titulo':'Autarquias especiais: Leis nº 13.848/2019 e 15.352/2026','min':7,
 'essencia':['Agência: <b>sem tutela nem subordinação</b>, com dirigente de mandato fixo.','A Lei nº 15.352/2026 transformou a <b>Autoridade</b> em <b>Agência</b> e a pôs na lista das agências.','Decisão regulatória é <b>colegiada</b>, por <b>maioria absoluta</b>.','Criou-se a carreira: <b>200</b> cargos de Especialista.'],
@@ -47,7 +47,7 @@ T['3']={'titulo':'Autarquias especiais: Leis nº 13.848/2019 e 15.352/2026','min
 ['A consulta pública das agências tem duração mínima de 30 dias.','E','São 45 dias, em regra.'],
 ['A criação dos cargos de Especialista da ANPD ocorreu por transformação de cargos vagos, sem aumento de despesa.','C','Art. 9º da Lei nº 15.352/2026.'],
 ['O ouvidor da agência é subordinado ao Diretor-Presidente.','E','Atua sem subordinação hierárquica.']],
-'questoes':'Caderno <b>CA 3</b>. Junte com a teoria <b>REG 2</b>, que detalha a Lei nº 13.848/2019.'}
+}
 F['3']={'ok':'Leis nº 13.848/2019, 15.352/2026, 9.986/2000 e LGPD, no texto do app, conferidas com o Planalto em 22/12/2026.','conferir':['<b>Agência executiva</b>: escrita de memória; a lei dela não está no app.'],'fora':['Defesa da concorrência e delegação a agências estaduais (arts. 25 a 35).',SEM_AMOSTRA],'secoes':['Agência reguladora']}
 T['4']={'titulo':'Organização do Estado e competências da União','min':8,
 'essencia':['Entes <b>autônomos</b>: União, Estados, DF e Municípios. <b>Território não é ente</b>.','Só a <b>República</b> é soberana; a União é autônoma.','Art. 21: União <b>executa</b>. Art. 22: União <b>legisla</b>. Art. 23: <b>todos executam</b>. Art. 24: <b>legislam juntos</b>.','<b>Município</b> não está no art. 24.'],
@@ -65,7 +65,7 @@ T['4']={'titulo':'Organização do Estado e competências da União','min':8,
 ['A lei federal superveniente sobre normas gerais revoga a lei estadual contrária.','E','Suspende a eficácia, no que for contrária.'],
 ['Compete privativamente à União legislar sobre proteção e tratamento de dados pessoais.','C','Art. 22, XXX.'],
 ['A criação de Município depende de plebiscito posterior à lei estadual.','E','A consulta é prévia.']],
-'questoes':'Caderno <b>CA 4</b>. Faça 40. Memorize pelos <b>verbos</b>: verbo de ação é 21 ou 23; “legislar” é 22 ou 24.'}
+}
 F['4']={'ok':CF,'conferir':['<b>Características da federação</b> (cláusula pétrea, desagregação, autonomia): arts. 1º e 60 e doutrina, escritos de memória, porque não estão no app.'],'fora':['Competências de Estados, DF e Municípios (arts. 25 a 32) e intervenção (arts. 34 a 36): o edital só pede a <b>União</b>.',SEM_AMOSTRA],'secoes':['O Estado federal']}
 T['5']={'titulo':'Administração pública e servidores na Constituição','min':9,
 'essencia':['Concurso: até <b>2 anos</b>, prorrogável <b>uma vez</b>.','Estado responde de forma <b>objetiva</b>; o agente, por <b>dolo ou culpa</b>.','Estabilidade: <b>3 anos</b> + avaliação especial, só em cargo <b>efetivo</b>.','Professor pode acumular com cargo de <b>qualquer natureza</b> (EC nº 138/2025).'],
@@ -85,5 +85,5 @@ T['5']={'titulo':'Administração pública e servidores na Constituição','min'
 ['O ocupante exclusivo de cargo em comissão vincula-se ao regime geral de previdência.','C','Art. 40, § 13.'],
 ['Atos de improbidade importam a cassação dos direitos políticos.','E','A Constituição prevê suspensão.'],
 ['Extinto o cargo, o servidor estável fica em disponibilidade com remuneração integral.','E','A remuneração é proporcional ao tempo de serviço.']],
-'questoes':'Caderno <b>CA 5</b>. Faça 50, separando arts. 37, 38 a 40 e 41. Confira o ano das questões sobre acumulação e regime único.'}
+}
 F['5']={'ok':CF+' Inclui as Emendas nº 138/2025, 140, 142 e 143/2026.','conferir':['<b>ADI 2.135</b> (regime único): decisão do STF escrita de memória.'],'fora':['Militares, adicional de penosidade e direitos sociais do art. 7º.',SEM_AMOSTRA],'secoes':['Regime e subsídio']}

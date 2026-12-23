@@ -1,7 +1,7 @@
 ADM	10	112154186	ADM 10 - LAI (Lei 12.527)	505
-ETICA	1	112154320	ETICA 1 - Decreto 1.171	776
-ETICA	2	112154795	ETICA 2 - Lei 8.112 deveres e proibições	530
-ETICA	3	112154902	ETICA 3 - Conflito de interesses (Lei 12.813)	26
+ETICA	1	112154320	ÉTICA 1 - Decreto 1.171	776
+ETICA	2	112154795	ÉTICA 2 - Lei 8.112 deveres e proibições	530
+ETICA	3	112154902	ÉTICA 3 - Conflito de interesses (Lei 12.813)	26
 REG	1	112154987	REG 1 - Teoria da regulação e falhas de mercado	613
 REG	2	112155045	REG 2 - Lei 13.848	22
 REG	3-9	112155095	REG 3-9 - Governança, AIR e agenda regulatória	340
@@ -28,7 +28,7 @@ PD	2.10	112155978	PD 2.10 - transferência internacional	3
 PD	2.11	112156037	PD 2.11 - fiscalização e sanções	9
 PD	2.12	112156076	PD 2.12 - setor público	24
 PD	5,5.1,5.2,5.3	112156122	PD 5 - ANPD e CNPD	15
-PD	3,3.1,3.2,3.3,3.4,3.5,3.6,3.7,3.8,3.9,3.10,3.11,3.12	112156166	PD 3 - ECA Digital (todas as bancas)	214
+PD	3,3.1,3.2,3.3,3.4,3.5,3.6,3.7,3.8,3.9,3.10,3.11,3.12	112156166	PD 3 - ECA Digital (todas as bancas)	208
 PD	4,4.1,4.2,4.3	112156199	PD 4 - Marco Civil da Internet	43
 PD	1,1.1,1.2	112156249	PD 1 - Privacidade como direito fundamental	201
 GR	1,2,4	112156298	GR 1, 2 e 4 - Gestão de riscos	231
@@ -48,10 +48,13 @@ GP	4	112156920	GP 4 - Eficácia e desempenho	462
 GP	5	112156964	GP 5 - Inovação	332
 CA	4	112157058	CA 4 - Organização do Estado e União	818
 CA	5	112157112	CA 5 - Administração pública na CF	857
-LP	1	112157160	LP 1 - Interpretação de textos	8336
-LP	2	112157188	LP 2 - Tipos e gêneros textuais	892
+LP	1	112157160	LP 1 - Interpretação de textos	1855
+LP	2	112157188	LP 2 - Tipos e gêneros textuais	227
 LP	3	112157231	LP 3 - Ortografia	553
 LP	4	112157276	LP 4 - Coesão	2092
 LP	5	112157372	LP 5 - Morfossintaxe etc.	7175
 LP	6	112157415	LP 6 - Reescrita e significação	4525
 LP	7	112157448	LP 7 - Redação oficial	1684
+LP	5.8	112320190	LP 5.8 - Colocação pronominal	220
+GP	4.1,4.2,4.3,4.4	112320277	GP 4.1 a 4.4 - Lei 14.133 e accountability	1833
+ADM	10.2	112320330	ADM 10.2 - Decretos 7.724 e 7.845 (LAI)	49

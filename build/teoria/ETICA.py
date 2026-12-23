@@ -14,7 +14,7 @@ T['1']={'titulo':'Fundamentos da ética pública (Decreto nº 1.171/1994)','min'
 ['O servidor deve omitir informação verdadeira quando ela contrariar os interesses da Administração.','E','Toda pessoa tem direito à verdade.'],
 ['Quem presta serviço público temporário sem remuneração está sujeito ao Código de Ética.','C','O conceito de servidor, para fins éticos, é amplo.'],
 ['Avaliar uma decisão pelos seus resultados é próprio da ética das virtudes.','E','É próprio do consequencialismo. A ética das virtudes olha para o caráter.']],
-'questoes':'Caderno <b>ÉTICA 1</b> do TEC. Faça 30. O Cebraspe costuma trocar uma palavra do decreto: marque sempre os termos “jamais”, “habitualmente” e “censura”.'}
+}
 F['1']={'ok':'Decreto nº 1.171/1994, no texto do app; Decreto nº 6.029/2007 (comissões), no Planalto.','conferir':['<b>Ética × moral e as três lentes</b>: filosofia clássica, escrita de memória.','<b>Roteiro para conflito de valores</b>: criado por mim.'],'fora':['Código de Conduta da Alta Administração Federal.','Procedimento de apuração na Comissão de Ética.'],'secoes':['Ética, moral','Conflito entre valores']}
 
 SEM_AMOSTRA='Ainda não comparei este resumo com as questões do caderno do TEC.'
@@ -33,7 +33,7 @@ T['2']={'titulo':'Deveres profissionais na Lei nº 8.112/1990','min':8,
 ['A absolvição criminal por insuficiência de provas afasta a responsabilidade administrativa.','E','Só afasta se negar o fato ou a autoria.'],
 ['Proceder de forma desidiosa sujeita o servidor à demissão.','C','É o inciso XV do art. 117, incluído na faixa IX a XVI.'],
 ['A representação contra ilegalidade deve ser apreciada pela própria autoridade representada.','E','É apreciada por autoridade superior a ela.']],
-'questoes':'Caderno <b>ÉTICA 2</b>. Faça 40. Decore a faixa dos incisos do art. 117 por pena: rende ponto rápido.'}
+}
 F['2']={'ok':'Lei nº 8.112/1990, arts. 116 a 137, no texto do app, conferido com o Planalto em 22/12/2026.','conferir':['<b>Autonomia técnica</b>: a lei não define; a explicação é minha.','<b>Decisões do STF e Súmula Vinculante 13</b>: lidas em resumos ou escritas de memória.','<b>Exemplo do vizinho</b>: criado por mim.'],'fora':['Processo administrativo disciplinar (tópico de Direito Administrativo).',SEM_AMOSTRA],'secoes':['Autonomia técnica','Uso de informação','Vigência']}
 T['3']={'titulo':'Conflito de interesses, impedimento e suspeição','min':9,
 'essencia':['Há conflito quando o interesse privado <b>pode</b> comprometer o interesse coletivo.','<b>Não</b> é preciso dano ao erário nem vantagem recebida.','Na dúvida, <b>consulte</b> antes de agir.','<b>Impedimento</b> é objetivo e obriga a se afastar. <b>Suspeição</b> é subjetiva e pode ser alegada.'],
@@ -50,5 +50,5 @@ T['3']={'titulo':'Conflito de interesses, impedimento e suspeição','min':9,
 ['A omissão do dever de comunicar o impedimento constitui falta grave.','C','Lei nº 9.784/1999, art. 19, parágrafo único.'],
 ['Compete à Comissão de Ética Pública responder à consulta de qualquer servidor do Executivo federal.','E','Ela atende os cargos do art. 2º, I a IV; os demais ficam com a CGU.'],
 ['O recurso contra o indeferimento da alegação de suspeição tem efeito suspensivo.','E','A lei diz que não tem.']],
-'questoes':'Caderno <b>ÉTICA 3</b>. Faça todas as de Lei nº 12.813. A troca favorita é <b>impedimento por suspeição</b> e <b>CEP por CGU</b>.'}
+}
 F['3']={'ok':'Leis nº 12.813/2013 e nº 9.784/1999, no texto do app, conferido com o Planalto em 22/12/2026.','conferir':['<b>Exemplo do curso pago</b>: criado por mim.'],'fora':['Regulamento sobre presentes, agenda pública e sistema eletrônico de consultas.','Impedimento e suspeição no regimento da ANPD.',SEM_AMOSTRA],'secoes':['As sete situações']}
