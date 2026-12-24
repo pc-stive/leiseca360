@@ -943,8 +943,8 @@ function teReselect(te){
 async function tePDF(){toast('Preparando o PDF…');try{const r=await fetch('pdf/'+TM.d.toLowerCase()+'-'+TM.n+'.pdf',{cache:'no-cache'});if(!r.ok)throw 0;const nm=document.title;await saveFile(nm.normalize('NFD').replace(/[\u0300-\u036f]/g,'')+'.pdf',new Blob([await r.arrayBuffer()],{type:'application/pdf'}))}catch(e){toast('Não consegui baixar o PDF. Confira a conexão.')}}
 function openTeoria(d,n){
  const T=TEO[d]&&TEO[d][n];if(!T)return;
- const disc=ED.disciplinas.find(x=>x.id===d),top=disc.topicos.find(x=>x.n===n),k=ek(d,n);
- const tb=()=>{const on=!!(get(k)||{}).t;return '<button type="button" class="pri" data-te="t" aria-pressed="'+on+'">'+(on?'✓ Teoria estudada':'Marcar teoria como estudada')+'</button>'};
+ const disc=ED.disciplinas.find(x=>x.id===d),top=disc.topicos.find(x=>x.n===n);
+ const tb=()=>{const on=tqr(d,n).t;return '<button type="button" class="pri" data-te="t" aria-pressed="'+on+'">'+(on?'✓ Teoria estudada':'Marcar teoria como estudada')+'</button>'};
  openSheet('<div class="te-h"><div><h3>'+esc(n)+'. '+esc(T.titulo)+'</h3><span class="small">Teoria do mentor · '+esc(disc.nome)+' · leitura de cerca de '+T.min+' min</span></div><button type="button" data-te="x" aria-label="Fechar">✕</button></div><div class="te">'
   +'<div class="te-p"><button type="button" data-te="pdf">⬇ Baixar em PDF</button>'+(window.top===window?'<button type="button" data-te="prt">🖨 PDF com as minhas marcações</button>':'')+'<span class="small">Selecione um trecho para usar o marca-texto.</span></div>'
   +'<div class="te-e"><b>Em 1 minuto</b><ul>'+T.essencia.map(x=>'<li>'+x+'</li>').join('')+'</ul></div>'
@@ -962,7 +962,7 @@ function openTeoria(d,n){
   if(a==='x')closeSheet();
   else if(a==='pdf')tePDF();
   else if(a==='prt')window.print();
-  else if(a==='t'){const v=get(k)||{},t=!v.t;put(k,t||v.q||v.r?{t,q:!!v.q,r:!!v.r}:null);sh.querySelector('[data-tb]').innerHTML=tb();renderE()}
+  else if(a==='t'){const v=tqr(d,n);v.t=!v.t;tqrPut(d,n,v);sh.querySelector('[data-tb]').innerHTML=tb();renderE()}
  };
 }
 /* aulas do Estratégia: ED.estrategia = slugs dos cursos (PACOTE = lista de matérias);
@@ -984,7 +984,11 @@ function posSave(el){clearTimeout(el._t);const k=epk(...el.dataset.epos.split('|
 let posWait=false,posTm;
 const posOn=()=>!!document.activeElement?.matches?.('[data-epos]');
 function edSync(){if(posOn()||posTm){posWait=true;return}renderE()}
-function eDone(d,t){const v=get(ek(d,t.n))||{};return v}
+/* T/Q/R do tópico: doc e:<disc>:<n> = {te,q,r}. O T fica em te porque put() grava a data em t.
+   Doc antigo (sem te) aparece com T marcado, como sempre apareceu, até o usuário desmarcar. */
+function tqr(d,n){const v=get(ek(d,n))||{};return {t:!!('te' in v?v.te:v.t),q:!!v.q,r:!!v.r}}
+function tqrPut(d,n,v){put(ek(d,n),v.t||v.q||v.r?{te:!!v.t,q:!!v.q,r:!!v.r}:null)}
+function eDone(d,t){return tqr(d,t.n)}
 let PLOPEN=false;const PST=['Não iniciado','Iniciado','Em andamento','Concluído'],pk=id=>'e:plan:'+id;
 function planLetter(){const P=ED.plano;const i=P.fases.findIndex(f=>((get(pk(f.id))||{}).s||0)!==3);return ['t','q','r'][i<0?2:i]}
 /* blocos com soq (só questões) pulam a letra T */
@@ -1047,7 +1051,7 @@ $('#epanel').addEventListener('click',async e=>{
  if(e.target.closest('[data-pprint]')){const pl=$('#epanel .ed-pl');pl.open=true;window.print();return}
  const pb=e.target.closest('[data-pblk]');if(pb){PLOPEN=true;EDF='b:'+pb.dataset.pblk;ls.set('els:edf',EDF);renderE();$('#epanel').scrollIntoView({behavior:'instant'});return}
  const f=e.target.closest('[data-edf]');if(f){EDF=f.dataset.edf;ls.set('els:edf',EDF);renderE();return}
- const c=e.target.closest('[data-eck]');if(c){const [d,n,k]=c.dataset.eck.split('|');const v={...(get(ek(d,n))||{})};delete v.t_;v[k]=!v[k];if(!v.t&&!v.q&&!v.r)put(ek(d,n),null);else put(ek(d,n),{t:!!v.t,q:!!v.q,r:!!v.r});renderE();return}
+ const c=e.target.closest('[data-eck]');if(c){const [d,n,k]=c.dataset.eck.split('|');const v=tqr(d,n);v[k]=!v[k];tqrPut(d,n,v);renderE();return}
  const ed=e.target.closest('[data-eedit]');if(ed){const fm=$('#epanel [data-eform="'+ed.dataset.eedit+'"]');fm.hidden=!fm.hidden;return}
  const sv=e.target.closest('[data-esave]');if(sv){const d=sv.dataset.esave,fm=$('#epanel [data-eform="'+d+'"]');const a=fm.querySelector('[data-ef=aula]').value.trim(),t=fm.querySelector('[data-ef=tec]').value.trim();put(elk(d),a||t?{aula:a,tec:t}:null);toast('Links salvos.');renderE();return}
  const l=e.target.closest('[data-elaw]');if(l){goLaw(l.dataset.elaw,l.dataset.eu);return}
