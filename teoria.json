@@ -1,5 +1,5 @@
 {
- "fontes": "Texto do mentor. A maior parte foi orientada por uma amostra de questões do Cebraspe; quando não foi, o quadro avisa. O quadro “O que falta neste resumo” diz o que foi conferido na fonte e o que não foi. Os itens de treino são inéditos.",
+ "fontes": "Texto do mentor. A maior parte foi orientada por uma amostra de questões do Cebraspe; quando não foi, o quadro avisa. O quadro “O que falta neste resumo” diz o que foi conferido na fonte e o que não foi. Os itens de treino são inéditos, salvo os que trazem banca e ano: esses foram adaptados para certo ou errado, com texto próprio.",
  "ADM": {
   "1": {
    "titulo": "Conceito, fontes e regime jurídico administrativo",
@@ -1901,7 +1901,7 @@
  "GR": {
   "1": {
    "titulo": "Fundamentos da gestão de riscos",
-   "min": 9,
+   "min": 17,
    "essencia": [
     "Risco é o <b>efeito da incerteza nos objetivos</b>. Sem objetivo definido, não há risco a avaliar.",
     "A gestão de riscos dá <b>segurança razoável</b>, nunca absoluta, e não busca eliminar todos os riscos.",
@@ -1911,15 +1911,19 @@
    "secoes": [
     [
      "O que é risco",
-     "<p>Na <b>ISO 31000:2018</b>, risco é o efeito da incerteza nos objetivos, e esse efeito pode ser <b>positivo, negativo ou ambos</b>. No <b>COSO II (2004)</b>, risco é só o evento de impacto <b>negativo</b>; o de impacto positivo chama-se <b>oportunidade</b>.</p><p>O risco costuma ser descrito por quatro elementos: <b>fonte</b>, <b>evento potencial</b>, <b>consequência</b> e <b>probabilidade</b>. Já <b>controle</b> é a medida que mantém ou modifica o risco, e nem sempre produz o efeito esperado.</p><p><i>Exemplo:</i> servidor desatualizado (fonte) → invasão (evento) → vazamento de dados de saúde (consequência).</p>"
+     "<p>Na <b>ISO 31000:2018</b>, risco é o efeito da incerteza nos objetivos, e esse efeito pode ser <b>positivo, negativo ou ambos</b>. No <b>COSO II (2004)</b>, risco é só o evento de impacto <b>negativo</b>; o de impacto positivo chama-se <b>oportunidade</b>.</p><p>O risco costuma ser descrito por quatro elementos: <b>fonte</b>, <b>evento potencial</b>, <b>consequência</b> e <b>probabilidade</b>. Já <b>controle</b> é a medida que mantém ou modifica o risco, e nem sempre produz o efeito esperado.</p><p><i>Exemplo:</i> servidor desatualizado (fonte) → invasão (evento) → vazamento de dados de saúde (consequência).</p><p>As definições variam, mas todas giram em torno de <b>incerteza</b> e <b>objetivos</b>. Em material do <b>TCU</b> aparecem as duas visões: a do risco só negativo, com a oportunidade à parte, e a do efeito da incerteza sobre os objetivos.</p>"
+    ],
+    [
+     "Gestão de riscos no setor público",
+     "<p>No <b>Decreto nº 9.203/2017</b> (art. 2º, IV), gestão de riscos é processo de natureza <b>permanente</b>, que a <b>alta administração</b> estabelece, direciona e monitora. Serve para identificar, avaliar e gerenciar eventos potenciais e dar <b>segurança razoável</b> ao alcance dos objetivos.</p><div class=\"te-tb\"><table><thead><tr><th>Pergunta</th><th>Resposta</th></tr></thead><tbody><tr><td>Quem conduz?</td><td>A <b>alta administração</b> dá o rumo e o apoio</td></tr><tr><td>Quem participa?</td><td><b>Todos</b>: não é tarefa de um setor isolado</td></tr><tr><td>Existe modelo único?</td><td><b>Não</b>: varia com o porte, a complexidade e o contexto</td></tr><tr><td>Trata todo risco?</td><td><b>Não</b>: prioriza os <b>relevantes</b> e pesa custo e benefício</td></tr></tbody></table></div><p>No guia do IBGC, a política de gestão de riscos é aprovada pelo <b>conselho de administração</b> e fixa os limites aceitáveis de exposição.</p><p>⚠️ “Alta administração monitora” não quer dizer “só a alta administração responde”.</p>"
     ],
     [
      "1.1 As etapas do processo (ISO 31000)",
-     "<div class=\"te-tb\"><table><thead><tr><th>Etapa</th><th>Pergunta que responde</th><th>Palavra-chave</th></tr></thead><tbody><tr><td>Identificação</td><td>O que pode acontecer, e por quê?</td><td>encontrar, reconhecer, <b>descrever</b></td></tr><tr><td>Análise</td><td>Qual é a natureza e o tamanho do risco?</td><td><b>compreender</b>: probabilidade, consequência, nível</td></tr><tr><td>Avaliação</td><td>Esse nível é aceitável?</td><td><b>comparar</b> com os critérios e decidir</td></tr><tr><td>Tratamento</td><td>O que faremos com ele?</td><td><b>selecionar e implementar</b> opções</td></tr><tr><td>Monitoramento e análise crítica</td><td>Continua funcionando?</td><td><b>todas</b> as etapas, de forma contínua</td></tr></tbody></table></div><p>Antes de tudo vem <b>escopo, contexto e critérios</b>. Em volta de tudo ficam <b>comunicação e consulta</b> e <b>registro e relato</b>.</p><p>⚠️ Identificação, análise e avaliação formam juntas o chamado <b>processo de avaliação de riscos</b>. O tratamento fica <b>fora</b> desse grupo.</p>"
+     "<div class=\"te-tb\"><table><thead><tr><th>Etapa</th><th>Pergunta que responde</th><th>Palavra-chave</th></tr></thead><tbody><tr><td>Identificação</td><td>O que pode acontecer, e por quê?</td><td>encontrar, reconhecer, <b>descrever</b></td></tr><tr><td>Análise</td><td>Qual é a natureza e o tamanho do risco?</td><td><b>compreender</b>: probabilidade, consequência, nível</td></tr><tr><td>Avaliação</td><td>Esse nível é aceitável?</td><td><b>comparar</b> com os critérios e decidir</td></tr><tr><td>Tratamento</td><td>O que faremos com ele?</td><td><b>selecionar e implementar</b> opções</td></tr><tr><td>Monitoramento e análise crítica</td><td>Continua funcionando?</td><td><b>todas</b> as etapas, de forma contínua</td></tr></tbody></table></div><p>Antes de tudo vem <b>escopo, contexto e critérios</b>. Em volta de tudo ficam <b>comunicação e consulta</b> e <b>registro e relato</b>.</p><p>⚠️ Identificação, análise e avaliação formam juntas o chamado <b>processo de avaliação de riscos</b>. O tratamento fica <b>fora</b> desse grupo.</p><p><b>Contexto</b> é olhar para dentro e para fora da organização, delimitar o escopo e fixar os <b>critérios de risco</b>, isto é, quanto risco se aceita. O planejamento estratégico é o ponto de partida: sem objetivos definidos, não há o que proteger.</p><p><b>Como identificar:</b> listas de verificação, questionários, dados históricos, reuniões com especialistas, auditorias e inspeções. Cada risco vira uma ficha: <b>evento, causas, consequências e categoria</b>.</p><p><i>Exemplo:</i> evento: envio de planilha com CPF ao destinatário errado. Causa: conferência manual. Consequência: exposição de titulares. Categoria: operacional.</p>"
     ],
     [
      "Os 8 princípios da ISO 31000",
-     "<p>O propósito é a <b>criação e proteção de valor</b>. A gestão de riscos deve ser:</p><ul><li><b>Integrada</b>: faz parte de todas as atividades da organização.</li><li><b>Estruturada e abrangente</b>: gera resultados consistentes e comparáveis.</li><li><b>Personalizada</b>: proporcional ao contexto e aos objetivos.</li><li><b>Inclusiva</b>: envolve as partes interessadas no momento oportuno.</li><li><b>Dinâmica</b>: antecipa, detecta e responde às mudanças.</li><li><b>Melhor informação disponível</b>: usa dados históricos, atuais e projeções, e reconhece seus limites.</li><li><b>Fatores humanos e culturais</b>: influenciam todas as etapas.</li><li><b>Melhoria contínua</b>: aprende com a experiência.</li></ul><p>⚠️ A banca troca o nome pela definição. A troca clássica é <b>integrada × estruturada e abrangente</b>.</p>"
+     "<p>O propósito é a <b>criação e proteção de valor</b>. A gestão de riscos deve ser:</p><ul><li><b>Integrada</b>: faz parte de todas as atividades da organização.</li><li><b>Estruturada e abrangente</b>: gera resultados consistentes e comparáveis.</li><li><b>Personalizada</b>: proporcional ao contexto e aos objetivos.</li><li><b>Inclusiva</b>: envolve as partes interessadas no momento oportuno.</li><li><b>Dinâmica</b>: antecipa, detecta e responde às mudanças.</li><li><b>Melhor informação disponível</b>: usa dados históricos, atuais e projeções, e reconhece seus limites.</li><li><b>Fatores humanos e culturais</b>: influenciam todas as etapas.</li><li><b>Melhoria contínua</b>: aprende com a experiência.</li></ul><p>⚠️ A banca troca o nome pela definição. A troca clássica é <b>integrada × estruturada e abrangente</b>.</p><p>A <b>melhoria contínua</b> costuma ser explicada pelo ciclo <b>PDCA</b>:</p><div class=\"te-tb\"><table><thead><tr><th>Fase</th><th>Na gestão de riscos</th></tr></thead><tbody><tr><td><b>P</b>lan (planejar)</td><td>Definir contexto, critérios e plano</td></tr><tr><td><b>D</b>o (executar)</td><td>Aplicar o processo e os controles</td></tr><tr><td><b>C</b>heck (verificar)</td><td>Medir, monitorar e comparar com o planejado</td></tr><tr><td><b>A</b>ct (agir)</td><td>Corrigir, ajustar e recomeçar</td></tr></tbody></table></div><p>A <b>metodologia da Presidência da República</b> tem lista própria, com 9 princípios. O que ela acrescenta: ligação com o <b>planejamento estratégico</b>, níveis adequados de exposição, <b>custo-benefício</b> dos controles, uso do <b>mapeamento</b> para decidir, apoio da alta administração e <b>capacitação</b> dos agentes.</p>"
     ],
     [
      "A estrutura da ISO 31000",
@@ -1927,11 +1931,15 @@
     ],
     [
      "1.2 Probabilidade, impacto e nível de risco",
-     "<p><b>Nível de risco = probabilidade × impacto</b> (na matriz, a combinação dos dois). Em escala de 1 a 5, probabilidade 2 e impacto 5 resultam em nível 10.</p><ul><li><b>Probabilidade</b>: chance de o evento ocorrer. Os controles <b>preventivos</b> agem aqui.</li><li><b>Impacto</b>: tamanho da consequência. Backup e plano de resposta agem aqui.</li><li>A análise pode ser <b>qualitativa</b> (baixo, médio, alto), <b>quantitativa</b> (números) ou uma <b>combinação</b> das duas.</li></ul><p>⚠️ Risco de <b>baixa probabilidade</b> também é registrado e monitorado: o impacto pode ser altíssimo.</p>"
+     "<p><b>Nível de risco = probabilidade × impacto</b> (na matriz, a combinação dos dois). Em escala de 1 a 5, probabilidade 2 e impacto 5 resultam em nível 10.</p><ul><li><b>Probabilidade</b>: chance de o evento ocorrer. Os controles <b>preventivos</b> agem aqui.</li><li><b>Impacto</b>: tamanho da consequência. Backup e plano de resposta agem aqui.</li><li>A análise pode ser <b>qualitativa</b> (baixo, médio, alto), <b>quantitativa</b> (números) ou uma <b>combinação</b> das duas.</li></ul><p>⚠️ Risco de <b>baixa probabilidade</b> também é registrado e monitorado: o impacto pode ser altíssimo.</p><p>⚠️ <b>Consequência e impacto</b> são, na prática, a mesma dimensão. Item que forma o nível de risco só com esses dois está errado: falta a <b>probabilidade</b>.</p>"
+    ],
+    [
+     "Tipos de risco por categoria",
+     "<div class=\"te-tb\"><table><thead><tr><th>Categoria</th><th>Origem</th><th>Exemplo em proteção de dados</th></tr></thead><tbody><tr><td><b>Operacional</b></td><td>Falha de processo, pessoa, infraestrutura ou sistema</td><td>Backup que não restaura</td></tr><tr><td><b>Imagem</b> (reputação)</td><td>Perda da confiança da sociedade</td><td>Repercussão de um vazamento</td></tr><tr><td><b>Legal</b></td><td><b>Mudança</b> de lei ou de norma</td><td>Nova resolução exige refazer contratos</td></tr><tr><td><b>Financeiro</b> (orçamentário)</td><td>Falta de recursos para a atividade</td><td>Corte na verba de segurança</td></tr><tr><td><b>Integridade</b></td><td>Fraude, corrupção, desvio ético</td><td>Servidor vende acesso à base de dados</td></tr></tbody></table></div><p>⚠️ As quatro primeiras vêm da <b>IN Conjunta MP/CGU nº 1/2016</b>, art. 18, em lista <b>exemplificativa</b>. A de integridade foi somada em metodologias como a da Presidência. <b>Não</b> é uma classificação da ISO 31000.</p><p>As categorias se <b>comunicam</b>: um dano à imagem pode virar perda financeira. A IN não está no edital; vale pelo conceito.</p>"
     ],
     [
      "1.3 Risco inerente e risco residual",
-     "<div class=\"te-tb\"><table><thead><tr><th></th><th>Inerente</th><th>Residual</th></tr></thead><tbody><tr><td>Quando</td><td><b>Antes</b> de qualquer resposta ou controle</td><td><b>Depois</b> das respostas e dos controles</td></tr><tr><td>Serve para</td><td>Conhecer a exposição bruta</td><td>Decidir se é aceitável, comparando com o apetite</td></tr><tr><td>Exemplo</td><td>Base de dados sem criptografia: nível 20</td><td>Com criptografia e controle de acesso: nível 6</td></tr></tbody></table></div><p>No referencial do TCU: <b>risco residual = risco inerente × risco de controle</b>. ⚠️ Inerente <b>não</b> significa “inevitável”, e o residual raramente é zero.</p>"
+     "<div class=\"te-tb\"><table><thead><tr><th></th><th>Inerente</th><th>Residual</th></tr></thead><tbody><tr><td>Quando</td><td><b>Antes</b> de qualquer resposta ou controle</td><td><b>Depois</b> das respostas e dos controles</td></tr><tr><td>Serve para</td><td>Conhecer a exposição bruta</td><td>Decidir se é aceitável, comparando com o apetite</td></tr><tr><td>Exemplo</td><td>Base de dados sem criptografia: nível 20</td><td>Com criptografia e controle de acesso: nível 6</td></tr></tbody></table></div><p>No referencial do TCU: <b>risco residual = risco inerente × risco de controle</b>. ⚠️ Inerente <b>não</b> significa “inevitável”, e o residual raramente é zero.</p><p><b>Em ordem:</b> risco inerente → tratamento → risco residual → está dentro do limite? Se sim, é <b>risco aceitável</b> (tolerado) e segue monitorado. Se não, avalia-se novo tratamento.</p><p><i>Conta:</i> probabilidade 8 × impacto 10 = inerente <b>80</b>. Se o controle tem 60% de confiança, o risco de controle é 40%. Residual: 80 × 0,4 = <b>32</b>.</p><p>⚠️ Se nenhuma medida foi adotada, o risco continua <b>inerente</b>. O residual pressupõe tratamento.</p>"
     ],
     [
      "1.4 Riscos individuais, coletivos e sistêmicos",
@@ -1940,7 +1948,7 @@
     ],
     [
      "COSO em uma tabela",
-     "<div class=\"te-tb\"><table><thead><tr><th>Modelo</th><th>Foco</th><th>Componentes</th></tr></thead><tbody><tr><td>COSO I (1992, revisto em 2013)</td><td>Controle interno; 17 princípios; 3 objetivos: operacional, divulgação e conformidade</td><td><b>5</b>: ambiente de controle, avaliação de riscos, atividades de controle, informação e comunicação, monitoramento</td></tr><tr><td>COSO II / ERM (2004)</td><td>Gestão de riscos; 4 objetivos: estratégicos, operacionais, comunicação e conformidade</td><td><b>8</b>: ambiente interno, <b>fixação de objetivos, identificação de eventos</b>, avaliação de riscos, <b>resposta a risco</b>, atividades de controle, informação e comunicação, monitoramento</td></tr><tr><td>COSO ERM 2017</td><td>Risco ligado à estratégia e à performance; 20 princípios</td><td><b>5</b>: governança e cultura; estratégia e definição de objetivos; performance; análise e revisão; informação, comunicação e divulgação</td></tr></tbody></table></div><p>⚠️ No COSO 2017, analisar o contexto e <b>definir o apetite a risco</b> pertencem a <b>estratégia e definição de objetivos</b>, não a governança e cultura.</p>"
+     "<div class=\"te-tb\"><table><thead><tr><th>Modelo</th><th>Foco</th><th>Componentes</th></tr></thead><tbody><tr><td>COSO I (1992, revisto em 2013)</td><td>Controle interno; 17 princípios; 3 objetivos: operacional, divulgação e conformidade</td><td><b>5</b>: ambiente de controle, avaliação de riscos, atividades de controle, informação e comunicação, monitoramento</td></tr><tr><td>COSO II / ERM (2004)</td><td>Gestão de riscos; 4 objetivos: estratégicos, operacionais, comunicação e conformidade</td><td><b>8</b>: ambiente interno, <b>fixação de objetivos, identificação de eventos</b>, avaliação de riscos, <b>resposta a risco</b>, atividades de controle, informação e comunicação, monitoramento</td></tr><tr><td>COSO ERM 2017</td><td>Risco ligado à estratégia e à performance; 20 princípios</td><td><b>5</b>: governança e cultura; estratégia e definição de objetivos; performance; análise e revisão; informação, comunicação e divulgação</td></tr></tbody></table></div><p>⚠️ No COSO 2017, analisar o contexto e <b>definir o apetite a risco</b> pertencem a <b>estratégia e definição de objetivos</b>, não a governança e cultura.</p><p><b>O cubo do COSO II</b> mostra três faces que se cruzam:</p><div class=\"te-tb\"><table><thead><tr><th>Face</th><th>Pergunta</th><th>Exemplo</th></tr></thead><tbody><tr><td><b>Objetivos</b> (4)</td><td>O que queremos alcançar?</td><td>Conformidade: cumprir a LGPD</td></tr><tr><td><b>Componentes</b> (8)</td><td>O que precisa funcionar?</td><td>Avaliação de riscos: medir a chance de vazamento</td></tr><tr><td><b>Unidades</b> da organização</td><td>Onde se aplica?</td><td>Na entidade inteira, em uma divisão ou em um setor</td></tr></tbody></table></div><p><i>Lendo o cubo:</i> o setor de atendimento (unidade) avalia o risco de vazamento (componente) para cumprir a LGPD (objetivo).</p>"
     ]
    ],
    "itens": [
@@ -1968,23 +1976,70 @@
      "Riscos de baixa probabilidade podem ser excluídos do registro e do monitoramento.",
      "E",
      "O impacto pode ser elevado e a probabilidade muda com o tempo."
+    ],
+    [
+     "(Cebraspe, 2025, adaptada) Embora existam várias definições de risco, a presença de incerteza quanto ao futuro é ponto comum entre elas.",
+     "C",
+     "Incerteza e objetivos são os dois elementos que se repetem nas definições."
+    ],
+    [
+     "(Cebraspe, 2024, adaptada) Dizer que a gestão de riscos é integrada significa que ela produz resultados consistentes e comparáveis.",
+     "E",
+     "Essa é a ideia de “estruturada e abrangente”. Integrada quer dizer que faz parte de todas as atividades."
+    ],
+    [
+     "(Cebraspe, 2023, adaptada) O nível de risco expressa a combinação entre a consequência e o impacto do evento.",
+     "E",
+     "Falta a probabilidade. Consequência e impacto são a mesma dimensão."
+    ],
+    [
+     "(Cebraspe, 2024, adaptada) Risco residual é aquele que a organização enfrenta quando não encontra medida capaz de alterar sua probabilidade ou seu impacto.",
+     "E",
+     "Sem medida, o risco permanece inerente. O residual é o que sobra depois do tratamento."
+    ],
+    [
+     "(Cebraspe, 2025, adaptada) O risco de imagem é irrelevante para a auditoria, pois não atinge diretamente os ativos financeiros da entidade.",
+     "E",
+     "A perda de confiança pode gerar perda financeira. As categorias de risco se comunicam."
+    ],
+    [
+     "(Cebraspe, 2023, adaptada) O cubo da gestão de riscos corporativos reúne três dimensões: objetivos, componentes e unidades da organização.",
+     "C",
+     "São as três faces do COSO II, de 2004."
+    ],
+    [
+     "(FGV, ALERJ, 2026, adaptada) O risco inerente mede a exposição da organização com todos os controles internos em pleno funcionamento.",
+     "E",
+     "Com os controles funcionando, mede-se o risco residual. O inerente desconsidera os controles."
+    ],
+    [
+     "(FGV, CPNU, 2025, adaptada) No COSO ERM 2017, a visão de portfólio dos riscos é princípio do componente estratégia e definição de objetivos.",
+     "E",
+     "Pertence ao componente performance."
+    ],
+    [
+     "(FGV, EPE, 2024, adaptada) Segundo a ISO 31000, fonte de risco é a ocorrência ou a mudança em um conjunto específico de circunstâncias.",
+     "E",
+     "Essa é a definição de evento. Fonte é o elemento com potencial para dar origem ao risco."
     ]
    ],
    "falta": {
-    "ok": "ISO 31000 (conceito, etapas, princípios e estrutura), pelos trechos da norma citados nos comentários dos professores do TEC; COSO I e II (aula do TEC); componentes do COSO 2017; risco inerente e residual (TCU).",
+    "ok": "ISO 31000 (conceito, etapas, princípios e estrutura), pelos trechos da norma citados nos comentários dos professores do TEC; COSO I e II (aula do TEC); componentes do COSO 2017; risco inerente e residual (TCU); Decreto nº 9.203/2017; categorias de risco (IN Conjunta MP/CGU nº 1/2016 e metodologia da Presidência); aulas do Gran de 2026 sobre conceito, princípios, processo e tipos de risco; gabaritos definitivos da FGV.",
     "conferir": [
+     "<b>Exemplos</b> das tabelas: são meus.",
      "<b>1.4 Riscos individuais, coletivos e sistêmicos</b>: não achei definição única em norma. A tabela é uma explicação minha."
     ],
     "fora": [
-     "A lista dos 17 princípios do COSO 2013 e dos 20 do COSO 2017.",
-     "A Instrução Normativa Conjunta MP/CGU nº 1/2016."
+     "A lista dos 17 princípios do COSO 2013 e dos 20 do COSO 2017: está no PDF do COSO que você já recebeu.",
+     "O restante da IN Conjunta MP/CGU nº 1/2016, que o edital não cita.",
+     "Riscos individuais, coletivos e sistêmicos: as 4 aulas do Gran não tratam do tema."
     ]
    },
-   "questoes": "Caderno <a href=\"https://www.tecconcursos.com.br/questoes/cadernos/112156298\" target=\"_blank\" rel=\"noopener\"><b>GR 1, 2 e 4</b></a> (231 questões):</p><ul><li><b>Todas as 36</b> de “Gestão de Riscos - ABNT NBR ISO 31000”</li><li><b>40</b> de “Modelos de Controle e de Análise de Risco do COSO” (nº 1 a 40)</li></ul><p><span class=\"small\">No TEC: aba <b>Índice</b>, depois <b>Expandir</b>, e toque no assunto. Para ir a uma questão pelo número: tecla <b>P</b> ou botão “Ir para…”.</span></p><p>Pule HAZOP, FMEA, APR, árvore de falhas e ISO 31010: o edital não cita."
+   "questoes": "Caderno <a href=\"https://www.tecconcursos.com.br/questoes/cadernos/112156298\" target=\"_blank\" rel=\"noopener\"><b>GR 1, 2 e 4</b></a> (252 questões):</p><ul><li><b>Todas as 36</b> de “Gestão de Riscos - ABNT NBR ISO 31000”</li><li><b>40</b> de “Modelos de Controle e de Análise de Risco do COSO” (nº 1 a 40)</li><li><b>Extra, FGV 2024 a 2026:</b> nº 232 a 252, no fim do caderno. São de múltipla escolha e misturam COSO e ISO 31000: divida entre os tópicos 1 e 4.</li></ul><p><span class=\"small\">No TEC: aba <b>Índice</b>, depois <b>Expandir</b>, e toque no assunto. Para ir a uma questão pelo número: tecla <b>P</b> ou botão “Ir para…”.</span></p><p>Pule HAZOP, FMEA, APR, árvore de falhas e ISO 31010: o edital não cita."
   },
   "2": {
    "titulo": "Gestão de riscos e direitos fundamentais",
-   "min": 8,
+   "min": 9,
    "essencia": [
     "Aqui muda a vítima: o foco é o risco <b>para o titular</b>, e não só para a organização.",
     "O instrumento central é o <b>relatório de impacto</b> (RIPD): descreve o tratamento, os riscos e as medidas de mitigação.",
@@ -2011,7 +2066,7 @@
     ],
     [
      "2.3 Apetite, tolerância e limites jurídicos",
-     "<div class=\"te-tb\"><table><thead><tr><th>Conceito</th><th>Ideia</th><th>Exemplo</th></tr></thead><tbody><tr><td><b>Apetite</b></td><td>Quanto risco a organização <b>aceita buscar ou manter</b>, em nível amplo e estratégico</td><td>“Aceitamos risco baixo em dados pessoais.”</td></tr><tr><td><b>Tolerância</b></td><td><b>Variação aceitável</b> em torno do objetivo, em nível mais operacional</td><td>“Até 2% dos pedidos fora do prazo.”</td></tr><tr><td><b>Capacidade</b></td><td>Quanto risco a organização <b>consegue suportar</b> ao buscar seus objetivos</td><td>Acima disso, a missão fica comprometida</td></tr></tbody></table></div><p>O apetite é definido pela <b>alta administração</b> e orienta a escolha da resposta. Deve ficar abaixo da capacidade.</p><p>⚠️ O manual do <b>TCU</b> usa “tolerância” em outro sentido: o nível de risco <b>acima do qual é desejável tratar</b>. Se o item citar o TCU, use essa definição.</p><p><b>Limite jurídico:</b> aceitar risco não autoriza descumprir a lei. A organização pode aceitar o residual de um tratamento lícito e protegido, mas não pode “aceitar” tratar dados sem hipótese legal ou sem medidas de segurança, ainda que a multa saia mais barata.</p>",
+     "<div class=\"te-tb\"><table><thead><tr><th>Conceito</th><th>Ideia</th><th>Exemplo</th></tr></thead><tbody><tr><td><b>Apetite</b></td><td>Quanto risco a organização <b>aceita buscar ou manter</b>, em nível amplo e estratégico</td><td>“Aceitamos risco baixo em dados pessoais.”</td></tr><tr><td><b>Tolerância</b></td><td><b>Variação aceitável</b> em torno do objetivo, em nível mais operacional</td><td>“Até 2% dos pedidos fora do prazo.”</td></tr><tr><td><b>Capacidade</b></td><td>Quanto risco a organização <b>consegue suportar</b> ao buscar seus objetivos</td><td>Acima disso, a missão fica comprometida</td></tr></tbody></table></div><p>O apetite é definido pela <b>alta administração</b> (nas empresas, com aprovação do conselho) e orienta a escolha da resposta. Deve ficar abaixo da capacidade.</p><p>⚠️ O manual do <b>TCU</b> usa “tolerância” em outro sentido: o nível de risco <b>acima do qual é desejável tratar</b>. Se o item citar o TCU, use essa definição.</p><p><b>Limite jurídico:</b> aceitar risco não autoriza descumprir a lei. A organização pode aceitar o residual de um tratamento lícito e protegido, mas não pode “aceitar” tratar dados sem hipótese legal ou sem medidas de segurança, ainda que a multa saia mais barata.</p>",
      1
     ]
    ],
@@ -2040,6 +2095,11 @@
      "Nas regras de boas práticas, consideram-se tanto os riscos quanto os benefícios do tratamento para o titular.",
      "C",
      "É o que prevê o art. 50, § 1º, da LGPD."
+    ],
+    [
+     "(FGV, ALERJ, 2026, adaptada) Todo risco acima do limite de tolerância deve ser obrigatoriamente mitigado, ainda que as ações sejam inviáveis ou desvantajosas.",
+     "E",
+     "Na gestão de riscos, a viabilidade e a vantagem do tratamento entram na decisão. Atenção: isso não autoriza descumprir obrigação legal."
     ]
    ],
    "falta": {
@@ -2049,6 +2109,7 @@
      "<b>Variáveis substitutas (<i>proxies</i>)</b>: só esse detalhe do viés algorítmico ficou de memória. O resto da seção 2.2 está conferido."
     ],
     "fora": [
+     "As 4 aulas do Gran lidas em 24/12 não tratam de direitos fundamentais. Vale procurar esse tema nas próximas aulas.",
      "Outras decisões do STF sobre igualdade e proteção de dados.",
      "Orientações da ANPD sobre como elaborar o RIPD."
     ]
@@ -2057,7 +2118,7 @@
   },
   "3": {
    "titulo": "Controles e monitoramento",
-   "min": 8,
+   "min": 10,
    "essencia": [
     "<b>Preventivo</b> age antes, <b>detectivo</b> descobre, <b>corretivo</b> conserta.",
     "Monitorar é atividade <b>permanente</b>, e não reação a problema.",
@@ -2075,7 +2136,11 @@
     ],
     [
      "3.2 Monitoramento contínuo",
-     "<div class=\"te-tb\"><table><thead><tr><th></th><th>Contínua</th><th>Independente (separada)</th></tr></thead><tbody><tr><td>Quando</td><td>No dia a dia, dentro do processo</td><td>Periodicamente</td></tr><tr><td>Quem</td><td>A própria gestão, muitas vezes de forma automatizada</td><td>Quem não executa a atividade, como a auditoria interna</td></tr><tr><td>Vantagem</td><td>Descobre <b>cedo</b></td><td>Olhar <b>objetivo</b></td></tr></tbody></table></div><p>As duas se <b>combinam</b>. As deficiências são comunicadas <b>em tempo hábil</b> a quem pode corrigi-las.</p><p><b>Modelo das três linhas:</b> 1ª, a <b>gestão</b>, dona do risco; 2ª, <b>riscos e conformidade</b>, que apoia e questiona; 3ª, <b>auditoria interna</b>, que avalia com independência e presta contas ao órgão de governança. Desde 2020, o nome oficial é “Três Linhas”, sem “de defesa”. ⚠️ A auditoria interna <b>não</b> implementa o controle que vai avaliar.</p><p>Na LGPD, o programa de governança em privacidade é atualizado com base em <b>monitoramento contínuo e avaliações periódicas</b>. <button type=\"button\" class=\"te-l\" data-elaw=\"lgpd\" data-eu=\"a50-p2-I-h\">📖 art. 50, § 2º, I, h</button></p>"
+     "<div class=\"te-tb\"><table><thead><tr><th></th><th>Contínua</th><th>Independente (separada)</th></tr></thead><tbody><tr><td>Quando</td><td>No dia a dia, dentro do processo</td><td>Periodicamente</td></tr><tr><td>Quem</td><td>A própria gestão, muitas vezes de forma automatizada</td><td>Quem não executa a atividade, como a auditoria interna</td></tr><tr><td>Vantagem</td><td>Descobre <b>cedo</b></td><td>Olhar <b>objetivo</b></td></tr></tbody></table></div><p>As duas se <b>combinam</b>. As deficiências são comunicadas <b>em tempo hábil</b> a quem pode corrigi-las.</p><p>Na LGPD, o programa de governança em privacidade é atualizado com base em <b>monitoramento contínuo e avaliações periódicas</b>. <button type=\"button\" class=\"te-l\" data-elaw=\"lgpd\" data-eu=\"a50-p2-I-h\">📖 art. 50, § 2º, I, h</button></p>"
+    ],
+    [
+     "Modelo das três linhas",
+     "<div class=\"te-tb\"><table><thead><tr><th>Linha</th><th>O que faz</th><th>Exemplo: base de dados</th></tr></thead><tbody><tr><td><b>1ª</b>: gestores e executores</td><td>É <b>dona do risco</b>: identifica, trata e mantém os controles do dia a dia</td><td>O setor que atende o cidadão confere o acesso à base</td></tr><tr><td><b>2ª</b>: riscos, controle interno, conformidade</td><td><b>Orienta, apoia, monitora</b> e questiona a 1ª</td><td>A área de conformidade define o padrão e acompanha</td></tr><tr><td><b>3ª</b>: auditoria interna</td><td><b>Avalia com independência</b> e assessora; responde ao órgão de governança</td><td>A auditoria testa se tudo isso funciona</td></tr></tbody></table></div><p>O modelo distribui papéis para <b>não haver lacuna nem sobreposição</b>. As linhas atuam de forma coordenada.</p><p><b>Controle interno × auditoria interna:</b> o controle ajuda a execução a sair como planejado; a auditoria verifica se <b>o próprio controle</b> funciona.</p><p>⚠️ A auditoria interna <b>não</b> implementa controles nem assume tarefa da gestão. Pode, sim, prestar <b>consultoria</b>.</p><p>⚠️ Desde 2020, o nome oficial é “Três Linhas”, sem “de defesa”. A banca ainda usa os dois nomes, e isso, sozinho, não torna o item errado.</p>"
     ],
     [
      "3.3 Indicadores de risco, conformidade e efetividade",
@@ -2108,10 +2173,35 @@
      "A segregação de funções é controle tipicamente preventivo, mas pode ser neutralizada por conluio.",
      "C",
      "O conluio é uma das limitações do controle interno."
+    ],
+    [
+     "(Cebraspe, 2025, adaptada) Cabe à terceira linha implementar os controles internos e mitigar os riscos operacionais.",
+     "E",
+     "A terceira linha é a auditoria interna, que avalia. Implementar e mitigar é papel da gestão."
+    ],
+    [
+     "(Cebraspe, 2025, adaptada) O monitoramento acompanha a qualidade do controle interno e verifica se ele segue adequado aos objetivos, ao ambiente e aos riscos.",
+     "C",
+     "Controle que funcionava pode perder a eficácia com o tempo."
+    ],
+    [
+     "(Cebraspe, 2024, adaptada) No controle interno, avaliação de riscos é o conjunto de práticas e procedimentos adotados para minimizar a ocorrência ou o impacto dos riscos.",
+     "E",
+     "Isso descreve atividades de controle (tratamento). Avaliar é identificar e medir."
+    ],
+    [
+     "(FGV, ALERJ, 2026, adaptada) Para o COSO, o controle interno é um fim em si mesmo, formado por manuais que afastam por completo o risco de fraude.",
+     "E",
+     "É um processo, meio para atingir objetivos, e dá segurança apenas razoável."
+    ],
+    [
+     "(FGV, EPE, 2024, adaptada) Dar suporte à gestão no gerenciamento de riscos e reportar sobre sua adequação e eficácia é papel da segunda linha.",
+     "C",
+     "A segunda linha apoia e monitora; não executa nem audita com independência."
     ]
    ],
    "falta": {
-    "ok": "componentes do COSO, tipos de controle (manuais da CGU e do antigo Ministério do Planejamento), três linhas (instituto internacional dos auditores internos, IIA), eficiência, eficácia, efetividade e classificação dos indicadores (aula do TEC), indicador-chave de risco (metodologia do Serpro e comentário de professor do TEC), Decreto nº 9.203/2017 e LGPD.",
+    "ok": "componentes do COSO, tipos de controle (manuais da CGU e do antigo Ministério do Planejamento), três linhas (instituto internacional dos auditores internos, IIA), eficiência, eficácia, efetividade e classificação dos indicadores (aula do TEC), indicador-chave de risco (metodologia do Serpro e comentário de professor do TEC), Decreto nº 9.203/2017 e LGPD; três linhas também na aula do Gran de 2026.",
     "conferir": [
      "<b>Indicador de conformidade</b>: não achei definição oficial. O conceito é de memória, e os exemplos da tabela são meus."
     ],
@@ -2124,7 +2214,7 @@
   },
   "4": {
    "titulo": "Tratamento de riscos e remediação",
-   "min": 7,
+   "min": 9,
    "essencia": [
     "Quatro respostas clássicas: <b>evitar, reduzir, compartilhar e aceitar</b>.",
     "Todo plano de tratamento responde a: <b>o quê, quem, quando, com que recursos e como medir</b>.",
@@ -2134,8 +2224,7 @@
    "secoes": [
     [
      "4.1 Estratégias de resposta",
-     "<div class=\"te-tb\"><table><thead><tr><th>Resposta</th><th>O que faz</th><th>Exemplo</th></tr></thead><tbody><tr><td><b>Evitar</b></td><td>Não inicia ou <b>encerra</b> a atividade</td><td>Deixar de coletar biometria</td></tr><tr><td><b>Reduzir</b> (mitigar)</td><td>Diminui probabilidade, impacto ou ambos</td><td>Criptografia, controle de acesso</td></tr><tr><td><b>Compartilhar</b> (transferir)</td><td>Divide o risco com terceiro</td><td>Seguro, terceirização</td></tr><tr><td><b>Aceitar</b> (reter)</td><td>Convive com o risco, por decisão <b>consciente</b></td><td>Risco baixo, controle caro demais</td></tr></tbody></table></div><p>A <b>ISO 31000</b> amplia a lista: remover a fonte do risco e até <b>assumir ou aumentar</b> o risco para aproveitar uma oportunidade. O COSO 2017 também inclui <b>buscar</b> o risco.</p><ul><li>As opções <b>não são excludentes</b>: é possível reduzir e contratar seguro.</li><li>O tratamento pode <b>gerar novos riscos</b>.</li><li>A escolha equilibra benefício, custo e esforço, e respeita as <b>obrigações legais</b>.</li><li>Risco aceito continua <b>registrado e monitorado</b>.</li></ul><p>⚠️ Terceirizar <b>não</b> transfere a responsabilidade legal. Na LGPD, controlador e operador podem responder <b>solidariamente</b>. <button type=\"button\" class=\"te-l\" data-elaw=\"lgpd\" data-eu=\"a42\">📖 art. 42</button></p>",
-     1
+     "<div class=\"te-tb\"><table><thead><tr><th>Resposta</th><th>O que faz</th><th>Exemplo</th></tr></thead><tbody><tr><td><b>Evitar</b></td><td>Não inicia ou <b>encerra</b> a atividade</td><td>Deixar de coletar biometria</td></tr><tr><td><b>Reduzir</b> (mitigar)</td><td>Diminui probabilidade, impacto ou ambos</td><td>Criptografia, controle de acesso</td></tr><tr><td><b>Compartilhar</b> (transferir)</td><td>Divide o risco com terceiro</td><td>Seguro, terceirização</td></tr><tr><td><b>Aceitar</b> (reter)</td><td>Convive com o risco, por decisão <b>consciente</b></td><td>Risco baixo, controle caro demais</td></tr></tbody></table></div><p><b>Quanto de exposição sobra em cada uma?</b> Evitar: <b>nenhuma</b>. Reduzir e compartilhar: <b>uma parte</b>. Aceitar: <b>a que já existe</b>. Exposição “indeterminada” não é meta de resposta alguma: o limite precisa ser conhecido.</p><p>A <b>ISO 31000</b> traz lista mais ampla:</p><ul><li><b>evitar</b> o risco, sem iniciar ou continuar a atividade;</li><li><b>assumir ou aumentar</b> o risco para aproveitar uma oportunidade;</li><li><b>remover a fonte</b> do risco;</li><li>mudar a <b>probabilidade</b>;</li><li>mudar as <b>consequências</b>;</li><li><b>compartilhar</b>, por contrato ou seguro;</li><li><b>reter</b>, por decisão fundamentada.</li></ul><p>O COSO 2017 também inclui <b>buscar</b> o risco.</p><p><b>Risco positivo tem outras respostas</b> (linguagem de gestão de projetos):</p><div class=\"te-tb\"><table><thead><tr><th>Ameaça</th><th>Oportunidade</th></tr></thead><tbody><tr><td>Evitar</td><td><b>Aproveitar</b> (explorar): garantir que aconteça</td></tr><tr><td>Mitigar</td><td><b>Melhorar</b>: aumentar a chance ou o ganho</td></tr><tr><td>Transferir</td><td><b>Compartilhar</b> com quem pode aproveitá-la melhor</td></tr><tr><td>Aceitar</td><td>Aceitar</td></tr></tbody></table></div><ul><li>As opções <b>não são excludentes</b>: é possível reduzir e contratar seguro.</li><li>O tratamento pode <b>gerar novos riscos</b>.</li><li>A escolha equilibra benefício, custo e esforço, e respeita as <b>obrigações legais</b>.</li><li>Risco aceito continua <b>registrado e monitorado</b>.</li><li>Nem todo risco recebe plano: a prioridade é dos <b>relevantes</b>.</li></ul><p>⚠️ <b>Transferir × mitigar:</b> passar o impacto a terceiro é transferir. Mitigar é agir sobre a probabilidade ou o impacto.</p><p>⚠️ Terceirizar <b>não</b> transfere a responsabilidade legal. Na LGPD, controlador e operador podem responder <b>solidariamente</b>. <button type=\"button\" class=\"te-l\" data-elaw=\"lgpd\" data-eu=\"a42\">📖 art. 42</button></p>"
     ],
     [
      "4.2 Plano de tratamento de riscos",
@@ -2180,13 +2269,26 @@
      "A execução integral do plano de tratamento basta para comprovar a efetividade das medidas.",
      "E",
      "É preciso demonstrar que o risco residual caiu ao nível aceitável."
+    ],
+    [
+     "(Cebraspe, 2023, adaptada) Decidir que um risco deve ser evitado equivale a fixar como nula a meta de exposição a ele.",
+     "C",
+     "Evitar é não iniciar ou encerrar a atividade. As demais respostas admitem alguma exposição."
+    ],
+    [
+     "(Cebraspe, 2024, adaptada) Repassar a terceiro a responsabilidade por gerenciar uma ameaça e suportar seu impacto é exemplo de mitigação.",
+     "E",
+     "É transferência ou compartilhamento. Mitigar é reduzir a probabilidade ou o impacto."
+    ],
+    [
+     "(FGV, ALERJ, 2026, adaptada) Evita-se o risco quando ele é classificado como baixo, encerrando-se o processo organizacional.",
+     "E",
+     "Risco baixo costuma ser aceito. Evitar é resposta para risco que não compensa correr."
     ]
    ],
    "falta": {
-    "ok": "as quatro respostas clássicas (COSO II e TCU), as opções e o plano de tratamento da ISO 31000 (edição de 2009, citada por professores do TEC), correção e ações corretiva e preventiva (glossário de gestão da qualidade), LGPD, Lei nº 13.848/2019 e Resolução nº 1/2021.",
+    "ok": "as quatro respostas clássicas (COSO II e TCU), as opções de tratamento da ISO 31000:2018 e as respostas ao risco positivo (aula do Gran de 2026), “buscar” no COSO 2017 (guia do IRM, instituto britânico de gestão de riscos), o plano de tratamento da ISO 31000 (edição de 2009, citada por professores do TEC), correção e ações corretiva e preventiva (glossário de gestão da qualidade), LGPD, Lei nº 13.848/2019 e Resolução nº 1/2021.",
     "conferir": [
-     "<b>“Assumir ou aumentar” o risco</b> (ISO 31000): a frase aparece em uma questão de 2026 sobre a norma, mas sem comentário de professor, e não vi o gabarito.",
-     "<b>“Buscar” o risco</b> (COSO 2017): de memória; o sumário público do COSO não traz a lista de respostas.",
      "<b>Sequência da remediação</b> (6 passos): organização didática minha, e não rol de norma."
     ],
     "fora": [
@@ -2194,7 +2296,7 @@
      "Dosimetria das sanções da ANPD e termo de ajustamento de conduta."
     ]
    },
-   "questoes": "Caderno <a href=\"https://www.tecconcursos.com.br/questoes/cadernos/112156298\" target=\"_blank\" rel=\"noopener\"><b>GR 1, 2 e 4</b></a> (231 questões):</p><ul><li><b>20</b> de “Modelos de Controle e de Análise de Risco do COSO” (nº 41 a 60; refaça as nº 27, 29, 34 e 39)</li></ul><p><span class=\"small\">No TEC: aba <b>Índice</b>, depois <b>Expandir</b>, e toque no assunto. Para ir a uma questão pelo número: tecla <b>P</b> ou botão “Ir para…”.</span></p><p>Atenção à <b>resposta a risco</b>. Para medidas da ANPD, complete com PD 2.11."
+   "questoes": "Caderno <a href=\"https://www.tecconcursos.com.br/questoes/cadernos/112156298\" target=\"_blank\" rel=\"noopener\"><b>GR 1, 2 e 4</b></a> (252 questões):</p><ul><li><b>20</b> de “Modelos de Controle e de Análise de Risco do COSO” (nº 41 a 60; refaça as nº 27, 29, 34 e 39)</li><li><b>Extra, FGV 2024 a 2026:</b> nº 232 a 252, no fim do caderno. São de múltipla escolha e misturam COSO e ISO 31000: divida entre os tópicos 1 e 4.</li></ul><p><span class=\"small\">No TEC: aba <b>Índice</b>, depois <b>Expandir</b>, e toque no assunto. Para ir a uma questão pelo número: tecla <b>P</b> ou botão “Ir para…”.</span></p><p>Atenção à <b>resposta a risco</b>. Para medidas da ANPD, complete com PD 2.11."
   }
  },
  "LP": {

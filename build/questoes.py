@@ -161,11 +161,14 @@ def linha(c, it):
     if it[1] == 0: return f'<b>{nota[0].upper() + nota[1:]}</b>'
     q = f'{"todas as " if it[1] == "T" else ""}{tot if it[1] == "T" else it[1]}'
     return f'<b>{q}</b>' + (f' de “{curto(a)}”' if a else ' do caderno') + (f' ({nota})' if nota else '')
+# Questões FGV acrescentadas por código em 24/12/2026: ficam no fim do caderno, fora da contagem por assunto e do anexo impresso.
+FGV = {('GR', n): ('GR 1, 2 e 4', 21, 'nº 232 a 252') for n in ('1', '4')}
 def html(d, n):
     t, cs, dica = Q[d][n]; h = ''
     if cs is ECA: h = '<b>Depois de ler 3.1 a 3.12</b>, em blocos de 20:'
     for c, its in cs:
-        x, i, tot = CAD[c]
-        h += f'</p><p>Caderno <a href="https://www.tecconcursos.com.br/questoes/cadernos/{i}" target="_blank" rel="noopener"><b>{c}</b></a> ({f"{tot:,}".replace(",", ".")} questões):</p><ul>' + ''.join(f'<li>{linha(c, it)[0:3] + linha(c, it)[3:4].upper() + linha(c, it)[4:]}</li>' for it in its) + '</ul><p>'
+        x, i, tot = CAD[c]; fgv = FGV.get((d, n)); fgv = fgv if fgv and fgv[0] == c else None
+        tot += fgv[1] if fgv else 0
+        h += f'</p><p>Caderno <a href="https://www.tecconcursos.com.br/questoes/cadernos/{i}" target="_blank" rel="noopener"><b>{c}</b></a> ({f"{tot:,}".replace(",", ".")} questões):</p><ul>' + ''.join(f'<li>{linha(c, it)[0:3] + linha(c, it)[3:4].upper() + linha(c, it)[4:]}</li>' for it in its) + (f'<li><b>Extra, FGV 2024 a 2026:</b> {fgv[2]}, no fim do caderno. São de múltipla escolha e misturam COSO e ISO 31000: divida entre os tópicos 1 e 4.</li>' if fgv else '') + '</ul><p>'
     if cs: h += '<span class="small">No TEC: aba <b>Índice</b>, depois <b>Expandir</b>, e toque no assunto. Para ir a uma questão pelo número: tecla <b>P</b> ou botão “Ir para…”.</span></p><p>'
     return re.sub(r'^</p><p>', '', h + dica)
