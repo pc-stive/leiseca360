@@ -20,7 +20,7 @@ def monta(f):
   for n,t in T.items(): t['questoes']=questoes.html(d,n)
   for t in T.values(): t['min']=max(1,round(len(re.sub('<[^>]+>',' ',json.dumps(t,ensure_ascii=False)).split())/130))
   return T
-out={'fontes':'Texto do mentor. A maior parte foi orientada por uma amostra de questões do Cebraspe; quando não foi, o quadro avisa. O quadro “O que falta neste resumo” diz o que foi conferido na fonte e o que não foi. Os itens de treino são inéditos.'}
+out={'fontes':'Texto do mentor. A maior parte foi orientada por uma amostra de questões do Cebraspe; quando não foi, o quadro avisa. O quadro “O que falta neste resumo” diz o que foi conferido na fonte e o que não foi. Os itens de treino são inéditos, salvo os que trazem banca e ano: esses foram adaptados para certo ou errado, com texto próprio.'}
 top={d['id']:{t['n'] for t in d['topicos']} for d in json.load(open('edital.json'))['disciplinas']}
 for f in sorted(glob.glob('build/teoria/*.py')):
   d=os.path.basename(f)[:-3];out[d]=T=monta(f);assert set(T)<=top[d],(d,set(T)-top[d])
