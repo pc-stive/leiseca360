@@ -190,6 +190,10 @@ button.ed-bk:hover{border-color:var(--wine)}
 .te-f{margin-top:12px;padding:12px 16px;border-radius:12px;background:var(--jur-bg);border-left:4px solid var(--jur);font-size:.95em}.te-c{display:inline-block;font:600 12.5px/1.6 "Source Sans 3",sans-serif;padding:0 8px;border-radius:12px;background:var(--jur-bg);color:var(--jur);vertical-align:middle;white-space:nowrap}
 .te-e{margin-top:14px;padding:12px 16px;border-radius:12px;background:var(--note-bg)}.te-e ul{margin-bottom:0}
 .te-tb{overflow-x:auto;margin:10px 0}.te table{border-collapse:collapse;width:100%;font-size:.94em;line-height:1.45}.te th,.te td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top;min-width:104px}.te th{background:var(--blue-bg);color:var(--blue)}
+/* artigo de lei aberto por cima da teoria */
+#leiwin{z-index:32}#leiwin .sheet{max-height:80vh;padding-bottom:0;border-top:5px solid var(--blue);box-shadow:0 10px 40px rgba(0,0,0,.35)}
+.lp-b{font:var(--fs)/1.6 Literata,Georgia,serif;padding:4px 4px 16px}.lp-b .u.art p{margin-top:12px}.lp-b .u>p>b{color:var(--wine)}
+.lp-f{position:sticky;bottom:0;background:var(--card);border-top:1px solid var(--line);display:flex;gap:8px;flex-wrap:wrap;padding:10px 0 14px}
 /* mapas mentais da teoria (mapa, passos, escada, fluxo e lados em build_teoria.py): cada nó é um <p>, para o marca-texto funcionar */
 .mm{margin:12px 0;padding:12px 14px 14px;border:1px solid var(--line);border-radius:12px;background:var(--bg);line-height:1.4;font-size:.94em}.mm-t{font-weight:700;font-size:.92em;color:var(--mute);margin-bottom:8px}
 .te .mm p{margin:0}.te .mm ul,.te .mm ol{list-style:none;margin:0;padding:0}.te .mm li{margin:0}
@@ -388,6 +392,7 @@ body.tocoff #tocopen{display:inline-flex}
  <button data-c="x" type="button" title="Apagar cor e formatação do trecho">Apagar</button>
 </div>
 <div class="scrim" id="scrim"><div class="sheet" id="sheet" role="dialog" aria-modal="true"></div></div>
+<div class="scrim lp" id="leiwin"><div class="sheet wide" role="dialog" aria-modal="true" aria-labelledby="lp-t"></div></div>
 <div id="toast" role="status"></div>
 <script>
 {
@@ -400,14 +405,24 @@ const ls={get(k,d){try{const v=localStorage.getItem(k);return v==null?d:JSON.par
 
 /* ---------- armazenamento: db da conta, com cópia local ---------- */
 const S={docs:new Map(Object.entries(ls.get('els:docs',{}))),dirty:new Set(ls.get('els:dirty',[])),col:null,live:false,busy:new Map(),next:new Map()};
-const saveLocal=()=>{ls.set('els:docs',Object.fromEntries(S.docs));ls.set('els:dirty',[...S.dirty])};
+const rawLocal=()=>{try{return localStorage.getItem('els:docs')+'|'+localStorage.getItem('els:dirty')}catch(e){return null}};
+let seenLocal=rawLocal(),localOk=true;
+const saveLocal=()=>{ls.set('els:docs',Object.fromEntries(S.docs));ls.set('els:dirty',[...S.dirty]);seenLocal=rawLocal();localOk=!!seenLocal&&seenLocal===JSON.stringify(Object.fromEntries(S.docs))+'|'+JSON.stringify([...S.dirty])};
+/* duas abas abertas (a teoria em uma, a lei em outra): antes de gravar, traz o que a outra aba salvou, para uma não apagar a marcação da outra */
+function pullLocal(){
+ const raw=rawLocal();if(raw===seenLocal||raw==null)return false;seenLocal=raw;
+ const docs=new Map(Object.entries(ls.get('els:docs',{}))),dirty=new Set(ls.get('els:dirty',[]));
+ if(!localOk)for(const k of S.dirty){const l=S.docs.get(k);if((l?.t||0)>(docs.get(k)?.t||0)){docs.set(k,l);dirty.add(k)}} // aparelho sem espaço: o que só está na memória não se perde
+ S.docs=docs;S.dirty=dirty;return true}
+addEventListener('storage',e=>{if((e.key==='els:docs'||e.key==='els:dirty')&&pullLocal())refreshAll()});
+document.addEventListener('visibilitychange',()=>{if(!document.hidden&&pullLocal())refreshAll()});
 const get=k=>S.docs.get(k);
-function put(k,v){ if(v==null){S.docs.delete(k)} else {v={...v,t:Date.now()};S.docs.set(k,v)} S.dirty.add(k);saveLocal();push(k) }
+function put(k,v){ pullLocal(); if(v==null){S.docs.delete(k)} else {v={...v,t:Date.now()};S.docs.set(k,v)} S.dirty.add(k);saveLocal();push(k) }
 async function push(k){
  if(!S.col||!S.live) return;
  if(S.busy.get(k)){S.next.set(k,true);return}
  S.busy.set(k,true);
- try{const v=S.docs.get(k); if(v) await S.col.doc(k).set(v); else await S.col.doc(k).delete(); S.dirty.delete(k); saveLocal()}
+ try{const v=S.docs.get(k); if(v) await S.col.doc(k).set(v); else await S.col.doc(k).delete(); pullLocal(); if(S.docs.get(k)?.t===v?.t)S.dirty.delete(k); saveLocal()}
  catch(e){ if(e&&e.code==='quota_exceeded') toast('Limite de dados atingido.'); setSync('erro ao salvar; ficou neste aparelho') }
  S.busy.set(k,false);
  if(S.next.get(k)){S.next.delete(k);push(k)}
@@ -419,6 +434,7 @@ function attachCol(col,label){
  setSync('conectando…');
  clearTimeout(syncTm); syncTm=setTimeout(()=>{if(!S.live)setSync('sem conexão; salvo neste aparelho')},10000);
  col.onSnapshot(snap=>{
+  pullLocal();
   const remote=new Map(snap.docs.map(d=>[d.id,d.data()]));
   if(!snap.metadata.fromCache){
    clearTimeout(syncTm);
@@ -482,8 +498,8 @@ const kids=id=>{const out=[id];const pre=id+'-';for(const k of ORDER)if(k.starts
 
 /* ---------- renderização da leitura ---------- */
 const FMT=['b','i','u'];
-function txHTML(u){
- const x=u.x, d=get(key('u',u.id))||{}, rs=d.hl||[];
+function txHTML(u,law=LAW.id){
+ const x=u.x, d=get('u:'+law+':'+u.id)||{}, rs=d.hl||[];
  if(!rs.length&&!FMT.some(f=>(d['f'+f]||[]).length)) return esc(x);
  // atributos por caractere: cor + negrito/itálico/sublinhado
  const n=x.length, col=new Array(n).fill(''), fl=new Array(n).fill('');
@@ -524,6 +540,7 @@ function unitHTML(id,shown){
  if(d.note) h+='<div class="box my"><div class="lb2">Minha anotação <button type="button" class="ed" data-note="'+id+'">Editar</button></div><div class="tx2">'+noteHTML(d)+'</div></div>';
  return h;
 }
+let HIT=null; // trecho destacado ao chegar por link direto
 function renderLaw(){
  const out=[];let shown=null;prevArt=null;
  for(const id of ORDER){
@@ -531,7 +548,7 @@ function renderLaw(){
   if(u.t==='cap'){out.push('<h2 id="u-'+id+'">'+esc(u.lb)+'</h2><h3>'+esc(u.x)+'</h3>');continue}
   if(u.t==='sec'){out.push('<h4 id="u-'+id+'">'+esc(u.lb)+' · '+esc(u.x)+'</h4>');continue}
   if(u.t==='art'){ if(shown) out.push(readBtn(prevArt)); shown=new Set(); prevArt=id }
-  out.push('<div class="u '+u.t+'" id="u-'+id+'">'+unitHTML(id,shown)+'</div>');
+  out.push('<div class="u '+u.t+(id===HIT?' hit':'')+'" id="u-'+id+'">'+unitHTML(id,shown)+'</div>');
  }
  if(prevArt) out.push(readBtn(prevArt));
  $('#law').innerHTML=out.join('');
@@ -979,7 +996,7 @@ function openTeoria(d,n){
  const sh=$('#sheet');sh.classList.add('wide');sh.scrollTop=0;teOpen(d,n);
  sh.onclick=e=>{
   if(e.target.closest('summary')&&teSel()){e.preventDefault();return}
-  const l=e.target.closest('[data-elaw]');if(l){closeSheet();goLaw(l.dataset.elaw,l.dataset.eu);return}
+  const l=e.target.closest('[data-elaw]');if(l){if(!lawTab(l.dataset.elaw,l.dataset.eu))lawPop(l.dataset.elaw,l.dataset.eu,l);return}
   const a=e.target.closest('[data-te]')?.dataset.te;
   if(a==='x')closeSheet();
   else if(a==='pdf')tePDF();
@@ -987,6 +1004,35 @@ function openTeoria(d,n){
   else if(a==='t'){const v=tqr(d,n);v.t=!v.t;tqrPut(d,n,v);sh.querySelector('[data-tb]').innerHTML=tb();renderE()}
  };
 }
+/* link de lei dentro da teoria: abre em outra aba, no trecho citado, e a teoria fica aberta nesta. */
+function lawTab(id,u){
+ if(window.top!==window||matchMedia('(display-mode: standalone)').matches)return false; // app do Claude e app instalado não têm abas
+ return !!window.open(location.pathname+'?lei='+encodeURIComponent(id)+(u?'&u='+encodeURIComponent(u):'')+'#ler','_blank')}
+/* onde não há abas (ou o navegador bloqueia), o artigo abre em janela própria, por cima da teoria.
+   Só leitura (com as marcações e anotações já feitas): U, REMS etc. continuam sendo os da lei aberta na aba Ler. */
+const LP_LAWS={};let lpN=0,lpFrom=null;
+async function lawPop(id,uid,from){
+ const n=++lpN;let L;
+ try{L=LAW&&LAW.id===id?LAW:LP_LAWS[id]??=await fetch((await catalog()).find(c=>c.id===id).file,{cache:'no-cache'}).then(r=>{if(!r.ok)throw 0;return r.json()})}catch(e){if(n===lpN)toast('Não consegui abrir a lei. Confira a conexão.');return}
+ if(n!==lpN||!TM.d)return;
+ const us=L.units,brk=u=>u.t==='cap'||u.t==='sec',at=Math.max(0,us.findIndex(u=>u.id===uid));let a=at,z=at+1;
+ while(a>0&&us[a].t!=='art'&&!brk(us[a-1]))a--;
+ while(z<us.length&&us[z].t!=='art'&&!brk(us[z]))z++;
+ const sc=us[a].t!=='art'&&us[a-1],tt=sc?sc.lb+(sc.x?' · '+cap1(sc.x):''):us[a].lb.replace(/\.$/,'');
+ const box=$('#leiwin .sheet');
+ box.innerHTML='<div class="te-h"><div><h3 id="lp-t">'+esc(L.sigla)+' · '+esc(tt)+'</h3><span class="small">'+esc(L.nome)+'</span></div><button type="button" data-lp="x" aria-label="Fechar a lei e voltar à teoria">✕</button></div><div class="lp-b">'
+  +us.slice(a,z).map(u=>{const d=get('u:'+id+':'+u.id)||{};return '<div class="u '+u.t+(u.id===uid&&z-a>1?' hit':'')+'"><p><b>'+esc(u.lb)+'</b> '+txHTML(u,id)+(u.n?' <span class="nt">'+esc(u.n)+'</span>':'')+'</p>'
+   +(u.cit?.length?'<div class="box cit"><div class="lb2">Texto que esta lei incluiu ou alterou</div>'+u.cit.map(c=>'<p>'+esc(c)+'</p>').join('')+'</div>':'')
+   +(L.jur||[]).filter(j=>j.u===u.id).map(j=>'<div class="box jur"><div class="lb2">Jurisprudência · '+esc(j.t)+'</div><div>'+esc(j.x)+'</div></div>').join('')
+   +(d.note?'<div class="box my"><div class="lb2">Minha anotação</div><div class="tx2">'+noteHTML(d)+'</div></div>':'')+'</div>'}).join('')
+  +'</div><div class="lp-f"><button type="button" class="pri" data-lp="x">← Voltar à teoria</button><button type="button" data-lp="go">Abrir a lei inteira no Ler</button></div>';
+ box.onclick=e=>{const b=e.target.closest('[data-lp]')?.dataset.lp;if(b==='x')lawPopClose();else if(b==='go'){lawPopClose();closeSheet();goLaw(id,uid)}};
+ closeSelbar();getSelection().removeAllRanges();lpFrom=from;$('#leiwin').classList.add('on');$('#scrim').inert=true;box.scrollTop=0;
+ const h=box.querySelector('.hit');if(h){const y=h.getBoundingClientRect(),b=box.getBoundingClientRect(),top=box.querySelector('.te-h').offsetHeight;if(y.bottom>b.bottom-box.querySelector('.lp-f').offsetHeight)box.scrollTop=y.top-b.top-top-24}
+ box.querySelector('[data-lp]').focus({preventScroll:true});
+}
+function lawPopClose(){lpN++;$('#leiwin').classList.remove('on');$('#scrim').inert=false;lpFrom?.focus({preventScroll:true});lpFrom=null}
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&$('#leiwin').classList.contains('on')){e.stopImmediatePropagation();lawPopClose()}},true);
 /* aulas do Estratégia: ED.estrategia = slugs dos cursos (PACOTE = lista de matérias);
    est = [{c: curso, lb, i: aula, cap: capítulo ainda sem id de aula, em: data de liberação, falta: sem aula no pacote}] */
 function estA(l){
@@ -1159,8 +1205,8 @@ function applyTheme(t){if(t)document.documentElement.dataset.theme=t;else delete
 applyTheme(ls.get('els:theme',null));
 $('#themebtn').onclick=()=>{const p=cur==='ler'&&!document.body.classList.contains('hotmode')?topUnit():null;const t=isDark()?'light':'dark';ls.set('els:theme',t);applyTheme(t);if(p){readPos=p;restorePos()}};
 applyPrefs();
-/* link direto: ?lei=<id>&u=<dispositivo> abre a lei no ponto pedido (usado no edital verticalizado) */
-{const q=new URLSearchParams(location.search),lei=q.get('lei');if(lei){ls.set('els:law',lei);const u=q.get('u');if(u)ls.set('els:pos:'+lei,{id:u,off:0});history.replaceState(null,'',location.pathname+(location.hash||'#ler'))}}
+/* link direto: ?lei=<id>&u=<dispositivo> abre a lei no ponto pedido (usado no edital verticalizado e nos links de lei da teoria) */
+{const q=new URLSearchParams(location.search),lei=q.get('lei');if(lei){ls.set('els:law',lei);const u=q.get('u');if(u){ls.set('els:pos:'+lei,{id:u,off:12});HIT=u;setTimeout(()=>{document.getElementById('u-'+HIT)?.classList.remove('hit');HIT=null},12000)}history.replaceState(null,'',location.pathname+(location.hash||'#ler'))}}
 show(location.hash.slice(1)||'ler');
 loadLaw().then(()=>{renderLaw();renderToc();observe();show(location.hash.slice(1)||'ler');if(cur==='ler')requestAnimationFrame(restorePos);renderF();initStore()}).catch(e=>{$('#law').innerHTML='<p>Não foi possível carregar a lei. Recarregue a página.</p>'});
 }
