@@ -7,9 +7,17 @@ def L(i,u,t): return f'<button type="button" class="te-l" data-elaw="{i}" data-e
 def tb(h,rows): return '<div class="te-tb"><table><thead><tr>'+''.join(f'<th>{x}</th>' for x in h)+'</tr></thead><tbody>'+''.join('<tr>'+''.join(f'<td>{c}</td>' for c in r)+'</tr>' for r in rows)+'</tbody></table></div>'
 def ul(*x): return '<ul>'+''.join(f'<li>{i}</li>' for i in x)+'</ul>'
 def p(x): return f'<p>{x}</p>'
+# Mapas mentais (estilo .mm do index.html). Galho = texto ou (texto, [galhos]). Cada nó é <p>: o marca-texto trabalha por bloco.
+def _mm(t,x): return f'<div class="mm"><div class="mm-t">🗺️ {t}</div>{x}</div>'
+def _gs(gs,cor=0): return '<ul>'+''.join(f'<li{f" class=mm-{k%4+1}" if cor else ""}><p class="n">{g if isinstance(g,str) else g[0]}</p>{"" if isinstance(g,str) else _gs(g[1])}</li>' for k,g in enumerate(gs))+'</ul>'
+def mapa(t,raiz,*gs): return _mm(t,f'<div class="mm-m"><p class="n mm-r">{raiz}</p>{_gs(gs,1)}</div>')
+def passos(t,*ps): return _mm(t,'<ol class="mm-s">'+''.join(f'<li class="mm-{k%4+1}"><i>{m}</i><p class="n">{n}</p>'+(f'<div class="mm-m" style="flex:1">{_gs(gs)}</div>' if gs else '')+'</li>' for k,(m,n,gs) in enumerate(ps))+'</ol>')
+def escada(t,*ds): return _mm(t,'<div class="mm-e">'+''.join(f'<div class="mm-{k+1}">{p(a)}{p(b)}</div>{p(c)}' for k,(a,b,c) in enumerate(ds))+'</div>')
+def fluxo(t,*fs): return _mm(t,''.join(f'<div class="mm-f{" alt" if k else ""}">'+''.join(f'<div class="mm-{c}">{p(a)}{p(b)}</div>' for c,a,b in f)+'</div>' for k,f in enumerate(fs)))
+def lados(t,*ls): return _mm(t,'<div class="mm-l">'+''.join(f'<div class="mm-{k+1}"><p class="n">{h}</p><ul>'+''.join(f'<li{" class=eq" if e else ""}>{p(x)}</li>' for e,x in its)+'</ul></div>' for k,(h,its) in enumerate(ls))+'</div>')
 def monta(f):
   d=os.path.basename(f)[:-3]
-  g={'L':L,'tb':tb,'ul':ul,'p':p};exec(open(f).read(),g);T,F=g['T'],g['F'];assert set(T)==set(F),f
+  g={'L':L,'tb':tb,'ul':ul,'p':p,'mapa':mapa,'passos':passos,'escada':escada,'fluxo':fluxo,'lados':lados};exec(open(f).read(),g);T,F=g['T'],g['F'];assert set(T)==set(F),f
   for n,x in F.items():
     pre=x.pop('secoes')
     for a in pre: assert a=='' or sum(s[0].startswith(a) for s in T[n]['secoes'])==1,(f,n,a)  # '' marca todas as seções
