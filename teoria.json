@@ -1901,7 +1901,7 @@
  "GR": {
   "1": {
    "titulo": "Fundamentos da gestão de riscos",
-   "min": 20,
+   "min": 17,
    "essencia": [
     "Risco é o <b>efeito da incerteza nos objetivos</b>. Sem objetivo definido, não há risco a avaliar.",
     "A gestão de riscos dá <b>segurança razoável</b>, nunca absoluta, e não busca eliminar todos os riscos.",
@@ -1983,29 +1983,9 @@
      "Incerteza e objetivos são os dois elementos que se repetem nas definições."
     ],
     [
-     "(Cebraspe, 2025, adaptada) Os controles internos ajudam a acompanhar os riscos estratégicos, tema que não tem ligação com oportunidades.",
-     "E",
-     "A primeira parte está certa. O erro é excluir as oportunidades: a gestão de riscos também cuida do que pode favorecer os objetivos."
-    ],
-    [
-     "(Cebraspe, 2025, adaptada) Para prevenir conflito de interesses, convém que a gestão de riscos funcione separada do planejamento estratégico.",
-     "E",
-     "Ela deve ser integrada ao planejamento, porque os riscos são medidos em relação aos objetivos."
-    ],
-    [
      "(Cebraspe, 2024, adaptada) Dizer que a gestão de riscos é integrada significa que ela produz resultados consistentes e comparáveis.",
      "E",
      "Essa é a ideia de “estruturada e abrangente”. Integrada quer dizer que faz parte de todas as atividades."
-    ],
-    [
-     "(Cebraspe, 2024, adaptada) Identificação, análise e avaliação são as atividades que formam o processo de avaliação de riscos.",
-     "C",
-     "São as três etapas do grupo. O tratamento vem depois e fica de fora."
-    ],
-    [
-     "(Cebraspe, 2025, adaptada) Conforme o referencial do TCU, compreender a natureza do risco e determinar o seu nível corresponde à etapa de análise.",
-     "C",
-     "Análise é compreender e medir; avaliação é comparar com os critérios."
     ],
     [
      "(Cebraspe, 2023, adaptada) O nível de risco expressa a combinação entre a consequência e o impacto do evento.",
@@ -2023,19 +2003,9 @@
      "A perda de confiança pode gerar perda financeira. As categorias de risco se comunicam."
     ],
     [
-     "(Cebraspe, 2024, adaptada) Convém restringir as informações sobre riscos à área especializada, para não gerar insegurança entre os demais servidores.",
-     "E",
-     "Comunicação e consulta acompanham todo o processo e alcançam as partes interessadas."
-    ],
-    [
      "(Cebraspe, 2023, adaptada) O cubo da gestão de riscos corporativos reúne três dimensões: objetivos, componentes e unidades da organização.",
      "C",
      "São as três faces do COSO II, de 2004."
-    ],
-    [
-     "(FGV, ALERJ, 2026, adaptada) Na metodologia da CGU, problemas já ocorridos podem servir de ponto de partida para a lista de riscos futuros.",
-     "C",
-     "O histórico ajuda a identificar eventos que podem atrasar, prejudicar ou impedir os objetivos."
     ],
     [
      "(FGV, ALERJ, 2026, adaptada) O risco inerente mede a exposição da organização com todos os controles internos em pleno funcionamento.",
@@ -2051,28 +2021,12 @@
      "(FGV, EPE, 2024, adaptada) Segundo a ISO 31000, fonte de risco é a ocorrência ou a mudança em um conjunto específico de circunstâncias.",
      "E",
      "Essa é a definição de evento. Fonte é o elemento com potencial para dar origem ao risco."
-    ],
-    [
-     "(FGV, EPE, 2024, adaptada) A ideia de que riscos surgem, mudam e desaparecem conforme o contexto corresponde ao princípio da melhoria contínua.",
-     "E",
-     "Corresponde ao princípio “dinâmica”. Melhoria contínua é aprender com a experiência."
-    ],
-    [
-     "(FGV, EPE, 2024, adaptada) A escolha da opção de tratamento é um dos fatores considerados na etapa de análise de riscos.",
-     "E",
-     "A análise considera probabilidade, consequências, complexidade e eficácia dos controles. A escolha da opção pertence ao tratamento."
-    ],
-    [
-     "(FGV, Receita Federal, 2023, adaptada) Se o risco inerente é 80 e os controles têm nível de confiança de 60%, o risco residual é 32.",
-     "C",
-     "O risco de controle é 40% (100% − 60%), e 80 × 0,4 = 32."
     ]
    ],
    "falta": {
-    "ok": "ISO 31000 (conceito, etapas, princípios e estrutura), pelos trechos da norma citados nos comentários dos professores do TEC; COSO I e II (aula do TEC); componentes do COSO 2017; risco inerente e residual (TCU); Decreto nº 9.203/2017; categorias de risco (IN Conjunta MP/CGU nº 1/2016 e metodologia da Presidência); aulas do Gran de 2026 sobre conceito, princípios, processo e tipos de risco; gabaritos definitivos da FGV, menos o da Receita Federal.",
+    "ok": "ISO 31000 (conceito, etapas, princípios e estrutura), pelos trechos da norma citados nos comentários dos professores do TEC; COSO I e II (aula do TEC); componentes do COSO 2017; risco inerente e residual (TCU); Decreto nº 9.203/2017; categorias de risco (IN Conjunta MP/CGU nº 1/2016 e metodologia da Presidência); aulas do Gran de 2026 sobre conceito, princípios, processo e tipos de risco; gabaritos definitivos da FGV.",
     "conferir": [
      "<b>Exemplos</b> das tabelas: são meus.",
-     "<b>Item da Receita Federal (2023)</b>: conferi a conta, mas não o gabarito oficial.",
      "<b>1.4 Riscos individuais, coletivos e sistêmicos</b>: não achei definição única em norma. A tabela é uma explicação minha."
     ],
     "fora": [
@@ -2143,11 +2097,6 @@
      "É o que prevê o art. 50, § 1º, da LGPD."
     ],
     [
-     "(Cebraspe, 2023, adaptada) Gerir riscos com eficácia supõe equilibrar a exposição, os ganhos esperados e os custos.",
-     "C",
-     "O objetivo não é zerar o risco, e sim mantê-lo compatível com o apetite. Na proteção de dados, esse equilíbrio fica dentro da lei."
-    ],
-    [
      "(FGV, ALERJ, 2026, adaptada) Todo risco acima do limite de tolerância deve ser obrigatoriamente mitigado, ainda que as ações sejam inviáveis ou desvantajosas.",
      "E",
      "Na gestão de riscos, a viabilidade e a vantagem do tratamento entram na decisão. Atenção: isso não autoriza descumprir obrigação legal."
@@ -2169,7 +2118,7 @@
   },
   "3": {
    "titulo": "Controles e monitoramento",
-   "min": 11,
+   "min": 10,
    "essencia": [
     "<b>Preventivo</b> age antes, <b>detectivo</b> descobre, <b>corretivo</b> conserta.",
     "Monitorar é atividade <b>permanente</b>, e não reação a problema.",
@@ -2231,16 +2180,6 @@
      "A terceira linha é a auditoria interna, que avalia. Implementar e mitigar é papel da gestão."
     ],
     [
-     "(Cebraspe, 2025, adaptada) As avaliações independentes da auditoria interna integram a terceira linha.",
-     "C",
-     "A independência em relação à gestão é o traço da terceira linha."
-    ],
-    [
-     "(Cebraspe, 2025, adaptada) A avaliação de riscos deve levar em conta a possibilidade de fraude e as mudanças capazes de afetar o controle interno.",
-     "C",
-     "São dois princípios do componente avaliação de riscos no COSO I."
-    ],
-    [
      "(Cebraspe, 2025, adaptada) O monitoramento acompanha a qualidade do controle interno e verifica se ele segue adequado aos objetivos, ao ambiente e aos riscos.",
      "C",
      "Controle que funcionava pode perder a eficácia com o tempo."
@@ -2251,24 +2190,9 @@
      "Isso descreve atividades de controle (tratamento). Avaliar é identificar e medir."
     ],
     [
-     "(FGV, ALERJ, 2026, adaptada) A auditoria interna presta serviços independentes de avaliação e consultoria, sem assumir responsabilidades da gestão.",
-     "C",
-     "Se assumisse tarefa da gestão, avaliaria o próprio trabalho."
-    ],
-    [
      "(FGV, ALERJ, 2026, adaptada) Para o COSO, o controle interno é um fim em si mesmo, formado por manuais que afastam por completo o risco de fraude.",
      "E",
      "É um processo, meio para atingir objetivos, e dá segurança apenas razoável."
-    ],
-    [
-     "(FGV, CGE-SP, 2025, adaptada) Na primeira linha estão os gestores, que desenvolvem e mantêm os controles primários integrados ao processo de gestão.",
-     "C",
-     "A primeira linha é dona do risco e dos controles do dia a dia."
-    ],
-    [
-     "(FGV, CPNU, 2025, adaptada) Servidor lotado na auditoria interna atua na terceira linha, implantando e mantendo os controles das políticas públicas.",
-     "E",
-     "A linha está certa, mas a tarefa é da primeira. A auditoria avalia e assessora."
     ],
     [
      "(FGV, EPE, 2024, adaptada) Dar suporte à gestão no gerenciamento de riscos e reportar sobre sua adequação e eficácia é papel da segunda linha.",
@@ -2290,7 +2214,7 @@
   },
   "4": {
    "titulo": "Tratamento de riscos e remediação",
-   "min": 10,
+   "min": 9,
    "essencia": [
     "Quatro respostas clássicas: <b>evitar, reduzir, compartilhar e aceitar</b>.",
     "Todo plano de tratamento responde a: <b>o quê, quem, quando, com que recursos e como medir</b>.",
@@ -2355,21 +2279,6 @@
      "(Cebraspe, 2024, adaptada) Repassar a terceiro a responsabilidade por gerenciar uma ameaça e suportar seu impacto é exemplo de mitigação.",
      "E",
      "É transferência ou compartilhamento. Mitigar é reduzir a probabilidade ou o impacto."
-    ],
-    [
-     "(Cebraspe, 2024, adaptada) Ao definir respostas aos riscos, a administração não deve cogitar a aceitação como alternativa.",
-     "E",
-     "Aceitar é resposta legítima quando o risco está dentro do limite definido."
-    ],
-    [
-     "(Cebraspe, 2024, adaptada) O risco residual resulta do tratamento e, embora não possa ser eliminado por completo, deve ser gerenciado.",
-     "C",
-     "Sempre sobra alguma exposição, que segue monitorada."
-    ],
-    [
-     "(FGV, ALERJ, 2026, adaptada) Na transferência, a organização usa controles internos e planos de contingência para levar a zero a probabilidade do evento.",
-     "E",
-     "Transferir é repassar parte do impacto a terceiro. A probabilidade não vai a zero."
     ],
     [
      "(FGV, ALERJ, 2026, adaptada) Evita-se o risco quando ele é classificado como baixo, encerrando-se o processo organizacional.",
