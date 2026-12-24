@@ -182,6 +182,8 @@ button.ed-bk:hover{border-color:var(--wine)}
 .ed-law .ed-est{min-height:32px;display:inline-flex;align-items:center;font-size:13px;padding:2px 10px;border-radius:16px;border:1px solid var(--blue);color:var(--blue);background:var(--blue-bg);font-weight:600;text-decoration:none}.ed-law .ed-est.off{border-style:dashed;background:none}
 .ed-links .ed-est{border-color:var(--blue);color:var(--blue);background:var(--blue-bg)}
 .ed-law .ed-te{border-color:var(--wine);background:var(--wine-bg);color:var(--on-wine)}
+.ed-law .ed-pos{flex:1 1 220px;min-width:0;display:flex;align-items:flex-start;gap:5px;border:1px solid var(--line);border-radius:10px;background:var(--bg);padding:0 9px}.ed-pos:focus-within{border-color:var(--wine)}.ed-pos.on{background:var(--note-bg)}.ed-pos span{font-size:13px;line-height:32px}
+.ed-pos textarea{flex:1;min-width:0;width:100%;min-height:32px;border:0;outline:0;background:none;color:var(--ink);font:14px/20px "Source Sans 3",sans-serif;padding:6px 0;resize:none;overflow:hidden;field-sizing:content}@media(pointer:coarse){.ed-pos textarea{font-size:16px}}
 .sheet.wide{width:min(860px,100%);max-height:92vh;padding-top:0}
 .te-h{position:sticky;top:0;z-index:1;background:var(--card);display:flex;gap:10px;align-items:flex-start;padding:14px 0 10px;border-bottom:1px solid var(--line)}.te-h>div{flex:1}.te-h button{min-width:44px;padding:0}
 .te{font-size:calc(var(--fs)*.94);line-height:1.6}.te h4{margin:24px 0 6px;font:700 1.12em Literata,Georgia,serif;color:var(--wine)}.te p{margin:8px 0}.te ul,.te ol{margin:8px 0;padding-left:22px}.te li{margin:5px 0}
@@ -203,7 +205,7 @@ button.ed-bk:hover{border-color:var(--wine)}
 .te-l{min-height:30px;padding:0 9px;font-size:13px;border-radius:16px;color:var(--wine)}
 .te-q{border:1px solid var(--line);border-radius:10px;margin:8px 0;padding:0 12px}.te-q summary{cursor:pointer;padding:10px 0}.te-q p{margin:0 0 12px;padding-top:8px;border-top:1px solid var(--line)}.te-q .ok{color:var(--ok)}.te-q .ko{color:var(--ko)}
 .te-a{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-top:10px}.te-a .ed-tec{min-height:44px;padding:0 14px;font-size:15px;border-radius:10px}
-.ed-law{display:flex;gap:6px;flex-wrap:wrap}.ed-law button{min-height:32px;font-size:13px;padding:0 10px;border-radius:16px;color:var(--wine);font-weight:600}
+.ed-law{display:flex;align-items:flex-start;gap:6px;flex-wrap:wrap}.ed-law button{min-height:32px;font-size:13px;padding:0 10px;border-radius:16px;color:var(--wine);font-weight:600}
 .panel h2{font:700 clamp(26px,4vw,38px)/1.1 Literata,Georgia,serif;margin:0 0 6px}
 .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;margin:16px 0}
 .stat{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px}
@@ -941,8 +943,8 @@ function teReselect(te){
 async function tePDF(){toast('Preparando o PDF…');try{const r=await fetch('pdf/'+TM.d.toLowerCase()+'-'+TM.n+'.pdf',{cache:'no-cache'});if(!r.ok)throw 0;const nm=document.title;await saveFile(nm.normalize('NFD').replace(/[\u0300-\u036f]/g,'')+'.pdf',new Blob([await r.arrayBuffer()],{type:'application/pdf'}))}catch(e){toast('Não consegui baixar o PDF. Confira a conexão.')}}
 function openTeoria(d,n){
  const T=TEO[d]&&TEO[d][n];if(!T)return;
- const disc=ED.disciplinas.find(x=>x.id===d),top=disc.topicos.find(x=>x.n===n),k=ek(d,n);
- const tb=()=>{const on=!!(get(k)||{}).t;return '<button type="button" class="pri" data-te="t" aria-pressed="'+on+'">'+(on?'✓ Teoria estudada':'Marcar teoria como estudada')+'</button>'};
+ const disc=ED.disciplinas.find(x=>x.id===d),top=disc.topicos.find(x=>x.n===n);
+ const tb=()=>{const on=tqr(d,n).t;return '<button type="button" class="pri" data-te="t" aria-pressed="'+on+'">'+(on?'✓ Teoria estudada':'Marcar teoria como estudada')+'</button>'};
  openSheet('<div class="te-h"><div><h3>'+esc(n)+'. '+esc(T.titulo)+'</h3><span class="small">Teoria do mentor · '+esc(disc.nome)+' · leitura de cerca de '+T.min+' min</span></div><button type="button" data-te="x" aria-label="Fechar">✕</button></div><div class="te">'
   +'<div class="te-p"><button type="button" data-te="pdf">⬇ Baixar em PDF</button>'+(window.top===window?'<button type="button" data-te="prt">🖨 PDF com as minhas marcações</button>':'')+'<span class="small">Selecione um trecho para usar o marca-texto.</span></div>'
   +'<div class="te-e"><b>Em 1 minuto</b><ul>'+T.essencia.map(x=>'<li>'+x+'</li>').join('')+'</ul></div>'
@@ -960,7 +962,7 @@ function openTeoria(d,n){
   if(a==='x')closeSheet();
   else if(a==='pdf')tePDF();
   else if(a==='prt')window.print();
-  else if(a==='t'){const v=get(k)||{},t=!v.t;put(k,t||v.q||v.r?{t,q:!!v.q,r:!!v.r}:null);sh.querySelector('[data-tb]').innerHTML=tb();renderE()}
+  else if(a==='t'){const v=tqr(d,n);v.t=!v.t;tqrPut(d,n,v);sh.querySelector('[data-tb]').innerHTML=tb();renderE()}
  };
 }
 /* aulas do Estratégia: ED.estrategia = slugs dos cursos (PACOTE = lista de matérias);
@@ -972,7 +974,21 @@ function estA(l){
  return '<a class="ed-est'+(em||l.falta?' off':'')+'" href="'+esc(u)+'" target="_blank" rel="noopener" title="'+(l.i||l.cap?'Aula':'Curso')+' no Estratégia">'+(l.falta?'⏳ ':'▶ ')+esc(l.lb)+em+'</a>';
 }
 const ek=(d,n)=>'e:'+d+':'+n, elk=d=>'e:link:'+d;
-function eDone(d,t){const v=get(ek(d,t.n))||{};return v}
+/* onde parei: doc p:<disc>:<n> = {x: texto}. Fica fora do doc e: (T/Q/R), que é regravado inteiro a cada toque. */
+const epk=(d,n)=>'p:'+d+':'+n;
+function posBox(d,n){const x=(get(epk(d,n))||{}).x||'';return '<label class="ed-pos'+(x?' on':'')+'" title="Onde parei"><span aria-hidden="true">📍</span><textarea rows="1" maxlength="500" placeholder="Onde parei…" aria-label="Onde parei no tópico '+esc(n)+'" data-epos="'+d+'|'+n+'">'+esc(x)+'</textarea></label>'}
+/* altura da caixinha onde o navegador ainda não tem field-sizing */
+function posFit(el){if(CSS.supports('field-sizing','content')||!el.offsetParent)return;el.style.height='auto';el.style.height=el.scrollHeight+'px'}
+function posSave(el){clearTimeout(el._t);const k=epk(...el.dataset.epos.split('|')),x=el.value.trim();if(x===((get(k)||{}).x||''))return;put(k,x?{x}:null);el.closest('.ed-pos').classList.toggle('on',!!x)}
+/* a sincronização não redesenha a aba enquanto se digita na caixinha (perderia o cursor e o teclado) */
+let posWait=false,posTm;
+const posOn=()=>!!document.activeElement?.matches?.('[data-epos]');
+function edSync(){if(posOn()||posTm){posWait=true;return}renderE()}
+/* T/Q/R do tópico: doc e:<disc>:<n> = {te,q,r}. O T fica em te porque put() grava a data em t.
+   Doc antigo (sem te) aparece com T marcado, como sempre apareceu, até o usuário desmarcar. */
+function tqr(d,n){const v=get(ek(d,n))||{};return {t:!!('te' in v?v.te:v.t),q:!!v.q,r:!!v.r}}
+function tqrPut(d,n,v){put(ek(d,n),v.t||v.q||v.r?{te:!!v.t,q:!!v.q,r:!!v.r}:null)}
+function eDone(d,t){return tqr(d,t.n)}
 let PLOPEN=false;const PST=['Não iniciado','Iniciado','Em andamento','Concluído'],pk=id=>'e:plan:'+id;
 function planLetter(){const P=ED.plano;const i=P.fases.findIndex(f=>((get(pk(f.id))||{}).s||0)!==3);return ['t','q','r'][i<0?2:i]}
 /* blocos com soq (só questões) pulam a letra T */
@@ -1004,7 +1020,7 @@ function renderE(){
  const pc=x=>tot?Math.round(100*x/tot):0;
  let h='<h2>Edital verticalizado</h2><p class="small">'+esc(ED.titulo)+' · '+esc(ED.fonte)+'</p>';
  h+='<p class="prog">Prova em '+new Date(ED.prova+'T12:00:00').toLocaleDateString('pt-BR')+(dias>0?' · faltam '+dias+' dias':'')+' · Teoria '+pc(tt)+'% · Questões '+pc(tq)+'% · Revisão '+pc(tr)+'%</p><div class="pbar"><i style="width:'+pc(tt)+'%"></i></div>';
- h+='<p class="small">Marque <b>T</b> quando estudar a teoria, <b>Q</b> quando fizer as questões e <b>R</b> quando revisar. Os botões vermelhos abrem a lei no ponto certo. O botão <b>TEC</b> abre o caderno de questões do assunto (Cebraspe). Os botões azuis com ▶ abrem a <b>aula do Estratégia</b> sobre o assunto (é preciso estar conectado lá). Os tracejados são de aulas que ainda não saíram. Em cada matéria, ✎ guarda outros links seus. Onde houver <b>🎓 Teoria do mentor</b>, há um resumo para ler antes das questões.</p>';
+ h+='<p class="small">Marque <b>T</b> quando estudar a teoria, <b>Q</b> quando fizer as questões e <b>R</b> quando revisar. Os botões vermelhos abrem a lei no ponto certo. O botão <b>TEC</b> abre o caderno de questões do assunto (Cebraspe). Os botões azuis com ▶ abrem a <b>aula do Estratégia</b> sobre o assunto (é preciso estar conectado lá). Os tracejados são de aulas que ainda não saíram. Em cada matéria, ✎ guarda outros links seus. Onde houver <b>🎓 Teoria do mentor</b>, há um resumo para ler antes das questões. Em <b>📍 Onde parei</b>, anote o ponto em que interrompeu o estudo do tópico; a anotação é salva sozinha.</p>';
  h+='<div class="ed-f">'+[['todas','Todas'],['P1','Básicos (P1)'],['P2','Específicos (P2)'],['pend','Só pendentes']].map(([k,l])=>'<button type="button" data-edf="'+k+'" aria-pressed="'+(EDF===k)+'">'+l+'</button>').join('')+'</div>';
  const BK=EDF.startsWith('b:')&&ED.plano?planBloco(EDF.slice(2)):null;
  let bset=null;
@@ -1019,7 +1035,7 @@ function renderE(){
   let rows='';
   for(const t of ts){
    const v=eDone(d.id,t);if(EDF==='pend'&&v.t&&v.q&&v.r)continue;
-   rows+='<div class="ed-t'+(t.sub?' sub':'')+(v.t&&v.q&&v.r?' done':'')+'"><div class="ed-ck">'+['t','q','r'].map(c=>'<button type="button" title="'+({t:'Teoria',q:'Questões',r:'Revisão'})[c]+'" data-eck="'+d.id+'|'+t.n+'|'+c+'" aria-pressed="'+!!v[c]+'">'+c.toUpperCase()+'</button>').join('')+(t.tec?'<a class="ed-tec" href="https://www.tecconcursos.com.br/questoes/cadernos/'+(+t.tec)+'" target="_blank" rel="noopener" title="Caderno de questões deste assunto no TEC">TEC</a>':'')+'</div><div class="ed-x"><span class="n">'+esc(t.n)+'</span>'+esc(t.x)+'</div>'+(TEO[d.id]?.[t.n]||t.leis?.length||t.est?.length?'<div class="ed-law">'+(TEO[d.id]?.[t.n]?'<button type="button" class="ed-te" data-eteo="'+d.id+'|'+t.n+'">🎓 Teoria do mentor</button>':'')+(t.leis||[]).map(l=>'<button type="button" data-elaw="'+l.id+'" data-eu="'+(l.u||'')+'">📖 '+esc(l.lb)+'</button>').join('')+(t.est||[]).map(estA).join('')+'</div>':'<div></div>')+'</div>';
+   rows+='<div class="ed-t'+(t.sub?' sub':'')+(v.t&&v.q&&v.r?' done':'')+'"><div class="ed-ck">'+['t','q','r'].map(c=>'<button type="button" title="'+({t:'Teoria',q:'Questões',r:'Revisão'})[c]+'" data-eck="'+d.id+'|'+t.n+'|'+c+'" aria-pressed="'+!!v[c]+'">'+c.toUpperCase()+'</button>').join('')+(t.tec?'<a class="ed-tec" href="https://www.tecconcursos.com.br/questoes/cadernos/'+(+t.tec)+'" target="_blank" rel="noopener" title="Caderno de questões deste assunto no TEC">TEC</a>':'')+'</div><div class="ed-x"><span class="n">'+esc(t.n)+'</span>'+esc(t.x)+'</div>'+'<div class="ed-law">'+(TEO[d.id]?.[t.n]?'<button type="button" class="ed-te" data-eteo="'+d.id+'|'+t.n+'">🎓 Teoria do mentor</button>':'')+(t.leis||[]).map(l=>'<button type="button" data-elaw="'+l.id+'" data-eu="'+(l.u||'')+'">📖 '+esc(l.lb)+'</button>').join('')+(t.est||[]).map(estA).join('')+posBox(d.id,t.n)+'</div></div>';
   }
   if(!rows)continue;
   h+='<details class="ed-d" data-d="'+d.id+'"'+(open.has(d.id)||EDF==='pend'||bset?' open':'')+'><summary><span class="ed-tag">'+d.prova+'</span><b>'+esc(d.nome)+'</b><span class="small">'+dt+'/'+ts.length+'</span><div class="pbar"><i style="width:'+p+'%"></i></div></summary>';
@@ -1028,14 +1044,14 @@ function renderE(){
   h+=rows+'</details>';
  }
  if(!BK&&ED.estrategia?.DISC)h+='<div class="ed-links ed-disc"><b>Discursiva</b>'+estA({c:'DISC',lb:'Curso no Estratégia'})+'</div>';
- $('#epanel').innerHTML=h;
+ $('#epanel').innerHTML=h;$$('#epanel [data-epos]').forEach(posFit);
 }
 $('#epanel').addEventListener('click',async e=>{
  const pn=e.target.closest('[data-pnew]');if(pn){if(!pn.dataset.ok){pn.dataset.ok=1;pn.textContent='Toque de novo para zerar D1 a D6';setTimeout(()=>{if(pn.isConnected){delete pn.dataset.ok;pn.textContent='↻ Nova semana (zera D1 a D6)'}},4000);return}for(const x of ED.plano.dias)put(pk(x.id),null);renderE();return}
  if(e.target.closest('[data-pprint]')){const pl=$('#epanel .ed-pl');pl.open=true;window.print();return}
  const pb=e.target.closest('[data-pblk]');if(pb){PLOPEN=true;EDF='b:'+pb.dataset.pblk;ls.set('els:edf',EDF);renderE();$('#epanel').scrollIntoView({behavior:'instant'});return}
  const f=e.target.closest('[data-edf]');if(f){EDF=f.dataset.edf;ls.set('els:edf',EDF);renderE();return}
- const c=e.target.closest('[data-eck]');if(c){const [d,n,k]=c.dataset.eck.split('|');const v={...(get(ek(d,n))||{})};delete v.t_;v[k]=!v[k];if(!v.t&&!v.q&&!v.r)put(ek(d,n),null);else put(ek(d,n),{t:!!v.t,q:!!v.q,r:!!v.r});renderE();return}
+ const c=e.target.closest('[data-eck]');if(c){const [d,n,k]=c.dataset.eck.split('|');const v=tqr(d,n);v[k]=!v[k];tqrPut(d,n,v);renderE();return}
  const ed=e.target.closest('[data-eedit]');if(ed){const fm=$('#epanel [data-eform="'+ed.dataset.eedit+'"]');fm.hidden=!fm.hidden;return}
  const sv=e.target.closest('[data-esave]');if(sv){const d=sv.dataset.esave,fm=$('#epanel [data-eform="'+d+'"]');const a=fm.querySelector('[data-ef=aula]').value.trim(),t=fm.querySelector('[data-ef=tec]').value.trim();put(elk(d),a||t?{aula:a,tec:t}:null);toast('Links salvos.');renderE();return}
  const l=e.target.closest('[data-elaw]');if(l){goLaw(l.dataset.elaw,l.dataset.eu);return}
@@ -1043,6 +1059,11 @@ $('#epanel').addEventListener('click',async e=>{
 });
 
 $('#epanel').addEventListener('change',e=>{const s=e.target.closest('[data-pst]');if(!s)return;const v=+s.value;put(pk(s.dataset.pst),v?{s:v}:null);renderE()});
+$('#epanel').addEventListener('input',e=>{const el=e.target.closest('[data-epos]');if(!el)return;posFit(el);clearTimeout(el._t);el._t=setTimeout(()=>posSave(el),700)});
+$('#epanel').addEventListener('focusout',e=>{const el=e.target.closest('[data-epos]');if(!el||!el.isConnected)return;posSave(el);clearTimeout(posTm);posTm=setTimeout(()=>{posTm=0;if(posWait&&!posOn()){posWait=false;if(cur==='edital')renderE()}},600)});
+$('#epanel').addEventListener('toggle',e=>{if(e.target.open)e.target.querySelectorAll('[data-epos]').forEach(posFit)},true);
+addEventListener('pagehide',()=>{if(posOn())posSave(document.activeElement)});
+document.addEventListener('visibilitychange',()=>{if(document.hidden&&posOn())posSave(document.activeElement)});
 
 /* ---------- troca de lei ---------- */
 async function switchLaw(id,noRestore){
@@ -1109,7 +1130,7 @@ $('#tocx').onclick=()=>$('#toc').classList.remove('open');
 let lastSeen=null;const io=new IntersectionObserver(es=>{for(const x of es)if(x.isIntersecting&&x.target.classList.contains('art'))lastSeen=x.target.id.slice(2)},{rootMargin:'-120px 0px -70% 0px'});
 setInterval(()=>{if(!LAW||!lastSeen)return;const r=get(key('r','read'))||{};if(r.last!==lastSeen&&$('#v-ler').classList.contains('on')){put(key('r','read'),{...r,law:LAW.id,last:lastSeen});renderToc()}},20000);
 let toastT;function toast(t){const el=$('#toast');el.textContent=t;el.classList.add('on');clearTimeout(toastT);toastT=setTimeout(()=>el.classList.remove('on'),1800)}
-let rT;function refreshAll(){clearTimeout(rT);rT=setTimeout(()=>{if(!LAW)return;if(TM.d)tePaint();const y=scrollY,p=cur==='ler'?topUnit():null;renderLaw();renderToc();if(p){const el=document.getElementById('u-'+p.id),top=$('.tools').getBoundingClientRect().bottom+4;if(el)scrollTo({top:el.getBoundingClientRect().top+scrollY-top-p.off,behavior:'instant'})}else scrollTo({top:y,behavior:'instant'});observe();const v=location.hash.slice(1);if(v==='flashcards'&&!F.cur)renderF();else{const due=dueCards().length,dc=$('#duect');dc.hidden=!due;dc.textContent=due}if(v==='marcacoes')renderM();if(v==='edital')renderE();if(v==='questoes'&&Qs.ans==null)renderQ();if(document.body.classList.contains('hotmode'))renderHot()},120)}
+let rT;function refreshAll(){clearTimeout(rT);rT=setTimeout(()=>{if(!LAW)return;if(TM.d)tePaint();const y=scrollY,p=cur==='ler'?topUnit():null;renderLaw();renderToc();if(p){const el=document.getElementById('u-'+p.id),top=$('.tools').getBoundingClientRect().bottom+4;if(el)scrollTo({top:el.getBoundingClientRect().top+scrollY-top-p.off,behavior:'instant'})}else scrollTo({top:y,behavior:'instant'});observe();const v=location.hash.slice(1);if(v==='flashcards'&&!F.cur)renderF();else{const due=dueCards().length,dc=$('#duect');dc.hidden=!due;dc.textContent=due}if(v==='marcacoes')renderM();if(v==='edital')edSync();if(v==='questoes'&&Qs.ans==null)renderQ();if(document.body.classList.contains('hotmode'))renderHot()},120)}
 function observe(){io.disconnect();$$('.u.art').forEach(el=>io.observe(el))}
 function isDark(){const t=document.documentElement.dataset.theme;return t?t==='dark':matchMedia('(prefers-color-scheme: dark)').matches}
 function applyTheme(t){if(t)document.documentElement.dataset.theme=t;else delete document.documentElement.dataset.theme;const d=isDark();$('#themebtn').textContent=d?'☀️':'🌙';$('#themebtn').setAttribute('aria-label',d?'Mudar para modo claro':'Mudar para modo escuro');document.querySelector('meta[name=theme-color]')?.setAttribute('content',d?'#3a1219':'#7c1d2c')}
