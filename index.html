@@ -191,8 +191,8 @@ button.ed-bk:hover{border-color:var(--wine)}
 .te-e{margin-top:14px;padding:12px 16px;border-radius:12px;background:var(--note-bg)}.te-e ul{margin-bottom:0}
 .te-tb{overflow-x:auto;margin:10px 0}.te table{border-collapse:collapse;width:100%;font-size:.94em;line-height:1.45}.te th,.te td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top;min-width:104px}.te th{background:var(--blue-bg);color:var(--blue)}
 /* artigo de lei aberto por cima da teoria */
-#leiwin{z-index:32}#leiwin .sheet{max-height:80vh;padding-bottom:0;border-top:5px solid var(--blue);box-shadow:0 10px 40px rgba(0,0,0,.35)}
-.lp-b{font:var(--fs)/1.6 Literata,Georgia,serif;padding:4px 4px 16px}.lp-b .u.art p{margin-top:12px}.lp-b .u>p>b{color:var(--wine)}
+#leiwin{z-index:32}#leiwin .sheet{overscroll-behavior:contain;max-height:80vh;padding-bottom:0;border-top:5px solid var(--blue);box-shadow:0 10px 40px rgba(0,0,0,.35)}
+.lp-b{font:var(--fs)/1.6 Literata,Georgia,serif;padding:4px 4px 16px}.lp-b .u.art p{margin-top:12px}.lp-b .u>p>b{color:var(--wine)}.lp-b h4{margin:22px 0 8px;text-align:center;font-size:.95em;color:var(--mute)}
 .lp-f{position:sticky;bottom:0;background:var(--card);border-top:1px solid var(--line);display:flex;gap:8px;flex-wrap:wrap;padding:10px 0 14px}
 /* mapas mentais da teoria (mapa, passos, escada, fluxo e lados em build_teoria.py): cada nó é um <p>, para o marca-texto funcionar */
 .mm{margin:12px 0;padding:12px 14px 14px;border:1px solid var(--line);border-radius:12px;background:var(--bg);line-height:1.4;font-size:.94em}.mm-t{font-weight:700;font-size:.92em;color:var(--mute);margin-bottom:8px}
@@ -1004,28 +1004,29 @@ function openTeoria(d,n){
   else if(a==='t'){const v=tqr(d,n);v.t=!v.t;tqrPut(d,n,v);sh.querySelector('[data-tb]').innerHTML=tb();renderE()}
  };
 }
-/* link de lei dentro da teoria: abre em outra aba, no trecho citado, e a teoria fica aberta nesta. */
+/* link de lei na teoria e na aba Edital: abre em outra aba, no trecho citado, e o que estava aberto fica nesta. */
 function lawTab(id,u){
- if(window.top!==window||matchMedia('(display-mode: standalone)').matches)return false; // app do Claude e app instalado não têm abas
+ if(window.top!==window||matchMedia('(display-mode: standalone)').matches||navigator.standalone)return false; // app do Claude e app instalado não têm abas
  return !!window.open(location.pathname+'?lei='+encodeURIComponent(id)+(u?'&u='+encodeURIComponent(u):'')+'#ler','_blank')}
-/* onde não há abas (ou o navegador bloqueia), o artigo abre em janela própria, por cima da teoria.
+/* onde não há abas (ou o navegador bloqueia), o artigo abre em janela própria, por cima: só o artigo, na teoria; a lei inteira (all), na aba Edital.
    Só leitura (com as marcações e anotações já feitas): U, REMS etc. continuam sendo os da lei aberta na aba Ler. */
 const LP_LAWS={};let lpN=0,lpFrom=null;
-async function lawPop(id,uid,from){
- const n=++lpN;let L;
+async function lawPop(id,uid,from,all){
+ const n=++lpN,te=TM.d,bk=te?'à teoria':'ao edital';let L;
  try{L=LAW&&LAW.id===id?LAW:LP_LAWS[id]??=await fetch((await catalog()).find(c=>c.id===id).file,{cache:'no-cache'}).then(r=>{if(!r.ok)throw 0;return r.json()})}catch(e){if(n===lpN)toast('Não consegui abrir a lei. Confira a conexão.');return}
- if(n!==lpN||!TM.d)return;
+ if(n!==lpN||TM.d!==te||(!te&&cur!=='edital'))return;
  const us=L.units,brk=u=>u.t==='cap'||u.t==='sec',at=Math.max(0,us.findIndex(u=>u.id===uid));let a=at,z=at+1;
  while(a>0&&us[a].t!=='art'&&!brk(us[a-1]))a--;
  while(z<us.length&&us[z].t!=='art'&&!brk(us[z]))z++;
+ if(all){a=0;z=us.length}
  const sc=us[a].t!=='art'&&us[a-1],tt=sc?sc.lb+(sc.x?' · '+cap1(sc.x):''):us[a].lb.replace(/\.$/,'');
  const box=$('#leiwin .sheet');
- box.innerHTML='<div class="te-h"><div><h3 id="lp-t">'+esc(L.sigla)+' · '+esc(tt)+'</h3><span class="small">'+esc(L.nome)+'</span></div><button type="button" data-lp="x" aria-label="Fechar a lei e voltar à teoria">✕</button></div><div class="lp-b">'
-  +us.slice(a,z).map(u=>{const d=get('u:'+id+':'+u.id)||{};return '<div class="u '+u.t+(u.id===uid&&z-a>1?' hit':'')+'"><p><b>'+esc(u.lb)+'</b> '+txHTML(u,id)+(u.n?' <span class="nt">'+esc(u.n)+'</span>':'')+'</p>'
+ box.innerHTML='<div class="te-h"><div><h3 id="lp-t">'+esc(L.sigla)+(all?'':' · '+esc(tt))+'</h3><span class="small">'+esc(L.nome)+'</span></div><button type="button" data-lp="x" aria-label="Fechar a lei e voltar '+bk+'">✕</button></div><div class="lp-b">'
+  +us.slice(a,z).map(u=>{if(brk(u))return '<h4'+(u.id===uid?' class="hit"':'')+'>'+esc(u.lb)+(u.x?' · '+esc(u.x):'')+'</h4>';const d=get('u:'+id+':'+u.id)||{};return '<div class="u '+u.t+(u.id===uid&&z-a>1?' hit':'')+'"><p><b>'+esc(u.lb)+'</b> '+txHTML(u,id)+(u.n?' <span class="nt">'+esc(u.n)+'</span>':'')+'</p>'
    +(u.cit?.length?'<div class="box cit"><div class="lb2">Texto que esta lei incluiu ou alterou</div>'+u.cit.map(c=>'<p>'+esc(c)+'</p>').join('')+'</div>':'')
    +(L.jur||[]).filter(j=>j.u===u.id).map(j=>'<div class="box jur"><div class="lb2">Jurisprudência · '+esc(j.t)+'</div><div>'+esc(j.x)+'</div></div>').join('')
    +(d.note?'<div class="box my"><div class="lb2">Minha anotação</div><div class="tx2">'+noteHTML(d)+'</div></div>':'')+'</div>'}).join('')
-  +'</div><div class="lp-f"><button type="button" class="pri" data-lp="x">← Voltar à teoria</button><button type="button" data-lp="go">Abrir a lei inteira no Ler</button></div>';
+  +'</div><div class="lp-f"><button type="button" class="pri" data-lp="x">← Voltar '+bk+'</button><button type="button" data-lp="go">'+(all?'Abrir no Ler':'Abrir a lei inteira no Ler')+'</button></div>';
  box.onclick=e=>{const b=e.target.closest('[data-lp]')?.dataset.lp;if(b==='x')lawPopClose();else if(b==='go'){lawPopClose();closeSheet();goLaw(id,uid)}};
  closeSelbar();getSelection().removeAllRanges();lpFrom=from;$('#leiwin').classList.add('on');$('#scrim').inert=true;box.scrollTop=0;
  const h=box.querySelector('.hit');if(h){const y=h.getBoundingClientRect(),b=box.getBoundingClientRect(),top=box.querySelector('.te-h').offsetHeight;if(y.bottom>b.bottom-box.querySelector('.lp-f').offsetHeight)box.scrollTop=y.top-b.top-top-24}
@@ -1122,7 +1123,7 @@ $('#epanel').addEventListener('click',async e=>{
  const c=e.target.closest('[data-eck]');if(c){const [d,n,k]=c.dataset.eck.split('|');const v=tqr(d,n);v[k]=!v[k];tqrPut(d,n,v);renderE();return}
  const ed=e.target.closest('[data-eedit]');if(ed){const fm=$('#epanel [data-eform="'+ed.dataset.eedit+'"]');fm.hidden=!fm.hidden;return}
  const sv=e.target.closest('[data-esave]');if(sv){const d=sv.dataset.esave,fm=$('#epanel [data-eform="'+d+'"]');const a=fm.querySelector('[data-ef=aula]').value.trim(),t=fm.querySelector('[data-ef=tec]').value.trim();put(elk(d),a||t?{aula:a,tec:t}:null);toast('Links salvos.');renderE();return}
- const l=e.target.closest('[data-elaw]');if(l){goLaw(l.dataset.elaw,l.dataset.eu);return}
+ const l=e.target.closest('[data-elaw]');if(l){if(!lawTab(l.dataset.elaw,l.dataset.eu))lawPop(l.dataset.elaw,l.dataset.eu,l,true);return}
  const te=e.target.closest('[data-eteo]');if(te)openTeoria(...te.dataset.eteo.split('|'));
 });
 
@@ -1155,15 +1156,17 @@ $('#lawlist').addEventListener('click',e=>{const b=e.target.closest('[data-law]'
 document.addEventListener('pointerdown',e=>{if(!$('#lawpop').hidden&&!e.target.closest('.lawpick'))closeLaws()});
 
 /* ---------- navegação e eventos gerais ---------- */
+let edY=0;
 function show(v){
  if(!['ler','questoes','flashcards','marcacoes','edital'].includes(v))v='ler';
  if(cur==='ler'&&v!=='ler')savePos();
+ if(cur==='edital')edY=scrollY; // volta ao Edital no ponto em que estava
  const back=v==='ler'&&cur!=='ler'&&!skipRestore; skipRestore=false; cur=v;
  $$('.view').forEach(s=>s.classList.toggle('on',s.id==='v-'+v));
  $$('.tabs a').forEach(a=>a.dataset.v===v?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
  if(location.hash!=='#'+v)history.replaceState(null,'','#'+v);
  if(v==='questoes'){Qs.ans=null;renderQ()} if(v==='flashcards')renderF(); if(v==='marcacoes')renderM(); if(v==='edital')renderE();
- if(v!=='ler'){$('#results').innerHTML='';scrollTo({top:0,behavior:'instant'})}
+ if(v!=='ler'){$('#results').innerHTML='';scrollTo({top:v==='edital'?edY:0,behavior:'instant'})}
  else if(back)restorePos();
 }
 addEventListener('hashchange',()=>show(location.hash.slice(1)));
@@ -1205,7 +1208,7 @@ function applyTheme(t){if(t)document.documentElement.dataset.theme=t;else delete
 applyTheme(ls.get('els:theme',null));
 $('#themebtn').onclick=()=>{const p=cur==='ler'&&!document.body.classList.contains('hotmode')?topUnit():null;const t=isDark()?'light':'dark';ls.set('els:theme',t);applyTheme(t);if(p){readPos=p;restorePos()}};
 applyPrefs();
-/* link direto: ?lei=<id>&u=<dispositivo> abre a lei no ponto pedido (usado no edital verticalizado e nos links de lei da teoria) */
+/* link direto: ?lei=<id>&u=<dispositivo> abre a lei no ponto pedido (usado nos links de lei da aba Edital e da teoria) */
 {const q=new URLSearchParams(location.search),lei=q.get('lei');if(lei){ls.set('els:law',lei);const u=q.get('u');if(u){ls.set('els:pos:'+lei,{id:u,off:12});HIT=u;setTimeout(()=>{document.getElementById('u-'+HIT)?.classList.remove('hit');HIT=null},12000)}history.replaceState(null,'',location.pathname+(location.hash||'#ler'))}}
 show(location.hash.slice(1)||'ler');
 loadLaw().then(()=>{renderLaw();renderToc();observe();show(location.hash.slice(1)||'ler');if(cur==='ler')requestAnimationFrame(restorePos);renderF();initStore()}).catch(e=>{$('#law').innerHTML='<p>Não foi possível carregar a lei. Recarregue a página.</p>'});
