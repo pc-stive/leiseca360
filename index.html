@@ -191,8 +191,8 @@ button.ed-bk:hover{border-color:var(--wine)}
 .te-e{margin-top:14px;padding:12px 16px;border-radius:12px;background:var(--note-bg)}.te-e ul{margin-bottom:0}
 .te-tb{overflow-x:auto;margin:10px 0}.te table{border-collapse:collapse;width:100%;font-size:.94em;line-height:1.45}.te th,.te td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top;min-width:104px}.te th{background:var(--blue-bg);color:var(--blue)}
 /* artigo de lei aberto por cima da teoria */
-#leiwin{z-index:32}#leiwin .sheet{overscroll-behavior:contain;max-height:80vh;padding-bottom:0;border-top:5px solid var(--blue);box-shadow:0 10px 40px rgba(0,0,0,.35)}
-.lp-b{font:var(--fs)/1.6 Literata,Georgia,serif;padding:4px 4px 16px}.lp-b .u.art p{margin-top:12px}.lp-b .u>p>b{color:var(--wine)}.lp-b h4{margin:22px 0 8px;text-align:center;font-size:.95em;color:var(--mute)}
+#leiwin{z-index:32}#notwin{z-index:33}#leiwin .sheet{overscroll-behavior:contain;max-height:80vh;padding-bottom:0;border-top:5px solid var(--blue);box-shadow:0 10px 40px rgba(0,0,0,.35)}
+.lp-b{font:var(--fs)/1.6 Literata,Georgia,serif;padding:4px 4px 16px}.lp-b .u.art p{margin-top:12px}.lp-b>.small{margin:8px 0 0}.lp-b h4{margin:22px 0 8px;text-align:center;font-size:.95em;color:var(--mute)}
 .lp-f{position:sticky;bottom:0;background:var(--card);border-top:1px solid var(--line);display:flex;gap:8px;flex-wrap:wrap;padding:10px 0 14px}
 /* mapas mentais da teoria (mapa, passos, escada, fluxo e lados em build_teoria.py): cada nó é um <p>, para o marca-texto funcionar */
 .mm{margin:12px 0;padding:12px 14px 14px;border:1px solid var(--line);border-radius:12px;background:var(--bg);line-height:1.4;font-size:.94em}.mm-t{font-weight:700;font-size:.92em;color:var(--mute);margin-bottom:8px}
@@ -393,6 +393,7 @@ body.tocoff #tocopen{display:inline-flex}
 </div>
 <div class="scrim" id="scrim"><div class="sheet" id="sheet" role="dialog" aria-modal="true"></div></div>
 <div class="scrim lp" id="leiwin"><div class="sheet wide" role="dialog" aria-modal="true" aria-labelledby="lp-t"></div></div>
+<div class="scrim" id="notwin"><div class="sheet" role="dialog" aria-modal="true" aria-label="Anotação e incidência"></div></div>
 <div id="toast" role="status"></div>
 <script>
 {
@@ -476,6 +477,18 @@ function confirmOut(){return S.dirty.size===0||window.confirm('Há alterações 
 
 /* ---------- dados da lei ---------- */
 const key=(p,id)=>p+':'+LAW.id+':'+id;
+/* lei aberta na janela por cima (lawPop): PL guarda os dados dela. withPop roda uma ação com LAW, U etc. apontando para essa lei e devolve os da aba Ler;
+   assim marca-texto, anotação e ✱ da janela usam o mesmo código e as mesmas chaves u:<lei>:<dispositivo> da leitura. A troca só vale na parte síncrona de fn. */
+let PL=null,inPop=null,baseLaw=null;
+function withPop(fn,P=PL){
+ if(!P||inPop)return fn();
+ const o=[LAW,U,ORDER,ART_OF,REMS,JUR,QBY,FBY];baseLaw=LAW;inPop=P;
+ if(P.L.id!==LAW?.id)REMS=JUR=QBY=FBY={};
+ LAW=P.L;U=P.U;ORDER=P.ORDER;ART_OF=P.ART_OF;
+ try{return fn()}finally{[LAW,U,ORDER,ART_OF,REMS,JUR,QBY,FBY]=o;inPop=baseLaw=null}
+}
+/* prende um evento à lei em que ele foi criado */
+const popBound=fn=>{const P=inPop;return P?(...a)=>withPop(()=>fn(...a),P):fn};
 async function loadLaw(){
  const cat=await (await fetch('laws/index.json',{cache:'no-cache'})).json();CAT=cat;
  const want=ls.get('els:law',cat[0].id); const meta=cat.find(c=>c.id===want)||cat[0];
@@ -557,6 +570,7 @@ let prevArt=null;
 const readSet=()=>new Set((get(key('r','read'))||{}).arts||[]);
 function readBtn(a){const on=readSet().has(a);return '<button type="button" class="rdbtn" data-rd="'+a+'" aria-pressed="'+on+'">'+(on?'✓ '+esc(U[a].lb.replace(/\.$/,''))+' lido':'Marcar '+esc(U[a].lb.replace(/\.$/,''))+' como lido')+'</button>'}
 function rerenderArt(a){
+ if(inPop){lpPaint();if(baseLaw?.id!==LAW.id)return;if(document.body.classList.contains('hotmode'))renderHot()}
  // re-render the units of one article in place (keeps scroll)
  const ids=ORDER.filter(k=>ART_OF[k]===a&&U[k].t!=='cap'&&U[k].t!=='sec'); const shown=new Set();
  for(const k of ids){const el=document.getElementById('u-'+k); if(el) el.innerHTML=unitHTML(k,shown)}
@@ -618,24 +632,25 @@ let posT;addEventListener('scroll',()=>{clearTimeout(posT);posT=setTimeout(saveP
 /* ---------- marca-texto por seleção ---------- */
 let selCtx=null;
 function selInfo(){
- if(TM.d)return teSel();
+ if(TM.d&&!PL)return teSel();
  const s=getSelection(); if(!s||s.isCollapsed||!s.rangeCount) return null;
  const r=s.getRangeAt(0);
  const a=r.startContainer.parentElement?.closest('.tx'), b=r.endContainer.parentElement?.closest('.tx');
  const tx=a||b; if(!tx) return null;
+ const pop=!!tx.closest('#leiwin'); if(pop!==!!PL) return null;
  const off=(node,o)=>{const rr=document.createRange();rr.selectNodeContents(tx);rr.setEnd(node,o);return rr.toString().length};
  let st=a===tx?off(r.startContainer,r.startOffset):0, en=b===tx?off(r.endContainer,r.endOffset):tx.textContent.length;
- if(en<=st) return null; return {id:tx.dataset.id,s:st,e:en};
+ if(en<=st) return null; return {id:tx.dataset.id,s:st,e:en,pop};
 }
 /* a barra fica aberta até clicar fora (ou Esc); depois de cada ação o mesmo trecho volta a ficar selecionado */
 let selKeep=null;
 document.addEventListener('selectionchange',()=>{clearTimeout(selCtx?.tm);const tm=setTimeout(()=>{const i=selInfo();if(i)selKeep=i;selCtx=i?{...i,tm}:null;$('#selbar').classList.toggle('on',!!(i||selKeep));placeSelbar()},250);selCtx={...(selCtx||{}),tm}});
-function reselect(k){if(k.te){teReselect(k.te);return}const tx=document.querySelector('.tx[data-id="'+CSS.escape(k.id)+'"]');if(!tx)return;const w=document.createTreeWalker(tx,NodeFilter.SHOW_TEXT);let pos=0,sN,sO,eN,eO,n;while(n=w.nextNode()){const L=n.textContent.length;if(sN==null&&pos+L>k.s){sN=n;sO=k.s-pos}if(eN==null&&pos+L>=k.e){eN=n;eO=k.e-pos}pos+=L}if(!sN||!eN)return;const r=document.createRange();r.setStart(sN,sO);r.setEnd(eN,eO);const sel=getSelection();sel.removeAllRanges();sel.addRange(r)}
+function reselect(k){if(k.te){teReselect(k.te);return}const tx=document.querySelector((k.pop?'#leiwin ':'')+'.tx[data-id="'+CSS.escape(k.id)+'"]');if(!tx)return;const w=document.createTreeWalker(tx,NodeFilter.SHOW_TEXT);let pos=0,sN,sO,eN,eO,n;while(n=w.nextNode()){const L=n.textContent.length;if(sN==null&&pos+L>k.s){sN=n;sO=k.s-pos}if(eN==null&&pos+L>=k.e){eN=n;eO=k.e-pos}pos+=L}if(!sN||!eN)return;const r=document.createRange();r.setStart(sN,sO);r.setEnd(eN,eO);const sel=getSelection();sel.removeAllRanges();sel.addRange(r)}
 /* no toque (tablet/celular) a barra vai para perto do trecho, longe da faixa de pesquisa do Google que o Android põe embaixo */
 const TOUCH=matchMedia('(pointer:coarse)');
 function placeSelbar(){const b=$('#selbar');if(!b.classList.contains('on')||!TOUCH.matches){b.style.top='';b.style.bottom='';return}
  const s=getSelection();if(!s||!s.rangeCount||s.isCollapsed)return;const r=s.getRangeAt(0).getBoundingClientRect();if(!r.height&&!r.width)return;
- const h=b.offsetHeight||56,tb=document.querySelector('.view.on .tools,.tools');const lim=(TM.d?$('#sheet .te-h').getBoundingClientRect().bottom:Math.max((tb?tb.getBoundingClientRect().bottom:0),document.querySelector('header.top').getBoundingClientRect().bottom))+8;
+ const h=b.offsetHeight||56,tb=document.querySelector('.view.on .tools,.tools');const lim=(PL?$('#leiwin .te-h').getBoundingClientRect().bottom:TM.d?$('#sheet .te-h').getBoundingClientRect().bottom:Math.max((tb?tb.getBoundingClientRect().bottom:0),document.querySelector('header.top').getBoundingClientRect().bottom))+8;
  const tabs=matchMedia('(max-width:700px)').matches?80:0,low=innerHeight-Math.max(120,tabs+20);
  let t=r.bottom+36;if(t+h>low){const up=r.top-h-70;t=up>=lim?up:lim}
  b.style.bottom='auto';b.style.top=Math.round(t)+'px'}
@@ -652,26 +667,37 @@ function applyHL(id,s,e,c){
 }
 /* Ctrl+Z desfaz e Ctrl+Y (ou Ctrl+Shift+Z) refaz marcações, formatação, anotações e incidência */
 const UNDO=[],REDO=[];
-function setUnit(id,v){const k=key('u',id);put(k,v);if(ART_OF[id]&&document.getElementById('u-'+id))rerenderArt(ART_OF[id]);if(document.body.classList.contains('hotmode'))renderHot()}
+function undoKey(a,b,msg){if(PL)withPop(()=>undoStep(PL[a],PL[b],msg));else if(TM.d)teUndo(TM[a],TM[b],msg);else{const st={un:UNDO,re:REDO};undoStep(st[a],st[b],msg)}}
+function setUnit(id,v){const k=key('u',id);put(k,v);if(inPop||ART_OF[id]&&document.getElementById('u-'+id))rerenderArt(ART_OF[id]);if(document.body.classList.contains('hotmode'))renderHot()}
 function undoStep(from,to,msg){const st=from.pop();if(!st){toast(msg[1]);return}if(st.law!==LAW.id){toast('Essa ação foi em outra lei');from.push(st);return}const cur=get(key('u',st.id));to.push({law:st.law,id:st.id,v:cur?JSON.parse(JSON.stringify(cur)):null});setUnit(st.id,st.v);toast(msg[0])}
 document.addEventListener('keydown',e=>{if(!(e.ctrlKey||e.metaKey))return;const t=e.target;if(t.closest&&t.closest('input,textarea,select,[contenteditable=true]'))return;const k=e.key.toLowerCase();
- if(k==='z'&&!e.shiftKey){e.preventDefault();(TM.d?teUndo:undoStep)(TM.d?TM.un:UNDO,TM.d?TM.re:REDO,['Desfeito','Nada para desfazer'])}
- else if(k==='y'||(k==='z'&&e.shiftKey)){e.preventDefault();(TM.d?teUndo:undoStep)(TM.d?TM.re:REDO,TM.d?TM.un:UNDO,['Refeito','Nada para refazer'])}});
-function saveUnit(id,d){{const prev=get(key('u',id));UNDO.push({law:LAW.id,id,v:prev?JSON.parse(JSON.stringify(prev)):null});if(UNDO.length>100)UNDO.shift();REDO.length=0}const empty=!(d.hl&&d.hl.length)&&!d.note&&!d.inc&&!FMT.some(f=>(d['f'+f]||[]).length);put(key('u',id),empty?null:{...d,law:LAW.id,u:id});rerenderArt(ART_OF[id]);}
+ if(k==='z'&&!e.shiftKey){e.preventDefault();undoKey('un','re',['Desfeito','Nada para desfazer'])}
+ else if(k==='y'||(k==='z'&&e.shiftKey)){e.preventDefault();undoKey('re','un',['Refeito','Nada para refazer'])}});
+function saveUnit(id,d){{const prev=get(key('u',id));const un=inPop?inPop.un:UNDO;un.push({law:LAW.id,id,v:prev?JSON.parse(JSON.stringify(prev)):null});if(un.length>100)un.shift();(inPop?inPop.re:REDO).length=0}const empty=!(d.hl&&d.hl.length)&&!d.note&&!d.inc&&!FMT.some(f=>(d['f'+f]||[]).length);put(key('u',id),empty?null:{...d,law:LAW.id,u:id});rerenderArt(ART_OF[id]);}
 $('#selbar').addEventListener('mousedown',e=>e.preventDefault());
 $('#selbar').addEventListener('click',e=>{
  const c=e.target.closest('[data-c]')?.dataset.c, f=e.target.closest('[data-f]')?.dataset.f; if(!c&&!f)return;
- const i=selInfo()||selKeep||selCtx;if(i&&i.te){teMark(i.te,c,f);selKeep={te:i.te};teReselect(i.te);$('#selbar').classList.add('on');placeSelbar();return}if(!i||!i.id)return;selKeep={id:i.id,s:i.s,e:i.e};
+ const i=selInfo()||selKeep||selCtx;if(i&&i.te){teMark(i.te,c,f);selKeep={te:i.te};teReselect(i.te);$('#selbar').classList.add('on');placeSelbar();return}if(!i||!i.id)return;selKeep={id:i.id,s:i.s,e:i.e,pop:i.pop};
+ withPop(()=>{
  if(f){applyFmt(i.id,i.s,i.e,f)}
  else{applyHL(i.id,i.s,i.e,c);if(c==='x'){const d={...(get(key('u',i.id))||{})},n=U[i.id].x.length;for(const g of FMT){const a=new Array(n).fill(false);for(const r of d['f'+g]||[])for(let k=r.s;k<r.e&&k<n;k++)a[k]=true;for(let k=i.s;k<i.e&&k<n;k++)a[k]=false;const rg=toRanges(a);if(rg.length)d['f'+g]=rg;else delete d['f'+g]}saveUnit(i.id,d)}}
+ });
  const k=selKeep;reselect(k);selKeep=k;$('#selbar').classList.add('on');placeSelbar()});
 
 /* ---------- folha de ações do dispositivo ---------- */
-function openSheet(html){sheetSave=null;teClose();$('#sheet').classList.remove('wide');$('#sheet').onclick=null;$('#sheet').innerHTML=html;$('#scrim').classList.add('on');setTimeout(()=>$('#sheet').querySelector('textarea,input,button')?.focus(),30)}
-function closeSheet(){if(sheetSave){const f=sheetSave;sheetSave=null;f()}teClose();$('#scrim').classList.remove('on')}
+/* com a lei aberta por cima (PL), a folha abre em #notwin, sobre ela, e a teoria ou o edital continua no lugar */
+const noteOn=()=>$('#notwin').classList.contains('on'),sheetEl=()=>noteOn()?$('#notwin .sheet'):$('#sheet');
+function openSheet(html){sheetSave=null;
+ if(inPop){if(!TM.d)$('#sheet').innerHTML='';$('#notwin').classList.add('on');$('#leiwin').inert=true;closeSelbar()} // sem resto de folha antiga, que repetiria os ids (#nt, #dots…)
+ else{teClose();$('#sheet').classList.remove('wide');$('#scrim').classList.add('on')}
+ const sh=sheetEl();sh.onclick=null;sh.innerHTML=html;setTimeout(()=>sh.querySelector('textarea,input,button')?.focus(),30)}
+function closeSheet(){if(sheetSave){const f=sheetSave;sheetSave=null;f()}
+ if(noteOn()){$('#notwin').classList.remove('on');$('#notwin .sheet').innerHTML='';$('#leiwin').inert=false;$('#leiwin [data-lp]')?.focus({preventScroll:true});return}
+ teClose();$('#scrim').classList.remove('on')}
+$('#notwin').addEventListener('click',e=>{if(e.target.id==='notwin')closeSheet()});
 /* a Teoria do mentor (TM.d) só fecha no ✕: toque fora da janela ou Esc não tira o leitor do ponto em que está */
 $('#scrim').addEventListener('click',e=>{if(e.target.id==='scrim'&&!TM.d)closeSheet()});
-document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!TM.d)closeSheet()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&(!TM.d||noteOn()))closeSheet()});
 let sheetSave=null;
 function dotsHTML(n){let h='';for(let i=1;i<=10;i++)h+='<button type="button" class="dot'+(i<=n?' on':'')+'" data-dot="'+i+'" aria-label="'+i+(i>1?' vezes':' vez')+'" aria-pressed="'+(i<=n)+'">'+i+'</button>';return h}
 /* anotação com formatação: guarda o texto puro em note e o HTML limpo (só b, i, u, mark e br) em nh */
@@ -693,20 +719,20 @@ function unitSheet(id){
  '<label for="nt">Anotação (bizu, mnemônico, pegadinha)</label><div class="ntools" role="toolbar" aria-label="Formatar anotação"><button type="button" class="sw y" data-nc="y" aria-label="Amarelo"></button><button type="button" class="sw g" data-nc="g" aria-label="Verde"></button><button type="button" class="sw p" data-nc="p" aria-label="Rosa"></button><button type="button" class="sw b" data-nc="b" aria-label="Azul"></button><span class="selsep"></span><button type="button" class="fmt" data-nf="bold" title="Negrito"><b>N</b></button><button type="button" class="fmt" data-nf="italic" title="Itálico"><i>I</i></button><button type="button" class="fmt" data-nf="underline" title="Sublinhado"><u>S</u></button><span class="selsep"></span><span class="fcs" title="Cor da letra"><button type="button" class="fc" data-fc="r" aria-label="Letra vermelha" title="Letra vermelha">A</button><button type="button" class="fc" data-fc="b" aria-label="Letra azul" title="Letra azul">A</button><button type="button" class="fc" data-fc="g" aria-label="Letra verde" title="Letra verde">A</button><button type="button" class="fc" data-fc="o" aria-label="Letra laranja" title="Letra laranja">A</button><button type="button" class="fc" data-fc="v" aria-label="Letra roxa" title="Letra roxa">A</button><button type="button" class="fc" data-fc="k" aria-label="Letra na cor normal" title="Letra na cor normal">A</button></span><span class="selsep"></span><button type="button" data-nc="x" title="Tirar cor e formatação do trecho selecionado">Limpar</button><span class="imgbar" hidden><span class="selsep"></span><span class="small">Imagem:</span><button type="button" data-iw="25">P</button><button type="button" data-iw="50">M</button><button type="button" data-iw="75">G</button><button type="button" data-iw="100">100%</button><button type="button" data-iw="x" title="Remover imagem">Remover</button></span></div><p class="small" style="margin:4px 0 6px">Texto colado entra limpo, sem a formatação do site. Para colar imagem, copie só a imagem (botão direito › Copiar imagem) e cole aqui; toque nela para mudar o tamanho.</p><div id="nt" class="ned" contenteditable="true" role="textbox" aria-multiline="true" data-ph="Escreva aqui; selecione um trecho para formatar. Salva ao fechar.">'+noteHTML(d)+'</div>'+
  '<div class="sec"><div class="row" style="margin:0 0 6px;justify-content:space-between"><b>✱ Incidência em questões</b><span class="small" id="incn">'+(d.inc?'marcado '+d.inc+'x':'ainda não marcado')+'</span></div><div class="dots" id="dots">'+dotsHTML(d.inc||0)+'<button type="button" data-inc="1" style="min-height:34px">+1</button></div><p class="small" style="margin:6px 0 0">Toque numa bolinha cada vez que este dispositivo aparecer em uma questão. Depois use “✱ Mais cobrados” para ler só os marcados.</p></div>'+
  '<div class="sec"><div class="row" style="margin:0"><span class="small">Marcar o texto inteiro:</span><button class="sw y" data-hl="y" aria-label="Amarelo"></button><button class="sw g" data-hl="g" aria-label="Verde"></button><button class="sw p" data-hl="p" aria-label="Rosa"></button><button class="sw b" data-hl="b" aria-label="Azul"></button><button data-hl="x">Limpar</button></div></div>'+
- '<div class="row"><button class="pri" data-act="savenote">Salvar e fechar</button><button data-act="card">Criar flashcard</button>'+((QBY[id]||[]).length?'<button data-act="qs">Questões ('+QBY[id].length+')</button>':'')+'<button data-act="copy">Copiar texto</button></div>');
+ '<div class="row"><button class="pri" data-act="savenote">Salvar e fechar</button><button data-act="card">Criar flashcard</button>'+(!inPop&&(QBY[id]||[]).length?'<button data-act="qs">Questões ('+QBY[id].length+')</button>':'')+'<button data-act="copy">Copiar texto</button></div>');
  const orig=d.note||'';
  const origH=d.nh||'';
- sheetSave=()=>{const el=$('#nt');if(!el)return;const nh0=cleanNote(el.innerHTML),v=(el.innerText.replace(/\n{3,}/g,'\n\n').trim()||(/<img\b/.test(nh0)?'[imagem]':'')),nh=v?nh0:'';const rich=/<(b|i|u|mark|img|span)\b/.test(nh);if(nh.length>900000){toast('Anotação grande demais: diminua ou tire alguma imagem');return}if(v!==orig.trim()||(rich?nh:'')!==origH){const dd={...(get(key('u',id))||{})};dd.note=v;if(rich)dd.nh=nh;else delete dd.nh;saveUnit(id,dd);toast(v?'Anotação salva':'Anotação apagada')}};
+ sheetSave=popBound(()=>{const el=$('#nt');if(!el)return;const nh0=cleanNote(el.innerHTML),v=(el.innerText.replace(/\n{3,}/g,'\n\n').trim()||(/<img\b/.test(nh0)?'[imagem]':'')),nh=v?nh0:'';const rich=/<(b|i|u|mark|img|span)\b/.test(nh);if(nh.length>900000){toast('Anotação grande demais: diminua ou tire alguma imagem');return}if(v!==orig.trim()||(rich?nh:'')!==origH){const dd={...(get(key('u',id))||{})};dd.note=v;if(rich)dd.nh=nh;else delete dd.nh;saveUnit(id,dd);toast(v?'Anotação salva':'Anotação apagada')}});
  const ned=$('#nt');ned.addEventListener('input',()=>ned.classList.toggle('empty',!ned.textContent.trim()));ned.classList.toggle('empty',!ned.textContent.trim());
- $('#sheet .ntools').addEventListener('mousedown',e=>e.preventDefault());
- $('#sheet .ntools').addEventListener('click',e=>{const f=e.target.closest('[data-nf]')?.dataset.nf,c=e.target.closest('[data-nc]')?.dataset.nc,fc=e.target.closest('[data-fc]')?.dataset.fc;if(!f&&!c&&!fc)return;const sel=getSelection();if(!sel.rangeCount||sel.isCollapsed||!ned.contains(sel.anchorNode)){toast('Selecione um trecho da anotação');return}
+ sheetEl().querySelector('.ntools').addEventListener('mousedown',e=>e.preventDefault());
+ sheetEl().querySelector('.ntools').addEventListener('click',e=>{const f=e.target.closest('[data-nf]')?.dataset.nf,c=e.target.closest('[data-nc]')?.dataset.nc,fc=e.target.closest('[data-fc]')?.dataset.fc;if(!f&&!c&&!fc)return;const sel=getSelection();if(!sel.rangeCount||sel.isCollapsed||!ned.contains(sel.anchorNode)){toast('Selecione um trecho da anotação');return}
   if(f){document.execCommand('styleWithCSS',false,false);document.execCommand(f)}
   else if(fc){const r=sel.getRangeAt(0),frag=r.extractContents();frag.querySelectorAll('span[class^="fc-"]').forEach(m=>m.replaceWith(...m.childNodes));let node;if(fc==='k'){const kids=[...frag.childNodes];const P=r.startContainer.nodeType===1?r.startContainer.closest('span[class^="fc-"]'):r.startContainer.parentElement?.closest('span[class^="fc-"]');
    if(P&&ned.contains(P)){const rest=document.createRange();rest.setStart(r.startContainer,r.startOffset);rest.setEndAfter(P);const tail=rest.extractContents();P.after(...kids);kids[kids.length-1]?.after(tail);if(!P.textContent)P.remove();ned.querySelectorAll('span[class^="fc-"]').forEach(x=>{if(!x.textContent&&!x.querySelector('img'))x.remove()})}
    else{const tmp=document.createElement('span');tmp.append(...kids);r.insertNode(tmp);tmp.replaceWith(...kids)}const nr=document.createRange();if(kids.length){nr.setStartBefore(kids[0]);nr.setEndAfter(kids[kids.length-1]);sel.removeAllRanges();sel.addRange(nr)}ned.dispatchEvent(new Event('input'));return}node=document.createElement('span');node.className='fc-'+fc;node.append(frag);r.insertNode(node);const nr=document.createRange();nr.selectNodeContents(node);sel.removeAllRanges();sel.addRange(nr)}
   else{const r=sel.getRangeAt(0),frag=r.extractContents();let node;if(c==='x'){node=document.createTextNode(frag.textContent)}else{frag.querySelectorAll('mark').forEach(m=>m.replaceWith(...m.childNodes));node=document.createElement('mark');node.className=c;node.append(frag)}r.insertNode(node);const nr=document.createRange();nr.selectNodeContents(node);sel.removeAllRanges();sel.addRange(nr)}
   ned.dispatchEvent(new Event('input'))});
- let selImg=null;const imgbar=$('#sheet .imgbar');
+ let selImg=null;const imgbar=sheetEl().querySelector('.imgbar');
  const pickImg=im=>{ned.querySelectorAll('img.on').forEach(x=>x.classList.remove('on'));selImg=im;if(im)im.classList.add('on');imgbar.hidden=!im};
  ned.addEventListener('click',e=>pickImg(e.target.closest('img')));
  imgbar.addEventListener('click',e=>{const w=e.target.closest('[data-iw]')?.dataset.iw;if(!w||!selImg)return;if(w==='x'){selImg.remove();pickImg(null)}else{selImg.dataset.w=w;selImg.style.width=w+'%'}ned.dispatchEvent(new Event('input'))});
@@ -716,7 +742,7 @@ function unitSheet(id){
   ned.dispatchEvent(new Event('input'))});
  ned.addEventListener('drop',e=>{if(e.dataTransfer?.types?.includes('text/html')||e.dataTransfer?.files?.length){e.preventDefault();const t=e.dataTransfer.getData('text/plain');if(t)document.execCommand('insertText',false,t)}});
  const setInc=n=>{n=Math.max(0,Math.min(10,n));const dd={...(get(key('u',id))||{})};dd.inc=n;saveUnit(id,dd);$('#dots').innerHTML=dotsHTML(n)+'<button type="button" data-inc="1" style="min-height:34px">+1</button>';$('#incn').textContent=n?'marcado '+n+'x':'ainda não marcado';if(document.body.classList.contains('hotmode'))renderHot()};
- $('#sheet').onclick=async e=>{
+ sheetEl().onclick=popBound(async e=>{
   const hl=e.target.closest('[data-hl]')?.dataset.hl, act=e.target.closest('[data-act]')?.dataset.act, dot=e.target.closest('[data-dot]')?.dataset.dot;
   if(dot){const cur=(get(key('u',id))||{}).inc||0,i=+dot;setInc(i===cur?i-1:i);return}
   if(e.target.closest('[data-inc]')){setInc(((get(key('u',id))||{}).inc||0)+1);return}
@@ -725,11 +751,12 @@ function unitSheet(id){
   if(act==='card'){sheetSave();sheetSave=null;cardSheet(id)}
   if(act==='qs'){closeSheet();Qs.filter={u:id};show('questoes')}
   if(act==='copy'){try{await navigator.clipboard.writeText(fullRef(id)+' — '+u.x);toast('Copiado')}catch(err){toast('Não foi possível copiar')}}
- };
+ });
 }
 /* ---------- mais cobrados ---------- */
 let hotSort=ls.get('els:hotsort','freq');
 function renderHot(){
+ if(inPop&&baseLaw?.id!==LAW.id)return; // a lei da janela não é a da aba Ler
  const items=ORDER.map(id=>[id,get(key('u',id))]).filter(([id,d])=>d&&d.inc>0);
  if(hotSort==='freq')items.sort((a,b)=>b[1].inc-a[1].inc||ORDER.indexOf(a[0])-ORDER.indexOf(b[0]));
  const tot=items.reduce((s,[,d])=>s+d.inc,0);
@@ -749,10 +776,10 @@ $('#hot').addEventListener('click',e=>{const g=e.target.closest('[data-hotgo]');
 function cardSheet(id,cid){
  const u=U[id], c=cid?get(key('c',cid)):null;
  openSheet('<h3>'+(c?'Editar flashcard':'Novo flashcard')+'</h3><p class="small">'+esc(fullRef(id))+'</p><label for="cf">Frente (pergunta)</label><textarea id="cf">'+esc(c?c.fr:'O que diz o '+fullRef(id)+'?')+'</textarea><label for="cb">Verso (resposta)</label><textarea id="cb">'+esc(c?c.bk:u.x)+'</textarea><div class="row"><button class="pri" data-act="save">Salvar</button>'+(c?'<button data-act="del">Excluir</button>':'')+'<button data-act="close">Cancelar</button></div>');
- $('#sheet').onclick=e=>{const act=e.target.closest('[data-act]')?.dataset.act;
+ sheetEl().onclick=popBound(e=>{const act=e.target.closest('[data-act]')?.dataset.act;
   if(act==='save'){const fr=$('#cf').value.trim(),bk=$('#cb').value.trim();if(!fr||!bk)return;const k=cid||('m'+Date.now().toString(36));put(key('c',k),{...(c||{}),law:LAW.id,u:id,fr,bk});toast('Flashcard salvo');closeSheet();refreshAll()}
   if(act==='del'){put(key('c',cid),null);put(key('s',cid),null);closeSheet();refreshAll()}
-  if(act==='close')closeSheet()};
+  if(act==='close')closeSheet()});
 }
 
 /* ---------- questões ---------- */
@@ -1009,8 +1036,17 @@ function lawTab(id,u){
  if(window.top!==window||matchMedia('(display-mode: standalone)').matches||navigator.standalone)return false; // app do Claude e app instalado não têm abas
  return !!window.open(location.pathname+'?lei='+encodeURIComponent(id)+(u?'&u='+encodeURIComponent(u):'')+'#ler','_blank')}
 /* onde não há abas (ou o navegador bloqueia), o artigo abre em janela própria, por cima: só o artigo, na teoria; a lei inteira (all), na aba Edital.
-   Só leitura (com as marcações e anotações já feitas): U, REMS etc. continuam sendo os da lei aberta na aba Ler. */
+   Marca-texto, anotação e ✱ funcionam nela e gravam na própria lei (ver withPop). */
 const LP_LAWS={};let lpN=0,lpFrom=null;
+function lpUnitHTML(u){
+ const L=PL.L,d=get('u:'+L.id+':'+u.id)||{};
+ return '<p class="dp" data-id="'+u.id+'" title="Anote"><b class="lb" data-id="'+u.id+'" role="button" tabindex="0" aria-label="'+esc(u.lb)+' (abrir anotação)">'+(d.inc?'<span class="incb" title="Marcado '+d.inc+'x em questões">✱'+d.inc+'</span>':'')+esc(u.lb)+'</b> <span class="tx" data-id="'+u.id+'">'+txHTML(u,L.id)+'</span>'+(u.n?' <span class="nt">'+esc(u.n)+'</span>':'')+'</p>'
+  +(u.cit?.length?'<div class="box cit"><div class="lb2">Texto que esta lei incluiu ou alterou</div>'+u.cit.map(c=>'<p>'+esc(c)+'</p>').join('')+'</div>':'')
+  +(L.jur||[]).filter(j=>j.u===u.id).map(j=>'<div class="box jur"><div class="lb2">Jurisprudência · '+esc(j.t)+'</div><div>'+esc(j.x)+'</div></div>').join('')
+  +(d.note?'<div class="box my"><div class="lb2">Minha anotação <button type="button" class="ed" data-note="'+u.id+'">Editar</button></div><div class="tx2">'+noteHTML(d)+'</div></div>':'');
+}
+/* redesenha só o dispositivo que mudou, para não perder a rolagem nem a seleção */
+function lpPaint(){for(const el of $$('#leiwin .u')){const u=PL.U[el.dataset.lu],h=lpUnitHTML(u);if(PL.html[u.id]!==h){PL.html[u.id]=h;el.innerHTML=h}}}
 async function lawPop(id,uid,from,all){
  const n=++lpN,te=TM.d,bk=te?'à teoria':'ao edital';let L;
  try{L=LAW&&LAW.id===id?LAW:LP_LAWS[id]??=await fetch((await catalog()).find(c=>c.id===id).file,{cache:'no-cache'}).then(r=>{if(!r.ok)throw 0;return r.json()})}catch(e){if(n===lpN)toast('Não consegui abrir a lei. Confira a conexão.');return}
@@ -1021,19 +1057,18 @@ async function lawPop(id,uid,from,all){
  if(all){a=0;z=us.length}
  const sc=us[a].t!=='art'&&us[a-1],tt=sc?sc.lb+(sc.x?' · '+cap1(sc.x):''):us[a].lb.replace(/\.$/,'');
  const box=$('#leiwin .sheet');
- box.innerHTML='<div class="te-h"><div><h3 id="lp-t">'+esc(L.sigla)+(all?'':' · '+esc(tt))+'</h3><span class="small">'+esc(L.nome)+'</span></div><button type="button" data-lp="x" aria-label="Fechar a lei e voltar '+bk+'">✕</button></div><div class="lp-b">'
-  +us.slice(a,z).map(u=>{if(brk(u))return '<h4'+(u.id===uid?' class="hit"':'')+'>'+esc(u.lb)+(u.x?' · '+esc(u.x):'')+'</h4>';const d=get('u:'+id+':'+u.id)||{};return '<div class="u '+u.t+(u.id===uid&&z-a>1?' hit':'')+'"><p><b>'+esc(u.lb)+'</b> '+txHTML(u,id)+(u.n?' <span class="nt">'+esc(u.n)+'</span>':'')+'</p>'
-   +(u.cit?.length?'<div class="box cit"><div class="lb2">Texto que esta lei incluiu ou alterou</div>'+u.cit.map(c=>'<p>'+esc(c)+'</p>').join('')+'</div>':'')
-   +(L.jur||[]).filter(j=>j.u===u.id).map(j=>'<div class="box jur"><div class="lb2">Jurisprudência · '+esc(j.t)+'</div><div>'+esc(j.x)+'</div></div>').join('')
-   +(d.note?'<div class="box my"><div class="lb2">Minha anotação</div><div class="tx2">'+noteHTML(d)+'</div></div>':'')+'</div>'}).join('')
+ PL={L,U:{},ORDER:[],ART_OF:{},html:{},un:[],re:[]};
+ {let art=null;for(const u of us){PL.U[u.id]=u;PL.ORDER.push(u.id);if(u.t==='art')art=u.id;if(!brk(u))PL.ART_OF[u.id]=art}}
+ box.innerHTML='<div class="te-h"><div><h3 id="lp-t">'+esc(L.sigla)+(all?'':' · '+esc(tt))+'</h3><span class="small">'+esc(L.nome)+'</span></div><button type="button" data-lp="x" aria-label="Fechar a lei e voltar '+bk+'">✕</button></div><div class="lp-b"><p class="small">Selecione um trecho para o marca-texto; toque no dispositivo para anotar ou marcar ✱. Fica salvo na lei.</p>'
+  +us.slice(a,z).map(u=>{if(brk(u))return '<h4'+(u.id===uid?' class="hit"':'')+'>'+esc(u.lb)+(u.x?' · '+esc(u.x):'')+'</h4>';return '<div class="u '+u.t+(u.id===uid&&z-a>1?' hit':'')+'" data-lu="'+u.id+'">'+(PL.html[u.id]=lpUnitHTML(u))+'</div>'}).join('')
   +'</div><div class="lp-f"><button type="button" class="pri" data-lp="x">← Voltar '+bk+'</button><button type="button" data-lp="go">'+(all?'Abrir no Ler':'Abrir a lei inteira no Ler')+'</button></div>';
  box.onclick=e=>{const b=e.target.closest('[data-lp]')?.dataset.lp;if(b==='x')lawPopClose();else if(b==='go'){lawPopClose();closeSheet();goLaw(id,uid)}};
  closeSelbar();getSelection().removeAllRanges();lpFrom=from;$('#leiwin').classList.add('on');$('#scrim').inert=true;box.scrollTop=0;
  const h=box.querySelector('.hit');if(h){const y=h.getBoundingClientRect(),b=box.getBoundingClientRect(),top=box.querySelector('.te-h').offsetHeight;if(y.bottom>b.bottom-box.querySelector('.lp-f').offsetHeight)box.scrollTop=y.top-b.top-top-24}
  box.querySelector('[data-lp]').focus({preventScroll:true});
 }
-function lawPopClose(){lpN++;$('#leiwin').classList.remove('on');$('#scrim').inert=false;lpFrom?.focus({preventScroll:true});lpFrom=null}
-document.addEventListener('keydown',e=>{if(e.key==='Escape'&&$('#leiwin').classList.contains('on')){e.stopImmediatePropagation();lawPopClose()}},true);
+function lawPopClose(){lpN++;PL=null;closeSelbar();getSelection().removeAllRanges();$('#leiwin').classList.remove('on');$('#scrim').inert=false;lpFrom?.focus({preventScroll:true});lpFrom=null}
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&PL&&!noteOn()&&!selKeep){e.stopImmediatePropagation();lawPopClose()}},true);
 /* aulas do Estratégia: ED.estrategia = slugs dos cursos (PACOTE = lista de matérias);
    est = [{c: curso, lb, i: aula, cap: capítulo ainda sem id de aula, em: data de liberação, falta: sem aula no pacote}] */
 function estA(l){
@@ -1169,12 +1204,13 @@ function show(v){
  if(v!=='ler'){$('#results').innerHTML='';scrollTo({top:v==='edital'?edY:0,behavior:'instant'})}
  else if(back)restorePos();
 }
+const openUnit=(el,id)=>el.closest('#leiwin')?withPop(()=>unitSheet(id)):unitSheet(id);
 addEventListener('hashchange',()=>show(location.hash.slice(1)));
 document.addEventListener('click',e=>{
  const g=e.target.closest('[data-go]');if(g){e.preventDefault();go(g.dataset.go);return}
  if(e.target.closest('#results'))return;
- const nb=e.target.closest('[data-note]');if(nb){unitSheet(nb.dataset.note);return}
- const dp=e.target.closest('p.dp');if(dp&&!e.target.closest('a,button,mark.sel')){const sel=getSelection();if(sel&&!sel.isCollapsed&&sel.toString().trim())return;unitSheet(dp.dataset.id);return}
+ const nb=e.target.closest('[data-note]');if(nb){openUnit(nb,nb.dataset.note);return}
+ const dp=e.target.closest('p.dp');if(dp&&!e.target.closest('a,button,mark.sel')){const sel=getSelection();if(sel&&!sel.isCollapsed&&sel.toString().trim())return;openUnit(dp,dp.dataset.id);return}
  const ns=e.target.closest('[data-nsave]');if(ns){saveNote(ns.dataset.nsave,ns.closest('.noted').querySelector('textarea').value);return}
  const nd=e.target.closest('[data-ndel]');if(nd){saveNote(nd.dataset.ndel,'');return}
  if(e.target.closest('[data-ncancel]')){e.target.closest('.noted').remove();return}
@@ -1183,7 +1219,7 @@ document.addEventListener('click',e=>{
  const fu=e.target.closest('[data-fu]');if(fu){show('flashcards');startSession(fu.dataset.fu);return}
  const rd=e.target.closest('[data-rd]');if(rd){const a=rd.dataset.rd,r={...(get(key('r','read'))||{})},s=new Set(r.arts||[]);s.has(a)?s.delete(a):s.add(a);r.arts=[...s];r.last=a;r.law=LAW.id;put(key('r','read'),r);rd.outerHTML=readBtn(a);renderToc();return}
 });
-document.addEventListener('keydown',e=>{if(e.key==='Enter'&&e.target.matches('b.lb'))unitSheet(e.target.dataset.id)});
+document.addEventListener('keydown',e=>{if(e.key==='Enter'&&e.target.matches('b.lb'))openUnit(e.target,e.target.dataset.id)});
 const prefs=ls.get('els:prefs',{fs:18,rem:true,fast:false,nt:false});
 function applyPrefs(){document.documentElement.style.setProperty('--fs',prefs.fs+'px');document.body.classList.toggle('norem',!prefs.rem);document.body.classList.toggle('fast',prefs.fast);document.body.classList.toggle('nonotes',!prefs.nt);
  $('#b-rem').setAttribute('aria-pressed',prefs.rem);$('#b-fast').setAttribute('aria-pressed',prefs.fast);$('#b-nt').setAttribute('aria-pressed',prefs.nt);ls.set('els:prefs',prefs)}
@@ -1201,7 +1237,7 @@ $('#tocx').onclick=()=>$('#toc').classList.remove('open');
 let lastSeen=null;const io=new IntersectionObserver(es=>{for(const x of es)if(x.isIntersecting&&x.target.classList.contains('art'))lastSeen=x.target.id.slice(2)},{rootMargin:'-120px 0px -70% 0px'});
 setInterval(()=>{if(!LAW||!lastSeen)return;const r=get(key('r','read'))||{};if(r.last!==lastSeen&&$('#v-ler').classList.contains('on')){put(key('r','read'),{...r,law:LAW.id,last:lastSeen});renderToc()}},20000);
 let toastT;function toast(t){const el=$('#toast');el.textContent=t;el.classList.add('on');clearTimeout(toastT);toastT=setTimeout(()=>el.classList.remove('on'),1800)}
-let rT;function refreshAll(){clearTimeout(rT);rT=setTimeout(()=>{if(!LAW)return;if(TM.d)tePaint();const y=scrollY,p=cur==='ler'?topUnit():null;renderLaw();renderToc();if(p){const el=document.getElementById('u-'+p.id),top=$('.tools').getBoundingClientRect().bottom+4;if(el)scrollTo({top:el.getBoundingClientRect().top+scrollY-top-p.off,behavior:'instant'})}else scrollTo({top:y,behavior:'instant'});observe();const v=location.hash.slice(1);if(v==='flashcards'&&!F.cur)renderF();else{const due=dueCards().length,dc=$('#duect');dc.hidden=!due;dc.textContent=due}if(v==='marcacoes')renderM();if(v==='edital')edSync();if(v==='questoes'&&Qs.ans==null)renderQ();if(document.body.classList.contains('hotmode'))renderHot()},120)}
+let rT;function refreshAll(){clearTimeout(rT);rT=setTimeout(()=>{if(!LAW)return;if(TM.d)tePaint();if(PL)lpPaint();const y=scrollY,p=cur==='ler'?topUnit():null;renderLaw();renderToc();if(p){const el=document.getElementById('u-'+p.id),top=$('.tools').getBoundingClientRect().bottom+4;if(el)scrollTo({top:el.getBoundingClientRect().top+scrollY-top-p.off,behavior:'instant'})}else scrollTo({top:y,behavior:'instant'});observe();const v=location.hash.slice(1);if(v==='flashcards'&&!F.cur)renderF();else{const due=dueCards().length,dc=$('#duect');dc.hidden=!due;dc.textContent=due}if(v==='marcacoes')renderM();if(v==='edital')edSync();if(v==='questoes'&&Qs.ans==null)renderQ();if(document.body.classList.contains('hotmode'))renderHot()},120)}
 function observe(){io.disconnect();$$('.u.art').forEach(el=>io.observe(el))}
 function isDark(){const t=document.documentElement.dataset.theme;return t?t==='dark':matchMedia('(prefers-color-scheme: dark)').matches}
 function applyTheme(t){if(t)document.documentElement.dataset.theme=t;else delete document.documentElement.dataset.theme;const d=isDark();$('#themebtn').textContent=d?'☀️':'🌙';$('#themebtn').setAttribute('aria-label',d?'Mudar para modo claro':'Mudar para modo escuro');document.querySelector('meta[name=theme-color]')?.setAttribute('content',d?'#3a1219':'#7c1d2c')}
