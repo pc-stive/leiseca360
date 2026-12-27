@@ -26,3 +26,7 @@ Os dispositivos são identificados pela numeração (art. 5º, inciso II = `a5-I
 ## Aulas do Estratégia na aba Edital
 
 `build/build_estrategia.py` guarda o mapa tópico → aula do LDI (campo `est` do `edital.json`). Para aula nova ou versão pós-edital, atualize o mapa e rode `python3 build/build_estrategia.py`.
+
+## Medição semanal do TEC
+
+O botão 📊 da aba Edital abre a última medição e as recomendações da semana. O desempenho é dado pessoal e fica só na conta do usuário (docs `med:<data>` e `medx:<data>`), nunca neste repositório. Para incluir uma medição, monte o JSON fora do repositório, rode `python3 build/medicao_link.py <arquivo>` e abra o link gerado no site, já conectado.
