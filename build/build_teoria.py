@@ -4,6 +4,8 @@
 import json,re,glob,os,sys
 sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)));import questoes  # 'Agora, às questões' vem de build/questoes.py
 def L(i,u,t): return f'<button type="button" class="te-l" data-elaw="{i}" data-eu="{u}">📖 {t}</button>'
+# Decreto da AIR: não é citado no edital do cargo 3; o link vai sempre com o aviso, em parágrafo próprio (não mexe nos blocos já marcados)
+def AIR(*us): return p(' '.join(L('d10411',u,'Decreto 10.411, '+t) for u,t in us)+' <span class="te-c">não citado no edital do cargo 3</span>')
 def tb(h,rows): return '<div class="te-tb"><table><thead><tr>'+''.join(f'<th>{x}</th>' for x in h)+'</tr></thead><tbody>'+''.join('<tr>'+''.join(f'<td>{c}</td>' for c in r)+'</tr>' for r in rows)+'</tbody></table></div>'
 def ul(*x): return '<ul>'+''.join(f'<li>{i}</li>' for i in x)+'</ul>'
 def p(x): return f'<p>{x}</p>'
@@ -17,7 +19,7 @@ def fluxo(t,*fs): return _mm(t,''.join(f'<div class="mm-f{" alt" if k else ""}">
 def lados(t,*ls): return _mm(t,'<div class="mm-l">'+''.join(f'<div class="mm-{k+1}"><p class="n">{h}</p><ul>'+''.join(f'<li{" class=eq" if e else ""}>{p(x)}</li>' for e,x in its)+'</ul></div>' for k,(h,its) in enumerate(ls))+'</div>')
 def monta(f):
   d=os.path.basename(f)[:-3]
-  g={'L':L,'tb':tb,'ul':ul,'p':p,'mapa':mapa,'passos':passos,'escada':escada,'fluxo':fluxo,'lados':lados};exec(open(f).read(),g);T,F=g['T'],g['F'];assert set(T)==set(F),f
+  g={'L':L,'AIR':AIR,'tb':tb,'ul':ul,'p':p,'mapa':mapa,'passos':passos,'escada':escada,'fluxo':fluxo,'lados':lados};exec(open(f).read(),g);T,F=g['T'],g['F'];assert set(T)==set(F),f
   for n,x in F.items():
     pre=x.pop('secoes')
     for a in pre: assert a=='' or sum(s[0].startswith(a) for s in T[n]['secoes'])==1,(f,n,a)  # '' marca todas as seções

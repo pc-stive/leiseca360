@@ -330,7 +330,7 @@
 {
 "n": "6",
 "x": "Ferramentas de planejamento regulatório.",
-"leis": [],
+"leis": [{"id": "d10411", "u": "a3", "lb": "Dec. 10.411, AIR (não citado no edital)"}],
 "tec": 112155095,
 "est": [
 {
@@ -355,7 +355,7 @@
 {
 "n": "8",
 "x": "Métodos de avaliação de resultado regulatório.",
-"leis": [],
+"leis": [{"id": "d10411", "u": "a13", "lb": "Dec. 10.411, ARR (não citado no edital)"}],
 "tec": 112155095,
 "est": [
 {

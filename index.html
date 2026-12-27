@@ -51,6 +51,7 @@ aside.toc{position:sticky;top:124px;align-self:start;max-height:calc(100vh - 140
 .lawhead{padding:26px 0 8px}
 .lawhead h1{font:700 clamp(30px,5vw,46px)/1.05 Literata,Georgia,serif;margin:0 0 6px}
 .lawhead p{margin:0;color:var(--mute)}
+.lawav:not([hidden]),.lawhead p.lawav:not([hidden]){margin:12px 0 0;padding:10px 14px;border-radius:12px;background:var(--jur-bg);border-left:4px solid var(--jur);color:var(--ink);font:15px/1.5 "Source Sans 3",sans-serif}
 .cont{margin-top:12px}
 #law{font:var(--fs)/1.65 Literata,Georgia,serif;max-width:760px}
 #law h2{font-size:1.15em;text-align:center;margin:44px 0 0;letter-spacing:.03em}
@@ -374,7 +375,7 @@ body.tocoff #tocopen{display:inline-flex}
  <div class="lay">
   <button id="tocopen" type="button" class="sidetog" title="Mostrar a barra lateral" aria-label="Mostrar a barra lateral"><svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="2.5" y="3.5" width="15" height="13" rx="2.5"/><path d="M7.5 3.5v13"/></svg></button><aside class="toc" id="toc"><button id="tochide" type="button" class="sidetog" title="Recolher a barra lateral" aria-label="Recolher a barra lateral"><svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="2.5" y="3.5" width="15" height="13" rx="2.5"/><path d="M7.5 3.5v13"/></svg><span>Recolher</span></button><button id="tocx" type="button" style="display:none;position:fixed;top:12px;right:16px">Fechar</button><div class="prog" id="prog"></div><div id="tocin"></div></aside>
   <div>
-   <div class="lawhead"><h1 id="lawtitle">LGPD</h1><p id="lawsub"></p>
+   <div class="lawhead"><h1 id="lawtitle">LGPD</h1><p id="lawsub"></p><p id="lawav" class="lawav" hidden></p>
     <div class="cont" id="cont"></div></div>
    <div id="hot"></div>
    <div id="law"><p class="small">Carregando o texto…</p></div>
@@ -504,6 +505,7 @@ async function loadLaw(){
  $('#lawtitle').textContent=LAW.titulo;
  $('#lawsel').textContent=LAW.sigla+(LAW.apelido?' – '+LAW.apelido:'')+' ▾';
  $('#lawsub').textContent=(LAW.ementa?LAW.ementa+' ':'')+LAW.nome+'. '+LAW.vigente+'. Toque em qualquer artigo, parágrafo ou inciso para anotar bizus, marcar a incidência em questões (✱) ou criar flashcard; selecione um trecho para usar o marca-texto.';
+ $('#lawav').hidden=!LAW.aviso;$('#lawav').textContent=LAW.aviso?'⚠️ '+LAW.aviso:'';
 }
 const artLabel=id=>{const a=U[ART_OF[id]];if(!a)return '';const u=U[id];return u.t==='art'?a.lb.replace(/\.$/,''):a.lb.replace(/\.$/,'')+', '+u.lb.replace(/\s*-$/,'').replace(/\)$/,'').replace(/\.$/,'')};
 const fullRef=id=>{if(U[id]&&U[id].t==='txt')return U[id].ref||'Trecho';const p=id.split('-');let s=U[p[0]]?.lb.replace(/\.$/,'')||'';let acc=p[0];for(let i=1;i<p.length;i++){acc+='-'+p[i];const u=U[acc];if(!u)continue;s+=', '+u.lb.replace(/\s*-$/,'').replace(/\.$/,'')}return s};
@@ -1059,7 +1061,7 @@ async function lawPop(id,uid,from,all){
  const box=$('#leiwin .sheet');
  PL={L,U:{},ORDER:[],ART_OF:{},html:{},un:[],re:[]};
  {let art=null;for(const u of us){PL.U[u.id]=u;PL.ORDER.push(u.id);if(u.t==='art')art=u.id;if(!brk(u))PL.ART_OF[u.id]=art}}
- box.innerHTML='<div class="te-h"><div><h3 id="lp-t">'+esc(L.sigla)+(all?'':' · '+esc(tt))+'</h3><span class="small">'+esc(L.nome)+'</span></div><button type="button" data-lp="x" aria-label="Fechar a lei e voltar '+bk+'">✕</button></div><div class="lp-b"><p class="small">Selecione um trecho para o marca-texto; toque no dispositivo para anotar ou marcar ✱. Fica salvo na lei.</p>'
+ box.innerHTML='<div class="te-h"><div><h3 id="lp-t">'+esc(L.sigla)+(all?'':' · '+esc(tt))+'</h3><span class="small">'+esc(L.nome)+'</span></div><button type="button" data-lp="x" aria-label="Fechar a lei e voltar '+bk+'">✕</button></div><div class="lp-b"><p class="small">Selecione um trecho para o marca-texto; toque no dispositivo para anotar ou marcar ✱. Fica salvo na lei.</p>'+(L.aviso?'<p class="lawav">⚠️ '+esc(L.aviso.split('. ')[0].replace(/\.$/,''))+'.</p>':'')
   +us.slice(a,z).map(u=>{if(brk(u))return '<h4'+(u.id===uid?' class="hit"':'')+'>'+esc(u.lb)+(u.x?' · '+esc(u.x):'')+'</h4>';return '<div class="u '+u.t+(u.id===uid&&z-a>1?' hit':'')+'" data-lu="'+u.id+'">'+(PL.html[u.id]=lpUnitHTML(u))+'</div>'}).join('')
   +'</div><div class="lp-f"><button type="button" class="pri" data-lp="x">← Voltar '+bk+'</button><button type="button" data-lp="go">'+(all?'Abrir no Ler':'Abrir a lei inteira no Ler')+'</button></div>';
  box.onclick=e=>{const b=e.target.closest('[data-lp]')?.dataset.lp;if(b==='x')lawPopClose();else if(b==='go'){lawPopClose();closeSheet();goLaw(id,uid)}};

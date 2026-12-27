@@ -13,6 +13,8 @@ Site estático: `index.html` + `laws/index.json` (catálogo) + `laws/<id>.json` 
 
 As 23 normas da pasta LEGISLAÇÃO VIGENTE (CF/88 em trechos, LGPD, leis da ANPD (inclusive a Lei 13.853/2019, montada com `build/build_13853.py` a partir de `build/fonte-23-l13853.txt`), agências reguladoras, ECA Digital, Marco Civil, LAI, Lei 13.460 e resoluções da ANPD). A lista e os nomes ficam em `build/normas.json`.
 
+`build/planalto.json` lista as normas baixadas direto do Planalto (`build/build_planalto.py`). O Decreto nº 10.411/2020 (AIR e ARR) não é citado no edital do cargo 3: entrou como apoio, só com os artigos necessários (`arts`) e com `aviso` no alto da lei.
+
 ## Como atualizar depois do edital
 
 1. Baixe o PDF atualizado (ou novo) da norma e coloque na pasta LEGISLAÇÃO VIGENTE, com o nome começando pelo número (ex.: `23 - Resolucao CD-ANPD 30-2025 - ....pdf`).

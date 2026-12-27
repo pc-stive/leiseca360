@@ -102,5 +102,15 @@
   "nome": "Lei nº 14.133/2021",
   "apelido": "Licitações e contratos",
   "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm"
+ },
+ {
+  "id": "d10411",
+  "sigla": "Dec. 10.411",
+  "nome": "Decreto nº 10.411/2020 (arts. 1º a 4º, 6º, 7º, 12, 13, 15 e 21)",
+  "apelido": "AIR e ARR (não citado no edital do cargo 3)",
+  "titulo": "AIR e ARR",
+  "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2020/decreto/d10411.htm",
+  "arts": ["1", "2", "3", "4", "6", "7", "12", "13", "15", "21"],
+  "aviso": "O edital do cargo 3 não cita este decreto pelo nome; ele aparece só no cargo 1. Está aqui como apoio aos tópicos 6 (ferramentas de planejamento regulatório) e 8 (avaliação de resultado regulatório) de Regulação. Entraram só o art. 1º (alcance do decreto) e os artigos usados na Teoria do mentor. Ficaram fora os arts. 5º, 8º a 11, 14, 16 a 20 e 22 a 24. Para consulta pública das agências, estude o art. 9º da Lei nº 13.848/2019, que está no edital."
  }
 ]
