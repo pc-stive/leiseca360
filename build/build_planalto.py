@@ -97,7 +97,9 @@ for c in cfg:
     subprocess.run([sys.executable, '-I', os.path.join(here, 'parse_gen.py'), txt, js], check=True)
     d = json.load(open(js, encoding='utf-8'))
     REV = re.compile(r'^\(?(Revogad[oa]s?|VETADO|Vetado|Revogado\(a\))\)?\.?$')
-    units = [u for u in d['units'] + (code or []) if not REV.match(u['x'].strip())]
+    todos = d['units'] + (code or []); vivos = [u['id'] for u in todos if not REV.match(u['x'].strip())]
+    # dispositivo revogado ou vetado sai, a não ser que tenha parágrafo ou inciso em vigor (ex.: caput vetado)
+    units = [u for u in todos if not REV.match(u['x'].strip()) or any(i.startswith(u['id'] + '-') for i in vivos)]
     # o Planalto às vezes não risca a redação antiga: se o dispositivo se repete, vale o que traz "Redação dada"
     for u in [u for u in units if re.search(r'_\d+$', u['id']) and 'Redação dada' in u.get('n', '')]:
         base = u['id'].rsplit('_', 1)[0]; units = [v for v in units if v['id'] != base]; u['id'] = base

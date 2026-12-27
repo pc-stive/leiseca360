@@ -19,7 +19,7 @@ As 23 normas da pasta LEGISLAÇÃO VIGENTE (CF/88 em trechos, LGPD, leis da ANPD
 
 1. Baixe o PDF atualizado (ou novo) da norma e coloque na pasta LEGISLAÇÃO VIGENTE, com o nome começando pelo número (ex.: `23 - Resolucao CD-ANPD 30-2025 - ....pdf`).
 2. Para uma norma nova, acrescente uma linha em `build/normas.json` (id, sigla, nome, apelido, `"parser": "gen"`).
-3. Rode `python3 build/build_all.py "<pasta dos PDFs>" laws` e publique.
+3. Rode `python3 build/build_all.py "<pasta dos PDFs>" laws`, depois `python3 build/caput_vetado.py` e `python3 build/auto_rems.py`, e publique.
 
 Os dispositivos são identificados pela numeração (art. 5º, inciso II = `a5-II`), então anotações, grifos, marcações ✱ e progresso continuam ligados ao mesmo artigo depois da atualização. Questões e flashcards já escritos são mantidos quando o dispositivo continua existindo. A LGPD usa `build/build.py` (por causa das remissões e da jurisprudência) e as leis curtas de alteração usam `build/build_alt.py`.
 
