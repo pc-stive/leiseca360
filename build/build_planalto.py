@@ -1,6 +1,7 @@
 # Baixa normas do Planalto (texto compilado), tira o texto tachado (revogado) e gera laws/<id>.json.
 # Uso: python3 -I build_planalto.py <pasta_app/laws> [id ...]
 # As normas estão em planalto.json. O Planalto só responde com User-Agent de navegador.
+# Campos opcionais: "arts" (só esses artigos entram) e "aviso" (quadro no alto da lei; na janela da teoria aparece só a 1ª frase).
 # Mantém questões e flashcards já escritos (como build_all.py). Atualiza laws/index.json.
 import json, os, re, subprocess, sys, urllib.request
 here = os.path.dirname(os.path.abspath(__file__))
@@ -20,7 +21,7 @@ def fetch(url):
 
 def first_body(L):
     for i, l in enumerate(L):
-        if re.match(r'^(Art\.\s*\d|CAPÍTULO|TÍTULO|LIVRO|PARTE)\b', l): return i
+        if re.match(r'^(Art\.\s*\d|(CAPÍTULO|TÍTULO|LIVRO|PARTE)\b)', l): return i
     return len(L)
 
 def clean(L, c):
@@ -29,6 +30,8 @@ def clean(L, c):
     body = L[b:]
     out = []
     for l in body:
+        # linha só com "Vigência" (link) ou, nas normas parciais, só com a nota do dispositivo riscado: colaria no texto anterior
+        if re.match(r'^\(?Vigência\)?$', l) or (c.get('arts') and re.match(r'^\(?Revogad[oa]\b[^()]*\)(\s*Vigência)?$', l)): continue
         # assinatura sem vírgula ou no Rio de Janeiro: normaliza para o parser pular
         if re.match(r'^(Brasília|Rio de Janeiro)\b[ ,]+\d', l) or re.match(r'^Brasília,', l): l = 'Brasília, ' + l.split(' ', 1)[-1]
         l = re.sub(r'(\s+(Regulamento|Vigência|Produção de efeitos?|\(Regulamento\)))+$', '', l)
@@ -95,12 +98,19 @@ for c in cfg:
     d = json.load(open(js, encoding='utf-8'))
     REV = re.compile(r'^\(?(Revogad[oa]s?|VETADO|Vetado|Revogado\(a\))\)?\.?$')
     units = [u for u in d['units'] + (code or []) if not REV.match(u['x'].strip())]
+    # o Planalto às vezes não risca a redação antiga: se o dispositivo se repete, vale o que traz "Redação dada"
+    for u in [u for u in units if re.search(r'_\d+$', u['id']) and 'Redação dada' in u.get('n', '')]:
+        base = u['id'].rsplit('_', 1)[0]; units = [v for v in units if v['id'] != base]; u['id'] = base
+    if c.get('arts'):
+        units = [u for u in units if u['id'].split('-')[0] in {'a' + a for a in c['arts']}]
+        assert {u['id'] for u in units if u['t'] == 'art'} == {'a' + a for a in c['arts']}, c['id']
     old = os.path.join(outdir, c['id'] + '.json'); q, f = [], []
     if os.path.exists(old):
         o = json.load(open(old, encoding='utf-8')); ids = {u['id'] for u in units}
         q = [x for x in o.get('q', []) if x['u'] in ids]; f = [x for x in o.get('f', []) if x['u'] in ids]
-    law = dict(id=c['id'], sigla=c['sigla'], nome=c['nome'], titulo=c['apelido'], ementa=c.get('ementa') or re.sub(r'\s*\((Redação dada|Vide|Incluíd)[^)]*\)', '', d['meta']['ementa']).strip(),
+    law = dict(id=c['id'], sigla=c['sigla'], nome=c['nome'], titulo=c.get('titulo') or c['apelido'], ementa=c.get('ementa') or re.sub(r'^Produção de efeitos?\s+', '', re.sub(r'\s*\((Redação dada|Vide|Incluíd)[^)]*\)', '', d['meta']['ementa'])).strip(),
                vigente=VIG % hoje, units=units, rems=[], q=q, f=f, jur=[], fonte=c['url'])
+    if c.get('aviso'): law['aviso'] = c['aviso']
     json.dump(law, open(old, 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
     entry = dict(id=c['id'], sigla=c['sigla'], nome=c['nome'], apelido=c['apelido'], file='laws/%s.json' % c['id'])
     cat = [e for e in cat if e['id'] != c['id']] + [entry]
