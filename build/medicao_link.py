@@ -18,7 +18,8 @@ import os
 import sys
 
 SITE = 'https://pc-stive.github.io/leiseca360/'
-EDITAL = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'edital.json')
+RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+EDITAL = next((p for p in (os.path.join(RAIZ, 'edital.json'), os.path.join(RAIZ, 'app', 'edital.json')) if os.path.exists(p)), 'edital.json')
 CAMPOS = {'d', 'per', 'ate', 'n', 'a', 'obs', 'pior', 'manter', 'sem', 'parado', 'metas'}
 
 
