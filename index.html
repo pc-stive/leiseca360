@@ -178,7 +178,7 @@ button.ed-bk:hover{border-color:var(--wine)}
 .ed-bban{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin:12px 0;padding:10px 14px;border-radius:12px;background:var(--card);border:2px solid var(--wine)}.ed-bban b{display:block;font-size:17px}
 .ed-pr.next{box-shadow:inset 4px 0 0 var(--wine)}
 .ed-pl ul{margin:6px 14px 12px 32px;padding:0;font-size:14.5px;line-height:1.5}.ed-pl .ed-pa{display:flex;gap:8px;flex-wrap:wrap;padding:8px 14px 12px}
-@media print{header,nav,.tabs,.ed-f,.ed-links,.ed-edit,.ed-d,.ed-pa,.toast,#epanel>p,#epanel>.pbar,#epanel>h2{display:none!important}.ed-pl{border:0}.ed-pr select{appearance:none;border:0;padding:0}}
+@media print{header,nav,.tabs,.ed-f,.ed-links,.ed-edit,.ed-d,.ed-pa,.toast,#epanel>p,#epanel>.pbar,.md-b,#epanel>h2{display:none!important}.ed-pl{border:0}.ed-pr select{appearance:none;border:0;padding:0}}
 .ed-tec{min-height:34px;display:inline-flex;align-items:center;padding:0 7px;font-size:12px;font-weight:700;border-radius:8px;border:1px solid var(--blue);color:var(--blue);background:var(--blue-bg);text-decoration:none}
 .ed-law .ed-est{min-height:32px;display:inline-flex;align-items:center;font-size:13px;padding:2px 10px;border-radius:16px;border:1px solid var(--blue);color:var(--blue);background:var(--blue-bg);font-weight:600;text-decoration:none}.ed-law .ed-est.off{border-style:dashed;background:none}
 .ed-links .ed-est{border-color:var(--blue);color:var(--blue);background:var(--blue-bg)}
@@ -191,6 +191,15 @@ button.ed-bk:hover{border-color:var(--wine)}
 .te-f{margin-top:12px;padding:12px 16px;border-radius:12px;background:var(--jur-bg);border-left:4px solid var(--jur);font-size:.95em}.te-c{display:inline-block;font:600 12.5px/1.6 "Source Sans 3",sans-serif;padding:0 8px;border-radius:12px;background:var(--jur-bg);color:var(--jur);vertical-align:middle;white-space:nowrap}
 .te-e{margin-top:14px;padding:12px 16px;border-radius:12px;background:var(--note-bg)}.te-e ul{margin-bottom:0}
 .te-tb{overflow-x:auto;margin:10px 0}.te table{border-collapse:collapse;width:100%;font-size:.94em;line-height:1.45}.te th,.te td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top;min-width:104px}.te th{background:var(--blue-bg);color:var(--blue)}
+/* medição semanal do TEC: botão na aba Edital e janela #medwin (fica sob a teoria, que abre por cima) */
+.md-b{display:flex;align-items:center;gap:12px;width:100%;margin:14px 0;padding:10px 14px;text-align:left;border-radius:12px;font-weight:400}.md-b:hover{border-color:var(--wine)}.md-b>span:nth-child(2){flex:1}.md-b b{display:block;font-size:17px}.md-b .go{color:var(--wine);font-weight:700}
+#medwin{z-index:29}#medwin .sheet{overscroll-behavior:contain}
+.md h4{margin:24px 0 8px;font:700 18px Literata,Georgia,serif;color:var(--wine)}.md p{margin:8px 0}
+.md-s{display:flex;gap:6px;flex-wrap:wrap;margin-top:14px}.md-s button{font-size:14px;min-height:40px}.md-s button[aria-pressed=true]{background:var(--wine-bg);color:var(--on-wine);border-color:transparent}
+.md-n{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin-top:14px}.md-n strong{font:700 44px/1 Literata,Georgia,serif}
+.md-i{padding:10px 0;border-top:1px solid var(--line)}.md-i .t{display:flex;gap:4px 12px;justify-content:space-between;flex-wrap:wrap}.md-i .pbar{margin:6px 0}.md-i[data-f="1"] .pbar i{background:var(--ko)}.md-i[data-f="2"] .pbar i{background:var(--star)}.md-i[data-f="3"] .pbar i{background:var(--ok)}
+.md-a{display:flex;gap:6px;flex-wrap:wrap;margin-top:6px}.md-a .ed-tec{min-height:36px;padding:0 12px;font-size:13.5px}.md-a button{min-height:36px;font-size:13.5px;padding:0 12px;color:var(--wine)}
+.md-m{border:1px solid var(--line);border-radius:12px;padding:10px 14px;margin:8px 0}.md-m label{display:flex;gap:10px;align-items:flex-start;font-size:16px;font-weight:600;margin:0;cursor:pointer}.md-m input{flex:0 0 22px;width:22px;height:22px;margin:1px 0 0;accent-color:var(--ok)}.md-m.ok{background:var(--note-bg)}.md-m.ok label{color:var(--mute)}
 /* artigo de lei aberto por cima da teoria */
 #leiwin{z-index:32}#notwin{z-index:33}#leiwin .sheet{overscroll-behavior:contain;max-height:80vh;padding-bottom:0;border-top:5px solid var(--blue);box-shadow:0 10px 40px rgba(0,0,0,.35)}
 .lp-b{font:var(--fs)/1.6 Literata,Georgia,serif;padding:4px 4px 16px}.lp-b .u.art p{margin-top:12px}.lp-b>.small{margin:8px 0 0}.lp-b h4{margin:22px 0 8px;text-align:center;font-size:.95em;color:var(--mute)}
@@ -393,6 +402,7 @@ body.tocoff #tocopen{display:inline-flex}
  <button data-c="x" type="button" title="Apagar cor e formatação do trecho">Apagar</button>
 </div>
 <div class="scrim" id="scrim"><div class="sheet" id="sheet" role="dialog" aria-modal="true"></div></div>
+<div class="scrim" id="medwin"><div class="sheet wide" role="dialog" aria-modal="true" aria-labelledby="md-t"></div></div>
 <div class="scrim lp" id="leiwin"><div class="sheet wide" role="dialog" aria-modal="true" aria-labelledby="lp-t"></div></div>
 <div class="scrim" id="notwin"><div class="sheet" role="dialog" aria-modal="true" aria-label="Anotação e incidência"></div></div>
 <div id="toast" role="status"></div>
@@ -1085,6 +1095,55 @@ function estA(l){
  const u='https://concursos.estrategia.com/'+(l.c==='PACOTE'?'todos-os-cursos/?view=goal&type=goals&goalId='+encodeURIComponent(s):'ldi/'+encodeURIComponent(s)+'/'+(l.i?'?itemId='+encodeURIComponent(l.i):l.cap?'?topic='+(+l.cap):''));
  return '<a class="ed-est'+(em||l.falta?' off':'')+'" href="'+esc(u)+'" target="_blank" rel="noopener" title="'+(l.i||l.cap?'Aula':'Curso')+' no Estratégia">'+(l.falta?'⏳ ':'▶ ')+esc(l.lb)+em+'</a>';
 }
+/* ---------- medição semanal do TEC ----------
+   Desempenho é dado pessoal e este repositório é público: a medição nunca entra em arquivo do app, só na conta do usuário.
+   doc med:<aaaa-mm-dd> = {per, ate, n, a, obs, pior, manter, sem: [{x, tp: '<disc>|<n>', n, a, f}], parado, metas: [{x, tp}]}
+   doc medx:<aaaa-mm-dd> = {ok: [metas feitas]}, separado para uma medição corrigida não apagar o que ele marcou.
+   Entra pelo link #med=<JSON em base64url> (build/medicao_link.py); o que vem depois do # não é enviado ao servidor. */
+let MD=null,mdFrom=null;
+const mdOK=k=>/^\d{4}-\d{2}-\d{2}$/.test(k),mdDM=k=>k.slice(8)+'/'+k.slice(5,7),mdPc=m=>m.n?Math.round(100*m.a/m.n):0;
+const mdList=()=>[...S.docs.keys()].filter(k=>k.startsWith('med:')).map(k=>k.slice(4)).sort();
+function mdClean(o){
+ const tx=(v,n=400)=>String(v??'').slice(0,n),nu=v=>Math.max(0,Math.min(99999,Math.round(+v)||0)),ar=v=>(Array.isArray(v)?v:[]).slice(0,40);
+ const it=v=>ar(v).map(i=>({x:tx(i.x,160),tp:tx(i.tp,20),n:nu(i.n),a:Math.min(nu(i.a),nu(i.n)),f:tx(i.f)}));
+ return {per:tx(o.per,60),ate:mdOK(o.ate)?o.ate:'',n:nu(o.n),a:Math.min(nu(o.a),nu(o.n)),obs:tx(o.obs,800),pior:it(o.pior),manter:it(o.manter),sem:it(o.sem),parado:tx(o.parado,800),metas:ar(o.metas).map(i=>({x:tx(i.x,200),tp:tx(i.tp,20)}))}}
+/* lê o link; devolve true se havia medição nele */
+function mdImport(){
+ const h=location.hash;if(!h.startsWith('#med='))return false;
+ history.replaceState(null,'',location.pathname+location.search+'#edital');
+ try{const o=JSON.parse(new TextDecoder().decode(Uint8Array.from(atob(h.slice(5).replace(/-/g,'+').replace(/_/g,'/')),c=>c.charCodeAt(0))));
+  const l=(Array.isArray(o)?o:[o]).filter(m=>m&&mdOK(m.d));if(!l.length)throw 0;
+  for(const m of l)put('med:'+m.d,mdClean(m));MD=l.map(m=>m.d).sort().pop();toast('Medição salva.')}
+ catch(e){toast('Não consegui ler a medição deste link.')}
+ return true}
+function mdBtn(){
+ const k=mdList().pop(),m=k&&get('med:'+k),ok=k?(get('medx:'+k)?.ok||[]).length:0;
+ return '<button type="button" class="md-b" data-med aria-haspopup="dialog"><span aria-hidden="true">📊</span><span><b>Medição semanal do TEC</b><span class="small">'+(m?mdDM(k)+': '+mdPc(m)+'% de acerto ('+m.a+' de '+m.n+')'+(m.metas.length?' · metas: '+ok+' de '+m.metas.length:''):'Nenhuma medição por aqui ainda')+'</span></span><span class="go">Abrir</span></button>'}
+/* atalhos do tópico: caderno do TEC e Teoria do mentor */
+function mdLinks(tp){
+ const [d,n]=tp.split('|'),t=ED?.disciplinas.find(x=>x.id===d)?.topicos.find(x=>x.n===n);if(!t)return '';
+ return '<div class="md-a">'+(t.tec?'<a class="ed-tec" href="https://www.tecconcursos.com.br/questoes/cadernos/'+(+t.tec)+'" target="_blank" rel="noopener">Caderno '+d+' '+esc(n)+' no TEC</a>':'')+(TEO[d]?.[n]?'<button type="button" data-mteo="'+d+'|'+esc(n)+'">🎓 Teoria do mentor</button>':'')+'</div>'}
+function mdItem(i){const p=mdPc(i);return '<div class="md-i" data-f="'+(p<60?1:p<80?2:3)+'"><div class="t"><b>'+esc(i.x)+'</b><span>'+i.a+' de '+i.n+' ('+p+'%)</span></div><div class="pbar"><i style="width:'+p+'%"></i></div>'+(i.f?'<div>'+esc(i.f)+'</div>':'')+(i.n<20?'<div class="small">Menos de 20 questões: é só um indício.</div>':'')+mdLinks(i.tp)+'</div>'}
+function mdPaint(){
+ if(!MD)return;
+ const L=mdList(),m=get('med:'+MD),box=$('#medwin .sheet'),y=box.scrollTop,ok=get('medx:'+MD)?.ok||[];
+ const sec=(t,l)=>l.length?'<h4>'+t+'</h4>'+l.map(mdItem).join(''):'';
+ const fo=box.contains(document.activeElement)&&document.activeElement.dataset,fs=fo&&(fo.mk?'[data-mk="'+fo.mk+'"]':fo.mw?'[data-mw="'+fo.mw+'"]':null);
+ box.innerHTML='<div class="te-h"><div><h3 id="md-t">Medição semanal do TEC</h3><span class="small">'+(m?'Medida em '+mdDM(MD)+(m.per?' · questões de '+esc(m.per):''):'')+'</span></div><button type="button" data-mx aria-label="Fechar">✕</button></div><div class="md">'
+ +(m?(L.length>1?'<div class="md-s" role="group" aria-label="Escolher a medição">'+L.slice(-8).map(k=>'<button type="button" data-mw="'+k+'" aria-pressed="'+(k===MD)+'">'+mdDM(k)+' · '+mdPc(get('med:'+k))+'%</button>').join('')+'</div>':'')
+  +'<div class="md-n"><strong>'+mdPc(m)+'%</strong><span>'+m.a+' acertos em '+m.n+' questões</span></div>'+(m.obs?'<p>'+esc(m.obs)+'</p>':'')
+  +(m.metas.length?'<h4>Recomendações '+(m.ate?'até '+mdDM(m.ate):'para a próxima semana')+'</h4><p class="small">Marque o que já fez: '+ok.length+' de '+m.metas.length+'.</p>'+m.metas.map((g,i)=>'<div class="md-m'+(ok.includes(i)?' ok':'')+'"><label><input type="checkbox" data-mk="'+i+'"'+(ok.includes(i)?' checked':'')+'><span>'+esc(g.x)+'</span></label>'+mdLinks(g.tp)+'</div>').join(''):'')
+  +sec('Onde está pior',m.pior)+sec('O que manter',m.manter)+(m.parado?'<h4>O que ficou parado</h4><p>'+esc(m.parado)+'</p>':'')+sec('Sem peso agora',m.sem)
+  :'<p>Ainda não há medição salva neste aparelho.'+($('#acct').dataset.mode==='in'&&!$('#acct').hidden?' Toque em <b>Entrar com Google</b>, no alto da página, para trazer as que estão na sua conta.':' Ela aparece aqui depois da medição de domingo.')+'</p>')+'</div>';
+ box.scrollTop=y;if(fs)box.querySelector(fs)?.focus({preventScroll:true})}
+async function mdOpen(k,from){MD=k||mdList().pop()||'-';mdFrom=from||null;try{await loadE()}catch(e){}if(!MD||cur!=='edital')return;$('#medwin').classList.add('on');mdPaint();$('#medwin .sheet').scrollTop=0;$('#medwin [data-mx]').focus({preventScroll:true})}
+function mdClose(){MD=null;$('#medwin').classList.remove('on');(mdFrom?.isConnected?mdFrom:$('#epanel [data-med]'))?.focus({preventScroll:true});mdFrom=null}
+$('#medwin').addEventListener('click',e=>{
+ if(e.target.id==='medwin'||e.target.closest('[data-mx]')){mdClose();return}
+ const w=e.target.closest('[data-mw]');if(w){MD=w.dataset.mw;mdPaint();return}
+ const t=e.target.closest('[data-mteo]');if(t)openTeoria(...t.dataset.mteo.split('|'))});
+$('#medwin').addEventListener('change',e=>{const i=e.target.dataset.mk;if(i==null)return;pullLocal();const s=new Set(get('medx:'+MD)?.ok||[]);e.target.checked?s.add(+i):s.delete(+i);put('medx:'+MD,s.size?{ok:[...s].sort((a,b)=>a-b)}:null);mdPaint();edSync()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&MD&&!PL&&!$('#scrim').classList.contains('on')){e.stopImmediatePropagation();mdClose()}},true);
 const ek=(d,n)=>'e:'+d+':'+n, elk=d=>'e:link:'+d;
 /* onde parei: doc p:<disc>:<n> = {x: texto}. Fica fora do doc e: (T/Q/R), que é regravado inteiro a cada toque. */
 const epk=(d,n)=>'p:'+d+':'+n;
@@ -1131,7 +1190,7 @@ function renderE(){
  let tot=0,tt=0,tq=0,tr=0;for(const d of ED.disciplinas)for(const t of d.topicos){tot++;const v=eDone(d.id,t);if(v.t)tt++;if(v.q)tq++;if(v.r)tr++}
  const pc=x=>tot?Math.round(100*x/tot):0;
  let h='<h2>Edital verticalizado</h2><p class="small">'+esc(ED.titulo)+' · '+esc(ED.fonte)+'</p>';
- h+='<p class="prog">Prova em '+new Date(ED.prova+'T12:00:00').toLocaleDateString('pt-BR')+(dias>0?' · faltam '+dias+' dias':'')+' · Teoria '+pc(tt)+'% · Questões '+pc(tq)+'% · Revisão '+pc(tr)+'%</p><div class="pbar"><i style="width:'+pc(tt)+'%"></i></div>';
+ h+='<p class="prog">Prova em '+new Date(ED.prova+'T12:00:00').toLocaleDateString('pt-BR')+(dias>0?' · faltam '+dias+' dias':'')+' · Teoria '+pc(tt)+'% · Questões '+pc(tq)+'% · Revisão '+pc(tr)+'%</p><div class="pbar"><i style="width:'+pc(tt)+'%"></i></div>'+mdBtn();
  h+='<p class="small">Marque <b>T</b> quando estudar a teoria, <b>Q</b> quando fizer as questões e <b>R</b> quando revisar. Os botões vermelhos abrem a lei no ponto certo. O botão <b>TEC</b> abre o caderno de questões do assunto (Cebraspe). Os botões azuis com ▶ abrem a <b>aula do Estratégia</b> sobre o assunto (é preciso estar conectado lá). Os tracejados são de aulas que ainda não saíram. Em cada matéria, ✎ guarda outros links seus. Onde houver <b>🎓 Teoria do mentor</b>, há um resumo para ler antes das questões. Em <b>📍 Onde parei</b>, anote o ponto em que interrompeu o estudo do tópico; a anotação é salva sozinha.</p>';
  h+='<div class="ed-f">'+[['todas','Todas'],['P1','Básicos (P1)'],['P2','Específicos (P2)'],['pend','Só pendentes']].map(([k,l])=>'<button type="button" data-edf="'+k+'" aria-pressed="'+(EDF===k)+'">'+l+'</button>').join('')+'</div>';
  const BK=EDF.startsWith('b:')&&ED.plano?planBloco(EDF.slice(2)):null;
@@ -1159,6 +1218,7 @@ function renderE(){
  $('#epanel').innerHTML=h;$$('#epanel [data-epos]').forEach(posFit);
 }
 $('#epanel').addEventListener('click',async e=>{
+ const md=e.target.closest('[data-med]');if(md){mdOpen(null,md);return}
  const pn=e.target.closest('[data-pnew]');if(pn){if(!pn.dataset.ok){pn.dataset.ok=1;pn.textContent='Toque de novo para zerar D1 a D6';setTimeout(()=>{if(pn.isConnected){delete pn.dataset.ok;pn.textContent='↻ Nova semana (zera D1 a D6)'}},4000);return}for(const x of ED.plano.dias)put(pk(x.id),null);renderE();return}
  if(e.target.closest('[data-pprint]')){const pl=$('#epanel .ed-pl');pl.open=true;window.print();return}
  const pb=e.target.closest('[data-pblk]');if(pb){PLOPEN=true;EDF='b:'+pb.dataset.pblk;ls.set('els:edf',EDF);renderE();$('#epanel').scrollIntoView({behavior:'instant'});return}
@@ -1203,6 +1263,7 @@ let edY=0;
 function show(v){
  if(!['ler','questoes','flashcards','marcacoes','edital'].includes(v))v='ler';
  if(cur==='ler'&&v!=='ler')savePos();
+ if(MD&&v!=='edital')mdClose();
  if(cur==='edital')edY=scrollY; // volta ao Edital no ponto em que estava
  const back=v==='ler'&&cur!=='ler'&&!skipRestore; skipRestore=false; cur=v;
  $$('.view').forEach(s=>s.classList.toggle('on',s.id==='v-'+v));
@@ -1214,7 +1275,7 @@ function show(v){
  else if(back)restorePos();
 }
 const openUnit=(el,id)=>el.closest('#leiwin')?withPop(()=>unitSheet(id)):unitSheet(id);
-addEventListener('hashchange',()=>show(location.hash.slice(1)));
+addEventListener('hashchange',()=>{const m=mdImport();show(location.hash.slice(1));if(m&&MD)mdOpen(MD)});
 document.addEventListener('click',e=>{
  const g=e.target.closest('[data-go]');if(g){e.preventDefault();go(g.dataset.go);return}
  if(e.target.closest('#results'))return;
@@ -1246,7 +1307,7 @@ $('#tocx').onclick=()=>$('#toc').classList.remove('open');
 let lastSeen=null;const io=new IntersectionObserver(es=>{for(const x of es)if(x.isIntersecting&&x.target.classList.contains('art'))lastSeen=x.target.id.slice(2)},{rootMargin:'-120px 0px -70% 0px'});
 setInterval(()=>{if(!LAW||!lastSeen)return;const r=get(key('r','read'))||{};if(r.last!==lastSeen&&$('#v-ler').classList.contains('on')){put(key('r','read'),{...r,law:LAW.id,last:lastSeen});renderToc()}},20000);
 let toastT;function toast(t){const el=$('#toast');el.textContent=t;el.classList.add('on');clearTimeout(toastT);toastT=setTimeout(()=>el.classList.remove('on'),1800)}
-let rT;function refreshAll(){clearTimeout(rT);rT=setTimeout(()=>{if(!LAW)return;if(TM.d)tePaint();if(PL)lpPaint();const y=scrollY,p=cur==='ler'?topUnit():null;renderLaw();renderToc();if(p){const el=document.getElementById('u-'+p.id),top=$('.tools').getBoundingClientRect().bottom+4;if(el)scrollTo({top:el.getBoundingClientRect().top+scrollY-top-p.off,behavior:'instant'})}else scrollTo({top:y,behavior:'instant'});observe();const v=location.hash.slice(1);if(v==='flashcards'&&!F.cur)renderF();else{const due=dueCards().length,dc=$('#duect');dc.hidden=!due;dc.textContent=due}if(v==='marcacoes')renderM();if(v==='edital')edSync();if(v==='questoes'&&Qs.ans==null)renderQ();if(document.body.classList.contains('hotmode'))renderHot()},120)}
+let rT;function refreshAll(){clearTimeout(rT);rT=setTimeout(()=>{if(!LAW)return;if(TM.d)tePaint();if(PL)lpPaint();if(MD)mdPaint();const y=scrollY,p=cur==='ler'?topUnit():null;renderLaw();renderToc();if(p){const el=document.getElementById('u-'+p.id),top=$('.tools').getBoundingClientRect().bottom+4;if(el)scrollTo({top:el.getBoundingClientRect().top+scrollY-top-p.off,behavior:'instant'})}else scrollTo({top:y,behavior:'instant'});observe();const v=location.hash.slice(1);if(v==='flashcards'&&!F.cur)renderF();else{const due=dueCards().length,dc=$('#duect');dc.hidden=!due;dc.textContent=due}if(v==='marcacoes')renderM();if(v==='edital')edSync();if(v==='questoes'&&Qs.ans==null)renderQ();if(document.body.classList.contains('hotmode'))renderHot()},120)}
 function observe(){io.disconnect();$$('.u.art').forEach(el=>io.observe(el))}
 function isDark(){const t=document.documentElement.dataset.theme;return t?t==='dark':matchMedia('(prefers-color-scheme: dark)').matches}
 function applyTheme(t){if(t)document.documentElement.dataset.theme=t;else delete document.documentElement.dataset.theme;const d=isDark();$('#themebtn').textContent=d?'☀️':'🌙';$('#themebtn').setAttribute('aria-label',d?'Mudar para modo claro':'Mudar para modo escuro');document.querySelector('meta[name=theme-color]')?.setAttribute('content',d?'#3a1219':'#7c1d2c')}
@@ -1255,7 +1316,8 @@ $('#themebtn').onclick=()=>{const p=cur==='ler'&&!document.body.classList.contai
 applyPrefs();
 /* link direto: ?lei=<id>&u=<dispositivo> abre a lei no ponto pedido (usado nos links de lei da aba Edital e da teoria) */
 {const q=new URLSearchParams(location.search),lei=q.get('lei');if(lei){ls.set('els:law',lei);const u=q.get('u');if(u){ls.set('els:pos:'+lei,{id:u,off:12});HIT=u;setTimeout(()=>{document.getElementById('u-'+HIT)?.classList.remove('hit');HIT=null},12000)}history.replaceState(null,'',location.pathname+(location.hash||'#ler'))}}
-show(location.hash.slice(1)||'ler');
+const mdNew=mdImport();
+show(location.hash.slice(1)||'ler');if(mdNew&&MD)mdOpen(MD);
 loadLaw().then(()=>{renderLaw();renderToc();observe();show(location.hash.slice(1)||'ler');if(cur==='ler')requestAnimationFrame(restorePos);renderF();initStore()}).catch(e=>{$('#law').innerHTML='<p>Não foi possível carregar a lei. Recarregue a página.</p>'});
 }
 </script>
