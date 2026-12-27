@@ -477,7 +477,12 @@ $('#acct').onclick=()=>{if(!AUTH)return;if($('#acct').dataset.mode==='in')AUTH.s
 function confirmOut(){return S.dirty.size===0||window.confirm('Há alterações ainda não enviadas. Sair mesmo assim? Elas continuam neste aparelho.')}
 
 /* ---------- dados da lei ---------- */
-const key=(p,id)=>p+':'+LAW.id+':'+id;
+/* ids corrigidos em 27/12: parágrafos da LAI que estavam presos ao artigo errado (build/caput_vetado.py). A marcação continua guardada na chave antiga,
+   para nada se perder entre aparelhos; só usa a chave nova se for a única que existe */
+const IDANT={l12527:{'a19-p2':'a18-p2','a35-p1':'a34-p1','a35-p1-I':'a34-p1-I','a35-p1-II':'a34-p1-II','a35-p1-III':'a34-p1-III','a35-p2':'a34-p2','a35-p3':'a34-p3','a35-p4':'a34-p4','a35-p5':'a34-p5'}};
+const uKey=(law,id)=>{const n='u:'+law+':'+id,a=IDANT[law]?.[id];if(!a)return n;const o='u:'+law+':'+a;return !S.docs.has(o)&&S.docs.has(n)?n:o};
+const idNovo=(law,id)=>Object.entries(IDANT[law]||{}).find(([,a])=>a===id)?.[0]||id;
+const key=(p,id)=>p==='u'?uKey(LAW.id,id):p+':'+LAW.id+':'+id;
 /* lei aberta na janela por cima (lawPop): PL guarda os dados dela. withPop roda uma ação com LAW, U etc. apontando para essa lei e devolve os da aba Ler;
    assim marca-texto, anotação e ✱ da janela usam o mesmo código e as mesmas chaves u:<lei>:<dispositivo> da leitura. A troca só vale na parte síncrona de fn. */
 let PL=null,inPop=null,baseLaw=null;
@@ -514,7 +519,7 @@ const kids=id=>{const out=[id];const pre=id+'-';for(const k of ORDER)if(k.starts
 /* ---------- renderização da leitura ---------- */
 const FMT=['b','i','u'];
 function txHTML(u,law=LAW.id){
- const x=u.x, d=get('u:'+law+':'+u.id)||{}, rs=d.hl||[];
+ const x=u.x, d=get(uKey(law,u.id))||{}, rs=d.hl||[];
  if(!rs.length&&!FMT.some(f=>(d['f'+f]||[]).length)) return esc(x);
  // atributos por caractere: cor + negrito/itálico/sublinhado
  const n=x.length, col=new Array(n).fill(''), fl=new Array(n).fill('');
@@ -541,6 +546,7 @@ function citedHTML(id){return kids(id).map(k=>'<p><b>'+esc(U[k].lb)+'</b> '+esc(
 function unitHTML(id,shown){
  const u=U[id], d=get(key('u',id))||{};
  let h='<p class="dp" data-id="'+id+'" title="Anote"><b class="lb" data-id="'+id+'" role="button" tabindex="0" aria-label="'+esc(u.lb)+' (abrir anotação)">'+(d.inc?'<span class="incb" title="Marcado '+d.inc+'x em questões">✱'+d.inc+'</span>':'')+esc(u.lb)+'</b> <span class="tx" data-id="'+id+'">'+txHTML(u)+'</span>'+(u.n?' <span class="nt">'+esc(u.n)+'</span>':'')+'</p>';
+ if(u.av)h+='<div class="box cit"><div class="lb2">Nota do app</div><p>'+esc(u.av)+'</p></div>';
  const qs=QBY[id]||[], fs=FBY[id]||[];
  if(qs.length||fs.length)h+='<div class="chips">'+(qs.length?'<button type="button" data-qu="'+id+'">'+qs.length+(qs.length>1?' questões':' questão')+'</button>':'')+(fs.length?'<button type="button" data-fu="'+id+'">'+fs.length+' flashcard'+(fs.length>1?'s':'')+'</button>':'')+'</div>';
  for(const r of REMS[id]||[]){
@@ -622,7 +628,7 @@ function topUnit(){
 function savePos(){if(!LAW||cur!=='ler')return;const p=topUnit();if(p){readPos=p;ls.set('els:pos:'+LAW.id,p)}}
 function restorePos(){
  const p=readPos||(LAW&&ls.get('els:pos:'+LAW.id,null)); if(!p) return;
- const el=document.getElementById('u-'+p.id); if(!el) return;
+ const el=document.getElementById('u-'+idNovo(LAW.id,p.id)); if(!el) return;
  const top=$('.tools').getBoundingClientRect().bottom+4;
  scrollTo({top:el.getBoundingClientRect().top+scrollY-top-(p.off||0),behavior:'instant'});
 }
@@ -828,7 +834,7 @@ $('#qpanel').addEventListener('click',e=>{
 /* ---------- flashcards (revisão espaçada, SM-2 simplificado) ---------- */
 const F={queue:[],cur:null,flip:false,only:null};
 function allCards(){
- const own=[...S.docs.entries()].filter(([k,v])=>k.startsWith('c:'+LAW.id+':')).map(([k,v])=>({id:k.split(':')[2],u:v.u,fr:v.fr,bk:v.bk,mine:true}));
+ const own=[...S.docs.entries()].filter(([k,v])=>k.startsWith('c:'+LAW.id+':')).map(([k,v])=>({id:k.split(':')[2],u:idNovo(LAW.id,v.u),fr:v.fr,bk:v.bk,mine:true}));
  return LAW.f.map(c=>({...c})).concat(own);
 }
 const srs=c=>get(key('s',c.id));
@@ -1041,7 +1047,7 @@ function lawTab(id,u){
    Marca-texto, anotação e ✱ funcionam nela e gravam na própria lei (ver withPop). */
 const LP_LAWS={};let lpN=0,lpFrom=null;
 function lpUnitHTML(u){
- const L=PL.L,d=get('u:'+L.id+':'+u.id)||{};
+ const L=PL.L,d=get(uKey(L.id,u.id))||{};
  return '<p class="dp" data-id="'+u.id+'" title="Anote"><b class="lb" data-id="'+u.id+'" role="button" tabindex="0" aria-label="'+esc(u.lb)+' (abrir anotação)">'+(d.inc?'<span class="incb" title="Marcado '+d.inc+'x em questões">✱'+d.inc+'</span>':'')+esc(u.lb)+'</b> <span class="tx" data-id="'+u.id+'">'+txHTML(u,L.id)+'</span>'+(u.n?' <span class="nt">'+esc(u.n)+'</span>':'')+'</p>'
   +(u.cit?.length?'<div class="box cit"><div class="lb2">Texto que esta lei incluiu ou alterou</div>'+u.cit.map(c=>'<p>'+esc(c)+'</p>').join('')+'</div>':'')
   +(L.jur||[]).filter(j=>j.u===u.id).map(j=>'<div class="box jur"><div class="lb2">Jurisprudência · '+esc(j.t)+'</div><div>'+esc(j.x)+'</div></div>').join('')
@@ -1202,7 +1208,8 @@ function show(v){
  $$('.view').forEach(s=>s.classList.toggle('on',s.id==='v-'+v));
  $$('.tabs a').forEach(a=>a.dataset.v===v?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
  if(location.hash!=='#'+v)history.replaceState(null,'','#'+v);
- if(v==='questoes'){Qs.ans=null;renderQ()} if(v==='flashcards')renderF(); if(v==='marcacoes')renderM(); if(v==='edital')renderE();
+ if(LAW){if(v==='questoes'){Qs.ans=null;renderQ()} if(v==='flashcards')renderF(); if(v==='marcacoes')renderM()} // antes de a lei carregar não há o que mostrar; show() roda de novo depois
+ if(v==='edital')renderE();
  if(v!=='ler'){$('#results').innerHTML='';scrollTo({top:v==='edital'?edY:0,behavior:'instant'})}
  else if(back)restorePos();
 }
