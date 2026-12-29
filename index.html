@@ -1221,10 +1221,10 @@ function renderPlan(){
  return h;
 }
 /* ---------- provas inteiras no TEC ----------
-   d.provas (edital.json): uma linha por prova; c = id do cargo no TEC, n = questões da matéria. O link é um filtro do TEC (banca + matéria + cargo + ano), não um caderno.
+   d.provas (edital.json): uma linha por prova; c = id do cargo no TEC, n = questões da matéria, tec = id do caderno da prova (abre direto nas questões). Sem tec, o link é um filtro do TEC (banca + matéria + cargo + ano).
    doc pv:<id> = {a, e, o}: acertos, erros e o que revisar. Desempenho é dado pessoal: fica só na conta, nunca neste repositório. */
 const PVM={LP:3},PVO=new Set();
-const pvUrl=(d,p)=>'https://www.tecconcursos.com.br/questoes/filtrar?formato=OBJETIVA'+[['BANCA',4],['MATERIA',PVM[d]],['CARGO',p.c],['ANO',p.ano]].map(([t,i],n)=>'&f['+n+'].tipo='+t+'&f['+n+'].id='+i).join('');
+const pvUrl=(d,p)=>p.tec?'https://www.tecconcursos.com.br/questoes/cadernos/'+(+p.tec):'https://www.tecconcursos.com.br/questoes/filtrar?formato=OBJETIVA'+[['BANCA',4],['MATERIA',PVM[d]],['CARGO',p.c],['ANO',p.ano]].map(([t,i],n)=>'&f['+n+'].tipo='+t+'&f['+n+'].id='+i).join('');
 const pvFeita=p=>{const v=get('pv:'+p.id);return !!v&&(v.a!=null||v.e!=null)};
 const pvBtn=d=>d.provas&&PVM[d.id]?'<button type="button" data-pvb="'+d.id+'" aria-expanded="'+PVO.has(d.id)+'">📝 Provas <span data-pvn="'+d.id+'">'+pvN(d)+'</span></button>':'';
 const pvN=d=>d.provas.filter(pvFeita).length+'/'+d.provas.length;
