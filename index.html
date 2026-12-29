@@ -188,7 +188,7 @@ button.ed-bk:hover{border-color:var(--wine)}
 .ed-law .ed-est{min-height:32px;display:inline-flex;align-items:center;font-size:13px;padding:2px 10px;border-radius:16px;border:1px solid var(--blue);color:var(--blue);background:var(--blue-bg);font-weight:600;text-decoration:none}.ed-law .ed-est.off{border-style:dashed;background:none}
 .ed-links .ed-est{border-color:var(--blue);color:var(--blue);background:var(--blue-bg)}
 .ed-law .ed-te{border-color:var(--wine);background:var(--wine-bg);color:var(--on-wine)}
-.ed-law .ed-pos{flex:1 1 220px;min-width:0;display:flex;align-items:flex-start;gap:5px;border:1px solid var(--line);border-radius:10px;background:var(--bg);padding:0 9px}.ed-pos:focus-within{border-color:var(--wine)}.ed-pos.on{background:var(--note-bg)}.ed-pos span{font-size:13px;line-height:32px}
+.ed-law .ed-pos,.md-a .ed-pos{flex:1 1 220px;min-width:0;display:flex;align-items:flex-start;gap:5px;border:1px solid var(--line);border-radius:10px;background:var(--bg);padding:0 9px}.ed-pos:focus-within{border-color:var(--wine)}.ed-pos.on{background:var(--note-bg)}.ed-pos span{font-size:13px;line-height:32px}
 .ed-pos textarea{flex:1;min-width:0;width:100%;min-height:32px;border:0;outline:0;background:none;color:var(--ink);font:14px/20px "Source Sans 3",sans-serif;padding:6px 0;resize:none;overflow:hidden;field-sizing:content}@media(pointer:coarse){.ed-pos textarea{font-size:16px}}
 .sheet.wide{width:min(860px,100%);max-height:92vh;padding-top:0}
 .te-h{position:sticky;top:0;z-index:1;background:var(--card);display:flex;gap:10px;align-items:flex-start;padding:14px 0 10px;border-bottom:1px solid var(--line)}.te-h>div{flex:1}.te-h button{min-width:44px;padding:0}
@@ -203,7 +203,7 @@ button.ed-bk:hover{border-color:var(--wine)}
 .md-s{display:flex;gap:6px;flex-wrap:wrap;margin-top:14px}.md-s button{font-size:14px;min-height:40px}.md-s button[aria-pressed=true]{background:var(--wine-bg);color:var(--on-wine);border-color:transparent}
 .md-n{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin-top:14px}.md-n strong{font:700 44px/1 Literata,Georgia,serif}
 .md-i{padding:10px 0;border-top:1px solid var(--line)}.md-i .t{display:flex;gap:4px 12px;justify-content:space-between;flex-wrap:wrap}.md-i .pbar{margin:6px 0}.md-i[data-f="1"] .pbar i{background:var(--ko)}.md-i[data-f="2"] .pbar i{background:var(--star)}.md-i[data-f="3"] .pbar i{background:var(--ok)}
-.md-a{display:flex;gap:6px;flex-wrap:wrap;margin-top:6px}.md-a .ed-tec{min-height:36px;padding:0 12px;font-size:13.5px}.md-a button{min-height:36px;font-size:13.5px;padding:0 12px;color:var(--wine)}
+.md-a{display:flex;gap:6px;flex-wrap:wrap;align-items:flex-start;margin-top:6px}.md-a .ed-tec{min-height:36px;padding:0 12px;font-size:13.5px}.md-a button{min-height:36px;font-size:13.5px;padding:0 12px;color:var(--wine)}
 .md-m{border:1px solid var(--line);border-radius:12px;padding:10px 14px;margin:8px 0}.md-m label{display:flex;gap:10px;align-items:flex-start;font-size:16px;font-weight:600;margin:0;cursor:pointer}.md-m input{flex:0 0 22px;width:22px;height:22px;margin:1px 0 0;accent-color:var(--ok)}.md-m.ok{background:var(--note-bg)}.md-m.ok label{color:var(--mute)}
 /* artigo de lei aberto por cima da teoria */
 #leiwin{z-index:32}#notwin{z-index:33}#leiwin .sheet{overscroll-behavior:contain;max-height:80vh;padding-bottom:0;border-top:5px solid var(--blue);box-shadow:0 10px 40px rgba(0,0,0,.35)}
@@ -1135,6 +1135,7 @@ function estA(l){
    Desempenho é dado pessoal e este repositório é público: a medição nunca entra em arquivo do app, só na conta do usuário.
    doc med:<aaaa-mm-dd> = {per, ate, n, a, obs, pior, manter, sem: [{x, tp: '<disc>|<n>', n, a, f}], parado, metas: [{x, tp}]}
    doc medx:<aaaa-mm-dd> = {ok: [metas feitas]}, separado para uma medição corrigida não apagar o que ele marcou.
+   doc medn:<aaaa-mm-dd>:<nº da meta> = {x: anotação da meta}.
    Entra pelo link #med=<JSON em base64url> (build/medicao_link.py); o que vem depois do # não é enviado ao servidor. */
 let MD=null,mdFrom=null;
 const mdOK=k=>/^\d{4}-\d{2}-\d{2}$/.test(k),mdDM=k=>k.slice(8)+'/'+k.slice(5,7),mdPc=m=>m.n?Math.round(100*m.a/m.n):0;
@@ -1156,28 +1157,41 @@ function mdBtn(){
  const k=mdList().pop(),m=k&&get('med:'+k),ok=k?(get('medx:'+k)?.ok||[]).length:0;
  return '<button type="button" class="md-b" data-med aria-haspopup="dialog"><span aria-hidden="true">📊</span><span><b>Medição semanal do TEC</b><span class="small">'+(m?mdDM(k)+': '+mdPc(m)+'% de acerto ('+m.a+' de '+m.n+')'+(m.metas.length?' · metas: '+ok+' de '+m.metas.length:''):'Nenhuma medição por aqui ainda')+'</span></span><span class="go">Abrir</span></button>'}
 /* atalhos do tópico: caderno do TEC e Teoria do mentor */
-function mdLinks(tp){
- const [d,n]=tp.split('|'),t=ED?.disciplinas.find(x=>x.id===d)?.topicos.find(x=>x.n===n);if(!t)return '';
- return '<div class="md-a">'+(t.tec?'<a class="ed-tec" href="https://www.tecconcursos.com.br/questoes/cadernos/'+(+t.tec)+'" target="_blank" rel="noopener">Caderno '+d+' '+esc(n)+' no TEC</a>':'')+(TEO[d]?.[n]?'<button type="button" data-mteo="'+d+'|'+esc(n)+'">🎓 Teoria do mentor</button>':'')+'</div>'}
+function mdLinks(tp,nota=''){
+ const [d,n]=tp.split('|'),t=ED?.disciplinas.find(x=>x.id===d)?.topicos.find(x=>x.n===n);if(!t)return nota&&'<div class="md-a">'+nota+'</div>';
+ return '<div class="md-a">'+(t.tec?'<a class="ed-tec" href="https://www.tecconcursos.com.br/questoes/cadernos/'+(+t.tec)+'" target="_blank" rel="noopener">Caderno '+d+' '+esc(n)+' no TEC</a>':'')+(TEO[d]?.[n]?'<button type="button" data-mteo="'+d+'|'+esc(n)+'">🎓 Teoria do mentor</button>':'')+nota+'</div>'}
+/* anotação da meta: mesma caixinha do "Onde parei" */
+const mnk=el=>'medn:'+el.dataset.mn;
+function mdNota(k,i,t){const x=(get('medn:'+k+':'+i)||{}).x||'';return '<label class="ed-pos'+(x?' on':'')+'" title="Anotação"><span aria-hidden="true">✎</span><textarea rows="1" maxlength="2000" placeholder="Anotação…" aria-label="Anotação: '+esc(t)+'" data-mn="'+k+':'+i+'">'+esc(x)+'</textarea></label>'}
+function mdNotaSave(el){clearTimeout(el._t);const k=mnk(el),x=el.value.trim();if(x===((get(k)||{}).x||''))return;put(k,x?{x}:null);el.closest('.ed-pos').classList.toggle('on',!!x)}
+const mdNotaOn=()=>{const a=document.activeElement;return a?.matches?.('[data-mn]')?a:null};
+/* a sincronização não redesenha a janela enquanto se digita (perderia o cursor e o teclado) */
+let mdWait=false,mdTm;
+function mdSync(){if(mdNotaOn()||mdTm){mdWait=true;return}mdPaint()}
 function mdItem(i){const p=mdPc(i);return '<div class="md-i" data-f="'+(p<60?1:p<80?2:3)+'"><div class="t"><b>'+esc(i.x)+'</b><span>'+i.a+' de '+i.n+' ('+p+'%)</span></div><div class="pbar"><i style="width:'+p+'%"></i></div>'+(i.f?'<div>'+esc(i.f)+'</div>':'')+(i.n<20?'<div class="small">Menos de 20 questões: é só um indício.</div>':'')+mdLinks(i.tp)+'</div>'}
 function mdPaint(){
  if(!MD)return;
+ const na=mdNotaOn();if(na)mdNotaSave(na); // no iPhone, tocar num botão não tira o foco da anotação
  const L=mdList(),m=get('med:'+MD),box=$('#medwin .sheet'),y=box.scrollTop,ok=get('medx:'+MD)?.ok||[];
  const sec=(t,l)=>l.length?'<h4>'+t+'</h4>'+l.map(mdItem).join(''):'';
  const fo=box.contains(document.activeElement)&&document.activeElement.dataset,fs=fo&&(fo.mk?'[data-mk="'+fo.mk+'"]':fo.mw?'[data-mw="'+fo.mw+'"]':null);
  box.innerHTML='<div class="te-h"><div><h3 id="md-t">Medição semanal do TEC</h3><span class="small">'+(m?'Medida em '+mdDM(MD)+(m.per?' · questões de '+esc(m.per):''):'')+'</span></div><button type="button" data-mx aria-label="Fechar">✕</button></div><div class="md">'
  +(m?(L.length>1?'<div class="md-s" role="group" aria-label="Escolher a medição">'+L.slice(-8).map(k=>'<button type="button" data-mw="'+k+'" aria-pressed="'+(k===MD)+'">'+mdDM(k)+' · '+mdPc(get('med:'+k))+'%</button>').join('')+'</div>':'')
   +'<div class="md-n"><strong>'+mdPc(m)+'%</strong><span>'+m.a+' acertos em '+m.n+' questões</span></div>'+(m.obs?'<p>'+esc(m.obs)+'</p>':'')
-  +(m.metas.length?'<h4>Recomendações '+(m.ate?'até '+mdDM(m.ate):'para a próxima semana')+'</h4><p class="small">Marque o que já fez: '+ok.length+' de '+m.metas.length+'.</p>'+m.metas.map((g,i)=>'<div class="md-m'+(ok.includes(i)?' ok':'')+'"><label><input type="checkbox" data-mk="'+i+'"'+(ok.includes(i)?' checked':'')+'><span>'+esc(g.x)+'</span></label>'+mdLinks(g.tp)+'</div>').join(''):'')
+  +(m.metas.length?'<h4>Recomendações '+(m.ate?'até '+mdDM(m.ate):'para a próxima semana')+'</h4><p class="small">Marque o que já fez: '+ok.length+' de '+m.metas.length+'.</p>'+m.metas.map((g,i)=>'<div class="md-m'+(ok.includes(i)?' ok':'')+'"><label><input type="checkbox" data-mk="'+i+'"'+(ok.includes(i)?' checked':'')+'><span>'+esc(g.x)+'</span></label>'+mdLinks(g.tp,mdNota(MD,i,g.x))+'</div>').join(''):'')
   +sec('Onde está pior',m.pior)+sec('O que manter',m.manter)+(m.parado?'<h4>O que ficou parado</h4><p>'+esc(m.parado)+'</p>':'')+sec('Sem peso agora',m.sem)
   :'<p>Ainda não há medição salva neste aparelho.'+($('#acct').dataset.mode==='in'&&!$('#acct').hidden?' Toque em <b>Entrar com Google</b>, no alto da página, para trazer as que estão na sua conta.':' Ela aparece aqui depois da medição de domingo.')+'</p>')+'</div>';
- box.scrollTop=y;if(fs)box.querySelector(fs)?.focus({preventScroll:true})}
+ box.querySelectorAll('[data-mn]').forEach(posFit);box.scrollTop=y;if(fs)box.querySelector(fs)?.focus({preventScroll:true})}
 async function mdOpen(k,from){MD=k||mdList().pop()||'-';mdFrom=from||null;try{await loadE()}catch(e){}if(!MD||cur!=='edital')return;$('#medwin').classList.add('on');mdPaint();$('#medwin .sheet').scrollTop=0;$('#medwin [data-mx]').focus({preventScroll:true})}
-function mdClose(){MD=null;$('#medwin').classList.remove('on');(mdFrom?.isConnected?mdFrom:$('#epanel [data-med]'))?.focus({preventScroll:true});mdFrom=null}
+function mdClose(){const na=mdNotaOn();if(na)mdNotaSave(na);MD=null;$('#medwin').classList.remove('on');(mdFrom?.isConnected?mdFrom:$('#epanel [data-med]'))?.focus({preventScroll:true});mdFrom=null}
 $('#medwin').addEventListener('click',e=>{
  if(e.target.id==='medwin'||e.target.closest('[data-mx]')){mdClose();return}
  const w=e.target.closest('[data-mw]');if(w){MD=w.dataset.mw;mdPaint();return}
  const t=e.target.closest('[data-mteo]');if(t)openTeoria(...t.dataset.mteo.split('|'))});
+$('#medwin').addEventListener('input',e=>{const el=e.target.closest('[data-mn]');if(!el)return;posFit(el);clearTimeout(el._t);el._t=setTimeout(()=>mdNotaSave(el),700)});
+$('#medwin').addEventListener('focusout',e=>{const el=e.target.closest('[data-mn]');if(!el||!el.isConnected)return;mdNotaSave(el);clearTimeout(mdTm);mdTm=setTimeout(()=>{mdTm=0;if(mdWait&&!mdNotaOn()){mdWait=false;mdPaint()}},600)});
+addEventListener('pagehide',()=>{const a=mdNotaOn();if(a)mdNotaSave(a)});
+document.addEventListener('visibilitychange',()=>{const a=document.hidden&&mdNotaOn();if(a)mdNotaSave(a)});
 $('#medwin').addEventListener('change',e=>{const i=e.target.dataset.mk;if(i==null)return;pullLocal();const s=new Set(get('medx:'+MD)?.ok||[]);e.target.checked?s.add(+i):s.delete(+i);put('medx:'+MD,s.size?{ok:[...s].sort((a,b)=>a-b)}:null);mdPaint();edSync()});
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&MD&&!PL&&!$('#scrim').classList.contains('on')){e.stopImmediatePropagation();mdClose()}},true);
 const ek=(d,n)=>'e:'+d+':'+n, elk=d=>'e:link:'+d;
@@ -1555,7 +1569,7 @@ $('#tocx').onclick=()=>$('#toc').classList.remove('open');
 let lastSeen=null;const io=new IntersectionObserver(es=>{for(const x of es)if(x.isIntersecting&&x.target.classList.contains('art'))lastSeen=x.target.id.slice(2)},{rootMargin:'-120px 0px -70% 0px'});
 setInterval(()=>{if(!LAW||!lastSeen)return;const r=get(key('r','read'))||{};if(r.last!==lastSeen&&$('#v-ler').classList.contains('on')){put(key('r','read'),{...r,law:LAW.id,last:lastSeen});renderToc()}},20000);
 let toastT;function toast(t){const el=$('#toast');el.textContent=t;el.classList.add('on');clearTimeout(toastT);toastT=setTimeout(()=>el.classList.remove('on'),1800)}
-let rT;function refreshAll(){clearTimeout(rT);rT=setTimeout(()=>{tmPaint();if(!LAW)return;if(TM.d)tePaint();if(PL)lpPaint();if(MD)mdPaint();const y=scrollY,p=cur==='ler'?topUnit():null;renderLaw();renderToc();if(p){const el=document.getElementById('u-'+p.id),top=$('.tools').getBoundingClientRect().bottom+4;if(el)scrollTo({top:el.getBoundingClientRect().top+scrollY-top-p.off,behavior:'instant'})}else scrollTo({top:y,behavior:'instant'});observe();const v=location.hash.slice(1);if(v==='flashcards'&&!F.cur)renderF();else{const due=dueCards().length,dc=$('#duect');dc.hidden=!due;dc.textContent=due}if(v==='marcacoes')renderM();if(v==='edital')edSync();if(v==='questoes'&&Qs.ans==null)renderQ();if(document.body.classList.contains('hotmode'))renderHot()},120)}
+let rT;function refreshAll(){clearTimeout(rT);rT=setTimeout(()=>{tmPaint();if(!LAW)return;if(TM.d)tePaint();if(PL)lpPaint();if(MD)mdSync();const y=scrollY,p=cur==='ler'?topUnit():null;renderLaw();renderToc();if(p){const el=document.getElementById('u-'+p.id),top=$('.tools').getBoundingClientRect().bottom+4;if(el)scrollTo({top:el.getBoundingClientRect().top+scrollY-top-p.off,behavior:'instant'})}else scrollTo({top:y,behavior:'instant'});observe();const v=location.hash.slice(1);if(v==='flashcards'&&!F.cur)renderF();else{const due=dueCards().length,dc=$('#duect');dc.hidden=!due;dc.textContent=due}if(v==='marcacoes')renderM();if(v==='edital')edSync();if(v==='questoes'&&Qs.ans==null)renderQ();if(document.body.classList.contains('hotmode'))renderHot()},120)}
 function observe(){io.disconnect();$$('.u.art').forEach(el=>io.observe(el))}
 function isDark(){const t=document.documentElement.dataset.theme;return t?t==='dark':matchMedia('(prefers-color-scheme: dark)').matches}
 function applyTheme(t){if(t)document.documentElement.dataset.theme=t;else delete document.documentElement.dataset.theme;const d=isDark();$('#themebtn').textContent=d?'☀️':'🌙';$('#themebtn').setAttribute('aria-label',d?'Mudar para modo claro':'Mudar para modo escuro');document.querySelector('meta[name=theme-color]')?.setAttribute('content',d?'#3a1219':'#7c1d2c')}
