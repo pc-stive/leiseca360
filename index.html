@@ -375,7 +375,15 @@ body.tocoff #tocopen{display:inline-flex}
 .tm-b{display:flex;gap:2px;height:12px;background:var(--line);border-radius:4px;overflow:hidden;margin:6px 0}.tm-b i{flex:0 0 auto;height:100%}
 .kt{background:var(--kt)}.kq{background:var(--kq)}.kr{background:var(--kr)}
 .tm-r{display:flex;width:100%;text-align:left;gap:10px;align-items:center;font-weight:400;border:0;border-top:1px solid var(--line);border-radius:0;background:none;padding:6px 2px}.tm-r>span:first-child{flex:1}.tm-r:hover{background:var(--blue-bg)}
-@media print{.tmh,#tmwin{display:none!important}}
+/* aviso de limite: por cima de tudo, mas sem cobrir nem travar a página */
+#tmal{position:fixed;left:50%;top:50%;transform:translate(-50%,-50%);z-index:36;width:min(440px,calc(100vw - 24px));max-height:calc(100vh - 24px);overflow:auto;background:var(--card);border:2px solid var(--wine);border-radius:16px;box-shadow:0 14px 50px rgba(0,0,0,.4);padding:14px 16px 16px}#tmal[hidden]{display:none}
+#tmal .t{display:flex;gap:10px;align-items:flex-start}#tmal h3{flex:1;margin:6px 0 0;font:700 21px/1.2 Literata,Georgia,serif}#tmal .t button{min-width:44px;padding:0}#tmal p{margin:6px 0}#tmal .pri{width:100%}
+#tmal textarea,.tm textarea{width:100%;min-height:64px;border:1px solid var(--line);border-radius:10px;padding:8px 10px;background:var(--bg);color:var(--ink);font-size:16px;resize:vertical}#tmal label{font-weight:600;font-size:14px}
+#tmal .m{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin:6px 0 10px}#tmal .m button{padding:0 4px}
+.tmh.fim button:first-child{background:#ffd54f;color:#3a1219}
+.tm-li{display:grid;grid-template-columns:minmax(0,1fr) 90px;gap:6px 10px;align-items:center;margin:6px 0}.tm .tm-li label{margin:0}.tm summary{cursor:pointer;font-weight:600;min-height:44px;display:flex;align-items:center}
+.tm .ck{display:flex;gap:10px;align-items:center;min-height:44px;margin:0}.tm .ck input{width:22px;min-height:22px;accent-color:var(--wine)}
+@media print{.tmh,#tmwin,#tmal{display:none!important}}
 </style></head><body>
 <header class="top"><div class="bar">
  <div class="brand">LeiSeca360<small id="lawname">Carregando a lei…</small></div>
@@ -425,6 +433,7 @@ body.tocoff #tocopen{display:inline-flex}
 <div class="scrim" id="scrim"><div class="sheet" id="sheet" role="dialog" aria-modal="true"></div></div>
 <div class="scrim" id="medwin"><div class="sheet wide" role="dialog" aria-modal="true" aria-labelledby="md-t"></div></div>
 <div class="scrim" id="tmwin"><div class="sheet wide" role="dialog" aria-modal="true" aria-labelledby="tm-t"></div></div>
+<div id="tmal" role="dialog" aria-labelledby="tmal-t" hidden></div>
 <div class="scrim lp" id="leiwin"><div class="sheet wide" role="dialog" aria-modal="true" aria-labelledby="lp-t"></div></div>
 <div class="scrim" id="notwin"><div class="sheet" role="dialog" aria-modal="true" aria-label="Anotação e incidência"></div></div>
 <div id="toast" role="status"></div>
@@ -1262,10 +1271,11 @@ document.addEventListener('visibilitychange',()=>{if(document.hidden&&posOn())po
 
 /* ---------- tempo de estudo ----------
    doc tm:run = {d, k, s, acc, on}: cronômetro ligado (s = início; acc = ms já contados; on = desde quando corre, 0 em pausa). Fica na conta: começa no celular e termina no computador.
-   doc h:<início> = {d, k, s, m}: sessão salva (k = t teoria, q questões, r revisão; m = minutos). Um doc por sessão, para dois aparelhos não se apagarem.
-   doc tm:cfg = {h}: horas da meta semanal, se diferente das do plano.
+   Nele, lim = minutos do próximo aviso, só se o usuário pediu mais tempo (0 = não avisar mais), e o = anotação da sessão.
+   doc h:<início> = {d, k, s, m, o}: sessão salva (k = t teoria, q questões, r revisão; m = minutos). Um doc por sessão, para dois aparelhos não se apagarem.
+   doc tm:cfg = {h, lim}: h = horas da meta semanal, se diferente das do plano; lim = {<d>: minutos do aviso por sessão} (0 = sem aviso).
    d = id da disciplina do edital, DIS (discursiva) ou 'x:<nome>' (matéria digitada). Horas de estudo são dado pessoal: ficam só na conta, nunca neste repositório. */
-let TD=null,tmHint=null,tmW=false,tmForm=null,tmWk=0,tmKind=null,tmFrom=null;
+let TD=null,tmHint=null,tmW=false,tmForm=null,tmWk=0,tmKind=null,tmFrom=null,tmAc=null,tmBeeped='',tmLO=false;
 const TK={t:'Teoria',q:'Questões',r:'Revisão'},HR=36e5,LONGO=3*HR;
 const tmRun=()=>get('tm:run'),tmMs=r=>Math.max(0,(r.acc||0)+(r.on?Date.now()-r.on:0));
 const tmNome=d=>d?.startsWith('x:')?d.slice(2):d==='DIS'?'Discursiva':TD?.disciplinas.find(x=>x.id===d)?.nome||d||'';
@@ -1286,17 +1296,53 @@ function tmCtx(){ // chamado ao trocar de aba ou de lei
  if(cur==='edital'){const b=EDF.startsWith('b:')&&(ED||TD)?.plano?.blocos.find(x=>x.id===EDF.slice(2));tmHint=b?{d:b.itens[0]?.[0]||'DIS',k:b.soq?'q':'t'}:null}
  else if(LAW)tmHint={law:LAW.id,k:{ler:'t',questoes:'q'}[cur]||'r'};
  tmHead()}
-function tmStart(d,k){
+function tmStart(d,k){tmUnlock();
  const r=tmRun();if(r&&!tmStop())return;
- const n=Date.now();put('tm:run',{d,k,s:n,acc:0,on:n});tmKind=null;toast('Contando: '+tmCurto(d)+' · '+TK[k]);tmPaint()}
+ const n=Date.now();put('tm:run',{d,k,s:n,acc:0,on:n,est:tmEst(d)});tmKind=null;toast('Contando: '+tmCurto(d)+' · '+TK[k]);tmPaint()}
 function tmPause(){const r=tmRun();if(!r)return;put('tm:run',r.on?{...r,acc:tmMs(r),on:0}:{...r,on:Date.now()});tmPaint()}
 /* devolve false se precisa que o usuário confirme o tempo (cronômetro esquecido ligado) */
 function tmStop(){
  const r=tmRun();if(!r)return true;const ms=tmMs(r),m=ms<6e4?0:Math.round(ms/6e4);
- if(r.on&&Date.now()-r.on>=LONGO){tmForm={run:1,d:r.d,k:r.k,s:r.s,m,av:'O cronômetro ficou '+tmHM(m)+' ligado sem pausa. Confira quanto você estudou.'};if(tmW)tmDraw();else tmOpen(1);return false}
+ if(r.on&&Date.now()-r.on>=LONGO){tmForm={run:1,d:r.d,k:r.k,s:r.s,m,o:r.o,av:'O cronômetro ficou '+tmHM(m)+' ligado sem pausa. Confira quanto você estudou.'};if(tmW)tmDraw();else tmOpen(1);return false}
  put('tm:run',null);
- if(m)put('h:'+r.s,{d:r.d,k:r.k,s:r.s,m});
+ if(m)put('h:'+r.s,{d:r.d,k:r.k,s:r.s,m,...(r.o?{o:r.o}:{})});
  toast(m?tmHM(m)+' de '+tmCurto(r.d)+' salvos':'Menos de 1 minuto: não salvei');return true}
+/* ---- aviso de limite da sessão: janela no meio da página que não trava o que está atrás ---- */
+/* tempo estimado (min) pelo plano: duração do bloco da matéria no D atual ou, se ele não a tem, no próximo D em que ela aparece. Sem bloco no plano, 0: não há estimativa */
+function tmEst(d){
+ const P=TD?.plano;if(!P)return 0;const bs=P.blocos.filter(b=>b.id===d||b.itens.some(i=>i[0]===d)).map(b=>b.id),n=P.dias.length,a=Math.max(0,P.dias.findIndex(x=>+(get(pk(x.id))?.s||0)!==3));
+ for(let i=0;i<n;i++){const h=P.dias[(a+i)%n].blocos.filter(b=>bs.includes(b[0])).reduce((t,b)=>t+b[1],0);if(h)return Math.round(h*60)}return 0}
+/* minutos do aviso: o que o usuário definiu; senão, o tempo estimado (est = o do início da sessão, para não mudar no meio) */
+const tmLim=(d,est)=>get('tm:cfg')?.lim?.[d]??(est||tmEst(d));
+const tmLimR=r=>r.lim??tmLim(r.d,r.est),tmOver=r=>{const l=tmLimR(r);return l>0&&tmMs(r)>=l*6e4};
+/* navegador de computador, no site: no celular o navegador não deixa a página criar notificação, e no app do Claude não há permissão */
+const tmNtOk=()=>'Notification' in window&&window.top===window&&!/Android|iPhone|iPad|Mobile/.test(navigator.userAgent),tmNtOn=()=>tmNtOk()&&Notification.permission==='granted'&&ls.get('els:tmnt',false);
+/* o navegador só libera som depois de um toque na página */
+function tmUnlock(){try{tmAc??=new (window.AudioContext||window.webkitAudioContext)();if(tmAc.state==='suspended')tmAc.resume().catch(()=>{})}catch(e){}}
+document.addEventListener('pointerdown',()=>{if(tmRun())tmUnlock()},true);
+function tmBeep(){if(!tmAc||!ls.get('els:tmsom',true))return;try{for(const [i,f] of [660,880,660].entries()){const o=tmAc.createOscillator(),g=tmAc.createGain(),t=tmAc.currentTime+i*.28;o.frequency.value=f;g.gain.setValueAtTime(.0001,t);g.gain.exponentialRampToValueAtTime(.25,t+.03);g.gain.exponentialRampToValueAtTime(.0001,t+.25);o.connect(g).connect(tmAc.destination);o.start(t);o.stop(t+.27)}}catch(e){}}
+function tmAlert(){
+ const r=tmRun(),box=$('#tmal'),on=!!r?.on&&tmOver(r)&&!tmForm?.run,tag='⏰ ';
+ if(on&&document.hidden){if(!document.title.startsWith(tag))document.title=tag+document.title}else if(document.title.startsWith(tag))document.title=document.title.slice(tag.length);
+ if(!on){if(!box.hidden){box.hidden=true;box.innerHTML=''}return}
+ const L=tmLimR(r),id=r.s+':'+L;
+ if(box.hidden||box.dataset.id!==id){
+  const g=tmGoals().G.find(g=>g.ds.includes(r.d)),[a]=tmWeek(0),w=g?tmList().filter(s=>s.s>=a&&g.ds.includes(s.d)).reduce((n,s)=>n+s.m,0)+tmMs(r)/6e4:0;
+  box.dataset.id=id;box.hidden=false;
+  box.innerHTML='<div class="t"><h3 id="tmal-t">⏰ '+esc(tmCurto(r.d))+': tempo estimado atingido</h3><button type="button" data-al="0" aria-label="Fechar e continuar sem novo aviso" title="Fechar e continuar sem novo aviso">✕</button></div><p>'+(r.lim?'Novo limite: ':'Estimado: ')+tmHM(L)+' · estudado: <b id="tmal-c"></b></p><p class="small">O cronômetro continua contando.</p>'+(g?'<p class="small">Na semana, com esta sessão: '+tmHM(w)+' de '+tmHM(g.h*60)+'.</p>':'')
+  +'<label for="tmal-o">Anotação (onde parei, o que revisar)</label><textarea id="tmal-o" maxlength="500">'+esc(r.o||'')+'</textarea><button type="button" class="pri" data-al="stop" style="margin:8px 0 12px">Encerrar e salvar</button><span class="small">Continuar mais um pouco:</span><div class="m">'+[5,10,20].map(n=>'<button type="button" data-al="'+n+'">+'+n+' min</button>').join('')+'</div><button type="button" data-al="adj" style="width:100%">Parei antes: corrigir o tempo</button>'}
+ const c=$('#tmal-c');if(c)c.textContent=tmRel(tmMs(r));
+ if(tmBeeped!==id){tmBeeped=id;tmBeep();if(document.hidden&&tmNtOn())try{const n=new Notification('Tempo de '+tmCurto(r.d)+' atingido',{body:'Você chegou a '+tmHM(tmMs(r)/6e4)+'. Volte ao LeiSeca360 para salvar ou continuar.',tag:'tm'+id,icon:'icon-192.png'});n.onclick=()=>{window.focus();n.close()}}catch(e){}}
+}
+/* guarda a anotação do aviso no cronômetro, sem redesenhar enquanto se digita */
+function tmObs(){const el=$('#tmal-o'),r=tmRun();if(!el||!r)return;clearTimeout(el._t);const o=el.value.trim();if(o!==(r.o||''))put('tm:run',{...r,o})}
+$('#tmal').addEventListener('input',e=>{const el=e.target;clearTimeout(el._t);el._t=setTimeout(()=>{if(el.isConnected)tmObs()},700)});
+$('#tmal').addEventListener('click',e=>{
+ const v=e.target.closest('[data-al]')?.dataset.al;if(v==null)return;tmObs();const r=tmRun();if(!r)return;
+ if(v==='stop'){if(tmStop()&&tmW)tmDraw()}
+ else if(v==='adj'){tmForm={run:1,d:r.d,k:r.k,s:r.s,m:Math.min(tmLimR(r),Math.round(tmMs(r)/6e4)),o:r.o,av:'Ajuste para o tempo que você estudou de verdade e salve.'};if(tmW){tmDraw();$('#tmwin .sheet').scrollTop=0}else tmOpen(1)}
+ else{const n=+v;put('tm:run',{...r,lim:n?Math.ceil(tmMs(r)/6e4)+n:0});toast(n?'Novo aviso em '+n+' min':'Continuando sem novo aviso')}
+ tmPaint()});
 /* semana de segunda a domingo; w = 0 é a atual */
 function tmWeek(w){const a=new Date(today0());a.setDate(a.getDate()-(a.getDay()+6)%7+7*w);const z=new Date(a);z.setDate(z.getDate()+7);return [a.getTime(),z.getTime()]}
 /* metas: horas de cada bloco do plano; matérias que dividem um bloco (Constitucional e Ética) ficam na mesma linha */
@@ -1314,7 +1360,7 @@ function tmTec(ds,z){
  return ''}
 const tmPlano=()=>(TD?.plano?.dias||[]).reduce((a,x)=>a+x.blocos.reduce((n,b)=>n+b[1],0),0);
 function tmHead(){
- const r=tmRun(),b=$('#tmgo'),s=r||tmSug();$('#tmh').classList.toggle('on',!!r);
+ const r=tmRun(),b=$('#tmgo'),s=r||tmSug();$('#tmh').classList.toggle('on',!!r);$('#tmh').classList.toggle('fim',!!r&&tmOver(r));
  let h,l;
  if(r){h=(r.on?'⏸ ':'▶ ')+'<span class="lg">'+esc(tmTag(r.d))+' </span>'+tmRel(tmMs(r));l=(r.on?'Pausar ':'Retomar ')+tmNome(r.d)}
  else if(s){h='▶ <span class="lg">Continuar </span>'+esc(tmTag(s.d));l='Iniciar cronômetro: '+tmNome(s.d)+', '+TK[s.k]}
@@ -1327,11 +1373,11 @@ const tmYMD=t=>{const d=new Date(t);return d.getFullYear()+'-'+String(d.getMonth
 function tmFormHTML(){const f=tmForm;
  return '<div class="tm-c on"><b>'+(f.id?'Corrigir sessão':f.run?'Conferir o tempo':'Lançar horas')+'</b>'+(f.av?'<p>'+esc(f.av)+'</p>':'')+'<div class="tm-f"><div class="w"><label for="tm-d">Matéria</label><select id="tm-d">'+tmOpts(f.d)+'</select><input id="tm-x" maxlength="40" placeholder="Nome da matéria" aria-label="Nome da matéria" hidden></div>'
  +'<div class="w">'+tmKs(f.k)+'</div><div><label for="tm-h">Horas</label><input id="tm-h" type="number" inputmode="numeric" min="0" max="16" value="'+Math.floor(f.m/60)+'"></div><div><label for="tm-m">Minutos</label><input id="tm-m" type="number" inputmode="numeric" min="0" max="59" value="'+f.m%60+'"></div>'
- +'<div class="w"><label for="tm-y">Dia</label><input id="tm-y" type="date" max="'+tmYMD(Date.now())+'" value="'+tmYMD(f.s)+'"></div></div><div class="row"><button type="button" class="pri" data-ta="fsave">Salvar</button><button type="button" data-ta="fx">Cancelar</button>'+(f.id?'<button type="button" data-ta="fdel">Apagar</button>':'')+'</div></div>'}
+ +'<div class="w"><label for="tm-y">Dia</label><input id="tm-y" type="date" max="'+tmYMD(Date.now())+'" value="'+tmYMD(f.s)+'"></div><div class="w"><label for="tm-o">Anotação</label><textarea id="tm-o" maxlength="500" placeholder="Onde parei, o que revisar…">'+esc(f.o||'')+'</textarea></div></div><div class="row"><button type="button" class="pri" data-ta="fsave">Salvar</button><button type="button" data-ta="fx">Cancelar</button>'+(f.id?'<button type="button" data-ta="fdel">Apagar</button>':'')+'</div></div>'}
 function tmTop(){
  if(tmForm)return tmFormHTML();
  const r=tmRun();
- if(r)return '<div class="tm-c on"><b>'+esc(tmNome(r.d))+'</b><div class="tm-k" id="tm-clk">'+tmRel(tmMs(r))+'</div>'+(r.on?'':'<div class="small">Em pausa</div>')+tmKs(r.k)+'<div class="row"><button type="button" class="pri" data-ta="stop">Encerrar e salvar</button><button type="button" data-ta="pause">'+(r.on?'Pausar':'Retomar')+'</button><button type="button" data-ta="adj">Ajustar tempo</button><button type="button" data-ta="drop">Descartar</button></div></div>';
+ if(r)return '<div class="tm-c on"><b>'+esc(tmNome(r.d))+'</b><div class="tm-k" id="tm-clk">'+tmRel(tmMs(r))+'</div>'+(r.on?'':'<div class="small">Em pausa</div>')+tmKs(r.k)+'<div class="row"><button type="button" class="pri" data-ta="stop">Encerrar e salvar</button><button type="button" data-ta="pause">'+(r.on?'Pausar':'Retomar')+'</button><button type="button" data-ta="adj">Ajustar tempo</button><button type="button" data-ta="drop">Descartar</button></div><div class="tm-li"><label for="tm-lim">'+(get('tm:cfg')?.lim?.[r.d]!=null||!tmLim(r.d,r.est)?'Avisar com quantos minutos (0 = sem aviso)':'Tempo estimado pelo plano, em minutos')+'</label><input id="tm-lim" type="number" inputmode="numeric" min="0" max="600" data-tl="'+esc(r.d)+'" value="'+tmLim(r.d,r.est)+'"></div>'+(r.lim?'<p class="small">Você pediu mais tempo: novo aviso com '+tmHM(r.lim)+'.</p>':r.lim===0?'<p class="small">Sem novo aviso nesta sessão.</p>':'')+(r.o?'<p class="small">📝 '+esc(r.o)+'</p>':'')+'</div>';
  const s=tmSug(),k=tmKind||s?.k||'t',ct={};for(const x of tmList().filter(x=>x.s>Date.now()-30*DAY))ct[x.d]=(ct[x.d]||0)+1;
  const top=Object.keys(ct).filter(d=>d!==s?.d).sort((a,b)=>ct[b]-ct[a]).slice(0,5);
  return '<div class="tm-c">'+(s?'<button type="button" class="pri go1" data-td="'+esc(s.d)+'">▶ '+(tmList()[0]?.d===s.d?'Continuar':'Iniciar')+': '+esc(tmCurto(s.d))+'</button>':'')+tmKs(k)
@@ -1347,23 +1393,26 @@ function tmWeekHTML(){
  +'<div class="tm-l">'+pt.map(([k,n])=>'<span><i class="k'+k+'"></i>'+TK[k]+': '+tmHM(n)+'</span>').join('')+'</div>'
  +rows.map(g=>{const l=L.filter(s=>g.ds.includes(s.d)),m=sum(l),f=g.h*60-m,tc=tmTec(g.ds,z);return '<div class="tm-i"><div class="t"><b>'+esc(g.ds.map(tmNome).join(' + '))+'</b><span>'+tmHM(m)+(g.h?' de '+tmHM(g.h*60):' · fora do plano')+'</span></div>'+bar(l,g.h)+'<div class="small">'+[g.h?(f>=1?'Faltam '+tmHM(f):'Meta cumprida ✓'):'',tc].filter(Boolean).join(' · ')+'</div></div>'}).join('')
  +'<div class="tm-i"><label for="tm-meta">Meta da semana, em horas (o plano prevê '+tmPlano()+' h; a divisão entre as matérias acompanha)</label><div class="row" style="margin:6px 0"><input id="tm-meta" type="number" inputmode="decimal" min="1" max="80" step="0.5" value="'+(+tot.toFixed(1))+'" style="width:110px"><button type="button" data-ta="meta">Salvar meta</button></div></div>'
- +'<h4>Sessões da semana</h4><button type="button" data-ta="add">＋ Lançar horas</button><div style="margin-top:10px">'+(L.length?L.map(s=>'<button type="button" class="tm-r" data-ts="'+esc(s.id)+'"><span><b>'+esc(tmNome(s.d))+'</b><br><span class="small">'+new Date(s.s).toLocaleDateString('pt-BR',{weekday:'short',day:'2-digit',month:'2-digit'})+' · '+TK[s.k]+'</span></span><span>'+tmHM(s.m)+'</span><span class="small">Corrigir</span></button>').join(''):'<p class="small">Nenhuma sessão nesta semana.</p>')+'</div>'}
+ +'<div class="tm-i"><details id="tm-ld"'+(tmLO?' open':'')+'><summary>⏰ Tempo estimado por sessão (aviso)</summary><p class="small">Em minutos. O valor vem do seu plano: é a duração do próximo bloco da matéria, de D1 a D6. Matéria fora do plano fica em 0, sem aviso, até você definir um tempo. Para voltar ao valor do plano, apague o número.</p>'
+ +[...new Set([...(TD?.disciplinas||[]).map(d=>d.id),'DIS',...tmList().map(s=>s.d)])].map((d,i)=>'<div class="tm-li"><label for="tm-l'+i+'">'+esc(tmCurto(d))+'</label><input id="tm-l'+i+'" type="number" inputmode="numeric" min="0" max="600" data-tl="'+esc(d)+'" value="'+tmLim(d)+'"></div>').join('')
+ +'<label class="ck"><input type="checkbox" id="tm-som"'+(ls.get('els:tmsom',true)?' checked':'')+'>Tocar um som neste aparelho</label>'+(tmNtOk()?'<label class="ck"><input type="checkbox" id="tm-nt"'+(tmNtOn()?' checked':'')+'>Notificação do navegador, para quando eu estiver em outra aba ou programa</label>':'')+'</details></div>'
+ +'<h4>Sessões da semana</h4><button type="button" data-ta="add">＋ Lançar horas</button><div style="margin-top:10px">'+(L.length?L.map(s=>'<button type="button" class="tm-r" data-ts="'+esc(s.id)+'"><span><b>'+esc(tmNome(s.d))+'</b><br><span class="small">'+new Date(s.s).toLocaleDateString('pt-BR',{weekday:'short',day:'2-digit',month:'2-digit'})+' · '+TK[s.k]+(s.o?'<br>📝 '+esc(s.o):'')+'</span></span><span>'+tmHM(s.m)+'</span><span class="small">Corrigir</span></button>').join(''):'<p class="small">Nenhuma sessão nesta semana.</p>')+'</div>'}
 function tmDraw(){
  if(!tmW)return;const box=$('#tmwin .sheet'),y=box.scrollTop,fo=box.contains(document.activeElement)&&document.activeElement,q=fo&&(fo.id?'#'+fo.id:['ta','tk','td','ts'].filter(k=>fo.dataset[k]).map(k=>'[data-'+k+'="'+CSS.escape(fo.dataset[k])+'"]')[0]);
  box.innerHTML='<div class="te-h"><div><h3 id="tm-t">Tempo de estudo</h3></div><button type="button" data-ta="x" aria-label="Fechar">✕</button></div><div class="tm">'+tmTop()+tmWeekHTML()+'</div>';
  box.scrollTop=y;if(fo)(q&&box.querySelector(q)||box.querySelector('[data-ta="x"]')).focus({preventScroll:true})}
 /* redesenha com o que chegou da conta, menos enquanto se preenche um campo */
-function tmPaint(){tmHead();if(tmW&&!tmForm&&!$('#tmwin').querySelector('input:focus,select:focus'))tmDraw();const b=$('#epanel [data-tmo]');if(b&&!posOn())b.outerHTML=tmBtn()}
+function tmPaint(){tmHead();tmAlert();if(tmW&&!tmForm&&!$('#tmwin').querySelector('input:focus,select:focus'))tmDraw();const b=$('#epanel [data-tmo]');if(b&&!posOn())b.outerHTML=tmBtn()}
 function tmOpen(keep){if(!keep)tmForm=null;tmW=true;tmWk=0;tmFrom=document.activeElement;$('#tmwin').classList.add('on');tmDraw();$('#tmwin .sheet').scrollTop=0;$('#tmwin [data-ta=x]').focus({preventScroll:true})}
 function tmClose(){tmW=false;tmForm=null;tmKind=null;$('#tmwin').classList.remove('on');(tmFrom?.isConnected?tmFrom:$('#tmop')).focus({preventScroll:true})}
 function tmBtn(){const [a]=tmWeek(0),L=tmList().filter(s=>s.s>=a),m=l=>l.reduce((n,s)=>n+s.m,0),t=tmGoals().tot;return '<button type="button" class="md-b" data-tmo aria-haspopup="dialog"><span aria-hidden="true">⏱</span><span><b>Tempo de estudo</b><span class="small">Hoje: '+tmHM(m(L.filter(s=>s.s>=today0())))+' · semana: '+tmHM(m(L))+(t?' de '+tmHM(t*60):'')+'</span></span><span class="go">Abrir</span></button>'}
 const tmNomeX=()=>{const v=$('#tm-x').value.trim().replace(/\s+/g,' ');if(!v)return '';const n=norm(v),d=(TD?.disciplinas||[]).find(x=>norm(x.nome)===n||norm(x.id)===n)?.id||tmList().find(s=>s.d.startsWith('x:')&&norm(s.d.slice(2))===n)?.d;return d||'x:'+v};
 function tmFormSave(){
- const f=tmForm,d=$('#tm-d').value==='+'?tmNomeX():$('#tm-d').value,m=Math.round((+$('#tm-h').value||0)*60+(+$('#tm-m').value||0)),y=$('#tm-y').value;
+ const f=tmForm,d=$('#tm-d').value==='+'?tmNomeX():$('#tm-d').value,m=Math.round((+$('#tm-h').value||0)*60+(+$('#tm-m').value||0)),y=$('#tm-y').value,o=$('#tm-o').value.trim();
  if(!d){toast('Escolha a matéria');return}if(m<1||m>960){toast('Informe um tempo entre 1 minuto e 16 horas');return}if(!/^\d{4}-\d\d-\d\d$/.test(y)||y>tmYMD(Date.now())){toast('Confira o dia');return}
  const s=y===tmYMD(f.s)?f.s:new Date(y+'T12:00:00').getTime();
  if(f.run)put('tm:run',null);
- put(f.id||(f.run?'h:'+f.s:'h:'+Date.now()+'m'),{d,k:f.k,s,m});tmForm=null;toast(tmHM(m)+' de '+tmCurto(d)+' salvos');tmDraw();tmPaint()}
+ put(f.id||(f.run?'h:'+f.s:'h:'+Date.now()+'m'),{d,k:f.k,s,m,...(o?{o}:{})});tmForm=null;toast(tmHM(m)+' de '+tmCurto(d)+' salvos');tmDraw();tmPaint()}
 const tm2=(b,t)=>{if(b.dataset.ok)return true;const o=b.textContent;b.dataset.ok=1;b.textContent=t;setTimeout(()=>{if(b.isConnected){delete b.dataset.ok;b.textContent=o}},4000);return false};
 $('#tmgo').onclick=()=>{if(tmRun()){tmPause();return}const s=tmSug();s?tmStart(s.d,s.k):tmOpen()};
 $('#tmop').onclick=()=>tmOpen();
@@ -1372,25 +1421,32 @@ $('#tmwin').addEventListener('click',e=>{
  const b=e.target.closest('button');if(!b)return;const {ta,tk,td,ts}=b.dataset;
  if(tk){if(tmForm){tmForm.k=tk;for(const x of b.parentElement.children)x.setAttribute('aria-pressed',x===b);return}const r=tmRun();if(r)put('tm:run',{...r,k:tk});else tmKind=tk;tmDraw();return}
  if(td){tmStart(td,tmKind||tmSug()?.k||'t');return}
- if(ts){const s=get(ts);if(s){tmForm={id:ts,d:s.d,k:s.k,s:s.s,m:s.m};tmDraw();$('#tmwin .sheet').scrollTop=0;$('#tm-h').focus({preventScroll:true})}return}
+ if(ts){const s=get(ts);if(s){tmForm={id:ts,d:s.d,k:s.k,s:s.s,m:s.m,o:s.o};tmDraw();$('#tmwin .sheet').scrollTop=0;$('#tm-h').focus({preventScroll:true})}return}
  if(ta==='x')tmClose();
  else if(ta==='stop'){if(tmStop())tmDraw();tmPaint()}
  else if(ta==='pause')tmPause();
- else if(ta==='adj'){const r=tmRun();if(r){tmForm={run:1,d:r.d,k:r.k,s:r.s,m:Math.round(tmMs(r)/6e4),av:'Corrija o tempo e salve: a sessão é encerrada com o valor abaixo. Em Cancelar, o cronômetro continua.'};tmDraw()}}
+ else if(ta==='adj'){const r=tmRun();if(r){tmForm={run:1,d:r.d,k:r.k,s:r.s,m:Math.round(tmMs(r)/6e4),o:r.o,av:'Corrija o tempo e salve: a sessão é encerrada com o valor abaixo. Em Cancelar, o cronômetro continua.'};tmDraw()}}
  else if(ta==='drop'){if(tm2(b,'Toque de novo para descartar')){put('tm:run',null);tmDraw();tmPaint()}}
  else if(ta==='xgo'){const d=tmNomeX();d?tmStart(d,tmKind||tmSug()?.k||'t'):toast('Digite o nome da matéria');if(d)tmDraw()}
  else if(ta==='add'){const s=tmSug();tmForm={d:s?.d||'',k:s?.k||'t',s:tmWk?tmWeek(tmWk)[0]+DAY/2:Date.now(),m:60};tmDraw();$('#tmwin .sheet').scrollTop=0;$('#tm-d').focus({preventScroll:true})}
  else if(ta==='fsave')tmFormSave();
  else if(ta==='fx'){tmForm=null;tmDraw();tmPaint()}
  else if(ta==='fdel'){if(tm2(b,'Toque de novo para apagar')){put(tmForm.id,null);tmForm=null;toast('Sessão apagada');tmDraw();tmPaint()}}
- else if(ta==='meta'){const v=+$('#tm-meta').value;if(!(v>=1&&v<=80)){toast('Informe de 1 a 80 horas');return}put('tm:cfg',{h:v});toast('Meta salva');tmDraw();tmPaint()}
+ else if(ta==='meta'){const v=+$('#tm-meta').value;if(!(v>=1&&v<=80)){toast('Informe de 1 a 80 horas');return}put('tm:cfg',{...get('tm:cfg'),h:v});toast('Meta salva');tmDraw();tmPaint()}
  else if(ta==='wp'||ta==='wn'){tmWk+=ta==='wp'?-1:tmWk<0?1:0;tmDraw()}
 });
-$('#tmwin').addEventListener('change',e=>{if(e.target.id!=='tm-d')return;const v=e.target.value,o=v==='+';if(tmForm){$('#tm-x').hidden=!o;if(o)$('#tm-x').focus();return}$('#tm-xr').hidden=!o;if(o)$('#tm-x').focus();else if(v){tmStart(v,tmKind||tmSug()?.k||'t');tmDraw()}});
+$('#tmwin').addEventListener('change',async e=>{const el=e.target;
+ if(el.dataset.tl){const d=el.dataset.tl,vz=el.value===''&&!el.validity.badInput,v=Math.round(+el.value);if(!vz&&(el.value===''||!(v>=0&&v<=600))){toast('Informe de 0 a 600 minutos');el.value=tmLim(el.dataset.tl);return}
+  const c=get('tm:cfg')||{},r=tmRun();const lm={...c.lim,[d]:v};if(vz)delete lm[d];put('tm:cfg',{...c,lim:lm});if(vz)el.value=tmLim(d);if(r?.d===el.dataset.tl&&r.lim!=null){const {lim,...x}=r;put('tm:run',x)}
+  const w=tmLim(d);toast(w?'Aviso de '+tmCurto(d)+': '+tmHM(w):'Sem aviso em '+tmCurto(el.dataset.tl));tmAlert();return}
+ if(el.id==='tm-som'){ls.set('els:tmsom',el.checked);if(el.checked){tmUnlock();tmBeep()}return}
+ if(el.id==='tm-nt'){let on=el.checked;if(on&&Notification.permission!=='granted'){on=await Notification.requestPermission()==='granted';if(!on)toast('O navegador bloqueou as notificações deste site')}ls.set('els:tmnt',on);if(el.isConnected)el.checked=on;return}
+ if(e.target.id!=='tm-d')return;const v=e.target.value,o=v==='+';if(tmForm){$('#tm-x').hidden=!o;if(o)$('#tm-x').focus();return}$('#tm-xr').hidden=!o;if(o)$('#tm-x').focus();else if(v){tmStart(v,tmKind||tmSug()?.k||'t');tmDraw()}});
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&tmW){e.stopImmediatePropagation();if(tmForm){tmForm=null;tmDraw()}else tmClose()}},true);
 /* caderno do TEC aberto pelo app: ao voltar, o botão já sugere questões daquela matéria */
 document.addEventListener('click',e=>{const a=e.target.closest('a.ed-tec');if(!a)return;const d=TM.d||a.closest('.ed-t')?.querySelector('[data-eck]')?.dataset.eck.split('|')[0];if(d){tmHint={d,k:'q'};tmHead()}},true);
-setInterval(()=>{if(document.hidden)return;const r=tmRun();if(!r?.on)return;tmHead();const c=$('#tm-clk');if(c)c.textContent=tmRel(tmMs(r))},1000);
+$('#tmwin').addEventListener('toggle',e=>{if(e.target.id==='tm-ld')tmLO=e.target.open},true);
+setInterval(()=>{tmAlert();if(document.hidden)return;const r=tmRun();if(!r?.on)return;tmHead();const c=$('#tm-clk');if(c)c.textContent=tmRel(tmMs(r))},1000);
 
 /* ---------- troca de lei ---------- */
 async function switchLaw(id,noRestore){

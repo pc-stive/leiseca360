@@ -33,4 +33,4 @@ O botão 📊 da aba Edital abre a última medição e as recomendações da sem
 
 ## Tempo de estudo
 
-O botão ▶ do cabeçalho inicia e pausa o cronômetro com a última matéria (ou com a da lei, do bloco ou do caderno do TEC que está aberto); o ⏱ abre o painel da semana, com as horas por matéria e por tipo, a meta (horas dos blocos do plano no `edital.json`), a correção de sessões e o lançamento manual. As horas ficam só na conta do usuário (docs `tm:run`, `tm:cfg` e `h:<início>`), nunca neste repositório.
+O botão ▶ do cabeçalho inicia e pausa o cronômetro com a última matéria (ou com a da lei, do bloco ou do caderno do TEC que está aberto); o ⏱ abre o painel da semana, com as horas por matéria e por tipo, a meta (horas dos blocos do plano no `edital.json`), a correção de sessões e o lançamento manual. Quando a sessão chega ao tempo estimado da matéria (duração do bloco dela no plano, ou o valor definido no ⏱), um aviso aparece no meio da página, com som e, no computador, notificação do navegador. As horas ficam só na conta do usuário (docs `tm:run`, `tm:cfg` e `h:<início>`), nunca neste repositório.
