@@ -30,3 +30,7 @@ Os dispositivos são identificados pela numeração (art. 5º, inciso II = `a5-I
 ## Medição semanal do TEC
 
 O botão 📊 da aba Edital abre a última medição e as recomendações da semana. O desempenho é dado pessoal e fica só na conta do usuário (docs `med:<data>` e `medx:<data>`), nunca neste repositório. Para incluir uma medição, monte o JSON fora do repositório, rode `python3 build/medicao_link.py <arquivo>` e abra o link gerado no site, já conectado.
+
+## Tempo de estudo
+
+O botão ▶ do cabeçalho inicia e pausa o cronômetro com a última matéria (ou com a da lei, do bloco ou do caderno do TEC que está aberto); o ⏱ abre o painel da semana, com as horas por matéria e por tipo, a meta (horas dos blocos do plano no `edital.json`), a correção de sessões e o lançamento manual. As horas ficam só na conta do usuário (docs `tm:run`, `tm:cfg` e `h:<início>`), nunca neste repositório.

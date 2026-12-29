@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>LeiSeca360</title>
-<meta name="claude:search" content="App pessoal de estudo da legislação do concurso da ANPD, começando pela LGPD. Leitura da lei seca com marca-texto, anotações, remissões comentadas e jurisprudência abaixo de cada dispositivo, questões certo ou errado no estilo Cebraspe e flashcards com revisão espaçada. Funciona no celular, tablet e computador, e o progresso fica salvo na conta.">
+<meta name="claude:search" content="App pessoal de estudo da legislação do concurso da ANPD, começando pela LGPD. Leitura da lei seca com marca-texto, anotações, remissões comentadas e jurisprudência abaixo de cada dispositivo, questões certo ou errado no estilo Cebraspe, flashcards com revisão espaçada e cronômetro de estudo com painel semanal de horas por matéria. Funciona no celular, tablet e computador, e o progresso fica salvo na conta.">
 <link rel="manifest" href="manifest.json"><meta name="theme-color" content="#7c1d2c"><link rel="icon" href="icon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="icon-180.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600;7..72,700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
@@ -355,10 +355,31 @@ body.tocoff #tocopen{display:inline-flex}
  body.toolsoff #toolstog{position:fixed;right:10px;top:calc(var(--hh,60px) + 6px);z-index:5;box-shadow:0 2px 8px rgba(0,0,0,.15);opacity:.92}
 }
 @media(max-width:700px){.tools .sbox{flex:1 1 calc(100% - 50px);min-width:0}#toolstog{order:-1;width:40px;padding:0}#toolstog .tl{display:none}}
+/* tempo de estudo: botões no cabeçalho, janela #tmwin e painel da semana */
+:root{--kt:light-dark(#257de0,#338ced);--kq:light-dark(#f47230,#e76624);--kr:light-dark(#00b894,#00a888)}
+.tmh{display:inline-flex;flex:0 0 auto}.tmh button{min-height:30px;font-size:13px;padding:0 10px;background:transparent;color:#fff;border:1px solid rgba(255,255,255,.45);white-space:nowrap;font-variant-numeric:tabular-nums}
+.tmh button:first-child{border-radius:16px 0 0 16px}.tmh button:last-child{border-radius:0 16px 16px 0;border-left:0}.tmh.on button:first-child{background:#fff;color:#7c1d2c}
+@media(max-width:700px){.tmh button{min-height:28px;padding:0 8px;font-size:12.5px}.tmh .lg{display:none}}
+#tmwin{z-index:29}#tmwin .sheet{overscroll-behavior:contain}
+.tm h4{margin:26px 0 8px;font:700 18px Literata,Georgia,serif;color:var(--wine)}.tm p{margin:8px 0}
+.tm-c{border:1px solid var(--line);border-radius:12px;padding:14px;margin-top:14px;background:var(--bg)}.tm-c.on{border:2px solid var(--wine)}
+.tm-k{font:700 clamp(40px,11vw,56px)/1.1 Literata,Georgia,serif;font-variant-numeric:tabular-nums;margin:6px 0}
+.tm-s{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0}.tm-s button{min-height:40px;font-size:14px}.tm-s button[aria-pressed=true]{background:var(--wine-bg);color:var(--on-wine);border-color:transparent}
+.tm .go1{width:100%;min-height:54px;font-size:17px;line-height:1.3;padding:8px 14px}
+.tm select,.tm input{min-height:44px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink);font-size:16px;padding:0 10px;width:100%;max-width:100%}
+.tm-f{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 10px}.tm-f .w{grid-column:1/-1}.tm label{margin-top:8px}
+.tm-w{display:flex;align-items:center;gap:8px;margin-top:8px}.tm-w b{flex:1;text-align:center}.tm-w button{min-width:44px;padding:0}
+.tm-n{display:flex;align-items:baseline;gap:4px 12px;flex-wrap:wrap}.tm-n strong{font:700 40px/1.1 Literata,Georgia,serif}
+.tm-l{display:flex;gap:4px 14px;flex-wrap:wrap;font-size:14px}.tm-l i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:5px;vertical-align:-1px}
+.tm-i{padding:10px 0;border-top:1px solid var(--line)}.tm-i .t{display:flex;gap:2px 12px;justify-content:space-between;flex-wrap:wrap}
+.tm-b{display:flex;gap:2px;height:12px;background:var(--line);border-radius:4px;overflow:hidden;margin:6px 0}.tm-b i{flex:0 0 auto;height:100%}
+.kt{background:var(--kt)}.kq{background:var(--kq)}.kr{background:var(--kr)}
+.tm-r{display:flex;width:100%;text-align:left;gap:10px;align-items:center;font-weight:400;border:0;border-top:1px solid var(--line);border-radius:0;background:none;padding:6px 2px}.tm-r>span:first-child{flex:1}.tm-r:hover{background:var(--blue-bg)}
+@media print{.tmh,#tmwin{display:none!important}}
 </style></head><body>
 <header class="top"><div class="bar">
  <div class="brand">LeiSeca360<small id="lawname">Carregando a lei…</small></div>
- <span class="sync" id="sync">conectando…</span><button type="button" id="acct" hidden></button><span class="fsz"><button type="button" id="fsm" aria-label="Diminuir letra" title="Diminuir letra">A−</button><button type="button" id="fsp" aria-label="Aumentar letra" title="Aumentar letra">A+</button></span><button type="button" id="themebtn" aria-label="Alternar modo escuro" title="Modo escuro / claro">🌙</button>
+ <span class="sync" id="sync">conectando…</span><button type="button" id="acct" hidden></button><span class="tmh" id="tmh"><button type="button" id="tmgo"></button><button type="button" id="tmop" aria-haspopup="dialog" aria-label="Tempo de estudo" title="Tempo de estudo">⏱</button></span><span class="fsz"><button type="button" id="fsm" aria-label="Diminuir letra" title="Diminuir letra">A−</button><button type="button" id="fsp" aria-label="Aumentar letra" title="Aumentar letra">A+</button></span><button type="button" id="themebtn" aria-label="Alternar modo escuro" title="Modo escuro / claro">🌙</button>
  <nav class="tabs" aria-label="Seções">
   <a href="#ler" data-v="ler">Ler</a>
   <a href="#questoes" data-v="questoes">Questões</a>
@@ -403,6 +424,7 @@ body.tocoff #tocopen{display:inline-flex}
 </div>
 <div class="scrim" id="scrim"><div class="sheet" id="sheet" role="dialog" aria-modal="true"></div></div>
 <div class="scrim" id="medwin"><div class="sheet wide" role="dialog" aria-modal="true" aria-labelledby="md-t"></div></div>
+<div class="scrim" id="tmwin"><div class="sheet wide" role="dialog" aria-modal="true" aria-labelledby="tm-t"></div></div>
 <div class="scrim lp" id="leiwin"><div class="sheet wide" role="dialog" aria-modal="true" aria-labelledby="lp-t"></div></div>
 <div class="scrim" id="notwin"><div class="sheet" role="dialog" aria-modal="true" aria-label="Anotação e incidência"></div></div>
 <div id="toast" role="status"></div>
@@ -427,7 +449,7 @@ function pullLocal(){
  if(!localOk)for(const k of S.dirty){const l=S.docs.get(k);if((l?.t||0)>(docs.get(k)?.t||0)){docs.set(k,l);dirty.add(k)}} // aparelho sem espaço: o que só está na memória não se perde
  S.docs=docs;S.dirty=dirty;return true}
 addEventListener('storage',e=>{if((e.key==='els:docs'||e.key==='els:dirty')&&pullLocal())refreshAll()});
-document.addEventListener('visibilitychange',()=>{if(!document.hidden&&pullLocal())refreshAll()});
+document.addEventListener('visibilitychange',()=>{if(!document.hidden){if(pullLocal())refreshAll();tmPaint()}});
 const get=k=>S.docs.get(k);
 function put(k,v){ pullLocal(); if(v==null){S.docs.delete(k)} else {v={...v,t:Date.now()};S.docs.set(k,v)} S.dirty.add(k);saveLocal();push(k) }
 async function push(k){
@@ -1038,7 +1060,7 @@ function openTeoria(d,n){
   +'<section><h4>Agora, às questões</h4><p>'+T.questoes+'</p><div class="te-a"><span data-tb>'+tb()+'</span>'+(top.tec?'<a class="ed-tec" href="https://www.tecconcursos.com.br/questoes/cadernos/'+(+top.tec)+'" target="_blank" rel="noopener">Abrir o caderno no TEC</a>':'')+'</div></section>'
   +'<section class="te-gab"><h4>Gabarito comentado</h4><ol>'+T.itens.map(([q,g,c])=>'<li><b>'+(g==='C'?'Certo.':'Errado.')+'</b> '+esc(c)+'</li>').join('')+'</ol></section>'
   +'<p class="small">'+esc(TEO.fontes||'')+'</p></div>');
- const sh=$('#sheet');sh.classList.add('wide');sh.scrollTop=0;teOpen(d,n);
+ const sh=$('#sheet');sh.classList.add('wide');sh.scrollTop=0;teOpen(d,n);tmHint={d,k:'t'};tmHead();
  sh.onclick=e=>{
   if(e.target.closest('summary')&&teSel()){e.preventDefault();return}
   const l=e.target.closest('[data-elaw]');if(l){if(!lawTab(l.dataset.elaw,l.dataset.eu))lawPop(l.dataset.elaw,l.dataset.eu,l);return}
@@ -1190,7 +1212,7 @@ function renderE(){
  let tot=0,tt=0,tq=0,tr=0;for(const d of ED.disciplinas)for(const t of d.topicos){tot++;const v=eDone(d.id,t);if(v.t)tt++;if(v.q)tq++;if(v.r)tr++}
  const pc=x=>tot?Math.round(100*x/tot):0;
  let h='<h2>Edital verticalizado</h2><p class="small">'+esc(ED.titulo)+' · '+esc(ED.fonte)+'</p>';
- h+='<p class="prog">Prova em '+new Date(ED.prova+'T12:00:00').toLocaleDateString('pt-BR')+(dias>0?' · faltam '+dias+' dias':'')+' · Teoria '+pc(tt)+'% · Questões '+pc(tq)+'% · Revisão '+pc(tr)+'%</p><div class="pbar"><i style="width:'+pc(tt)+'%"></i></div>'+mdBtn();
+ h+='<p class="prog">Prova em '+new Date(ED.prova+'T12:00:00').toLocaleDateString('pt-BR')+(dias>0?' · faltam '+dias+' dias':'')+' · Teoria '+pc(tt)+'% · Questões '+pc(tq)+'% · Revisão '+pc(tr)+'%</p><div class="pbar"><i style="width:'+pc(tt)+'%"></i></div>'+tmBtn()+mdBtn();
  h+='<p class="small">Marque <b>T</b> quando estudar a teoria, <b>Q</b> quando fizer as questões e <b>R</b> quando revisar. Os botões vermelhos abrem a lei no ponto certo. O botão <b>TEC</b> abre o caderno de questões do assunto (Cebraspe). Os botões azuis com ▶ abrem a <b>aula do Estratégia</b> sobre o assunto (é preciso estar conectado lá). Os tracejados são de aulas que ainda não saíram. Em cada matéria, ✎ guarda outros links seus. Onde houver <b>🎓 Teoria do mentor</b>, há um resumo para ler antes das questões. Em <b>📍 Onde parei</b>, anote o ponto em que interrompeu o estudo do tópico; a anotação é salva sozinha.</p>';
  h+='<div class="ed-f">'+[['todas','Todas'],['P1','Básicos (P1)'],['P2','Específicos (P2)'],['pend','Só pendentes']].map(([k,l])=>'<button type="button" data-edf="'+k+'" aria-pressed="'+(EDF===k)+'">'+l+'</button>').join('')+'</div>';
  const BK=EDF.startsWith('b:')&&ED.plano?planBloco(EDF.slice(2)):null;
@@ -1218,11 +1240,12 @@ function renderE(){
  $('#epanel').innerHTML=h;$$('#epanel [data-epos]').forEach(posFit);
 }
 $('#epanel').addEventListener('click',async e=>{
+ if(e.target.closest('[data-tmo]')){tmOpen();return}
  const md=e.target.closest('[data-med]');if(md){mdOpen(null,md);return}
  const pn=e.target.closest('[data-pnew]');if(pn){if(!pn.dataset.ok){pn.dataset.ok=1;pn.textContent='Toque de novo para zerar D1 a D6';setTimeout(()=>{if(pn.isConnected){delete pn.dataset.ok;pn.textContent='↻ Nova semana (zera D1 a D6)'}},4000);return}for(const x of ED.plano.dias)put(pk(x.id),null);renderE();return}
  if(e.target.closest('[data-pprint]')){const pl=$('#epanel .ed-pl');pl.open=true;window.print();return}
- const pb=e.target.closest('[data-pblk]');if(pb){PLOPEN=true;EDF='b:'+pb.dataset.pblk;ls.set('els:edf',EDF);renderE();$('#epanel').scrollIntoView({behavior:'instant'});return}
- const f=e.target.closest('[data-edf]');if(f){EDF=f.dataset.edf;ls.set('els:edf',EDF);renderE();return}
+ const pb=e.target.closest('[data-pblk]');if(pb){PLOPEN=true;EDF='b:'+pb.dataset.pblk;ls.set('els:edf',EDF);tmCtx();renderE();$('#epanel').scrollIntoView({behavior:'instant'});return}
+ const f=e.target.closest('[data-edf]');if(f){EDF=f.dataset.edf;ls.set('els:edf',EDF);tmCtx();renderE();return}
  const c=e.target.closest('[data-eck]');if(c){const [d,n,k]=c.dataset.eck.split('|');const v=tqr(d,n);v[k]=!v[k];tqrPut(d,n,v);renderE();return}
  const ed=e.target.closest('[data-eedit]');if(ed){const fm=$('#epanel [data-eform="'+ed.dataset.eedit+'"]');fm.hidden=!fm.hidden;return}
  const sv=e.target.closest('[data-esave]');if(sv){const d=sv.dataset.esave,fm=$('#epanel [data-eform="'+d+'"]');const a=fm.querySelector('[data-ef=aula]').value.trim(),t=fm.querySelector('[data-ef=tec]').value.trim();put(elk(d),a||t?{aula:a,tec:t}:null);toast('Links salvos.');renderE();return}
@@ -1237,6 +1260,138 @@ $('#epanel').addEventListener('toggle',e=>{if(e.target.open)e.target.querySelect
 addEventListener('pagehide',()=>{if(posOn())posSave(document.activeElement)});
 document.addEventListener('visibilitychange',()=>{if(document.hidden&&posOn())posSave(document.activeElement)});
 
+/* ---------- tempo de estudo ----------
+   doc tm:run = {d, k, s, acc, on}: cronômetro ligado (s = início; acc = ms já contados; on = desde quando corre, 0 em pausa). Fica na conta: começa no celular e termina no computador.
+   doc h:<início> = {d, k, s, m}: sessão salva (k = t teoria, q questões, r revisão; m = minutos). Um doc por sessão, para dois aparelhos não se apagarem.
+   doc tm:cfg = {h}: horas da meta semanal, se diferente das do plano.
+   d = id da disciplina do edital, DIS (discursiva) ou 'x:<nome>' (matéria digitada). Horas de estudo são dado pessoal: ficam só na conta, nunca neste repositório. */
+let TD=null,tmHint=null,tmW=false,tmForm=null,tmWk=0,tmKind=null,tmFrom=null;
+const TK={t:'Teoria',q:'Questões',r:'Revisão'},HR=36e5,LONGO=3*HR;
+const tmRun=()=>get('tm:run'),tmMs=r=>Math.max(0,(r.acc||0)+(r.on?Date.now()-r.on:0));
+const tmNome=d=>d?.startsWith('x:')?d.slice(2):d==='DIS'?'Discursiva':TD?.disciplinas.find(x=>x.id===d)?.nome||d||'';
+/* nome curto, para botões e avisos */
+const TMC={ETICA:'Ética',REG:'Regulação',ADM:'Direito Administrativo',PD:'Proteção de Dados',GR:'Gestão de Riscos',MP:'Metodologia de Pesquisa',PP:'Políticas Públicas',CA:'Constitucional e Administrativo'},tmCurto=d=>TMC[d]||tmNome(d);
+const tmTag=d=>d.startsWith('x:')?d.slice(2,12):d;
+const tmHM=m=>{m=Math.round(m);const h=Math.floor(m/60);return h?h+'h'+(m%60?String(m%60).padStart(2,'0'):''):m+' min'};
+const tmRel=ms=>{const s=Math.floor(ms/1000),p=n=>String(n).padStart(2,'0');return (s>=3600?Math.floor(s/3600)+':':'')+p(Math.floor(s/60)%60)+':'+p(s%60)};
+const tmList=()=>[...S.docs].filter(([k])=>k.startsWith('h:')).map(([k,v])=>({id:k,...v})).sort((a,b)=>b.s-a.s);
+async function tmLoad(){try{TD=ED||await fetch('edital.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw 0;return r.json()});tmPaint()}catch(e){}}
+/* matéria da lei aberta: a de último estudo entre as que citam a lei; sem histórico, a que mais a cita */
+function tmOfLaw(id){
+ const c=(TD?.disciplinas||[]).map(d=>[d.id,d.topicos.reduce((n,t)=>n+(t.leis||[]).filter(l=>l.id===id).length,0)]).filter(x=>x[1]).sort((a,b)=>b[1]-a[1]).map(x=>x[0]);
+ return tmList().find(s=>c.includes(s.d))?.d||c[0]||null}
+/* o que o botão inicia: o contexto aberto pelo usuário nesta visita (lei, bloco, teoria, caderno do TEC); senão, a última matéria */
+function tmSug(){const h=tmHint&&(tmHint.d?tmHint:{d:tmOfLaw(tmHint.law),k:tmHint.k}),l=tmList()[0];return h?.d?h:l?{d:l.d,k:l.k}:LAW&&tmOfLaw(LAW.id)?{d:tmOfLaw(LAW.id),k:'t'}:null}
+function tmCtx(){ // chamado ao trocar de aba ou de lei
+ if(cur==='edital'){const b=EDF.startsWith('b:')&&(ED||TD)?.plano?.blocos.find(x=>x.id===EDF.slice(2));tmHint=b?{d:b.itens[0]?.[0]||'DIS',k:b.soq?'q':'t'}:null}
+ else if(LAW)tmHint={law:LAW.id,k:{ler:'t',questoes:'q'}[cur]||'r'};
+ tmHead()}
+function tmStart(d,k){
+ const r=tmRun();if(r&&!tmStop())return;
+ const n=Date.now();put('tm:run',{d,k,s:n,acc:0,on:n});tmKind=null;toast('Contando: '+tmCurto(d)+' · '+TK[k]);tmPaint()}
+function tmPause(){const r=tmRun();if(!r)return;put('tm:run',r.on?{...r,acc:tmMs(r),on:0}:{...r,on:Date.now()});tmPaint()}
+/* devolve false se precisa que o usuário confirme o tempo (cronômetro esquecido ligado) */
+function tmStop(){
+ const r=tmRun();if(!r)return true;const ms=tmMs(r),m=ms<6e4?0:Math.round(ms/6e4);
+ if(r.on&&Date.now()-r.on>=LONGO){tmForm={run:1,d:r.d,k:r.k,s:r.s,m,av:'O cronômetro ficou '+tmHM(m)+' ligado sem pausa. Confira quanto você estudou.'};if(tmW)tmDraw();else tmOpen(1);return false}
+ put('tm:run',null);
+ if(m)put('h:'+r.s,{d:r.d,k:r.k,s:r.s,m});
+ toast(m?tmHM(m)+' de '+tmCurto(r.d)+' salvos':'Menos de 1 minuto: não salvei');return true}
+/* semana de segunda a domingo; w = 0 é a atual */
+function tmWeek(w){const a=new Date(today0());a.setDate(a.getDate()-(a.getDay()+6)%7+7*w);const z=new Date(a);z.setDate(z.getDate()+7);return [a.getTime(),z.getTime()]}
+/* metas: horas de cada bloco do plano; matérias que dividem um bloco (Constitucional e Ética) ficam na mesma linha */
+function tmGoals(){
+ const P=TD?.plano,G=[];if(!P)return {G,tot:0};const hs={};let tot=0;
+ for(const x of P.dias)for(const [b,h] of x.blocos){hs[b]=(hs[b]||0)+h;tot+=h}
+ for(const b of P.blocos){const ds=b.itens.length?[...new Set(b.itens.map(i=>i[0]))]:[b.id],j=G.filter(g=>g.ds.some(d=>ds.includes(d)));
+  const g={ds:[...new Set([...j.flatMap(x=>x.ds),...ds])],h:j.reduce((a,x)=>a+x.h,0)+(hs[b.id]||0)};for(const x of j)G.splice(G.indexOf(x),1);G.push(g)}
+ const alvo=get('tm:cfg')?.h||tot;for(const g of G)g.h*=alvo/tot;return {G,tot:alvo}}
+/* acerto da matéria na última medição do TEC até o fim da semana mostrada */
+function tmTec(ds,z){
+ for(const k of mdList().reverse()){if(new Date(k+'T12:00:00').getTime()>=z)continue;const m=get('med:'+k);let n=0,a=0;
+  for(const i of [...m.pior||[],...m.manter||[],...m.sem||[]])if(ds.includes(String(i.tp).split('|')[0])){n+=i.n;a+=i.a}
+  if(n)return 'TEC em '+mdDM(k)+': '+Math.round(100*a/n)+'% de '+n+' questões'}
+ return ''}
+const tmPlano=()=>(TD?.plano?.dias||[]).reduce((a,x)=>a+x.blocos.reduce((n,b)=>n+b[1],0),0);
+function tmHead(){
+ const r=tmRun(),b=$('#tmgo'),s=r||tmSug();$('#tmh').classList.toggle('on',!!r);
+ let h,l;
+ if(r){h=(r.on?'⏸ ':'▶ ')+'<span class="lg">'+esc(tmTag(r.d))+' </span>'+tmRel(tmMs(r));l=(r.on?'Pausar ':'Retomar ')+tmNome(r.d)}
+ else if(s){h='▶ <span class="lg">Continuar </span>'+esc(tmTag(s.d));l='Iniciar cronômetro: '+tmNome(s.d)+', '+TK[s.k]}
+ else{h='▶ Estudar';l='Escolher a matéria e iniciar o cronômetro'}
+ if(b._h!==h)b.innerHTML=b._h=h;if(b.title!==l){b.title=l;b.setAttribute('aria-label',l)}}
+const tmOpts=sel=>{const x=[...new Set(tmList().map(s=>s.d).concat(sel||[]).filter(d=>d.startsWith('x:')))],o=(v,t)=>'<option value="'+esc(v)+'"'+(v===sel?' selected':'')+'>'+esc(t)+'</option>';
+ return (sel?'':'<option value="">Escolha a matéria…</option>')+(TD?.disciplinas||[]).map(d=>o(d.id,d.nome)).join('')+o('DIS','Discursiva')+x.map(d=>o(d,d.slice(2))).join('')+o('+','Outra (digitar)…')};
+const tmKs=k=>'<div class="tm-s" role="group" aria-label="Tipo de estudo">'+Object.entries(TK).map(([v,l])=>'<button type="button" data-tk="'+v+'" aria-pressed="'+(v===k)+'">'+l+'</button>').join('')+'</div>';
+const tmYMD=t=>{const d=new Date(t);return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')};
+function tmFormHTML(){const f=tmForm;
+ return '<div class="tm-c on"><b>'+(f.id?'Corrigir sessão':f.run?'Conferir o tempo':'Lançar horas')+'</b>'+(f.av?'<p>'+esc(f.av)+'</p>':'')+'<div class="tm-f"><div class="w"><label for="tm-d">Matéria</label><select id="tm-d">'+tmOpts(f.d)+'</select><input id="tm-x" maxlength="40" placeholder="Nome da matéria" aria-label="Nome da matéria" hidden></div>'
+ +'<div class="w">'+tmKs(f.k)+'</div><div><label for="tm-h">Horas</label><input id="tm-h" type="number" inputmode="numeric" min="0" max="16" value="'+Math.floor(f.m/60)+'"></div><div><label for="tm-m">Minutos</label><input id="tm-m" type="number" inputmode="numeric" min="0" max="59" value="'+f.m%60+'"></div>'
+ +'<div class="w"><label for="tm-y">Dia</label><input id="tm-y" type="date" max="'+tmYMD(Date.now())+'" value="'+tmYMD(f.s)+'"></div></div><div class="row"><button type="button" class="pri" data-ta="fsave">Salvar</button><button type="button" data-ta="fx">Cancelar</button>'+(f.id?'<button type="button" data-ta="fdel">Apagar</button>':'')+'</div></div>'}
+function tmTop(){
+ if(tmForm)return tmFormHTML();
+ const r=tmRun();
+ if(r)return '<div class="tm-c on"><b>'+esc(tmNome(r.d))+'</b><div class="tm-k" id="tm-clk">'+tmRel(tmMs(r))+'</div>'+(r.on?'':'<div class="small">Em pausa</div>')+tmKs(r.k)+'<div class="row"><button type="button" class="pri" data-ta="stop">Encerrar e salvar</button><button type="button" data-ta="pause">'+(r.on?'Pausar':'Retomar')+'</button><button type="button" data-ta="adj">Ajustar tempo</button><button type="button" data-ta="drop">Descartar</button></div></div>';
+ const s=tmSug(),k=tmKind||s?.k||'t',ct={};for(const x of tmList().filter(x=>x.s>Date.now()-30*DAY))ct[x.d]=(ct[x.d]||0)+1;
+ const top=Object.keys(ct).filter(d=>d!==s?.d).sort((a,b)=>ct[b]-ct[a]).slice(0,5);
+ return '<div class="tm-c">'+(s?'<button type="button" class="pri go1" data-td="'+esc(s.d)+'">▶ '+(tmList()[0]?.d===s.d?'Continuar':'Iniciar')+': '+esc(tmCurto(s.d))+'</button>':'')+tmKs(k)
+ +(top.length?'<div class="tm-s" role="group" aria-label="Matérias mais usadas">'+top.map(d=>'<button type="button" data-td="'+esc(d)+'">▶ '+esc(tmCurto(d))+'</button>').join('')+'</div>':'')
+ +'<label for="tm-d">'+(s?'Outra matéria':'Matéria')+'</label><select id="tm-d">'+tmOpts('')+'</select><div id="tm-xr" hidden><input id="tm-x" maxlength="40" placeholder="Nome da matéria" aria-label="Nome da matéria" style="margin:8px 0"><button type="button" class="pri" data-ta="xgo">▶ Iniciar</button></div></div>'}
+function tmWeekHTML(){
+ const [a,z]=tmWeek(tmWk),L=tmList().filter(s=>s.s>=a&&s.s<z),sum=l=>l.reduce((n,s)=>n+s.m,0),{G,tot}=tmGoals(),dm=t=>new Date(t).toLocaleDateString('pt-BR',{day:'2-digit',month:'2-digit'});
+ const usa=new Set(G.flatMap(g=>g.ds)),rows=G.map(g=>({...g})).sort((x,y)=>y.h-x.h);for(const d of new Set(L.map(s=>s.d)))if(!usa.has(d))rows.push({ds:[d],h:0});
+ const all=sum(L),hoje=tmWk?'':' · hoje: '+tmHM(sum(L.filter(s=>s.s>=today0()))),pt=Object.keys(TK).map(k=>[k,sum(L.filter(s=>s.k===k))]);
+ const bar=(l,h)=>{const m=sum(l),base=Math.max(m,h*60)||1;return '<div class="tm-b" aria-hidden="true">'+Object.keys(TK).map(k=>{const n=sum(l.filter(s=>s.k===k));return n?'<i class="k'+k+'" title="'+TK[k]+': '+tmHM(n)+'" style="width:'+100*n/base+'%"></i>':''}).join('')+'</div>'};
+ return '<h4>Painel da semana</h4><div class="tm-w"><button type="button" data-ta="wp" aria-label="Semana anterior">‹</button><b>'+dm(a)+' a '+dm(z-DAY/2)+(tmWk?'':' (atual)')+'</b><button type="button" data-ta="wn" aria-label="Próxima semana"'+(tmWk?'':' disabled')+'>›</button></div>'
+ +'<div class="tm-n"><strong>'+tmHM(all)+'</strong><span>'+(tot?'de '+tmHM(tot*60)+' da meta ('+Math.round(100*all/tot/60)+'%)':'')+hoje+'</span></div>'
+ +'<div class="tm-l">'+pt.map(([k,n])=>'<span><i class="k'+k+'"></i>'+TK[k]+': '+tmHM(n)+'</span>').join('')+'</div>'
+ +rows.map(g=>{const l=L.filter(s=>g.ds.includes(s.d)),m=sum(l),f=g.h*60-m,tc=tmTec(g.ds,z);return '<div class="tm-i"><div class="t"><b>'+esc(g.ds.map(tmNome).join(' + '))+'</b><span>'+tmHM(m)+(g.h?' de '+tmHM(g.h*60):' · fora do plano')+'</span></div>'+bar(l,g.h)+'<div class="small">'+[g.h?(f>=1?'Faltam '+tmHM(f):'Meta cumprida ✓'):'',tc].filter(Boolean).join(' · ')+'</div></div>'}).join('')
+ +'<div class="tm-i"><label for="tm-meta">Meta da semana, em horas (o plano prevê '+tmPlano()+' h; a divisão entre as matérias acompanha)</label><div class="row" style="margin:6px 0"><input id="tm-meta" type="number" inputmode="decimal" min="1" max="80" step="0.5" value="'+(+tot.toFixed(1))+'" style="width:110px"><button type="button" data-ta="meta">Salvar meta</button></div></div>'
+ +'<h4>Sessões da semana</h4><button type="button" data-ta="add">＋ Lançar horas</button><div style="margin-top:10px">'+(L.length?L.map(s=>'<button type="button" class="tm-r" data-ts="'+esc(s.id)+'"><span><b>'+esc(tmNome(s.d))+'</b><br><span class="small">'+new Date(s.s).toLocaleDateString('pt-BR',{weekday:'short',day:'2-digit',month:'2-digit'})+' · '+TK[s.k]+'</span></span><span>'+tmHM(s.m)+'</span><span class="small">Corrigir</span></button>').join(''):'<p class="small">Nenhuma sessão nesta semana.</p>')+'</div>'}
+function tmDraw(){
+ if(!tmW)return;const box=$('#tmwin .sheet'),y=box.scrollTop,fo=box.contains(document.activeElement)&&document.activeElement,q=fo&&(fo.id?'#'+fo.id:['ta','tk','td','ts'].filter(k=>fo.dataset[k]).map(k=>'[data-'+k+'="'+CSS.escape(fo.dataset[k])+'"]')[0]);
+ box.innerHTML='<div class="te-h"><div><h3 id="tm-t">Tempo de estudo</h3></div><button type="button" data-ta="x" aria-label="Fechar">✕</button></div><div class="tm">'+tmTop()+tmWeekHTML()+'</div>';
+ box.scrollTop=y;if(fo)(q&&box.querySelector(q)||box.querySelector('[data-ta="x"]')).focus({preventScroll:true})}
+/* redesenha com o que chegou da conta, menos enquanto se preenche um campo */
+function tmPaint(){tmHead();if(tmW&&!tmForm&&!$('#tmwin').querySelector('input:focus,select:focus'))tmDraw();const b=$('#epanel [data-tmo]');if(b&&!posOn())b.outerHTML=tmBtn()}
+function tmOpen(keep){if(!keep)tmForm=null;tmW=true;tmWk=0;tmFrom=document.activeElement;$('#tmwin').classList.add('on');tmDraw();$('#tmwin .sheet').scrollTop=0;$('#tmwin [data-ta=x]').focus({preventScroll:true})}
+function tmClose(){tmW=false;tmForm=null;tmKind=null;$('#tmwin').classList.remove('on');(tmFrom?.isConnected?tmFrom:$('#tmop')).focus({preventScroll:true})}
+function tmBtn(){const [a]=tmWeek(0),L=tmList().filter(s=>s.s>=a),m=l=>l.reduce((n,s)=>n+s.m,0),t=tmGoals().tot;return '<button type="button" class="md-b" data-tmo aria-haspopup="dialog"><span aria-hidden="true">⏱</span><span><b>Tempo de estudo</b><span class="small">Hoje: '+tmHM(m(L.filter(s=>s.s>=today0())))+' · semana: '+tmHM(m(L))+(t?' de '+tmHM(t*60):'')+'</span></span><span class="go">Abrir</span></button>'}
+const tmNomeX=()=>{const v=$('#tm-x').value.trim().replace(/\s+/g,' ');if(!v)return '';const n=norm(v),d=(TD?.disciplinas||[]).find(x=>norm(x.nome)===n||norm(x.id)===n)?.id||tmList().find(s=>s.d.startsWith('x:')&&norm(s.d.slice(2))===n)?.d;return d||'x:'+v};
+function tmFormSave(){
+ const f=tmForm,d=$('#tm-d').value==='+'?tmNomeX():$('#tm-d').value,m=Math.round((+$('#tm-h').value||0)*60+(+$('#tm-m').value||0)),y=$('#tm-y').value;
+ if(!d){toast('Escolha a matéria');return}if(m<1||m>960){toast('Informe um tempo entre 1 minuto e 16 horas');return}if(!/^\d{4}-\d\d-\d\d$/.test(y)||y>tmYMD(Date.now())){toast('Confira o dia');return}
+ const s=y===tmYMD(f.s)?f.s:new Date(y+'T12:00:00').getTime();
+ if(f.run)put('tm:run',null);
+ put(f.id||(f.run?'h:'+f.s:'h:'+Date.now()+'m'),{d,k:f.k,s,m});tmForm=null;toast(tmHM(m)+' de '+tmCurto(d)+' salvos');tmDraw();tmPaint()}
+const tm2=(b,t)=>{if(b.dataset.ok)return true;const o=b.textContent;b.dataset.ok=1;b.textContent=t;setTimeout(()=>{if(b.isConnected){delete b.dataset.ok;b.textContent=o}},4000);return false};
+$('#tmgo').onclick=()=>{if(tmRun()){tmPause();return}const s=tmSug();s?tmStart(s.d,s.k):tmOpen()};
+$('#tmop').onclick=()=>tmOpen();
+$('#tmwin').addEventListener('click',e=>{
+ if(e.target.id==='tmwin'){if(!tmForm)tmClose();return}
+ const b=e.target.closest('button');if(!b)return;const {ta,tk,td,ts}=b.dataset;
+ if(tk){if(tmForm){tmForm.k=tk;for(const x of b.parentElement.children)x.setAttribute('aria-pressed',x===b);return}const r=tmRun();if(r)put('tm:run',{...r,k:tk});else tmKind=tk;tmDraw();return}
+ if(td){tmStart(td,tmKind||tmSug()?.k||'t');return}
+ if(ts){const s=get(ts);if(s){tmForm={id:ts,d:s.d,k:s.k,s:s.s,m:s.m};tmDraw();$('#tmwin .sheet').scrollTop=0;$('#tm-h').focus({preventScroll:true})}return}
+ if(ta==='x')tmClose();
+ else if(ta==='stop'){if(tmStop())tmDraw();tmPaint()}
+ else if(ta==='pause')tmPause();
+ else if(ta==='adj'){const r=tmRun();if(r){tmForm={run:1,d:r.d,k:r.k,s:r.s,m:Math.round(tmMs(r)/6e4),av:'Corrija o tempo e salve: a sessão é encerrada com o valor abaixo. Em Cancelar, o cronômetro continua.'};tmDraw()}}
+ else if(ta==='drop'){if(tm2(b,'Toque de novo para descartar')){put('tm:run',null);tmDraw();tmPaint()}}
+ else if(ta==='xgo'){const d=tmNomeX();d?tmStart(d,tmKind||tmSug()?.k||'t'):toast('Digite o nome da matéria');if(d)tmDraw()}
+ else if(ta==='add'){const s=tmSug();tmForm={d:s?.d||'',k:s?.k||'t',s:tmWk?tmWeek(tmWk)[0]+DAY/2:Date.now(),m:60};tmDraw();$('#tmwin .sheet').scrollTop=0;$('#tm-d').focus({preventScroll:true})}
+ else if(ta==='fsave')tmFormSave();
+ else if(ta==='fx'){tmForm=null;tmDraw();tmPaint()}
+ else if(ta==='fdel'){if(tm2(b,'Toque de novo para apagar')){put(tmForm.id,null);tmForm=null;toast('Sessão apagada');tmDraw();tmPaint()}}
+ else if(ta==='meta'){const v=+$('#tm-meta').value;if(!(v>=1&&v<=80)){toast('Informe de 1 a 80 horas');return}put('tm:cfg',{h:v});toast('Meta salva');tmDraw();tmPaint()}
+ else if(ta==='wp'||ta==='wn'){tmWk+=ta==='wp'?-1:tmWk<0?1:0;tmDraw()}
+});
+$('#tmwin').addEventListener('change',e=>{if(e.target.id!=='tm-d')return;const v=e.target.value,o=v==='+';if(tmForm){$('#tm-x').hidden=!o;if(o)$('#tm-x').focus();return}$('#tm-xr').hidden=!o;if(o)$('#tm-x').focus();else if(v){tmStart(v,tmKind||tmSug()?.k||'t');tmDraw()}});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&tmW){e.stopImmediatePropagation();if(tmForm){tmForm=null;tmDraw()}else tmClose()}},true);
+/* caderno do TEC aberto pelo app: ao voltar, o botão já sugere questões daquela matéria */
+document.addEventListener('click',e=>{const a=e.target.closest('a.ed-tec');if(!a)return;const d=TM.d||a.closest('.ed-t')?.querySelector('[data-eck]')?.dataset.eck.split('|')[0];if(d){tmHint={d,k:'q'};tmHead()}},true);
+setInterval(()=>{if(document.hidden)return;const r=tmRun();if(!r?.on)return;tmHead();const c=$('#tm-clk');if(c)c.textContent=tmRel(tmMs(r))},1000);
+
 /* ---------- troca de lei ---------- */
 async function switchLaw(id,noRestore){
  if(LAW&&id===LAW.id)return;
@@ -1244,7 +1399,7 @@ async function switchLaw(id,noRestore){
  document.body.classList.remove('hotmode');$('#b-hot').setAttribute('aria-pressed',false);
  await loadLaw(); Qs.filter={f:'todas'};Qs.i=0;Qs.ans=null;F.cur=null;F.queue=[];
  renderLaw();renderToc();observe();renderF();
- if(cur!=='ler')show(cur);
+ tmCtx();if(cur!=='ler')show(cur);
  if(!noRestore){if(ls.get('els:pos:'+LAW.id,null))restorePos();else scrollTo({top:0,behavior:'instant'})}
 }
 let LP=0;
@@ -1259,7 +1414,7 @@ $('#lawlist').addEventListener('click',e=>{const b=e.target.closest('[data-law]'
 document.addEventListener('pointerdown',e=>{if(!$('#lawpop').hidden&&!e.target.closest('.lawpick'))closeLaws()});
 
 /* ---------- navegação e eventos gerais ---------- */
-let edY=0;
+let edY=0,tmBoot=false; // tmBoot: só depois da abertura; antes disso o botão oferece a última matéria
 function show(v){
  if(!['ler','questoes','flashcards','marcacoes','edital'].includes(v))v='ler';
  if(cur==='ler'&&v!=='ler')savePos();
@@ -1267,6 +1422,7 @@ function show(v){
  if(cur==='edital')edY=scrollY; // volta ao Edital no ponto em que estava
  const back=v==='ler'&&cur!=='ler'&&!skipRestore; skipRestore=false; cur=v;
  $$('.view').forEach(s=>s.classList.toggle('on',s.id==='v-'+v));
+ if(tmBoot)tmCtx();
  $$('.tabs a').forEach(a=>a.dataset.v===v?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
  if(location.hash!=='#'+v)history.replaceState(null,'','#'+v);
  if(LAW){if(v==='questoes'){Qs.ans=null;renderQ()} if(v==='flashcards')renderF(); if(v==='marcacoes')renderM()} // antes de a lei carregar não há o que mostrar; show() roda de novo depois
@@ -1307,7 +1463,7 @@ $('#tocx').onclick=()=>$('#toc').classList.remove('open');
 let lastSeen=null;const io=new IntersectionObserver(es=>{for(const x of es)if(x.isIntersecting&&x.target.classList.contains('art'))lastSeen=x.target.id.slice(2)},{rootMargin:'-120px 0px -70% 0px'});
 setInterval(()=>{if(!LAW||!lastSeen)return;const r=get(key('r','read'))||{};if(r.last!==lastSeen&&$('#v-ler').classList.contains('on')){put(key('r','read'),{...r,law:LAW.id,last:lastSeen});renderToc()}},20000);
 let toastT;function toast(t){const el=$('#toast');el.textContent=t;el.classList.add('on');clearTimeout(toastT);toastT=setTimeout(()=>el.classList.remove('on'),1800)}
-let rT;function refreshAll(){clearTimeout(rT);rT=setTimeout(()=>{if(!LAW)return;if(TM.d)tePaint();if(PL)lpPaint();if(MD)mdPaint();const y=scrollY,p=cur==='ler'?topUnit():null;renderLaw();renderToc();if(p){const el=document.getElementById('u-'+p.id),top=$('.tools').getBoundingClientRect().bottom+4;if(el)scrollTo({top:el.getBoundingClientRect().top+scrollY-top-p.off,behavior:'instant'})}else scrollTo({top:y,behavior:'instant'});observe();const v=location.hash.slice(1);if(v==='flashcards'&&!F.cur)renderF();else{const due=dueCards().length,dc=$('#duect');dc.hidden=!due;dc.textContent=due}if(v==='marcacoes')renderM();if(v==='edital')edSync();if(v==='questoes'&&Qs.ans==null)renderQ();if(document.body.classList.contains('hotmode'))renderHot()},120)}
+let rT;function refreshAll(){clearTimeout(rT);rT=setTimeout(()=>{tmPaint();if(!LAW)return;if(TM.d)tePaint();if(PL)lpPaint();if(MD)mdPaint();const y=scrollY,p=cur==='ler'?topUnit():null;renderLaw();renderToc();if(p){const el=document.getElementById('u-'+p.id),top=$('.tools').getBoundingClientRect().bottom+4;if(el)scrollTo({top:el.getBoundingClientRect().top+scrollY-top-p.off,behavior:'instant'})}else scrollTo({top:y,behavior:'instant'});observe();const v=location.hash.slice(1);if(v==='flashcards'&&!F.cur)renderF();else{const due=dueCards().length,dc=$('#duect');dc.hidden=!due;dc.textContent=due}if(v==='marcacoes')renderM();if(v==='edital')edSync();if(v==='questoes'&&Qs.ans==null)renderQ();if(document.body.classList.contains('hotmode'))renderHot()},120)}
 function observe(){io.disconnect();$$('.u.art').forEach(el=>io.observe(el))}
 function isDark(){const t=document.documentElement.dataset.theme;return t?t==='dark':matchMedia('(prefers-color-scheme: dark)').matches}
 function applyTheme(t){if(t)document.documentElement.dataset.theme=t;else delete document.documentElement.dataset.theme;const d=isDark();$('#themebtn').textContent=d?'☀️':'🌙';$('#themebtn').setAttribute('aria-label',d?'Mudar para modo claro':'Mudar para modo escuro');document.querySelector('meta[name=theme-color]')?.setAttribute('content',d?'#3a1219':'#7c1d2c')}
@@ -1316,9 +1472,10 @@ $('#themebtn').onclick=()=>{const p=cur==='ler'&&!document.body.classList.contai
 applyPrefs();
 /* link direto: ?lei=<id>&u=<dispositivo> abre a lei no ponto pedido (usado nos links de lei da aba Edital e da teoria) */
 {const q=new URLSearchParams(location.search),lei=q.get('lei');if(lei){ls.set('els:law',lei);const u=q.get('u');if(u){ls.set('els:pos:'+lei,{id:u,off:12});HIT=u;setTimeout(()=>{document.getElementById('u-'+HIT)?.classList.remove('hit');HIT=null},12000)}history.replaceState(null,'',location.pathname+(location.hash||'#ler'))}}
+tmHead();
 const mdNew=mdImport();
 show(location.hash.slice(1)||'ler');if(mdNew&&MD)mdOpen(MD);
-loadLaw().then(()=>{renderLaw();renderToc();observe();show(location.hash.slice(1)||'ler');if(cur==='ler')requestAnimationFrame(restorePos);renderF();initStore()}).catch(e=>{$('#law').innerHTML='<p>Não foi possível carregar a lei. Recarregue a página.</p>'});
+loadLaw().then(()=>{renderLaw();renderToc();observe();show(location.hash.slice(1)||'ler');if(cur==='ler')requestAnimationFrame(restorePos);renderF();initStore();tmBoot=true;tmLoad()}).catch(e=>{$('#law').innerHTML='<p>Não foi possível carregar a lei. Recarregue a página.</p>'});
 }
 </script>
 </body></html>
