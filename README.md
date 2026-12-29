@@ -29,7 +29,7 @@ Os dispositivos são identificados pela numeração (art. 5º, inciso II = `a5-I
 
 ## Medição semanal do TEC
 
-O botão 📊 da aba Edital abre a última medição e as recomendações da semana. O desempenho é dado pessoal e fica só na conta do usuário (docs `med:<data>` e `medx:<data>`), nunca neste repositório. Para incluir uma medição, monte o JSON fora do repositório, rode `python3 build/medicao_link.py <arquivo>` e abra o link gerado no site, já conectado.
+O botão 📊 da aba Edital abre a última medição e as recomendações da semana. O desempenho é dado pessoal e fica só na conta do usuário (docs `med:<data>`, `medx:<data>` e `medn:<data>:<meta>`), nunca neste repositório. Para incluir uma medição, monte o JSON fora do repositório, rode `python3 build/medicao_link.py <arquivo>` e abra o link gerado no site, já conectado.
 
 ## Tempo de estudo
 
