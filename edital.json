@@ -8,6 +8,18 @@
 "nome": "Língua Portuguesa",
 "prova": "P1",
 "tec": "Língua Portuguesa; banca Cebraspe; nível superior",
+"provas": [
+ {"id": "tcdf-2026", "nome": "TC-DF 2026", "cargo": "Analista Administrativo de Controle Externo", "data": "22/11/2026", "c": 738, "ano": 2026, "n": 12},
+ {"id": "tcu-2026", "nome": "TCU 2026", "cargo": "Auditor Federal de Controle Externo", "data": "22/02/2026", "c": 39, "ano": 2026, "n": 20},
+ {"id": "stm-2025", "nome": "STM 2025", "cargo": "Analista Judiciário", "data": "08/06/2025", "c": 2822, "ano": 2025, "n": 15},
+ {"id": "anm-2025", "nome": "ANM 2025", "cargo": "Analista Administrativo", "data": "16/02/2025", "c": 23044, "ano": 2025, "n": 12},
+ {"id": "pcdf-2025", "nome": "PC-DF 2025", "cargo": "Gestor de Apoio às Atividades Policiais Civis", "data": "12/01/2025", "c": 39208, "ano": 2025, "n": 20},
+ {"id": "stj-2024", "nome": "STJ 2024", "cargo": "Analista Judiciário", "data": "01/12/2024", "c": 288, "ano": 2024, "n": 14},
+ {"id": "cnj-2024", "nome": "CNJ 2024", "cargo": "Analista Judiciário", "data": "30/06/2024", "c": 283, "ano": 2024, "n": 14},
+ {"id": "anatel-2024", "nome": "ANATEL 2024", "cargo": "Especialista em Regulação", "data": "26/05/2024", "c": 251, "ano": 2024, "n": 15},
+ {"id": "antt-2024", "nome": "ANTT 2024", "cargo": "Especialista em Regulação", "data": "14/04/2024", "c": 778, "ano": 2024, "n": 15},
+ {"id": "sefazdf-2020", "nome": "SEFAZ-DF 2020", "cargo": "Auditor Fiscal da Receita do DF", "data": "02/02/2020", "c": 9129, "ano": 2020, "n": 10}
+],
 "topicos": [
 {
 "n": "1",
