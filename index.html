@@ -160,7 +160,12 @@ body.norem .box.rem,body.fast .box.rem,body.fast .box.jur{display:none}
 .ed-tag{font-size:12px;font-weight:700;border-radius:6px;padding:2px 7px;background:var(--blue-bg);color:var(--blue)}
 .ed-links{display:flex;gap:6px;flex-wrap:wrap;padding:0 14px 10px;align-items:center}.ed-links a,.ed-links button{min-height:36px;font-size:14px;display:inline-flex;align-items:center;padding:0 12px;border:1px solid var(--line);border-radius:8px;text-decoration:none;color:var(--ink);background:var(--bg);font-weight:600}
 .ed-disc{padding-top:14px}@media(max-width:600px){.ed-t .ed-law{grid-column:1/-1}.ed-ck{grid-row:auto}}.ed-links .tip{font-size:13px;color:var(--mute);flex-basis:100%}
-.ed-edit[hidden]{display:none}
+.ed-edit[hidden],.ed-pvs[hidden]{display:none}
+.ed-links [data-pvb]{gap:5px}.ed-links [data-pvb][aria-expanded=true]{background:var(--wine-bg);color:var(--on-wine);border-color:transparent}
+.ed-pvs{border-top:1px solid var(--line);background:var(--bg);padding:10px 14px 12px}.ed-pvs>p{margin:0 0 6px}
+.ed-pv{display:grid;grid-template-columns:1fr auto;gap:6px 12px;align-items:center;padding:12px 0;border-top:1px solid var(--line)}.ed-pv b,.ed-pv b+.small{display:block}.ed-pv.done b::after{content:' ✓';color:var(--ok)}
+.ed-pv a{min-height:40px;display:inline-flex;align-items:center;padding:0 14px;border-radius:8px;border:1px solid var(--blue);background:var(--blue-bg);color:var(--blue);font-size:14px;font-weight:700;text-decoration:none}
+.ed-pv .f{grid-column:1/-1;display:flex;gap:8px;flex-wrap:wrap}.ed-pv label{font-size:13px;color:var(--mute)}.ed-pv input{display:block;width:84px;min-height:40px;margin-top:2px;border:1px solid var(--line);border-radius:8px;padding:0 10px;background:var(--card);color:var(--ink);font-size:15px}.ed-pv .o{flex:1 1 200px}.ed-pv .o input{width:100%;box-sizing:border-box}.ed-pv>.small{grid-column:1/-1}
 .ed-edit{display:grid;gap:6px;padding:0 14px 12px}.ed-edit input{min-height:40px;border:1px solid var(--line);border-radius:8px;padding:0 10px;background:var(--bg);font-size:15px;color:var(--ink)}
 .ed-t{display:grid;grid-template-columns:auto 1fr;gap:4px 12px;padding:10px 14px;border-top:1px solid var(--line)}
 .ed-t.sub{padding-left:34px}.ed-t.done .ed-x{color:var(--mute)}
@@ -178,7 +183,7 @@ button.ed-bk:hover{border-color:var(--wine)}
 .ed-bban{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin:12px 0;padding:10px 14px;border-radius:12px;background:var(--card);border:2px solid var(--wine)}.ed-bban b{display:block;font-size:17px}
 .ed-pr.next{box-shadow:inset 4px 0 0 var(--wine)}
 .ed-pl ul{margin:6px 14px 12px 32px;padding:0;font-size:14.5px;line-height:1.5}.ed-pl .ed-pa{display:flex;gap:8px;flex-wrap:wrap;padding:8px 14px 12px}
-@media print{header,nav,.tabs,.ed-f,.ed-links,.ed-edit,.ed-d,.ed-pa,.toast,#epanel>p,#epanel>.pbar,.md-b,#epanel>h2{display:none!important}.ed-pl{border:0}.ed-pr select{appearance:none;border:0;padding:0}}
+@media print{header,nav,.tabs,.ed-f,.ed-links,.ed-edit,.ed-pvs,.ed-d,.ed-pa,.toast,#epanel>p,#epanel>.pbar,.md-b,#epanel>h2{display:none!important}.ed-pl{border:0}.ed-pr select{appearance:none;border:0;padding:0}}
 .ed-tec{min-height:34px;display:inline-flex;align-items:center;padding:0 7px;font-size:12px;font-weight:700;border-radius:8px;border:1px solid var(--blue);color:var(--blue);background:var(--blue-bg);text-decoration:none}
 .ed-law .ed-est{min-height:32px;display:inline-flex;align-items:center;font-size:13px;padding:2px 10px;border-radius:16px;border:1px solid var(--blue);color:var(--blue);background:var(--blue-bg);font-weight:600;text-decoration:none}.ed-law .ed-est.off{border-style:dashed;background:none}
 .ed-links .ed-est{border-color:var(--blue);color:var(--blue);background:var(--blue-bg)}
@@ -1185,7 +1190,8 @@ function posSave(el){clearTimeout(el._t);const k=epk(...el.dataset.epos.split('|
 /* a sincronização não redesenha a aba enquanto se digita na caixinha (perderia o cursor e o teclado) */
 let posWait=false,posTm;
 const posOn=()=>!!document.activeElement?.matches?.('[data-epos]');
-function edSync(){if(posOn()||posTm){posWait=true;return}renderE()}
+const pvOn=()=>!!document.activeElement?.matches?.('[data-pvi]');
+function edSync(){if(posOn()||pvOn()||posTm){posWait=true;return}renderE()}
 /* T/Q/R do tópico: doc e:<disc>:<n> = {te,q,r}. O T fica em te porque put() grava a data em t.
    Doc antigo (sem te) aparece com T marcado, como sempre apareceu, até o usuário desmarcar. */
 function tqr(d,n){const v=get(ek(d,n))||{};return {t:!!('te' in v?v.te:v.t),q:!!v.q,r:!!v.r}}
@@ -1214,6 +1220,34 @@ function renderPlan(){
  h+='<h3>Regras</h3><ul>'+P.regras.map(r=>'<li>'+esc(r)+'</li>').join('')+'</ul></details>';
  return h;
 }
+/* ---------- provas inteiras no TEC ----------
+   d.provas (edital.json): uma linha por prova; c = id do cargo no TEC, n = questões da matéria. O link é um filtro do TEC (banca + matéria + cargo + ano), não um caderno.
+   doc pv:<id> = {a, e, o}: acertos, erros e o que revisar. Desempenho é dado pessoal: fica só na conta, nunca neste repositório. */
+const PVM={LP:3},PVO=new Set();
+const pvUrl=(d,p)=>'https://www.tecconcursos.com.br/questoes/filtrar?formato=OBJETIVA'+[['BANCA',4],['MATERIA',PVM[d]],['CARGO',p.c],['ANO',p.ano]].map(([t,i],n)=>'&f['+n+'].tipo='+t+'&f['+n+'].id='+i).join('');
+const pvFeita=p=>{const v=get('pv:'+p.id);return !!v&&(v.a!=null||v.e!=null)};
+const pvBtn=d=>d.provas&&PVM[d.id]?'<button type="button" data-pvb="'+d.id+'" aria-expanded="'+PVO.has(d.id)+'">📝 Provas <span data-pvn="'+d.id+'">'+pvN(d)+'</span></button>':'';
+const pvN=d=>d.provas.filter(pvFeita).length+'/'+d.provas.length;
+/* líquido = certas menos erradas, como na correção do Cebraspe */
+function pvRes(p){const v=get('pv:'+p.id);if(!pvFeita(p))return 'Ainda não feita';const a=v.a||0,e=v.e||0,b=p.n-a-e;return Math.round(100*a/p.n)+'% de acerto · '+(a-e)+' pontos líquidos de '+p.n+(b?' · '+b+' em branco':'')}
+function pvHTML(d){
+ if(!d.provas||!PVM[d.id])return '';
+ return '<div class="ed-pvs" data-pvs="'+d.id+'"'+(PVO.has(d.id)?'':' hidden')+'><p class="small">Provas Cebraspe de nível superior, certo ou errado, só com a parte de '+esc(d.nome)+'. Faça uma inteira por sessão. Ao abrir a prova, o cronômetro começa a contar como questões de '+esc(d.nome)+'; no fim, toque em <b>⏱</b> e em <b>Encerrar e salvar</b>. É preciso estar conectado ao TEC.</p>'
+ +d.provas.map(p=>{const v=get('pv:'+p.id)||{},i=(k,l)=>'<label>'+l+'<input type="number" inputmode="numeric" min="0" max="'+p.n+'" data-pvi="'+p.id+'|'+k+'" value="'+(v[k]??'')+'"></label>';
+  return '<div class="ed-pv'+(pvFeita(p)?' done':'')+'" data-pvr="'+p.id+'"><div><b>'+esc(p.nome)+'</b><span class="small">'+esc(p.cargo)+' · '+p.data+' · '+p.n+' questões</span></div><a href="'+esc(pvUrl(d.id,p))+'" target="_blank" rel="noopener" data-pva="'+d.id+'|'+p.id+'">Abrir no TEC</a><div class="f">'+i('a','Acertos')+i('e','Erros')+'<label class="o">Assuntos que errei<input type="text" maxlength="200" data-pvi="'+p.id+'|o" value="'+esc(v.o||'')+'"></label></div><span class="small" data-pvt>'+pvRes(p)+'</span></div>'}).join('')+'</div>'}
+const pvFind=id=>{for(const d of ED.disciplinas){const p=d.provas?.find(p=>p.id===id);if(p)return [d,p]}return []};
+/* abre a prova: se a matéria já está contando como questões, segue (ou retoma); senão, encerra e salva o que corria e começa */
+function pvStart(di,p){
+ let r=tmRun();if(r?.d===di&&r.k==='q'){if(!r.on)tmPause()}else tmStart(di,'q');
+ r=tmRun();if(r?.d!==di||r.k!=='q')return;const t='Prova '+p.nome;if(!(r.o||'').includes(t)){put('tm:run',{...r,o:((r.o?r.o+' · ':'')+t).slice(0,500)});tmPaint()}}
+function pvSave(el){
+ const [id,k]=el.dataset.pvi.split('|'),[d,p]=pvFind(id),v={...get('pv:'+id)};
+ if(k==='o'){const o=el.value.trim();if(o)v.o=o;else delete v.o}
+ else{const x=el.value===''&&!el.validity.badInput?null:+el.value,ou=v[k==='a'?'e':'a']||0;
+  if(x!=null&&(el.value===''||!Number.isInteger(x)||x<0||x+ou>p.n)){toast('Acertos e erros somam no máximo '+p.n);el.value=v[k]??'';return}
+  if(x==null)delete v[k];else v[k]=x}
+ put('pv:'+id,v.a!=null||v.e!=null||v.o?v:null);
+ const row=el.closest('.ed-pv');row.classList.toggle('done',pvFeita(p));row.querySelector('[data-pvt]').textContent=pvRes(p);$('#epanel [data-pvn="'+d.id+'"]').textContent=pvN(d)}
 function renderE(){
  if(!ED){$('#epanel').innerHTML='<p class="small">Carregando o edital…</p>';loadE().then(renderE).catch(()=>{$('#epanel').innerHTML='<p>Não foi possível carregar o edital.</p>'});return}
  const open=new Set([...document.querySelectorAll('#epanel details[open]')].map(d=>d.dataset.d));
@@ -1241,8 +1275,8 @@ function renderE(){
   }
   if(!rows)continue;
   h+='<details class="ed-d" data-d="'+d.id+'"'+(open.has(d.id)||EDF==='pend'||bset?' open':'')+'><summary><span class="ed-tag">'+d.prova+'</span><b>'+esc(d.nome)+'</b><span class="small">'+dt+'/'+ts.length+'</span><div class="pbar"><i style="width:'+p+'%"></i></div></summary>';
-  h+='<div class="ed-links">'+(d.est||[]).map(estA).join('')+(lk.aula?'<a href="'+esc(lk.aula)+'" target="_blank" rel="noopener">▶ Minha aula</a>':'')+(lk.tec?'<a href="'+esc(lk.tec)+'" target="_blank" rel="noopener">✔ Questões (TEC)</a>':'')+'<button type="button" data-eedit="'+d.id+'">✎ Links</button><span class="tip">Caderno no TEC: '+esc(d.tec)+'</span></div>';
-  h+='<div class="ed-edit" data-eform="'+d.id+'" hidden><input type="url" placeholder="Link da aula (Gran, Estratégia…)" data-ef="aula" value="'+esc(lk.aula||'')+'"><input type="url" placeholder="Link do caderno no TEC Concursos" data-ef="tec" value="'+esc(lk.tec||'')+'"><button type="button" data-esave="'+d.id+'">Salvar links</button></div>';
+  h+='<div class="ed-links">'+(d.est||[]).map(estA).join('')+(lk.aula?'<a href="'+esc(lk.aula)+'" target="_blank" rel="noopener">▶ Minha aula</a>':'')+(lk.tec?'<a href="'+esc(lk.tec)+'" target="_blank" rel="noopener">✔ Questões (TEC)</a>':'')+'<button type="button" data-eedit="'+d.id+'">✎ Links</button>'+pvBtn(d)+'<span class="tip">Caderno no TEC: '+esc(d.tec)+'</span></div>';
+  h+='<div class="ed-edit" data-eform="'+d.id+'" hidden><input type="url" placeholder="Link da aula (Gran, Estratégia…)" data-ef="aula" value="'+esc(lk.aula||'')+'"><input type="url" placeholder="Link do caderno no TEC Concursos" data-ef="tec" value="'+esc(lk.tec||'')+'"><button type="button" data-esave="'+d.id+'">Salvar links</button></div>'+pvHTML(d);
   h+=rows+'</details>';
  }
  if(!BK&&ED.estrategia?.DISC)h+='<div class="ed-links ed-disc"><b>Discursiva</b>'+estA({c:'DISC',lb:'Curso no Estratégia'})+'</div>';
@@ -1256,15 +1290,17 @@ $('#epanel').addEventListener('click',async e=>{
  const pb=e.target.closest('[data-pblk]');if(pb){PLOPEN=true;EDF='b:'+pb.dataset.pblk;ls.set('els:edf',EDF);tmCtx();renderE();$('#epanel').scrollIntoView({behavior:'instant'});return}
  const f=e.target.closest('[data-edf]');if(f){EDF=f.dataset.edf;ls.set('els:edf',EDF);tmCtx();renderE();return}
  const c=e.target.closest('[data-eck]');if(c){const [d,n,k]=c.dataset.eck.split('|');const v=tqr(d,n);v[k]=!v[k];tqrPut(d,n,v);renderE();return}
+ const pb2=e.target.closest('[data-pvb]');if(pb2){const d=pb2.dataset.pvb,on=!PVO.has(d);on?PVO.add(d):PVO.delete(d);pb2.setAttribute('aria-expanded',on);$('#epanel [data-pvs="'+d+'"]').hidden=!on;return}
+ const pa=e.target.closest('[data-pva]');if(pa){const [d,id]=pa.dataset.pva.split('|');pvStart(d,pvFind(id)[1]);return}
  const ed=e.target.closest('[data-eedit]');if(ed){const fm=$('#epanel [data-eform="'+ed.dataset.eedit+'"]');fm.hidden=!fm.hidden;return}
  const sv=e.target.closest('[data-esave]');if(sv){const d=sv.dataset.esave,fm=$('#epanel [data-eform="'+d+'"]');const a=fm.querySelector('[data-ef=aula]').value.trim(),t=fm.querySelector('[data-ef=tec]').value.trim();put(elk(d),a||t?{aula:a,tec:t}:null);toast('Links salvos.');renderE();return}
  const l=e.target.closest('[data-elaw]');if(l){if(!lawTab(l.dataset.elaw,l.dataset.eu))lawPop(l.dataset.elaw,l.dataset.eu,l,true);return}
  const te=e.target.closest('[data-eteo]');if(te)openTeoria(...te.dataset.eteo.split('|'));
 });
 
-$('#epanel').addEventListener('change',e=>{const s=e.target.closest('[data-pst]');if(!s)return;const v=+s.value;put(pk(s.dataset.pst),v?{s:v}:null);renderE()});
+$('#epanel').addEventListener('change',e=>{const pi=e.target.closest('[data-pvi]');if(pi){pvSave(pi);return}const s=e.target.closest('[data-pst]');if(!s)return;const v=+s.value;put(pk(s.dataset.pst),v?{s:v}:null);renderE()});
 $('#epanel').addEventListener('input',e=>{const el=e.target.closest('[data-epos]');if(!el)return;posFit(el);clearTimeout(el._t);el._t=setTimeout(()=>posSave(el),700)});
-$('#epanel').addEventListener('focusout',e=>{const el=e.target.closest('[data-epos]');if(!el||!el.isConnected)return;posSave(el);clearTimeout(posTm);posTm=setTimeout(()=>{posTm=0;if(posWait&&!posOn()){posWait=false;if(cur==='edital')renderE()}},600)});
+$('#epanel').addEventListener('focusout',e=>{if(e.target.matches('[data-pvi]')){setTimeout(()=>{if(posWait&&!posOn()&&!pvOn()&&!posTm){posWait=false;if(cur==='edital')renderE()}},600);return}const el=e.target.closest('[data-epos]');if(!el||!el.isConnected)return;posSave(el);clearTimeout(posTm);posTm=setTimeout(()=>{posTm=0;if(posWait&&!posOn()&&!pvOn()){posWait=false;if(cur==='edital')renderE()}},600)});
 $('#epanel').addEventListener('toggle',e=>{if(e.target.open)e.target.querySelectorAll('[data-epos]').forEach(posFit)},true);
 addEventListener('pagehide',()=>{if(posOn())posSave(document.activeElement)});
 document.addEventListener('visibilitychange',()=>{if(document.hidden&&posOn())posSave(document.activeElement)});
