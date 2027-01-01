@@ -1278,7 +1278,7 @@ function renderE(){
  const pc=x=>tot?Math.round(100*x/tot):0;
  let h='<h2>Edital verticalizado</h2><p class="small">'+esc(ED.titulo)+' · '+esc(ED.fonte)+'</p>';
  h+='<p class="prog">Prova em '+new Date(ED.prova+'T12:00:00').toLocaleDateString('pt-BR')+(dias>0?' · faltam '+dias+' dias':'')+' · Teoria '+pc(tt)+'% · Questões '+pc(tq)+'% · Revisão '+pc(tr)+'%</p><div class="pbar"><i style="width:'+pc(tt)+'%"></i></div>'+tmBtn()+mdBtn();
- h+='<p class="small">Marque <b>T</b> quando estudar a teoria, <b>Q</b> quando fizer as questões e <b>R</b> quando revisar. Os botões vermelhos abrem a lei no ponto certo. O botão <b>TEC</b> abre o caderno de questões do assunto (Cebraspe). Os botões azuis com ▶ abrem a <b>aula do Estratégia</b> sobre o assunto (é preciso estar conectado lá). Os tracejados são de aulas que ainda não saíram. Em cada matéria, ✎ guarda outros links seus. Onde houver <b>🎓 Teoria do mentor</b>, há um resumo para ler antes das questões. Em <b>📍 Onde parei</b>, anote o ponto em que interrompeu o estudo do tópico; a anotação é salva sozinha.</p>';
+ h+='<p class="small">Marque <b>T</b> quando estudar a teoria, <b>Q</b> quando acertar 80% ou mais em pelo menos 20 questões (só ter feito não basta) e <b>R</b> quando revisar. Os botões vermelhos abrem a lei no ponto certo. O botão <b>TEC</b> abre o caderno de questões do assunto (Cebraspe). Os botões azuis com ▶ abrem a <b>aula do Estratégia</b> sobre o assunto (é preciso estar conectado lá). Os tracejados são de aulas que ainda não saíram. Em cada matéria, ✎ guarda outros links seus. Onde houver <b>🎓 Teoria do mentor</b>, há um resumo para ler antes das questões. Em <b>📍 Onde parei</b>, anote o ponto em que interrompeu o estudo do tópico; a anotação é salva sozinha.</p>';
  h+='<div class="ed-f">'+[['todas','Todas'],['P1','Básicos (P1)'],['P2','Específicos (P2)'],['pend','Só pendentes']].map(([k,l])=>'<button type="button" data-edf="'+k+'" aria-pressed="'+(EDF===k)+'">'+l+'</button>').join('')+'</div>';
  const BK=EDF.startsWith('b:')&&ED.plano?planBloco(EDF.slice(2)):null;
  let bset=null;
@@ -1312,7 +1312,7 @@ $('#epanel').addEventListener('click',async e=>{
  if(e.target.closest('[data-pprint]')){const pl=$('#epanel .ed-pl');pl.open=true;window.print();return}
  const pb=e.target.closest('[data-pblk]');if(pb){PLOPEN=true;EDF='b:'+pb.dataset.pblk;ls.set('els:edf',EDF);tmCtx();renderE();$('#epanel').scrollIntoView({behavior:'instant'});return}
  const f=e.target.closest('[data-edf]');if(f){EDF=f.dataset.edf;ls.set('els:edf',EDF);tmCtx();renderE();return}
- const c=e.target.closest('[data-eck]');if(c){const [d,n,k]=c.dataset.eck.split('|');const v=tqr(d,n);v[k]=!v[k];tqrPut(d,n,v);renderE();return}
+ const c=e.target.closest('[data-eck]');if(c){const [d,n,k]=c.dataset.eck.split('|');const v=tqr(d,n);v[k]=!v[k];tqrPut(d,n,v);renderE();if(k==='q'&&v.q)toast('Q é para 80% ou mais de acerto. Ficou abaixo? Toque de novo no Q para tirar, e o tópico volta para a fila.',7000);return}
  const pb2=e.target.closest('[data-pvb]');if(pb2){const d=pb2.dataset.pvb,on=!PVO.has(d);on?PVO.add(d):PVO.delete(d);pb2.setAttribute('aria-expanded',on);$('#epanel [data-pvs="'+d+'"]').hidden=!on;return}
  const pa=e.target.closest('[data-pva]');if(pa){const [d,id]=pa.dataset.pva.split('|');pvStart(d,pvFind(id)[1]);return}
  const ed=e.target.closest('[data-eedit]');if(ed){const fm=$('#epanel [data-eform="'+ed.dataset.eedit+'"]');fm.hidden=!fm.hidden;return}
@@ -1577,7 +1577,7 @@ $('#tocx').onclick=()=>$('#toc').classList.remove('open');
 // guarda o último artigo visto (no aparelho; o "lido" vai para a conta)
 let lastSeen=null;const io=new IntersectionObserver(es=>{for(const x of es)if(x.isIntersecting&&x.target.classList.contains('art'))lastSeen=x.target.id.slice(2)},{rootMargin:'-120px 0px -70% 0px'});
 setInterval(()=>{if(!LAW||!lastSeen)return;const r=get(key('r','read'))||{};if(r.last!==lastSeen&&$('#v-ler').classList.contains('on')){put(key('r','read'),{...r,law:LAW.id,last:lastSeen});renderToc()}},20000);
-let toastT;function toast(t){const el=$('#toast');el.textContent=t;el.classList.add('on');clearTimeout(toastT);toastT=setTimeout(()=>el.classList.remove('on'),1800)}
+let toastT;function toast(t,ms=1800){const el=$('#toast');el.textContent=t;el.classList.add('on');clearTimeout(toastT);toastT=setTimeout(()=>el.classList.remove('on'),ms)}
 let rT;function refreshAll(){clearTimeout(rT);rT=setTimeout(()=>{tmPaint();if(!LAW)return;if(TM.d)tePaint();if(PL)lpPaint();if(MD)mdSync();const y=scrollY,p=cur==='ler'?topUnit():null;renderLaw();renderToc();if(p){const el=document.getElementById('u-'+p.id),top=$('.tools').getBoundingClientRect().bottom+4;if(el)scrollTo({top:el.getBoundingClientRect().top+scrollY-top-p.off,behavior:'instant'})}else scrollTo({top:y,behavior:'instant'});observe();const v=location.hash.slice(1);if(v==='flashcards'&&!F.cur)renderF();else{const due=dueCards().length,dc=$('#duect');dc.hidden=!due;dc.textContent=due}if(v==='marcacoes')renderM();if(v==='edital')edSync();if(v==='questoes'&&Qs.ans==null)renderQ();if(document.body.classList.contains('hotmode'))renderHot()},120)}
 function observe(){io.disconnect();$$('.u.art').forEach(el=>io.observe(el))}
 function isDark(){const t=document.documentElement.dataset.theme;return t?t==='dark':matchMedia('(prefers-color-scheme: dark)').matches}

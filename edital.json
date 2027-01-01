@@ -2564,6 +2564,7 @@
 "como": [
 "Fase = o período (o que fazer: teoria, questões ou revisão). Ciclo = um conjunto de blocos, para fazer na ordem. Os Ciclos 1 a 6 formam uma rodada, que passa por todas as matérias do edital e recomeça.",
 "Em cada ciclo, toque num bloco para ver só os tópicos dele. Estude a partir do tópico indicado como “próximo” e marque T (fase 1), Q (fase 2 e blocos “só questões”) ou R (fase 3).",
+"Quando marcar Q: só com 80% ou mais de acerto em pelo menos 20 questões, em qualquer fase. Fez questões e ficou abaixo? Deixe sem Q, para o tópico voltar na fase 2. Um Q marcado antes da hora faz a fase 2 pular o tópico.",
 "Na próxima vez que o bloco aparecer, ele continua de onde parou. Terminou o tempo do bloco? Toque no ✓ ao lado dele. O ✓ diz só que você cumpriu as horas, não que zerou a matéria. Na caixinha 📍, escreva em qual tópico parou: ela reaparece no próximo ciclo da mesma matéria. Com todos os ✓, o ciclo fica concluído e o app passa para o próximo. Depois do Ciclo 6, toque em “Nova rodada”: os ✓ zeram, e T, Q, R e “Onde parei” ficam."
 ]
 },
