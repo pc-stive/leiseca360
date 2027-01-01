@@ -2288,7 +2288,7 @@
 ]
 },
 {
-"id": "D6", "nome": "Ciclo 6",
+"id": "D6", "nome": "Ciclo 6", "ant": ["MP", "CAE", "DIS", "LP"],
 "blocos": [
 [
 "MP",
@@ -2299,27 +2299,24 @@
 1.5
 ],
 [
-"DIS",
-2
-],
-[
 "LP",
 0.5
 ]
 ]
 }
 ],
+"semanal": {"nome": "Domingo: discursiva", "blocos": [["DIS", 2]], "x": "**2 textos de 20 linhas:** 1 redação e 1 situação-problema (Doc com os 10 temas)."},
 "regras": [
 "**Ordem:** os ciclos são uma fila, sem dia marcado. Siga do 1 ao 6, sem pular nem trocar, e, ao terminar, volte ao 1. Um ciclo pode levar mais de um dia, e num dia bom cabe mais de um.",
 "**Divisão do tempo:** na fase 1, dois terços de teoria e um terço de itens; na fase 2, inverta.",
 "**Português (3 h por rodada):** só questões, porque é o seu acerto mais baixo. Comece pela pontuação (tópico 5.4), depois interpretação e tipos textuais. Volte à teoria só no que errar.",
 "**Blocos “só questões”:** se um tópico ficar abaixo de 80% em 20 questões, leia a teoria dele antes de seguir. Bloco completo: refaça as questões que errou.",
-"**Domingo (1 a 3 h):** termine o ciclo que ficou aberto; se a meta de horas da semana foi batida, caderno de erros, resumos e 30 itens. Sem matéria nova.",
+"**Domingo:** primeiro, a discursiva (2 h). Sobrou tempo? Termine o ciclo que ficou aberto; se a meta de horas da semana foi batida, caderno de erros, resumos e 30 itens. Sem matéria nova.",
 "**Ficou sem estudar?** Não há horas atrasadas a pagar: continue do primeiro bloco sem ✓.",
 "**Dia ruim:** mínimo de 1 hora, com 30 itens e o caderno de erros.",
-"**Não se cortam nunca:** os 2 textos do Ciclo 6 e, a partir de 22/03, o simulado de 5 horas.",
-"**Rampa:** 3 h por dia até 03/01, 3,5 a 4 h até 17/01, ritmo cheio (4 h + sábado de 5 h) a partir de 18/01.",
-"**Semana da Receita (21/03):** se for fazer a prova como treino, faça só os Ciclos 1, 3 e 6. Sem horas de estudo próprias para ela."
+"**Não se cortam nunca:** os 2 textos de domingo e, a partir de 22/03, o simulado semanal de 5 horas, que já inclui os 2 textos.",
+"**Rampa:** 3 h por dia até 03/01, 3,5 a 4 h até 17/01 e, a partir de 18/01, ritmo cheio de 25 h: 4 h de segunda a sexta, 3 h no sábado e a discursiva no domingo.",
+"**Semana da Receita (21/03):** se for fazer a prova como treino, faça só os Ciclos 1, 3 e 6 e adiante a discursiva, porque a prova cai no domingo. Sem horas de estudo próprias para ela."
 ],
 "blocos": [
 {
@@ -2570,7 +2567,8 @@
 "**Quando marcar Q:** só com **80% ou mais de acerto em pelo menos 20 questões**, em qualquer fase. Fez questões e ficou abaixo? Deixe sem Q, para o tópico voltar na fase 2. Um Q marcado antes da hora faz a fase 2 pular o tópico.",
 "**O ✓ do bloco:** toque nele quando terminar as horas do bloco. Diz só que você cumpriu as horas, não que zerou a matéria. Com todos os ✓, o ciclo fica concluído e o app passa para o próximo.",
 "**Caixinha 📍:** escreva em qual tópico parou. Ela reaparece no próximo ciclo da mesma matéria.",
-"**Nova rodada:** toque nela depois do Ciclo 6. Os ✓ zeram; T, Q, R e “Onde parei” ficam."
+"**Nova rodada:** toque nela depois do Ciclo 6. Os ✓ zeram; T, Q, R e “Onde parei” ficam.",
+"**Discursiva:** é um compromisso fixo de domingo, fora da fila, seja qual for o ciclo em que você estiver. O ✓ dela vale só para a semana e volta a ficar vazio na segunda-feira. Não fez? Deixe sem ✓ e siga: não acumula para o domingo seguinte."
 ]
 },
 "estrategia": {
