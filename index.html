@@ -179,6 +179,7 @@ body.norem .box.rem,body.fast .box.rem,body.fast .box.jur{display:none}
 .ed-pr[data-st="1"] select{border-color:var(--blue);color:var(--blue)}.ed-pr[data-st="2"] select{border-color:#c77700;color:#c77700}.ed-pr[data-st="3"] select{background:var(--ok);color:#fff;border-color:transparent}
 .ed-pr.dy select{grid-row:auto}.ed-bl{grid-column:1/-1;display:grid;gap:6px;margin-top:4px}
 .ed-bk{display:block;text-align:left;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);padding:7px 10px;font-size:14px;min-height:0;font-weight:400;cursor:pointer}.ed-bk b{color:var(--wine)}.ed-bk small{display:block;color:var(--mute);font-size:12.5px;margin-top:2px}.ed-bk.off{cursor:default}
+.ed-bw{display:grid;grid-template-columns:auto 1fr;gap:6px}.ed-bw>.ck{min-width:40px;min-height:40px;padding:0;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--mute);font-size:16px}.ed-bw>.ck[aria-pressed=true]{background:var(--ok);color:#fff;border-color:transparent}.ed-bw.ok .ed-bk{opacity:.6}
 button.ed-bk:hover{border-color:var(--wine)}
 .ed-bban{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin:12px 0;padding:10px 14px;border-radius:12px;background:var(--card);border:2px solid var(--wine)}.ed-bban b{display:block;font-size:17px}
 .ed-pr.next{box-shadow:inset 4px 0 0 var(--wine)}
@@ -1215,6 +1216,11 @@ let PLOPEN=false;const PST=['Não iniciado','Iniciado','Em andamento','Concluíd
 function planLetter(){const P=ED.plano;const i=P.fases.findIndex(f=>((get(pk(f.id))||{}).s||0)!==3);return ['t','q','r'][i<0?2:i]}
 /* blocos com soq (só questões) pulam a letra T */
 function blocoLetter(b){const L=planLetter();return b.soq&&L==='t'?'q':L}
+/* o plano é uma fila de ciclos, sem dia fixo. Os ids continuam D1 a D6 porque são a chave do que já foi marcado; na tela, só o nome.
+   e:plan:<ciclo> = {s: status 0-3, b: [posições dos blocos feitos]}; s = 3 vale por todos */
+const cicNome=x=>x.nome||x.id.replace(/^D/,'Ciclo ');
+function cicFeitos(x){const v=get(pk(x.id))||{};return x.blocos.map((_,i)=>+v.s===3||(v.b||[]).includes(i))}
+function cicToggle(id,i){const x=ED.plano.dias.find(d=>d.id===id);if(!x)return;const f=cicFeitos(x);f[i]=!f[i];const b=f.flatMap((v,j)=>v?[j]:[]);put(pk(id),b.length?{s:b.length===f.length?3:2,b}:null)}
 function planBloco(id){return (ED.plano.blocos||[]).find(b=>b.id===id)}
 function blocoTopics(b){const out=[];for(const [di,ns] of b.itens){const d=ED.disciplinas.find(x=>x.id===di);if(!d)continue;for(const n of ns){const t=d.topicos.find(x=>x.n===n);if(t)out.push({d:di,t})}}return out}
 function blocoProg(b,L){const ts=blocoTopics(b);let done=0,next=null;for(const o of ts){if(eDone(o.d,o.t)[L])done++;else if(!next)next=o}return {tot:ts.length,done,next}}
@@ -1225,12 +1231,12 @@ function renderPlan(){
  const nx=P.dias.find(x=>st(x.id)!==3);
  const fd=P.fases.find(x=>st(x.id)!==3);
  const L=planLetter(),LN={t:'teoria',q:'questões',r:'revisão'}[L];
- let h='<details class="ed-pl" data-d="plano"'+(PLOPEN||document.querySelector('#epanel details[data-d=plano][open]')?' open':'')+'><summary>Plano de estudo <span class="small">'+(fd?esc(fd.nome)+' · ':'')+(nx?'próximo: '+nx.id:'semana concluída')+'</span></summary>';
+ let h='<details class="ed-pl" data-d="plano"'+(PLOPEN||document.querySelector('#epanel details[data-d=plano][open]')?' open':'')+'><summary>Plano de estudo <span class="small">'+(fd?esc(fd.nome)+' · ':'')+(nx?'você está no '+esc(cicNome(nx)):'rodada concluída')+'</span></summary>';
  PLOPEN=false;
  h+='<h3>Fases</h3>'+P.fases.map(f=>'<div class="ed-pr" data-st="'+st(f.id)+'"><div><b>'+esc(f.nome)+'</b> <span class="small">'+esc(f.quando)+'</span></div>'+sel(f.id)+'<div class="small">'+esc(f.x)+'</div></div>').join('');
  h+='<h3>Como usar</h3><ul>'+(P.como||[]).map(r=>'<li>'+esc(r)+'</li>').join('')+'</ul>';
- h+='<h3>Sequência da semana (25 h) · marcando '+LN+'</h3>'+P.dias.map(x=>{const hs=x.blocos.reduce((a,b)=>a+b[1],0);return '<div class="ed-pr dy'+(nx&&nx.id===x.id?' next':'')+'" data-st="'+st(x.id)+'"><div><b>'+x.id+'</b> <span class="small">'+String(hs).replace('.',',')+' h</span></div>'+sel(x.id)+'<div class="ed-bl">'+x.blocos.map(([bid,hh])=>{const b=planBloco(bid);if(!b)return '';const pr=blocoProg(b,blocoLetter(b));const hx=String(hh).replace('.',',')+' h';if(!pr.tot)return '<span class="ed-bk off"><b>'+esc(b.nome)+'</b> · '+hx+'<small>Textos da discursiva (Doc com os 10 temas)</small></span>';return '<button type="button" class="ed-bk" data-pblk="'+bid+'"><b>'+esc(b.nome)+'</b> · '+hx+(b.soq?' · só questões':'')+' · '+pr.done+'/'+pr.tot+'<small>'+(pr.next?'Próximo: '+esc(pr.next.d)+' '+esc(pr.next.t.n)+' – '+esc(pr.next.t.x.slice(0,70))+(pr.next.t.x.length>70?'…':''):'Bloco completo nesta fase ✓')+'</small></button>'}).join('')+'</div></div>'}).join('');
- h+='<div class="ed-pa"><button type="button" data-pnew>↻ Nova semana (zera D1 a D6)</button>'+(window.top===window?'<button type="button" data-pprint>🖨 Imprimir o plano</button>':'')+'</div>';
+ h+='<h3>Ciclos · rodada de '+String(tmPlanoH(P)).replace('.',',')+' h · marcando '+LN+'</h3>'+P.dias.map(x=>{const hs=x.blocos.reduce((a,b)=>a+b[1],0),ft=cicFeitos(x);return '<div class="ed-pr dy'+(nx&&nx.id===x.id?' next':'')+'" data-st="'+st(x.id)+'"><div><b>'+esc(cicNome(x))+'</b> <span class="small">'+String(hs).replace('.',',')+' h'+(nx&&nx.id===x.id?' · você está aqui':'')+'</span></div>'+sel(x.id)+'<div class="ed-bl">'+x.blocos.map(([bid,hh],i)=>{const b=planBloco(bid);if(!b)return '';const W=m=>'<div class="ed-bw'+(ft[i]?' ok':'')+'"><button type="button" class="ck" data-pcb="'+x.id+'|'+i+'" aria-pressed="'+ft[i]+'" aria-label="'+esc(b.nome)+': feito neste ciclo" title="Feito neste ciclo">✓</button>'+m+'</div>';const pr=blocoProg(b,blocoLetter(b));const hx=String(hh).replace('.',',')+' h';if(!pr.tot)return W('<span class="ed-bk off"><b>'+esc(b.nome)+'</b> · '+hx+'<small>Textos da discursiva (Doc com os 10 temas)</small></span>');return W('<button type="button" class="ed-bk" data-pblk="'+bid+'"><b>'+esc(b.nome)+'</b> · '+hx+(b.soq?' · só questões':'')+' · '+pr.done+'/'+pr.tot+'<small>'+(pr.next?'Próximo: '+esc(pr.next.d)+' '+esc(pr.next.t.n)+' – '+esc(pr.next.t.x.slice(0,70))+(pr.next.t.x.length>70?'…':''):'Bloco completo nesta fase ✓')+'</small></button>')}).join('')+'</div></div>'}).join('');
+ h+='<div class="ed-pa"><button type="button" data-pnew>↻ Nova rodada (volta ao Ciclo 1)</button>'+(window.top===window?'<button type="button" data-pprint>🖨 Imprimir o plano</button>':'')+'</div>';
  h+='<h3>Regras</h3><ul>'+P.regras.map(r=>'<li>'+esc(r)+'</li>').join('')+'</ul></details>';
  return h;
 }
@@ -1299,7 +1305,8 @@ function renderE(){
 $('#epanel').addEventListener('click',async e=>{
  if(e.target.closest('[data-tmo]')){tmOpen();return}
  const md=e.target.closest('[data-med]');if(md){mdOpen(null,md);return}
- const pn=e.target.closest('[data-pnew]');if(pn){if(!pn.dataset.ok){pn.dataset.ok=1;pn.textContent='Toque de novo para zerar D1 a D6';setTimeout(()=>{if(pn.isConnected){delete pn.dataset.ok;pn.textContent='↻ Nova semana (zera D1 a D6)'}},4000);return}for(const x of ED.plano.dias)put(pk(x.id),null);renderE();return}
+ const pn=e.target.closest('[data-pnew]');if(pn){if(!pn.dataset.ok){pn.dataset.ok=1;pn.textContent='Toque de novo para zerar os ciclos';setTimeout(()=>{if(pn.isConnected){delete pn.dataset.ok;pn.textContent='↻ Nova rodada (volta ao Ciclo 1)'}},4000);return}for(const x of ED.plano.dias)put(pk(x.id),null);renderE();return}
+ const cb=e.target.closest('[data-pcb]');if(cb){const k=cb.dataset.pcb,[id,i]=k.split('|');cicToggle(id,+i);renderE();$('#epanel [data-pcb="'+k+'"]')?.focus({preventScroll:true});return}
  if(e.target.closest('[data-pprint]')){const pl=$('#epanel .ed-pl');pl.open=true;window.print();return}
  const pb=e.target.closest('[data-pblk]');if(pb){PLOPEN=true;EDF='b:'+pb.dataset.pblk;ls.set('els:edf',EDF);tmCtx();renderE();$('#epanel').scrollIntoView({behavior:'instant'});return}
  const f=e.target.closest('[data-edf]');if(f){EDF=f.dataset.edf;ls.set('els:edf',EDF);tmCtx();renderE();return}
@@ -1312,7 +1319,7 @@ $('#epanel').addEventListener('click',async e=>{
  const te=e.target.closest('[data-eteo]');if(te)openTeoria(...te.dataset.eteo.split('|'));
 });
 
-$('#epanel').addEventListener('change',e=>{const pi=e.target.closest('[data-pvi]');if(pi){pvSave(pi);return}const s=e.target.closest('[data-pst]');if(!s)return;const v=+s.value;put(pk(s.dataset.pst),v?{s:v}:null);renderE()});
+$('#epanel').addEventListener('change',e=>{const pi=e.target.closest('[data-pvi]');if(pi){pvSave(pi);return}const s=e.target.closest('[data-pst]');if(!s)return;const v=+s.value,o=get(pk(s.dataset.pst))||{};put(pk(s.dataset.pst),v?{s:v,...(v<3&&+o.s!==3&&o.b?{b:o.b}:{})}:null);renderE()});
 $('#epanel').addEventListener('input',e=>{const el=e.target.closest('[data-epos]');if(!el)return;posFit(el);clearTimeout(el._t);el._t=setTimeout(()=>posSave(el),700)});
 $('#epanel').addEventListener('focusout',e=>{if(e.target.matches('[data-pvi]')){setTimeout(()=>{if(posWait&&!posOn()&&!pvOn()&&!posTm){posWait=false;if(cur==='edital')renderE()}},600);return}const el=e.target.closest('[data-epos]');if(!el||!el.isConnected)return;posSave(el);clearTimeout(posTm);posTm=setTimeout(()=>{posTm=0;if(posWait&&!posOn()&&!pvOn()){posWait=false;if(cur==='edital')renderE()}},600)});
 $('#epanel').addEventListener('toggle',e=>{if(e.target.open)e.target.querySelectorAll('[data-epos]').forEach(posFit)},true);
@@ -1358,7 +1365,7 @@ function tmStop(){
  if(m)put('h:'+r.s,{d:r.d,k:r.k,s:r.s,m,...(r.o?{o:r.o}:{})});
  toast(m?tmHM(m)+' de '+tmCurto(r.d)+' salvos':'Menos de 1 minuto: não salvei');return true}
 /* ---- aviso de limite da sessão: janela no meio da página que não trava o que está atrás ---- */
-/* tempo estimado (min) pelo plano: duração do bloco da matéria no D atual ou, se ele não a tem, no próximo D em que ela aparece. Sem bloco no plano, 0: não há estimativa */
+/* tempo estimado (min) pelo plano: duração do bloco da matéria no ciclo atual ou, se ele não a tem, no próximo em que ela aparece. Sem bloco no plano, 0: não há estimativa */
 function tmEst(d){
  const P=TD?.plano;if(!P)return 0;const bs=P.blocos.filter(b=>b.id===d||b.itens.some(i=>i[0]===d)).map(b=>b.id),n=P.dias.length,a=Math.max(0,P.dias.findIndex(x=>+(get(pk(x.id))?.s||0)!==3));
  for(let i=0;i<n;i++){const h=P.dias[(a+i)%n].blocos.filter(b=>bs.includes(b[0])).reduce((t,b)=>t+b[1],0);if(h)return Math.round(h*60)}return 0}
@@ -1408,7 +1415,7 @@ function tmTec(ds,z){
   for(const i of [...m.pior||[],...m.manter||[],...m.sem||[]])if(ds.includes(String(i.tp).split('|')[0])){n+=i.n;a+=i.a}
   if(n)return 'TEC em '+mdDM(k)+': '+Math.round(100*a/n)+'% de '+n+' questões'}
  return ''}
-const tmPlano=()=>(TD?.plano?.dias||[]).reduce((a,x)=>a+x.blocos.reduce((n,b)=>n+b[1],0),0);
+const tmPlanoH=P=>(P?.dias||[]).reduce((a,x)=>a+x.blocos.reduce((n,b)=>n+b[1],0),0),tmPlano=()=>tmPlanoH(TD?.plano);
 function tmHead(){
  const r=tmRun(),b=$('#tmgo'),s=r||tmSug();$('#tmh').classList.toggle('on',!!r);$('#tmh').classList.toggle('fim',!!r&&tmOver(r));
  let h,l;
@@ -1443,7 +1450,7 @@ function tmWeekHTML(){
  +'<div class="tm-l">'+pt.map(([k,n])=>'<span><i class="k'+k+'"></i>'+TK[k]+': '+tmHM(n)+'</span>').join('')+'</div>'
  +rows.map(g=>{const l=L.filter(s=>g.ds.includes(s.d)),m=sum(l),f=g.h*60-m,tc=tmTec(g.ds,z);return '<div class="tm-i"><div class="t"><b>'+esc(g.ds.map(tmNome).join(' + '))+'</b><span>'+tmHM(m)+(g.h?' de '+tmHM(g.h*60):' · fora do plano')+'</span></div>'+bar(l,g.h)+'<div class="small">'+[g.h?(f>=1?'Faltam '+tmHM(f):'Meta cumprida ✓'):'',tc].filter(Boolean).join(' · ')+'</div></div>'}).join('')
  +'<div class="tm-i"><label for="tm-meta">Meta da semana, em horas (o plano prevê '+tmPlano()+' h; a divisão entre as matérias acompanha)</label><div class="row" style="margin:6px 0"><input id="tm-meta" type="number" inputmode="decimal" min="1" max="80" step="0.5" value="'+(+tot.toFixed(1))+'" style="width:110px"><button type="button" data-ta="meta">Salvar meta</button></div></div>'
- +'<div class="tm-i"><details id="tm-ld"'+(tmLO?' open':'')+'><summary>⏰ Tempo estimado por sessão (aviso)</summary><p class="small">Em minutos. O valor vem do seu plano: é a duração do próximo bloco da matéria, de D1 a D6. Matéria fora do plano fica em 0, sem aviso, até você definir um tempo. Para voltar ao valor do plano, apague o número.</p>'
+ +'<div class="tm-i"><details id="tm-ld"'+(tmLO?' open':'')+'><summary>⏰ Tempo estimado por sessão (aviso)</summary><p class="small">Em minutos. O valor vem do seu plano: é a duração do próximo bloco da matéria nos ciclos. Matéria fora do plano fica em 0, sem aviso, até você definir um tempo. Para voltar ao valor do plano, apague o número.</p>'
  +[...new Set([...(TD?.disciplinas||[]).map(d=>d.id),'DIS',...tmList().map(s=>s.d)])].map((d,i)=>'<div class="tm-li"><label for="tm-l'+i+'">'+esc(tmCurto(d))+'</label><input id="tm-l'+i+'" type="number" inputmode="numeric" min="0" max="600" data-tl="'+esc(d)+'" value="'+tmLim(d)+'"></div>').join('')
  +'<label class="ck"><input type="checkbox" id="tm-som"'+(ls.get('els:tmsom',true)?' checked':'')+'>Tocar um som neste aparelho</label>'+(tmNtOk()?'<label class="ck"><input type="checkbox" id="tm-nt"'+(tmNtOn()?' checked':'')+'>Notificação do navegador, para quando eu estiver em outra aba ou programa</label>':'')+'</details></div>'
  +'<h4>Sessões da semana</h4><button type="button" data-ta="add">＋ Lançar horas</button><div style="margin-top:10px">'+(L.length?L.map(s=>'<button type="button" class="tm-r" data-ts="'+esc(s.id)+'"><span><b>'+esc(tmNome(s.d))+'</b><br><span class="small">'+new Date(s.s).toLocaleDateString('pt-BR',{weekday:'short',day:'2-digit',month:'2-digit'})+' · '+TK[s.k]+(s.o?'<br>📝 '+esc(s.o):'')+'</span></span><span>'+tmHM(s.m)+'</span><span class="small">Corrigir</span></button>').join(''):'<p class="small">Nenhuma sessão nesta semana.</p>')+'</div>'}
