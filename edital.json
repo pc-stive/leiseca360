@@ -2310,15 +2310,16 @@
 }
 ],
 "regras": [
-"Os ciclos são uma fila, sem dia marcado: siga do 1 ao 6 e, ao terminar, volte ao 1. Um ciclo pode levar mais de um dia, e num dia bom cabe mais de um.",
-"Fase 1: dois terços de teoria e um terço de itens; na fase 2, inverta.",
-"Português (3 h por rodada) é só questões, porque é o seu acerto mais baixo: comece pela pontuação (tópico 5.4), depois interpretação e tipos textuais. Volte à teoria só no que errar.",
-"Blocos “só questões”: marque Q. Se um tópico ficar abaixo de 80% em 20 questões, leia a teoria dele antes de seguir. Bloco completo: refaça as questões que errou.",
-"Domingo (1 a 3 h): termine o ciclo que ficou aberto; se a meta de horas da semana foi batida, caderno de erros, resumos e 30 itens. Sem matéria nova.",
-"Não pule nem troque a ordem dos ciclos. Ficou sem estudar? Não há horas atrasadas a pagar: continue do primeiro bloco sem ✓. Dia ruim: mínimo de 1 hora, com 30 itens e o caderno de erros.",
-"Não se cortam nunca: os 2 textos do Ciclo 6 e, a partir de 22/03, o simulado de 5 horas.",
-"Rampa: 3 h por dia até 03/01, 3,5 a 4 h até 17/01, ritmo cheio (4 h + sábado de 5 h) a partir de 18/01.",
-"Semana da Receita (21/03), se for fazer a prova como treino: faça só os Ciclos 1, 3 e 6. Sem horas de estudo próprias para ela."
+"**Ordem:** os ciclos são uma fila, sem dia marcado. Siga do 1 ao 6, sem pular nem trocar, e, ao terminar, volte ao 1. Um ciclo pode levar mais de um dia, e num dia bom cabe mais de um.",
+"**Divisão do tempo:** na fase 1, dois terços de teoria e um terço de itens; na fase 2, inverta.",
+"**Português (3 h por rodada):** só questões, porque é o seu acerto mais baixo. Comece pela pontuação (tópico 5.4), depois interpretação e tipos textuais. Volte à teoria só no que errar.",
+"**Blocos “só questões”:** se um tópico ficar abaixo de 80% em 20 questões, leia a teoria dele antes de seguir. Bloco completo: refaça as questões que errou.",
+"**Domingo (1 a 3 h):** termine o ciclo que ficou aberto; se a meta de horas da semana foi batida, caderno de erros, resumos e 30 itens. Sem matéria nova.",
+"**Ficou sem estudar?** Não há horas atrasadas a pagar: continue do primeiro bloco sem ✓.",
+"**Dia ruim:** mínimo de 1 hora, com 30 itens e o caderno de erros.",
+"**Não se cortam nunca:** os 2 textos do Ciclo 6 e, a partir de 22/03, o simulado de 5 horas.",
+"**Rampa:** 3 h por dia até 03/01, 3,5 a 4 h até 17/01, ritmo cheio (4 h + sábado de 5 h) a partir de 18/01.",
+"**Semana da Receita (21/03):** se for fazer a prova como treino, faça só os Ciclos 1, 3 e 6. Sem horas de estudo próprias para ela."
 ],
 "blocos": [
 {
@@ -2562,10 +2563,14 @@
 }
 ],
 "como": [
-"Fase = o período (o que fazer: teoria, questões ou revisão). Ciclo = um conjunto de blocos, para fazer na ordem. Os Ciclos 1 a 6 formam uma rodada, que passa por todas as matérias do edital e recomeça.",
-"Em cada ciclo, toque num bloco para ver só os tópicos dele. Estude a partir do tópico indicado como “próximo” e marque T (fase 1), Q (fase 2 e blocos “só questões”) ou R (fase 3).",
-"Quando marcar Q: só com 80% ou mais de acerto em pelo menos 20 questões, em qualquer fase. Fez questões e ficou abaixo? Deixe sem Q, para o tópico voltar na fase 2. Um Q marcado antes da hora faz a fase 2 pular o tópico.",
-"Na próxima vez que o bloco aparecer, ele continua de onde parou. Terminou o tempo do bloco? Toque no ✓ ao lado dele. O ✓ diz só que você cumpriu as horas, não que zerou a matéria. Na caixinha 📍, escreva em qual tópico parou: ela reaparece no próximo ciclo da mesma matéria. Com todos os ✓, o ciclo fica concluído e o app passa para o próximo. Depois do Ciclo 6, toque em “Nova rodada”: os ✓ zeram, e T, Q, R e “Onde parei” ficam."
+"**Fase:** é o período e diz o que fazer: teoria, questões ou revisão.",
+"**Ciclo:** é um conjunto de blocos, para fazer na ordem. Os Ciclos 1 a 6 formam uma **rodada**, que passa por todas as matérias do edital e recomeça.",
+"**O que estudar:** em cada ciclo, toque num bloco para ver só os tópicos dele e comece pelo indicado como “próximo”.",
+"**T, Q e R:** marque T na fase 1, Q na fase 2 e nos blocos “só questões”, e R na fase 3. É a letra da fase que faz o “próximo” avançar.",
+"**Quando marcar Q:** só com 80% ou mais de acerto em pelo menos 20 questões, em qualquer fase. Fez questões e ficou abaixo? Deixe sem Q, para o tópico voltar na fase 2. Um Q marcado antes da hora faz a fase 2 pular o tópico.",
+"**O ✓ do bloco:** toque nele quando terminar as horas do bloco. Diz só que você cumpriu as horas, não que zerou a matéria. Com todos os ✓, o ciclo fica concluído e o app passa para o próximo.",
+"**Caixinha 📍:** escreva em qual tópico parou. Ela reaparece no próximo ciclo da mesma matéria.",
+"**Nova rodada:** toque nela depois do Ciclo 6. Os ✓ zeram; T, Q, R e “Onde parei” ficam."
 ]
 },
 "estrategia": {
